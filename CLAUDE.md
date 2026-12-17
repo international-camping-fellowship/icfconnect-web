@@ -27,4 +27,12 @@ Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técni
 - **No rompas lo que funciona hoy:** la hoja de Google Sheets de membresías y sus Apps Script (recordatorios, certificados)
   siguen siendo la fuente de verdad hasta que `docs/plan.md` diga lo contrario.
 - Antes de publicar cambios, corre `npm run build` y `npm run lint`.
-- Mantén `docs/plan.md` y `docs/cuentas.md` al día cuando cambie el estado del proyecto o se cree una cuenta.
+
+## Documentación siempre al día (obligatorio)
+
+En **el mismo cambio** en que haces algo, actualiza la documentación afectada, sin esperar a que te lo pidan:
+- `docs/plan.md`: marca las casillas terminadas, agrega pasos nuevos y cambia la fecha de "Última actualización".
+- `docs/cuentas.md`: cada cuenta o servicio que se crea, cambia de dueño o se da de baja.
+- `docs/arquitectura.md`: cada decisión técnica nueva o cambiada, con el porqué.
+- `README.md`: si cambia el estado general del proyecto.
+Al terminar, dile a la persona en una línea qué documentos actualizaste.
