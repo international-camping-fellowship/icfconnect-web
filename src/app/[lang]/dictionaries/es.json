@@ -1,0 +1,15 @@
+{
+  "site": {
+    "name": "International Camping Fellowship",
+    "tagline": "Conectando a profesionales de campamentos en todo el mundo"
+  },
+  "home": {
+    "notice": "Nuestro nuevo sitio está en construcción.",
+    "body": "Estamos renovando icfconnect.net para que sea más fácil encontrar recursos, conectar con profesionales de campamentos de todo el mundo y gestionar tu membresía.",
+    "members": "Área de miembros",
+    "membersSoon": "Próximamente"
+  },
+  "nav": {
+    "language": "Idioma"
+  }
+}

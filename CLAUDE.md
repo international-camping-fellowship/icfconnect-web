@@ -1,0 +1,30 @@
+# Instrucciones para Claude — icfconnect-web
+
+@AGENTS.md
+
+## Contexto
+
+Sitio nuevo de la International Camping Fellowship (ICF), que reemplaza el WordPress de icfconnect.net.
+Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técnicas) antes de cambios grandes.
+
+## Con quién trabajas
+
+- Las personas que piden cambios **no son técnicas**. Responde en el idioma en que te escriben (normalmente español),
+  explica en lenguaje sencillo y, cuando necesites que hagan algo en un servicio externo (GitHub, Vercel, Supabase, DNS),
+  dales pasos numerados con los nombres exactos de los botones y menús.
+- El equipo editorial (3 personas) no edita código: el contenido debe poder editarse desde un CMS.
+
+## Reglas del proyecto
+
+- **Idiomas:** `en` (por defecto), `es`, `ru`, `zh`. Están definidos en `src/i18n/config.ts`.
+  Todo texto visible debe existir en los 4 idiomas; los textos fijos de la interfaz van en `src/app/[lang]/dictionaries/*.json`,
+  con las mismas claves que `en.json`.
+- Todas las rutas viven bajo `src/app/[lang]/`. `src/proxy.ts` redirige a la versión de idioma correcta.
+- Esta versión de Next.js es más nueva que tu entrenamiento: consulta `node_modules/next/dist/docs/` (ver AGENTS.md).
+  Por ejemplo, `middleware` ahora se llama `proxy`.
+- **Datos de miembros:** nunca subas al repositorio datos reales de miembros (correos, nombres, pagos), ni exportaciones de
+  Google Sheets, ni llaves o contraseñas. Los secretos van en variables de entorno de Vercel o Supabase. Para pruebas usa datos inventados.
+- **No rompas lo que funciona hoy:** la hoja de Google Sheets de membresías y sus Apps Script (recordatorios, certificados)
+  siguen siendo la fuente de verdad hasta que `docs/plan.md` diga lo contrario.
+- Antes de publicar cambios, corre `npm run build` y `npm run lint`.
+- Mantén `docs/plan.md` y `docs/cuentas.md` al día cuando cambie el estado del proyecto o se cree una cuenta.

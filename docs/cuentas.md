@@ -1,0 +1,19 @@
+# Cuentas y servicios
+
+**Aquí nunca van contraseñas, llaves ni códigos.** Solo qué existe, con qué correo y quién lo administra.
+Las contraseñas se guardan en el gestor de contraseñas de la ICF.
+
+Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al menos dos administradores**.
+
+| Servicio | Para qué | Cuenta / organización | Administradores | Estado |
+|---|---|---|---|---|
+| GitHub | Código del sitio | Organización `international-camping-fellowship` | 2 owners | ✅ Creada |
+| App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
+| Vercel | Hosting y staging | — | — | ⏳ Por crear |
+| Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
+| CMS | Edición de contenido | — | — | ⏳ Por decidir |
+| NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |
+| Hetzner | DNS de `icfconnect.net` | — | — | ✅ Con acceso |
+| WordPress actual | Sitio actual (fuente del contenido) | — | — | ✅ Con acceso de administrador |
+| Google Sheets + Apps Script | Membresías, recordatorios y certificados | — | — | ✅ En uso |
+| Stripe / PayPal | Pagos de membresía | — | — | ✅ En uso |

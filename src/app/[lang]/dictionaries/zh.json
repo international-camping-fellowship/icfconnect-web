@@ -1,0 +1,15 @@
+{
+  "site": {
+    "name": "International Camping Fellowship",
+    "tagline": "连接全球营地专业人士"
+  },
+  "home": {
+    "notice": "我们的新网站正在建设中。",
+    "body": "我们正在重建 icfconnect.net，让您更方便地查找资源、与世界各地的营地专业人士交流并管理您的会员资格。",
+    "members": "会员专区",
+    "membersSoon": "即将推出"
+  },
+  "nav": {
+    "language": "语言"
+  }
+}

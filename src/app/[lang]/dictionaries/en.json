@@ -1,0 +1,15 @@
+{
+  "site": {
+    "name": "International Camping Fellowship",
+    "tagline": "Connecting camp professionals around the world"
+  },
+  "home": {
+    "notice": "Our new website is under construction.",
+    "body": "We are rebuilding icfconnect.net to make it easier to find resources, connect with camp professionals worldwide and manage your membership.",
+    "members": "Members area",
+    "membersSoon": "Coming soon"
+  },
+  "nav": {
+    "language": "Language"
+  }
+}
