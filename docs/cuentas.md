@@ -9,7 +9,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 |---|---|---|---|---|
 | GitHub | Código del sitio | Organización `international-camping-fellowship` | 2 owners | ✅ Creada |
 | App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
-| Vercel | Hosting y staging | — | — | ⏳ Por crear |
+| Netlify | Hosting y staging (plan gratuito) | — | — | ⏳ Por crear |
 | Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
 | CMS | Edición de contenido | — | — | ⏳ Por decidir |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |

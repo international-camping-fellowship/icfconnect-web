@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { locales } from "@/i18n/config";
+import { isProductionSite } from "@/site";
 import { getDictionary, getLocale } from "./dictionaries";
 import "../globals.css";
 
@@ -12,6 +13,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: dict.site.name,
     description: dict.site.tagline,
+    // Fuera de producción, pedir a los buscadores que no indexen ni sigan enlaces.
+    robots: isProductionSite ? undefined : { index: false, follow: false },
   };
 }
 

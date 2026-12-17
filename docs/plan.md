@@ -9,8 +9,9 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Repositorio `icfconnect-web`
 - [x] Base del sitio (Next.js) con los 4 idiomas y una página temporal
 - [x] Documentación inicial
-- [ ] Cuenta de Vercel (hosting) con correo de la ICF y conectada al repositorio
-- [ ] Sitio de staging visible en una dirección de Vercel (y después en `staging.icfconnect.net`)
+- [x] Staging oculto a buscadores (solo producción se deja indexar; ver `arquitectura.md`)
+- [ ] Cuenta gratuita de Netlify con correo de la ICF, conectada al repositorio
+- [ ] Staging visible en una dirección de Netlify (`….netlify.app`) para que el comité lo revise
 
 ## Etapa 2: Inventario del sitio actual
 - [ ] Exportar el WordPress: contenido (Herramientas → Exportar) y biblioteca de medios
@@ -40,6 +41,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Pruebas en celular y en los 4 idiomas
 
 ## Etapa 7: Salida a producción
+- [ ] **Decisión de la asociación** sobre el hosting de producción (seguir en Netlify gratis, pasar a Netlify de pago o a Vercel Pro)
+- [ ] Poner `SITE_IS_PRODUCTION=true` en las variables de entorno del hosting de producción
 - [ ] Bajar el TTL de los registros DNS unos días antes
 - [ ] Respaldo completo del WordPress
 - [ ] Apuntar `icfconnect.net` a Vercel **conservando los registros de correo**
@@ -49,3 +52,4 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 ## Después: Pagos y automatizaciones
 - [ ] Mover pagos (Stripe, PayPal), recordatorios y certificados del Apps Script al sistema nuevo
 - [ ] Cuando esto funcione, Supabase pasa a ser la fuente de verdad de la membresía
+- [ ] Cancelar el hosting viejo (NameSilo o Hetzner) donde hoy vive el WordPress, cuando ya no se use

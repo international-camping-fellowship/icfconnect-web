@@ -6,11 +6,31 @@
 |---|---|---|
 | Sitio web | **Next.js** (React), en este repositorio | Funcionando (página temporal) |
 | Idiomas | Rutas por idioma: `/en`, `/es`, `/ru`, `/zh` | Funcionando |
-| Hosting + staging | **Vercel**: cada cambio genera un enlace de vista previa | Por crear |
+| Hosting + staging | **Netlify** (plan gratuito) mientras se construye; cada cambio genera un enlace de vista previa | Por crear |
 | Contenido editorial | CMS con soporte de varios idiomas | Por decidir (etapa 3) |
 | Miembros, accesos y datos | **Supabase** (base de datos y acceso por código de correo) | Por crear (etapa 5) |
 | Membresías hoy | Google Sheets + Apps Script + Stripe / PayPal | Se mantiene por ahora |
 | Dominio | Registrado en NameSilo (en transferencia a una cuenta de la ICF); DNS en Hetzner | Sin cambios hasta la etapa 7 |
+
+## Hosting
+
+- **Mientras se construye:** Netlify, plan gratuito. Así se puede construir y mostrar el sitio al comité sin costo
+  y sin tocar el WordPress actual.
+- **Producción:** la asociación lo decidirá antes de la salida a producción. Opciones: seguir en Netlify gratis,
+  pasar a un plan de pago o mudarse a Vercel Pro (unos US$20 al mes, la opción más directa para Next.js).
+  Cambiar de hosting es sencillo: se conecta el mismo repositorio en el servicio nuevo y se apunta el DNS.
+- **No sirven** el hosting compartido de NameSilo ni el de Hetzner: no corren Next.js
+  (o exigirían administrar un servidor). Se mantienen solo mientras sigan alojando el WordPress actual.
+
+### Staging oculto a buscadores
+
+Mientras no sea el sitio oficial, Google no debe indexar el staging (para no competir con el sitio actual).
+`src/site.ts` revisa la variable de entorno `SITE_IS_PRODUCTION`:
+- Si **no** es `true` (staging y vistas previas): `robots.txt` bloquea todo y cada página lleva `noindex, nofollow`.
+- Solo el hosting de producción debe tener `SITE_IS_PRODUCTION=true`.
+
+Esto no es una contraseña: quien tenga el enlace puede ver el staging. Por ahora no hay datos privados, así que alcanza.
+Cuando exista el área de miembros, esa parte estará protegida por el acceso con código.
 
 ## Idiomas
 
