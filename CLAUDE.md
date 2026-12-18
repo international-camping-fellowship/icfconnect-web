@@ -22,6 +22,7 @@ Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técni
 - El menú y las páginas salen de `src/content/site-map.ts` (títulos y resúmenes en los 4 idiomas). Ver `docs/mapa-del-sitio.md`.
 - Páginas privadas: campo `access` en el mapa del sitio (members, icdc-alumni, association-reps); formularios: campo `form`. Ver `docs/arquitectura.md`.
 - Contenido editorial: Sanity (`src/sanity/`, panel en `/studio`, ver `docs/cms.md`). Datos de personas: Supabase, nunca Sanity.
+- Traducción automática: botón "Traducir" del panel con Claude (`src/sanity/translate/`, `src/app/api/translate/`). Llena solo idiomas vacíos como borrador; la llave `ANTHROPIC_API_KEY` vive solo en Vercel.
 - Logo: usa los archivos de `public/brand/` (oficiales) y siempre con ™; no lo redibujes ni cambies sus colores.
 - Colores y tipografía: `src/app/globals.css` y `docs/diseno.md`. Usa los colores del tema (forest, leaf, sun, sand, mint).
 - Todas las rutas viven bajo `src/app/[lang]/`. `src/proxy.ts` redirige a la versión de idioma correcta.

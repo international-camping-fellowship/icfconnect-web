@@ -32,9 +32,25 @@ Esos van en la base de datos de miembros (Supabase), porque son datos personales
 ## Traducción a los 4 idiomas
 
 Quien publica puede escribir solo en inglés (o en su idioma): el sitio muestra el inglés en los idiomas que falten.
-Propuesta para completar los demás idiomas sin saberlos: un botón **"Traducir"** en el panel que llena las pestañas
-vacías con traducción automática (DeepL o un modelo de IA), y la persona solo revisa y publica. Requiere una cuenta del
-servicio de traducción y una llave guardada como secreto en Vercel. **Pendiente de decisión** (ver `plan.md`).
+
+**Botón "Traducir / Translate"** (decidido el 18/12/2026: traduce **Claude**, de Anthropic):
+1. Escribe la noticia o página en un idioma (de preferencia inglés).
+2. Abre el menú junto al botón **Publish** (la flechita ▾) y pulsa **Traducir / Translate**. Tarda uno o dos minutos.
+3. Claude llena **solo los idiomas vacíos** (no toca lo que ya tiene texto) y deja todo como **borrador**.
+4. Revisa las pestañas de cada idioma y pulsa **Publish**.
+
+Para volver a traducir un idioma (por ejemplo, después de cambiar mucho el inglés), borra el texto de ese idioma y pulsa
+"Traducir" otra vez. Conviene que alguien que hable ruso y chino revise de vez en cuando.
+
+Requisitos y costo:
+- Una cuenta en la **Claude Console** (platform.claude.com) a nombre de la ICF. Es distinta del plan de Claude que
+  se usa para chatear: se paga por uso, con crédito prepagado. Una noticia típica cuesta unos pocos centavos de dólar.
+- Una llave de API guardada en Vercel como variable de entorno **`ANTHROPIC_API_KEY`** (secreta, nunca en el repositorio).
+- Sin la llave, el botón avisa que la traducción automática no está activada; el resto del panel funciona igual.
+
+Detalles técnicos: el botón está en `src/sanity/translate/` y llama a `src/app/api/translate/route.ts`, que solo
+acepta a personas con sesión en el panel (verifica la sesión con Sanity) y usa el modelo `claude-opus-5-5`, un idioma
+por llamada, en paralelo. Por eso el panel guarda la sesión en el navegador (`auth.loginMethod: "token"`).
 
 ## Proyecto de la ICF
 

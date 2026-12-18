@@ -10,6 +10,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 | GitHub | Código del sitio (repositorio **público**) | Organización `international-camping-fellowship` | 2 owners | ✅ Creada |
 | App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
 | Vercel | Hosting y staging (plan Hobby, gratis) | Cuenta "ICF Connect", correo de la ICF | 1 (Hobby no permite más) | ✅ Proyecto `icfconnect-web` publicado en https://icfconnect-web.vercel.app |
+| Claude Console (API de Anthropic) | Traducción automática en el panel (botón "Traducir") | — (correo de la ICF) | — | ⏳ Por crear: llave en Vercel como `ANTHROPIC_API_KEY` |
 | Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
 | Sanity | Panel editorial (CMS) | Proyecto "ICF Connect" (`8z5zhs0u`), correo de la ICF | 1 (falta un segundo administrador) | ✅ Creado. Prueba Growth de 30 días; pasa solo a Free sin tarjeta |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |

@@ -46,6 +46,10 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
 - `src/sanity/news.ts` y `src/sanity/client.ts`: lectura de noticias publicadas en Sanity (solo lectura, sin llaves).
   Se guardan en caché con `"use cache"` y se vuelven a pedir cada minuto (`cacheLife`), así lo publicado aparece en 1–2 minutos
   sin volver a desplegar. `src/sanity/localize.ts` elige el idioma y, si falta, usa el inglés (la página avisa).
+- Traducción automática (decidido 18/12/2026): botón "Traducir" en el panel (`src/sanity/translate/`) que llama a
+  `src/app/api/translate/` (Claude, de Anthropic). Llena solo los idiomas vacíos y deja un borrador para revisión humana,
+  porque nadie del equipo editorial lee los 4 idiomas. La ruta solo atiende a editores con sesión en el panel y la llave
+  `ANTHROPIC_API_KEY` vive en Vercel. Si un idioma falta, el sitio muestra el inglés con aviso.
 - `src/app/[lang]/news/[page]/`: dentro de "Noticias" atiende tanto las páginas del mapa del sitio (latest, gallery…) como
   cada noticia de Sanity por su dirección (`/es/news/<direccion>`). Las demás secciones usan `[section]/[page]`;
   ambas comparten `src/components/ContentPageView.tsx`.

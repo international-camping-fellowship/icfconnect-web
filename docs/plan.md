@@ -36,7 +36,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Crear la cuenta y el proyecto de Sanity con el correo de la ICF (`8z5zhs0u`) y configurar CORS
 - [x] Conectar el panel `/studio` al proyecto
 - [x] El sitio muestra las noticias publicadas en Sanity (portada, "Últimas noticias" y página de cada noticia); si falta un idioma, se muestra en inglés con un aviso
-- [ ] Decidir la traducción automática en el panel (botón "Traducir" con revisión humana; ver `cms.md`)
+- [x] Traducción automática: botón "Traducir" en el panel con Claude (llena idiomas vacíos como borrador; ver `cms.md`)
+- [ ] Crear la cuenta de Claude Console de la ICF y guardar `ANTHROPIC_API_KEY` en Vercel
 - [ ] Invitar al equipo editorial al panel
 
 ## Etapa 4: Migración del contenido
