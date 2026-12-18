@@ -43,6 +43,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Pruebas en celular y en los 4 idiomas
 
 ## Etapa 7: Salida a producción
+- [ ] Evaluar si la ICF aplica al Open Source Program de Vercel (créditos para Pro; convocatoria reabre en enero de 2027) o escribir a sponsorships@vercel.com
 - [ ] **Decisión de la asociación** sobre el hosting de producción (Vercel Pro, que permitiría volver a hacer privado el repositorio, u otra opción)
 - [ ] Poner `SITE_IS_PRODUCTION=true` en las variables de entorno del hosting de producción
 - [ ] Bajar el TTL de los registros DNS unos días antes
