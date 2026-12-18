@@ -37,7 +37,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Conectar el panel `/studio` al proyecto
 - [x] El sitio muestra las noticias publicadas en Sanity (portada, "Últimas noticias" y página de cada noticia); si falta un idioma, se muestra en inglés con un aviso
 - [x] Traducción automática: botón "Traducir" en el panel con DeepL, plan gratuito (llena idiomas vacíos como borrador; ver `cms.md`)
-- [ ] Crear la cuenta de DeepL API Free de la ICF y guardar `DEEPL_API_KEY` en Vercel
+- [x] Crear la cuenta de DeepL API Free de la ICF y guardar `DEEPL_API_KEY` en Vercel (probado: primera noticia traducida a los 4 idiomas)
 - [ ] (Opcional, requiere aprobación del Board por costo) Usar Claude para traducir
 - [ ] Invitar al equipo editorial al panel
 

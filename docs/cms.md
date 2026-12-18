@@ -28,6 +28,8 @@ Esos van en la base de datos de miembros (Supabase), porque son datos personales
   `/<idioma>/news/<dirección>` (la "Address / Dirección" de la noticia; por ejemplo `/es/news/this-is-a-test`).
 - Si una noticia no tiene texto en un idioma, en ese idioma se muestra **en inglés con un aviso** ("todavía no está traducida").
 - Las fechas futuras no se muestran hasta ese día (sirve para programar).
+- Justo después de un cambio, la primera visita a una página puede mostrar la versión anterior una vez; la siguiente
+  visita ya muestra la nueva.
 
 ## Traducción a los 4 idiomas
 
