@@ -6,7 +6,7 @@
 |---|---|---|
 | Sitio web | **Next.js** (React), en este repositorio | Funcionando (página temporal) |
 | Idiomas | Rutas por idioma: `/en`, `/es`, `/ru`, `/zh` | Funcionando |
-| Hosting + staging | **Netlify** (plan gratuito) mientras se construye; cada cambio genera un enlace de vista previa | Por crear |
+| Hosting + staging | **Vercel** (plan Hobby, gratuito) mientras se construye; cada cambio genera un enlace de vista previa | En configuración |
 | Contenido editorial | CMS con soporte de varios idiomas | Por decidir (etapa 3) |
 | Miembros, accesos y datos | **Supabase** (base de datos y acceso por código de correo) | Por crear (etapa 5) |
 | Membresías hoy | Google Sheets + Apps Script + Stripe / PayPal | Se mantiene por ahora |
@@ -14,11 +14,15 @@
 
 ## Hosting
 
-- **Mientras se construye:** Netlify, plan gratuito. Así se puede construir y mostrar el sitio al comité sin costo
+- **Mientras se construye:** Vercel, plan Hobby (gratis). Así se puede construir y mostrar el sitio al comité sin costo
   y sin tocar el WordPress actual.
-- **Producción:** la asociación lo decidirá antes de la salida a producción. Opciones: seguir en Netlify gratis,
-  pasar a un plan de pago o mudarse a Vercel Pro (unos US$20 al mes, la opción más directa para Next.js).
-  Cambiar de hosting es sencillo: se conecta el mismo repositorio en el servicio nuevo y se apunta el DNS.
+- **Repositorio público:** el plan Hobby de Vercel no importa repositorios *privados* de una organización de GitHub,
+  así que el repositorio se hizo público (18 de diciembre de 2026). Se puede porque nunca guarda secretos ni datos de miembros.
+  Alternativa evaluada: Netlify gratis con repositorio privado (se descartó para no abrir otra cuenta).
+- **Producción:** la asociación lo decidirá antes de la salida a producción. El plan Hobby de Vercel es para uso
+  personal y no comercial, así que lo previsto es pasar a **Vercel Pro** (unos US$20 al mes por miembro); con Pro
+  el repositorio puede volver a ser privado. Cambiar de hosting también es sencillo: se conecta el mismo repositorio
+  en el servicio nuevo y se apunta el DNS.
 - **No sirven** el hosting compartido de NameSilo ni el de Hetzner: no corren Next.js
   (o exigirían administrar un servidor). Se mantienen solo mientras sigan alojando el WordPress actual.
 

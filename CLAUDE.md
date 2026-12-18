@@ -22,6 +22,7 @@ Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técni
 - Todas las rutas viven bajo `src/app/[lang]/`. `src/proxy.ts` redirige a la versión de idioma correcta.
 - Esta versión de Next.js es más nueva que tu entrenamiento: consulta `node_modules/next/dist/docs/` (ver AGENTS.md).
   Por ejemplo, `middleware` ahora se llama `proxy`.
+- **El repositorio es PÚBLICO:** cualquiera puede leer todo lo que se sube, incluido el historial.
 - **Datos de miembros:** nunca subas al repositorio datos reales de miembros (correos, nombres, pagos), ni exportaciones de
   Google Sheets, ni llaves o contraseñas. Los secretos van en variables de entorno de Vercel o Supabase. Para pruebas usa datos inventados.
 - **No rompas lo que funciona hoy:** la hoja de Google Sheets de membresías y sus Apps Script (recordatorios, certificados)

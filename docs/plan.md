@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 17 de diciembre de 2026.
+Última actualización: 18 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -10,8 +10,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Base del sitio (Next.js) con los 4 idiomas y una página temporal
 - [x] Documentación inicial
 - [x] Staging oculto a buscadores (solo producción se deja indexar; ver `arquitectura.md`)
-- [ ] Cuenta gratuita de Netlify con correo de la ICF, conectada al repositorio
-- [ ] Staging visible en una dirección de Netlify (`….netlify.app`) para que el comité lo revise
+- [x] Cuenta de Vercel (plan Hobby, gratis) con correo de la ICF
+- [ ] Hacer público el repositorio (el plan gratuito de Vercel no acepta repositorios privados de organizaciones)
+- [ ] Importar el repositorio en Vercel
+- [ ] Staging visible en una dirección de Vercel (`….vercel.app`) para que el comité lo revise
 
 ## Etapa 2: Inventario del sitio actual
 - [ ] Exportar el WordPress: contenido (Herramientas → Exportar) y biblioteca de medios
@@ -41,7 +43,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Pruebas en celular y en los 4 idiomas
 
 ## Etapa 7: Salida a producción
-- [ ] **Decisión de la asociación** sobre el hosting de producción (seguir en Netlify gratis, pasar a Netlify de pago o a Vercel Pro)
+- [ ] **Decisión de la asociación** sobre el hosting de producción (Vercel Pro, que permitiría volver a hacer privado el repositorio, u otra opción)
 - [ ] Poner `SITE_IS_PRODUCTION=true` en las variables de entorno del hosting de producción
 - [ ] Bajar el TTL de los registros DNS unos días antes
 - [ ] Respaldo completo del WordPress
