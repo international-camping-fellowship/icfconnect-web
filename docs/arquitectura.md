@@ -36,6 +36,12 @@ Mientras no sea el sitio oficial, Google no debe indexar el staging (para no com
 Esto no es una contraseña: quien tenga el enlace puede ver el staging. Por ahora no hay datos privados, así que alcanza.
 Cuando exista el área de miembros, esa parte estará protegida por el acceso con código.
 
+## Herramientas de apoyo
+
+- `scripts/inventario-wordpress.py`: lee la API pública del WordPress actual y regenera `docs/inventario/`.
+  Para correrlo desde una sesión de Claude, el entorno debe permitir `www.icfconnect.net`
+  (el entorno de Claude Code "icfconnect-web" ya lo permite).
+
 ## Idiomas
 
 - El inglés es el idioma por defecto.

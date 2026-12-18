@@ -16,9 +16,11 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Staging visible en https://icfconnect-web.vercel.app (revisado en los 4 idiomas, también sin sesión iniciada)
 
 ## Etapa 2: Inventario del sitio actual ← *estamos aquí*
-- [ ] Exportar el WordPress: contenido (Herramientas → Exportar) y biblioteca de medios
-- [ ] Lista de todas las páginas y entradas: qué se queda, qué se fusiona, qué se archiva
-- [ ] Lista de URLs actuales (para las redirecciones)
+- [x] Inventario automático de páginas, entradas y archivos (`docs/inventario.md`, `scripts/inventario-wordpress.py`)
+- [x] Lista de URLs actuales (para las redirecciones): `docs/inventario/contenido.csv`
+- [x] Propuesta automática de qué migrar, archivar o eliminar
+- [ ] **Revisión del comité** de esa propuesta (en `docs/inventario/contenido.csv`)
+- [ ] Copia completa del WordPress (base de datos y carpeta `wp-content/uploads`), para la migración y como respaldo
 - [ ] Revisar los registros DNS actuales en Hetzner, sobre todo los de **correo** (MX, SPF, DKIM)
 
 ## Etapa 3: Diseño y estructura

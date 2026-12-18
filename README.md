@@ -18,6 +18,7 @@ Nuevo sitio web de la **International Camping Fellowship (ICF)**, que reemplazar
 |---|---|
 | [docs/plan.md](docs/plan.md) | Las etapas del proyecto y en qué vamos |
 | [docs/arquitectura.md](docs/arquitectura.md) | Cómo está construido y por qué |
+| [docs/inventario.md](docs/inventario.md) | Qué hay hoy en icfconnect.net: páginas, entradas, archivos y formularios |
 | [docs/cuentas.md](docs/cuentas.md) | Qué cuentas y servicios usa el sitio y quién los administra (sin contraseñas) |
 | [CLAUDE.md](CLAUDE.md) | Instrucciones para Claude al trabajar en este repositorio |
 
