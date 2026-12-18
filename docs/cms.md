@@ -33,25 +33,34 @@ Esos van en la base de datos de miembros (Supabase), porque son datos personales
 
 Quien publica puede escribir solo en inglés (o en su idioma): el sitio muestra el inglés en los idiomas que falten.
 
-**Botón "Traducir / Translate"** (decidido el 18/12/2026: traduce **Claude**, de Anthropic):
+**Botón "Traducir / Translate"** (decidido el 18/12/2026: traduce **DeepL**, con su plan gratuito):
 1. Escribe la noticia o página en un idioma (de preferencia inglés).
-2. Abre el menú junto al botón **Publish** (la flechita ▾) y pulsa **Traducir / Translate**. Tarda uno o dos minutos.
-3. Claude llena **solo los idiomas vacíos** (no toca lo que ya tiene texto) y deja todo como **borrador**.
+2. Abre el menú junto al botón **Publish** (la flechita ▾) y pulsa **Traducir / Translate**. Tarda unos segundos.
+3. DeepL llena **solo los idiomas vacíos** (no toca lo que ya tiene texto) y deja todo como **borrador**.
+   Conserva negritas, cursivas y enlaces.
 4. Revisa las pestañas de cada idioma y pulsa **Publish**.
 
 Para volver a traducir un idioma (por ejemplo, después de cambiar mucho el inglés), borra el texto de ese idioma y pulsa
 "Traducir" otra vez. Conviene que alguien que hable ruso y chino revise de vez en cuando.
 
-Requisitos y costo:
-- Una cuenta en la **Claude Console** (platform.claude.com) a nombre de la ICF. Es distinta del plan de Claude que
-  se usa para chatear: se paga por uso, con crédito prepagado. Traducir una noticia típica a los 3 idiomas cuesta
-  unos 10 a 20 centavos de dólar (modelo Claude Opus 5.5: US$4 por millón de tokens de entrada y US$20 de salida).
-- Una llave de API guardada en Vercel como variable de entorno **`ANTHROPIC_API_KEY`** (secreta, nunca en el repositorio).
+Costo y límites:
+- **DeepL API Free: 500,000 caracteres al mes sin costo.** Cada traducción cuenta los caracteres del texto original
+  por cada idioma: una noticia de unos 4,000 caracteres a 3 idiomas gasta unos 12,000, así que alcanza para unas
+  40 noticias al mes. Si se acaba, el botón avisa y se renueva el mes siguiente; **no cobra nada** en el plan gratuito.
+- Es posible que DeepL pida una tarjeta al registrarse, solo para verificar identidad.
+- La llave se guarda en Vercel como variable de entorno **`DEEPL_API_KEY`** (secreta, nunca en el repositorio).
+  Las llaves del plan gratuito terminan en `:fx`.
 - Sin la llave, el botón avisa que la traducción automática no está activada; el resto del panel funciona igual.
 
-Detalles técnicos: el botón está en `src/sanity/translate/` y llama a `src/app/api/translate/route.ts`, que solo
-acepta a personas con sesión en el panel (verifica la sesión con Sanity) y usa el modelo `claude-opus-5-5`, un idioma
-por llamada, en paralelo. Por eso el panel guarda la sesión en el navegador (`auth.loginMethod: "token"`).
+Alternativa de pago (no activada): el mismo botón puede usar **Claude** si se guarda `ANTHROPIC_API_KEY` en Vercel y se
+quita `DEEPL_API_KEY`. Requiere cuenta en la Claude Console (distinta del plan de chat) y cuesta unos 10 a 20 centavos
+de dólar por noticia (modelo Claude Opus 5.5: US$4 por millón de tokens de entrada y US$20 de salida). Necesita
+aprobación del Board.
+
+Detalles técnicos: el botón está en `src/sanity/translate/` y llama a `src/app/api/translate/` (`deepl.ts`, `claude.ts`),
+que solo acepta a personas con sesión en el panel (verifica la sesión con Sanity). Cada párrafo se manda completo, con
+etiquetas `<x i="n">` que marcan los trozos con formato, para que la traducción sea natural. Por eso el panel guarda
+la sesión en el navegador (`auth.loginMethod: "token"`).
 
 ## Proyecto de la ICF
 

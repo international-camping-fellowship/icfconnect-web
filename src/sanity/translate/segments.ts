@@ -1,7 +1,8 @@
 // Lógica del botón "Traducir" del panel (sin dependencias de React ni de Sanity, para poder probarla sola).
 //
 // Un campo traducible guarda una lista [{ _key, _type: "internationalizedArray...Value", language, value }].
-// Tomamos el texto del idioma de origen, lo partimos en fragmentos (cadenas y trozos de texto con formato),
+// Tomamos el texto del idioma de origen, lo partimos en fragmentos (cada texto simple, y cada párrafo con
+// formato como XML: <x i="0">Hola </x><x i="1">mundo</x>, una etiqueta por trozo con negrita, enlace, etc.),
 // los mandamos a traducir y armamos los idiomas que falten con la misma estructura.
 
 export const LANGUAGES = ["en", "es", "ru", "zh"] as const;
@@ -11,7 +12,32 @@ type I18nItem = { _key: string; _type: string; language: string; value?: unknown
 type Span = { _type: string; text?: string; [k: string]: unknown };
 type Block = { _type: string; _key?: string; children?: Span[]; [k: string]: unknown };
 
-export type Segment = { id: string; text: string };
+/** `xml: true` = párrafo con formato; el texto lleva etiquetas <x i="n"> que hay que conservar. */
+export type Segment = { id: string; text: string; xml?: boolean };
+
+const escapeXml = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const unescapeXml = (t: string) =>
+  t.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
+
+/** Párrafo → XML con una etiqueta <x i="n"> por trozo de texto. */
+function blockToXml(block: Block): string | null {
+  const parts = (block.children ?? []).map((span, si) =>
+    span._type === "span" && span.text ? `<x i="${si}">${escapeXml(span.text)}</x>` : "");
+  const xml = parts.join("");
+  return xml.replace(/<[^>]+>/g, "").trim() ? xml : null;
+}
+
+/** XML traducido → texto de cada trozo. Si se perdió alguna etiqueta, todo el texto va al primer trozo. */
+function xmlToSpanTexts(xml: string, block: Block): Map<number, string> {
+  const result = new Map<number, string>();
+  const expected = (block.children ?? []).flatMap((s, si) => (s._type === "span" && s.text ? [si] : []));
+  for (const m of xml.matchAll(/<x i="(\d+)">([\s\S]*?)<\/x>/g)) result.set(Number(m[1]), unescapeXml(m[2]));
+  if (!expected.every((i) => result.has(i))) {
+    result.clear();
+    expected.forEach((i, n) => result.set(i, n === 0 ? unescapeXml(xml.replace(/<[^>]+>/g, "")) : ""));
+  }
+  return result;
+}
 export type FieldPlan = { field: string; itemType: string; source: unknown; targets: Lang[] };
 export type Plan = { source: Lang; fields: FieldPlan[]; segments: Segment[]; targets: Lang[] };
 
@@ -56,10 +82,10 @@ export function buildPlan(doc: Record<string, unknown>): Plan | null {
     if (typeof src.value === "string") {
       segments.push({ id: field, text: src.value });
     } else if (Array.isArray(src.value)) {
-      (src.value as Block[]).forEach((block, bi) =>
-        block.children?.forEach((span, si) => {
-          if (span._type === "span" && (span.text ?? "").trim()) segments.push({ id: `${field}|${bi}|${si}`, text: span.text! });
-        }));
+      (src.value as Block[]).forEach((block, bi) => {
+        const xml = block._type === "block" ? blockToXml(block) : null;
+        if (xml) segments.push({ id: `${field}|${bi}`, text: xml, xml: true });
+      });
     }
   }
   if (fields.length === 0) return null;
@@ -90,13 +116,15 @@ export function applyTranslations(
         if (!t[f.field]) continue;
         value = t[f.field];
       } else {
-        value = (f.source as Block[]).map((block, bi) => ({
-          ...block,
-          children: block.children?.map((span, si) => {
-            const tr = t[`${f.field}|${bi}|${si}`];
-            return tr !== undefined && span._type === "span" ? { ...span, text: tr } : span;
-          }),
-        }));
+        value = (f.source as Block[]).map((block, bi) => {
+          const tr = t[`${f.field}|${bi}`];
+          if (tr === undefined) return block;
+          const texts = xmlToSpanTexts(tr, block);
+          return {
+            ...block,
+            children: block.children?.map((span, si) => (texts.has(si) ? { ...span, text: texts.get(si) } : span)),
+          };
+        });
       }
       added.push({ _key: randomKey(), _type: f.itemType, language: lang, value });
     }

@@ -6,16 +6,17 @@ import { apiVersion, projectId } from "../env";
 import { applyTranslations, buildPlan, type Lang } from "./segments";
 
 // Botón "Translate / Traducir" en el menú de publicar de cada documento.
-// Llena con traducción automática (Claude) los idiomas que están vacíos y deja el resultado como BORRADOR:
+// Llena con traducción automática (DeepL, o Claude si se configura) los idiomas que están vacíos y deja el resultado como BORRADOR:
 // la persona revisa y luego pulsa "Publish". No cambia los idiomas que ya tienen texto.
 
 const NAMES: Record<Lang, string> = { en: "English", es: "Español", ru: "Русский", zh: "中文" };
 
 const ERRORS: Record<string, string> = {
-  "missing-key": "La traducción automática todavía no está activada (falta la llave de Claude en Vercel). / Automatic translation is not set up yet.",
-  "invalid-key": "La llave de Claude guardada en Vercel no es válida. / The Claude key saved in Vercel is not valid.",
+  "missing-key": "La traducción automática todavía no está activada (falta la llave de DeepL en Vercel). / Automatic translation is not set up yet.",
+  "invalid-key": "La llave de traducción guardada en Vercel no es válida. / The translation key saved in Vercel is not valid.",
   unauthorized: "Tu sesión del panel expiró. Sal y vuelve a entrar. / Your session expired. Log out and in again.",
   "too-long": "El texto es demasiado largo para traducirlo de una vez. / The text is too long to translate at once.",
+  quota: "Se acabó la traducción gratuita de este mes (500,000 caracteres de DeepL). Se renueva el próximo mes. / The free monthly translation quota is used up.",
   busy: "El servicio de traducción está ocupado. Intenta de nuevo en un minuto. / The service is busy, try again in a minute.",
 };
 
