@@ -52,6 +52,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
 - [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
+  - [x] Recibidas en `icf-fotos` (privado) y revisadas: 79 elegidas y optimizadas (59 para rotar), ver `galeria/LEEME.md` en ese repositorio
+  - [ ] Subirlas al panel (necesita la llave de Sanity)
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
 ## Etapa 5: Miembros, formularios y zonas privadas
