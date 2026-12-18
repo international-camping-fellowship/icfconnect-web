@@ -1,15 +1,86 @@
 {
   "site": {
     "name": "International Camping Fellowship",
-    "tagline": "Conectando a profesionales de campamentos en todo el mundo"
-  },
-  "home": {
-    "notice": "Nuestro nuevo sitio está en construcción.",
-    "body": "Estamos renovando icfconnect.net para que sea más fácil encontrar recursos, conectar con profesionales de campamentos de todo el mundo y gestionar tu membresía.",
-    "members": "Área de miembros",
-    "membersSoon": "Próximamente"
+    "tagline": "Uniendo un mundo de experiencias al aire libre"
   },
   "nav": {
-    "language": "Idioma"
+    "language": "Idioma",
+    "menu": "Menú",
+    "members": "Área de miembros",
+    "home": "Inicio",
+    "skip": "Ir al contenido"
+  },
+  "home": {
+    "eyebrow": "Desde 1987 · Profesionales de campamentos de más de 100 países",
+    "title": "Uniendo un mundo de experiencias al aire libre",
+    "lead": "La International Camping Fellowship es una comunidad mundial de profesionales de campamentos que comparten su entusiasmo, conocimiento y compromiso con la experiencia del campamento.",
+    "ctaJoin": "Hazte miembro",
+    "ctaPrograms": "Conoce nuestros programas",
+    "visionLabel": "Nuestra visión",
+    "vision": "Un mundo mejor a través de la experiencia al aire libre.",
+    "visionBody": "La ICF da la bienvenida a todas las personas que quieran fomentar el entendimiento internacional, la educación global y el desarrollo juvenil a través del campamento organizado.",
+    "programsTitle": "Lo que hacemos",
+    "programsLead": "Encuentros, formación y aprendizaje que conectan a la comunidad de campamentos más allá de las fronteras.",
+    "seeAll": "Ver todo",
+    "learnMore": "Saber más",
+    "highlightLabel": "Próximo Congreso Internacional de Campamentos",
+    "highlightTitle": "ICC2029 · Querétaro, México",
+    "highlightBody": "Después del ICC2026 en China, el mundo de los campamentos se reúne en México. Pronto daremos a conocer fechas y registro.",
+    "membershipTitle": "Únete a la comunidad",
+    "membershipLead": "Membresías para personas, campamentos, asociaciones y empresas. Cuotas en dólares estadounidenses.",
+    "free": "Gratis",
+    "per3": "/ 3 años",
+    "per1": "/ año",
+    "memberTypes": {
+      "affiliate": {
+        "name": "Afiliado",
+        "desc": "Mantente en contacto y participa en las sesiones de ICF Academy."
+      },
+      "individual": {
+        "name": "Individual",
+        "desc": "Membresía completa para profesionales, con derecho a voto y descuentos en congresos."
+      },
+      "camp": {
+        "name": "Campamento y organización",
+        "desc": "Tu campamento en el directorio y descuentos en congresos para tu equipo."
+      },
+      "association": {
+        "name": "Asociación de campamentos",
+        "desc": "Forma parte de la Red de Asociaciones de la ICF y representa a tu país."
+      },
+      "business": {
+        "name": "Empresa afiliada",
+        "desc": "Colabora con campamentos de todo el mundo y exhibe en los congresos."
+      }
+    },
+    "newsTitle": "Últimas noticias",
+    "newsAll": "Todas las noticias",
+    "newsNote": "Vista previa: estos artículos siguen en el sitio actual (en inglés).",
+    "membersTitle": "Un espacio solo para miembros",
+    "membersBody": "Muy pronto, los miembros entrarán solo con su correo y un código de un solo uso —sin contraseñas— para acceder a recursos según su tipo de membresía.",
+    "comingSoon": "Próximamente"
+  },
+  "page": {
+    "inProgressTitle": "Esta página se está renovando",
+    "inProgressBody": "Estamos pasando este contenido al sitio nuevo. Mientras tanto, puedes encontrarlo en el sitio actual icfconnect.net (en inglés):",
+    "autoBadge": "Se actualiza sola con la base de miembros",
+    "inThisSection": "En esta sección"
+  },
+  "members": {
+    "title": "Área de miembros",
+    "lead": "Los miembros entrarán con su correo registrado. Te enviaremos un código de un solo uso: sin contraseñas que recordar.",
+    "email": "Tu correo registrado",
+    "send": "Enviarme un código",
+    "notMember": "¿Aún no eres miembro?",
+    "join": "Únete a la ICF"
+  },
+  "footer": {
+    "about": "Una comunidad mundial de profesionales de campamentos, fundada en 1987.",
+    "contact": "Dudas sobre membresía",
+    "legal": "Legal",
+    "rights": "International Camping Fellowship"
+  },
+  "preview": {
+    "banner": "Vista previa del nuevo sitio de la ICF — el sitio oficial sigue siendo icfconnect.net"
   }
 }

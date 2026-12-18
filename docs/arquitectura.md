@@ -36,6 +36,15 @@ Mientras no sea el sitio oficial, Google no debe indexar el staging (para no com
 Esto no es una contraseña: quien tenga el enlace puede ver el staging. Por ahora no hay datos privados, así que alcanza.
 Cuando exista el área de miembros, esa parte estará protegida por el acceso con código.
 
+## Estructura del código
+
+- `src/content/site-map.ts`: el mapa del sitio (menú, títulos en 4 idiomas, páginas viejas que junta cada página nueva).
+  Las rutas `src/app/[lang]/[section]/` y `[section]/[page]/` generan todas las páginas a partir de él.
+- `src/app/[lang]/dictionaries/*.json`: textos fijos de la interfaz y de la portada.
+- `src/components/`: encabezado, pie, selector de idioma, aviso de contenido en migración, etc.
+- `src/content/sample-news.ts`: noticias de muestra (temporal, hasta tener el CMS).
+- Estos textos viven en el código mientras se elige el CMS; luego el contenido editorial pasará al CMS.
+
 ## Herramientas de apoyo
 
 - `scripts/inventario-wordpress.py`: lee la API pública del WordPress actual y regenera `docs/inventario/`.

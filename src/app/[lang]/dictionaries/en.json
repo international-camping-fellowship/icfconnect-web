@@ -1,15 +1,86 @@
 {
   "site": {
     "name": "International Camping Fellowship",
-    "tagline": "Connecting camp professionals around the world"
-  },
-  "home": {
-    "notice": "Our new website is under construction.",
-    "body": "We are rebuilding icfconnect.net to make it easier to find resources, connect with camp professionals worldwide and manage your membership.",
-    "members": "Members area",
-    "membersSoon": "Coming soon"
+    "tagline": "Bringing together a world of outdoor experience"
   },
   "nav": {
-    "language": "Language"
+    "language": "Language",
+    "menu": "Menu",
+    "members": "Members area",
+    "home": "Home",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "eyebrow": "Since 1987 · Camp professionals from over 100 countries",
+    "title": "Bringing together a world of outdoor experience",
+    "lead": "The International Camping Fellowship is a worldwide community of camp professionals who share their enthusiasm, knowledge and commitment to the camp experience.",
+    "ctaJoin": "Become a member",
+    "ctaPrograms": "Explore our programs",
+    "visionLabel": "Our vision",
+    "vision": "A better world through outdoor experience.",
+    "visionBody": "ICF welcomes everyone who wishes to foster international understanding, global education and youth development through the organized camp experience.",
+    "programsTitle": "What we do",
+    "programsLead": "Gatherings, training and learning that connect the camping community across borders.",
+    "seeAll": "See all",
+    "learnMore": "Learn more",
+    "highlightLabel": "Next International Camping Congress",
+    "highlightTitle": "ICC2029 · Querétaro, Mexico",
+    "highlightBody": "After ICC2026 in China, the camping world meets next in Mexico. Stay tuned for dates and registration.",
+    "membershipTitle": "Join the fellowship",
+    "membershipLead": "Memberships for individuals, camps, associations and businesses. Fees in US dollars.",
+    "free": "Free",
+    "per3": "/ 3 years",
+    "per1": "/ year",
+    "memberTypes": {
+      "affiliate": {
+        "name": "Affiliate",
+        "desc": "Stay connected and join ICF Academy sessions."
+      },
+      "individual": {
+        "name": "Individual",
+        "desc": "Full membership for camp professionals, with voting rights and congress discounts."
+      },
+      "camp": {
+        "name": "Camp & organization",
+        "desc": "A listing for your camp and congress discounts for your team."
+      },
+      "association": {
+        "name": "Camp association",
+        "desc": "Join the ICF Association Network and represent your country."
+      },
+      "business": {
+        "name": "Business affiliate",
+        "desc": "Partner with camps worldwide and exhibit at congresses."
+      }
+    },
+    "newsTitle": "Latest news",
+    "newsAll": "All news",
+    "newsNote": "Preview: these articles still live on the current site.",
+    "membersTitle": "A space just for members",
+    "membersBody": "Soon, members will sign in with just their email and a one-time code — no passwords — to reach resources reserved for their membership type.",
+    "comingSoon": "Coming soon"
+  },
+  "page": {
+    "inProgressTitle": "This page is being rebuilt",
+    "inProgressBody": "We are moving this content to the new site. Meanwhile, you can find it on the current icfconnect.net:",
+    "autoBadge": "Updates automatically from the members database",
+    "inThisSection": "In this section"
+  },
+  "members": {
+    "title": "Members area",
+    "lead": "Members will sign in with their registered email. We'll send a one-time code — no passwords to remember.",
+    "email": "Your registered email",
+    "send": "Send me a code",
+    "notMember": "Not a member yet?",
+    "join": "Join ICF"
+  },
+  "footer": {
+    "about": "A worldwide fellowship of camp professionals, founded in 1987.",
+    "contact": "Membership questions",
+    "legal": "Legal",
+    "rights": "International Camping Fellowship"
+  },
+  "preview": {
+    "banner": "Preview of the new ICF website — the official site is still icfconnect.net"
   }
 }

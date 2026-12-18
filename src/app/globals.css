@@ -1,24 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Identidad visual de la ICF, tomada del logo de la mariposa. Ver docs/diseno.md. */
+@theme {
+  --color-forest-950: #00251d;
+  --color-forest-900: #00362b;
+  --color-forest-800: #004839;   /* verde oscuro del logo: textos y fondos principales */
+  --color-forest-700: #0b5e4b;
+  --color-forest-600: #189d75;   /* verde medio: enlaces y acentos */
+  --color-leaf-500: #8fbf1f;
+  --color-leaf-400: #b6d11b;     /* verde lima de la mariposa: botones y detalles */
+  --color-leaf-200: #e4efa6;
+  --color-sun-300: #f6e85a;      /* amarillo del centro de la mariposa */
+  --color-mint-200: #cfe9e2;
+  --color-sand-50: #fbfaf5;      /* fondo cálido */
+  --color-sand-100: #f4f2e8;
+  --color-ink: #1d2b26;
+
+  --font-sans: var(--font-body), system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-serif: var(--font-display), Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--color-sand-50);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-leaf-400);
+  outline-offset: 2px;
 }

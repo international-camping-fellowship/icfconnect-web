@@ -15,7 +15,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Importar el repositorio en Vercel
 - [x] Staging visible en https://icfconnect-web.vercel.app (revisado en los 4 idiomas, también sin sesión iniciada)
 
-## Etapa 2: Inventario del sitio actual ← *estamos aquí*
+## Etapa 2: Inventario del sitio actual
 - [x] Inventario automático de páginas, entradas y archivos (`docs/inventario.md`, `scripts/inventario-wordpress.py`)
 - [x] Lista de URLs actuales (para las redirecciones): `docs/inventario/contenido.csv`
 - [x] Propuesta automática de qué migrar, archivar o eliminar
@@ -23,9 +23,12 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Copia completa del WordPress (base de datos y carpeta `wp-content/uploads`), para la migración y como respaldo
 - [ ] Revisar los registros DNS actuales en Hetzner, sobre todo los de **correo** (MX, SPF, DKIM)
 
-## Etapa 3: Diseño y estructura
-- [ ] Mapa del sitio nuevo (menús y secciones)
-- [ ] Diseño visual (colores, tipografía, logo)
+## Etapa 3: Diseño y estructura ← *estamos aquí*
+- [x] Propuesta de mapa del sitio (`docs/mapa-del-sitio.md`, `src/content/site-map.ts`)
+- [x] Propuesta de diseño visual en el staging (`docs/diseno.md`): portada, secciones, páginas y acceso de miembros
+- [ ] **Aprobación del comité** del mapa del sitio y del diseño
+- [ ] Revisión de las traducciones al ruso y al chino por hablantes nativos
+- [ ] Confirmar uso de las fotos, conseguir el logo en vectorial (SVG/PDF) y confirmar precios de membresía
 - [ ] Elegir el CMS para el equipo editorial (ver `arquitectura.md`)
 
 ## Etapa 4: Migración del contenido

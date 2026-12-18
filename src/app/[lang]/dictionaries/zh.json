@@ -1,15 +1,86 @@
 {
   "site": {
     "name": "International Camping Fellowship",
-    "tagline": "连接全球营地专业人士"
-  },
-  "home": {
-    "notice": "我们的新网站正在建设中。",
-    "body": "我们正在重建 icfconnect.net，让您更方便地查找资源、与世界各地的营地专业人士交流并管理您的会员资格。",
-    "members": "会员专区",
-    "membersSoon": "即将推出"
+    "tagline": "汇聚全球户外体验"
   },
   "nav": {
-    "language": "语言"
+    "language": "语言",
+    "menu": "菜单",
+    "members": "会员专区",
+    "home": "首页",
+    "skip": "跳到正文"
+  },
+  "home": {
+    "eyebrow": "始于1987年 · 来自100多个国家的营地专业人士",
+    "title": "汇聚全球户外体验",
+    "lead": "国际营地联谊会（ICF）是一个全球性的营地专业人士社区，成员们分享对营地体验的热情、知识与投入。",
+    "ctaJoin": "成为会员",
+    "ctaPrograms": "了解我们的项目",
+    "visionLabel": "我们的愿景",
+    "vision": "通过户外体验，创造更美好的世界。",
+    "visionBody": "ICF欢迎所有希望通过有组织的营地体验促进国际理解、全球教育和青少年发展的人。",
+    "programsTitle": "我们的工作",
+    "programsLead": "跨越国界、连接营地社区的聚会、培训与学习。",
+    "seeAll": "查看全部",
+    "learnMore": "了解更多",
+    "highlightLabel": "下一届国际营地大会",
+    "highlightTitle": "ICC2029 · 墨西哥克雷塔罗",
+    "highlightBody": "继在中国举办的ICC2026之后，全球营地界将在墨西哥再次相聚。日期和报名信息即将公布。",
+    "membershipTitle": "加入我们",
+    "membershipLead": "面向个人、营地、协会和企业的会员资格。费用以美元计。",
+    "free": "免费",
+    "per3": "/ 3年",
+    "per1": "/ 年",
+    "memberTypes": {
+      "affiliate": {
+        "name": "联系会员",
+        "desc": "保持联系，参加ICF学院的活动。"
+      },
+      "individual": {
+        "name": "个人会员",
+        "desc": "面向营地专业人士的正式会员，享有投票权和大会折扣。"
+      },
+      "camp": {
+        "name": "营地与机构会员",
+        "desc": "在名录中展示你的营地，团队享受大会折扣。"
+      },
+      "association": {
+        "name": "营地协会会员",
+        "desc": "加入ICF协会网络，代表你的国家。"
+      },
+      "business": {
+        "name": "企业会员",
+        "desc": "与全球营地合作，并在大会上参展。"
+      }
+    },
+    "newsTitle": "最新消息",
+    "newsAll": "全部新闻",
+    "newsNote": "预览：这些文章目前仍在现有网站上（英文）。",
+    "membersTitle": "会员专属空间",
+    "membersBody": "会员很快只需使用电子邮箱和一次性验证码即可登录——无需密码——获取与其会员类型相应的资源。",
+    "comingSoon": "即将推出"
+  },
+  "page": {
+    "inProgressTitle": "本页面正在重建",
+    "inProgressBody": "我们正在将这些内容迁移到新网站。在此期间，你可以在现有网站 icfconnect.net 上找到它们（英文）：",
+    "autoBadge": "根据会员数据库自动更新",
+    "inThisSection": "本栏目内容"
+  },
+  "members": {
+    "title": "会员专区",
+    "lead": "会员将使用注册邮箱登录。我们会发送一次性验证码——无需记住密码。",
+    "email": "你的注册邮箱",
+    "send": "发送验证码",
+    "notMember": "还不是会员？",
+    "join": "加入ICF"
+  },
+  "footer": {
+    "about": "成立于1987年的全球营地专业人士联谊组织。",
+    "contact": "会员咨询",
+    "legal": "法律信息",
+    "rights": "International Camping Fellowship"
+  },
+  "preview": {
+    "banner": "ICF新网站预览版——官方网站仍为 icfconnect.net"
   }
 }

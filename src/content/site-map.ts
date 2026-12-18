@@ -1,0 +1,232 @@
+import type { Locale } from "@/i18n/config";
+
+// Mapa del sitio nuevo. Define el menú, las direcciones y qué páginas del sitio
+// viejo (WordPress) se juntan en cada página nueva. Ver docs/mapa-del-sitio.md.
+//
+// Las direcciones (slug) son iguales en los 4 idiomas: /en/membership, /es/membership...
+// Los títulos y descripciones sí van en cada idioma.
+
+export type Localized = Record<Locale, string>;
+
+export type SitePage = {
+  slug: string;
+  title: Localized;
+  summary: Localized;
+  /** Páginas del sitio actual cuyo contenido se pasará aquí (rutas de icfconnect.net). */
+  oldUrls: string[];
+  /** Se actualizará sola con la base de miembros. */
+  auto?: boolean;
+};
+
+export type SiteSection = SitePage & {
+  /** false = no aparece en el menú principal (por ejemplo, páginas legales). */
+  inNav: boolean;
+  children: SitePage[];
+};
+
+const P = (slug: string, title: Localized, summary: Localized, oldUrls: string[], auto = false): SitePage => ({
+  slug, title, summary, oldUrls, auto,
+});
+
+export const siteMap: SiteSection[] = [
+  {
+    slug: "about",
+    inNav: true,
+    title: { en: "About ICF", es: "Sobre la ICF", ru: "О ICF", zh: "关于ICF" },
+    summary: {
+      en: "A worldwide fellowship of camp professionals, founded in 1987 with the vision of a better world through outdoor experience.",
+      es: "Una comunidad mundial de profesionales de campamentos, fundada en 1987 con la visión de un mundo mejor a través de la experiencia al aire libre.",
+      ru: "Всемирное содружество специалистов лагерей, основанное в 1987 году с мечтой о лучшем мире через опыт на природе.",
+      zh: "一个全球营地专业人士的联谊组织，成立于1987年，愿景是通过户外体验创造更美好的世界。",
+    },
+    oldUrls: ["/about-icf/"],
+    children: [
+      P("who-we-are",
+        { en: "Who we are", es: "Quiénes somos", ru: "Кто мы", zh: "我们是谁" },
+        { en: "Our mission, objectives and the people behind ICF.", es: "Nuestra misión, objetivos y las personas detrás de la ICF.", ru: "Наша миссия, цели и люди, стоящие за ICF.", zh: "我们的使命、目标以及ICF背后的人们。" },
+        ["/about-icf/"]),
+      P("history",
+        { en: "History & the butterfly", es: "Historia y la mariposa", ru: "История и бабочка", zh: "历史与蝴蝶标志" },
+        { en: "How ICF began and the story of our butterfly logo.", es: "Cómo nació la ICF y la historia de nuestro logo de la mariposa.", ru: "Как появилась ICF и история нашего логотипа-бабочки.", zh: "ICF的起源以及蝴蝶标志的故事。" },
+        ["/about-icf/history/", "/about-icf/history/icf-butterfly-logo-history-use/", "/camp-resources/the-tale-of-a-butterfly/"]),
+      P("board",
+        { en: "Board & governance", es: "Consejo y gobierno", ru: "Правление и управление", zh: "理事会与治理" },
+        { en: "The current ICF Board, how it is elected and how to nominate.", es: "El consejo actual de la ICF, cómo se elige y cómo postular candidatos.", ru: "Действующее правление ICF, порядок выборов и выдвижения кандидатов.", zh: "现任ICF理事会、选举方式以及如何提名。" },
+        ["/about-icf/governance/", "/about-icf/governance/the-2026-2029-icf-board/", "/about-icf/governance/building-a-board-for-icf/", "/about-icf/governance/nomination-form-for-elected-position/"]),
+      P("volunteers",
+        { en: "Volunteer with ICF", es: "Voluntariado", ru: "Волонтёрство", zh: "成为志愿者" },
+        { en: "Open volunteer positions and how to apply.", es: "Puestos de voluntariado abiertos y cómo postularte.", ru: "Открытые волонтёрские позиции и как подать заявку.", zh: "开放的志愿者职位及申请方式。" },
+        ["/about-icf/volunteers/", "/about-icf/volunteers/volunteer-positions/", "/about-icf/volunteers/communications-volunteer/", "/about-icf/volunteers/form-for-appointed-positions-on-icf-board/"]),
+      P("annual-report",
+        { en: "Annual report", es: "Informe anual", ru: "Годовой отчёт", zh: "年度报告" },
+        { en: "What ICF achieved each year.", es: "Lo que la ICF logró cada año.", ru: "Чего ICF достигла за год.", zh: "ICF每年的成果。" },
+        ["/about-icf/annual-report/"]),
+      P("for-parents",
+        { en: "For parents", es: "Para madres y padres", ru: "Для родителей", zh: "致家长" },
+        { en: "Why camp matters and how to choose one.", es: "Por qué importan los campamentos y cómo elegir uno.", ru: "Почему лагерь важен и как его выбрать.", zh: "营地为何重要以及如何选择营地。" },
+        ["/parents/"]),
+    ],
+  },
+  {
+    slug: "programs",
+    inNav: true,
+    title: { en: "Programs", es: "Programas", ru: "Программы", zh: "项目" },
+    summary: {
+      en: "Congresses, training, online learning and recognition for the camping community worldwide.",
+      es: "Congresos, formación, aprendizaje en línea y reconocimientos para la comunidad de campamentos en todo el mundo.",
+      ru: "Конгрессы, обучение, онлайн-занятия и награды для лагерного сообщества по всему миру.",
+      zh: "为全球营地社区提供大会、培训、在线学习和表彰。",
+    },
+    oldUrls: ["/icf-programs/"],
+    children: [
+      P("congress",
+        { en: "International Camping Congress", es: "Congreso Internacional de Campamentos", ru: "Международный конгресс лагерей", zh: "国际营地大会" },
+        { en: "Our signature gathering, held every three years in a different country. Next: Querétaro, Mexico, 2029.", es: "Nuestro encuentro principal, cada tres años en un país distinto. Próximo: Querétaro, México, 2029.", ru: "Наше главное событие — раз в три года в новой стране. Следующий: Керетаро, Мексика, 2029.", zh: "我们的标志性盛会，每三年在不同国家举办。下一届：2029年墨西哥克雷塔罗。" },
+        ["/icf-programs/icf-congresses/", "/icf-programs/icf-congresses/icc2026-information/", "/icf-programs/icf-congresses/congresses/", "/icf-programs/icf-congresses/why-host-an-icf-event/", "/icf-media/icf-photos/icf-congresses/"]),
+      P("icdc",
+        { en: "International Camp Director Course", es: "Curso Internacional de Directores de Campamento", ru: "Международный курс директоров лагерей", zh: "国际营地主任课程" },
+        { en: "Recognized professional training for experienced camp leaders, offered in several countries each year.", es: "Formación profesional reconocida para líderes de campamento con experiencia, en varios países cada año.", ru: "Признанное профессиональное обучение для опытных руководителей лагерей, ежегодно в разных странах.", zh: "面向资深营地领导者的专业认证培训，每年在多个国家开展。" },
+        ["/icf-programs/international-camp-director-course/", "/icf-programs/international-camp-director-course/previous-icdcs/", "/international-camp-director-trainer-course/", "/icf-media/icf-photos/icdc-courses/"]),
+      P("academy",
+        { en: "ICF Academy", es: "ICF Academy", ru: "ICF Academy", zh: "ICF学院" },
+        { en: "Free online workshops, webinars and roundtables. The more we learn from each other, the better we can support one another.", es: "Talleres, webinars y mesas redondas en línea y gratuitos. Cuanto más aprendemos unos de otros, mejor nos apoyamos.", ru: "Бесплатные онлайн-семинары, вебинары и круглые столы. Чем больше мы учимся друг у друга, тем лучше поддерживаем друг друга.", zh: "免费的在线工作坊、网络研讨会和圆桌讨论。我们相互学习越多，就越能彼此支持。" },
+        ["/icf-programs/icf-academy/", "/icf-programs/icf-academy/icf-academy-season-7/", "/icf-programs/icf-academy/icf-academy-season-6/", "/icf-programs/icf-academy/icf-academy-season-5/", "/icf-programs/icf-academy/past-icf-academy-episodes/"]),
+      P("study-tours",
+        { en: "Camp Study Tours", es: "Tours de estudio de campamentos", ru: "Учебные туры по лагерям", zh: "营地学习之旅" },
+        { en: "Short documentaries that bring camps from different countries to you.", es: "Documentales cortos que te acercan campamentos de distintos países.", ru: "Короткие фильмы о лагерях разных стран.", zh: "带你走近各国营地的短纪录片。" },
+        ["/icf-programs/icf-camp-tours/", "/icf-programs/icf-camp-tours/spanish/", "/icf-programs/icf-camp-tours/russian/", "/icf-programs/icf-camp-tours/chinese/"]),
+      P("awards",
+        { en: "Awards & recognition", es: "Premios y reconocimientos", ru: "Награды и признание", zh: "奖项与表彰" },
+        { en: "Celebrating excellence in camping, with all past recipients.", es: "Celebramos la excelencia en los campamentos, con todos los galardonados anteriores.", ru: "Признание выдающихся достижений в лагерном деле и все прошлые лауреаты.", zh: "表彰营地领域的卓越贡献，并列出历届获奖者。" },
+        ["/icf-programs/awards/", "/icf-programs/awards/icf-award-recipients/", "/icf-programs/awards/awards-nomination-form/", "/icf-programs/awards/icf-milestone-program/", "/2020-icf-award-recipients/", "/2024-icf-award-recipients/", "/icf-programs/awards/2026-icf-award-recipients/"],
+        true),
+      P("youth-achievement-award",
+        { en: "Youth Achievement Award", es: "Youth Achievement Award", ru: "Youth Achievement Award", zh: "青年成就奖" },
+        { en: "A program that recognizes young people's growth through camp.", es: "Un programa que reconoce el crecimiento de los jóvenes a través del campamento.", ru: "Программа, отмечающая развитие молодёжи через лагерь.", zh: "表彰青少年通过营地获得成长的项目。" },
+        ["/icf-programs/youth-achievement-award/"]),
+      P("bowker-fund",
+        { en: "Bill & Jenny Bowker Scholarship Fund", es: "Fondo de becas Bill y Jenny Bowker", ru: "Стипендиальный фонд Билла и Дженни Боукер", zh: "比尔与珍妮·鲍克奖学金" },
+        { en: "Helping emerging camp leaders take part in ICF events.", es: "Apoyo para que nuevos líderes de campamento participen en eventos de la ICF.", ru: "Помощь молодым лидерам лагерей в участии в событиях ICF.", zh: "资助新兴营地领导者参加ICF活动。" },
+        ["/icf-programs/bill-jenny-bowker-fund/", "/icf-programs/bill-jenny-bowker-fund/criteria-for-application/", "/icf-programs/bill-jenny-bowker-fund/application-forms/"]),
+      P("research",
+        { en: "Research", es: "Investigación", ru: "Исследования", zh: "研究" },
+        { en: "Research on camp and youth development, across borders.", es: "Investigación sobre campamentos y desarrollo juvenil, entre países.", ru: "Исследования лагерей и развития молодёжи в разных странах.", zh: "跨国界的营地与青少年发展研究。" },
+        ["/icf-programs/research/"]),
+    ],
+  },
+  {
+    slug: "membership",
+    inNav: true,
+    title: { en: "Membership", es: "Membresía", ru: "Членство", zh: "会员" },
+    summary: {
+      en: "Join camp professionals, camps and associations from over 100 countries.",
+      es: "Únete a profesionales, campamentos y asociaciones de más de 100 países.",
+      ru: "Присоединяйтесь к специалистам, лагерям и ассоциациям из более чем 100 стран.",
+      zh: "加入来自100多个国家的营地专业人士、营地和协会。",
+    },
+    oldUrls: ["/membership/"],
+    children: [
+      P("join",
+        { en: "Membership types & how to join", es: "Tipos de membresía y cómo unirte", ru: "Виды членства и как вступить", zh: "会员类型与加入方式" },
+        { en: "Compare memberships, benefits and fees, and apply online.", es: "Compara membresías, beneficios y cuotas, y solicita en línea.", ru: "Сравните виды членства, преимущества и взносы и подайте заявку онлайн.", zh: "比较会员类型、权益和费用，并在线申请。" },
+        ["/membership/how-to-join/", "/membership/icf-online-membership-application-form/", "/membership/membership-links/"]),
+      P("association-network",
+        { en: "Association Network", es: "Red de asociaciones", ru: "Сеть ассоциаций", zh: "协会网络" },
+        { en: "National and regional camp associations that are ICF members.", es: "Asociaciones nacionales y regionales de campamentos miembros de la ICF.", ru: "Национальные и региональные ассоциации лагерей — члены ICF.", zh: "作为ICF会员的国家和地区营地协会。" },
+        ["/membership/association-network/"], true),
+      P("business-affiliates",
+        { en: "Business Affiliates", es: "Empresas afiliadas", ru: "Бизнес-партнёры", zh: "企业会员" },
+        { en: "Companies that support and partner with the camping community.", es: "Empresas que apoyan y colaboran con la comunidad de campamentos.", ru: "Компании, которые поддерживают лагерное сообщество и сотрудничают с ним.", zh: "支持营地社区并与之合作的企业。" },
+        ["/membership/business-affiliates/", "/membership/business-affiliates/campfront/", "/membership/business-affiliates/ccusa/", "/membership/business-affiliates/viristar/", "/membership/business-affiliates/touch-adventures/"], true),
+      P("premium-supporters",
+        { en: "Premium Supporters", es: "Patrocinadores Premium", ru: "Премиум-сторонники", zh: "高级支持者" },
+        { en: "Organizations that make an extra commitment to ICF's mission.", es: "Organizaciones que hacen un compromiso adicional con la misión de la ICF.", ru: "Организации, особо поддерживающие миссию ICF.", zh: "对ICF使命做出额外承诺的组织。" },
+        ["/membership/icf-premium-supporter/", "/icf_premium_supporter_application_formsaf/"], true),
+    ],
+  },
+  {
+    slug: "news",
+    inNav: true,
+    title: { en: "News & media", es: "Noticias y medios", ru: "Новости и медиа", zh: "新闻与媒体" },
+    summary: {
+      en: "Stories, updates and media from the camping community around the world.",
+      es: "Historias, novedades y medios de la comunidad de campamentos de todo el mundo.",
+      ru: "Истории, новости и медиа лагерного сообщества со всего мира.",
+      zh: "来自全球营地社区的故事、动态和媒体资料。",
+    },
+    oldUrls: ["/news/"],
+    children: [
+      P("latest",
+        { en: "Latest news", es: "Últimas noticias", ru: "Последние новости", zh: "最新消息" },
+        { en: "News from ICF, member associations and events — more than 240 articles since 2015.", es: "Noticias de la ICF, asociaciones miembro y eventos: más de 240 artículos desde 2015.", ru: "Новости ICF, ассоциаций-членов и мероприятий — более 240 статей с 2015 года.", zh: "来自ICF、会员协会和各类活动的新闻——自2015年以来超过240篇文章。" },
+        ["/news/"]),
+      P("newsletter",
+        { en: "Newsletter", es: "Boletín", ru: "Рассылка", zh: "电子通讯" },
+        { en: "Get ICF news in your inbox.", es: "Recibe las noticias de la ICF en tu correo.", ru: "Получайте новости ICF по электронной почте.", zh: "通过邮件接收ICF新闻。" },
+        ["/news/e-newsletter-subscription/", "/icf-mailing-list/"]),
+      P("your-stories",
+        { en: "Share your story", es: "Comparte tu historia", ru: "Поделитесь историей", zh: "分享你的故事" },
+        { en: "Send us news from your camp or association.", es: "Envíanos noticias de tu campamento o asociación.", ru: "Присылайте новости вашего лагеря или ассоциации.", zh: "向我们发送你的营地或协会的新闻。" },
+        ["/news/your-stories/"]),
+      P("photos",
+        { en: "Photos", es: "Fotos", ru: "Фотографии", zh: "照片" },
+        { en: "Congresses, courses and camps around the world.", es: "Congresos, cursos y campamentos de todo el mundo.", ru: "Конгрессы, курсы и лагеря по всему миру.", zh: "世界各地的大会、课程和营地。" },
+        ["/icf-media/", "/icf-media/icf-photos/faces-of-camps/", "/icf-media/icf-photos/icf-around-the-world/"]),
+      P("videos",
+        { en: "Videos", es: "Videos", ru: "Видео", zh: "视频" },
+        { en: "ICF Academy episodes, congress highlights and more.", es: "Episodios de ICF Academy, momentos de los congresos y más.", ru: "Выпуски ICF Academy, лучшие моменты конгрессов и многое другое.", zh: "ICF学院节目、大会精彩瞬间等。" },
+        ["/icf-media/icf-videos/"]),
+      P("press",
+        { en: "Press room", es: "Sala de prensa", ru: "Пресс-центр", zh: "新闻中心" },
+        { en: "Resources for journalists and partners.", es: "Recursos para periodistas y aliados.", ru: "Материалы для журналистов и партнёров.", zh: "面向记者和合作伙伴的资料。" },
+        ["/press-room/"]),
+      P("archive",
+        { en: "Resources & archive", es: "Recursos y archivo", ru: "Материалы и архив", zh: "资源与存档" },
+        { en: "Earlier resources, including the 2020–2021 COVID-19 collection.", es: "Recursos anteriores, incluida la colección sobre COVID-19 de 2020–2021.", ru: "Прежние материалы, включая подборку о COVID-19 за 2020–2021 годы.", zh: "过往资源，包括2020–2021年新冠疫情资料合集。" },
+        ["/camp-resources/", "/camp-resources/covid-19-index-resources/", "/covid-19-resources-sharing/", "/campcares/", "/camp-cares-camp-matters/"]),
+    ],
+  },
+  {
+    slug: "contact",
+    inNav: true,
+    title: { en: "Contact", es: "Contacto", ru: "Контакты", zh: "联系我们" },
+    summary: {
+      en: "Questions about ICF, membership or events? We're happy to help, in your language if needed.",
+      es: "¿Preguntas sobre la ICF, la membresía o los eventos? Con gusto te ayudamos, en tu idioma si lo necesitas.",
+      ru: "Вопросы об ICF, членстве или мероприятиях? Мы с радостью поможем, при необходимости — на вашем языке.",
+      zh: "对ICF、会员或活动有疑问？我们乐意帮忙，如有需要可使用你的语言。",
+    },
+    oldUrls: ["/contact-us/"],
+    children: [],
+  },
+  {
+    slug: "privacy",
+    inNav: false,
+    title: { en: "Privacy statement", es: "Aviso de privacidad", ru: "Политика конфиденциальности", zh: "隐私声明" },
+    summary: { en: "How ICF handles your personal information.", es: "Cómo maneja la ICF tu información personal.", ru: "Как ICF обращается с вашими персональными данными.", zh: "ICF如何处理你的个人信息。" },
+    oldUrls: ["/privacy-statement/"],
+    children: [],
+  },
+  {
+    slug: "terms",
+    inNav: false,
+    title: { en: "Terms of use", es: "Términos de uso", ru: "Условия использования", zh: "使用条款" },
+    summary: { en: "The terms for using this website.", es: "Las condiciones para usar este sitio.", ru: "Условия использования этого сайта.", zh: "本网站的使用条款。" },
+    oldUrls: ["/terms-of-use/"],
+    children: [],
+  },
+];
+
+export const navSections = siteMap.filter((s) => s.inNav);
+
+export function findSection(slug: string) {
+  return siteMap.find((s) => s.slug === slug);
+}
+
+export function findPage(sectionSlug: string, pageSlug: string) {
+  const section = findSection(sectionSlug);
+  const page = section?.children.find((p) => p.slug === pageSlug);
+  return section && page ? { section, page } : undefined;
+}
+
+export const OLD_SITE = "https://www.icfconnect.net";

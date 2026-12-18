@@ -2,7 +2,7 @@
 
 Nuevo sitio web de la **International Camping Fellowship (ICF)**, que reemplazará al WordPress actual de [icfconnect.net](https://icfconnect.net).
 
-> **Estado:** etapa 2, inventario del sitio actual. Staging (página temporal en 4 idiomas): https://icfconnect-web.vercel.app. El sitio actual sigue funcionando sin cambios.
+> **Estado:** etapa 3, diseño y estructura. Staging con la propuesta de diseño en 4 idiomas: https://icfconnect-web.vercel.app. El sitio actual sigue funcionando sin cambios.
 
 ## Qué va a tener el sitio nuevo
 
@@ -18,6 +18,8 @@ Nuevo sitio web de la **International Camping Fellowship (ICF)**, que reemplazar
 |---|---|
 | [docs/plan.md](docs/plan.md) | Las etapas del proyecto y en qué vamos |
 | [docs/arquitectura.md](docs/arquitectura.md) | Cómo está construido y por qué |
+| [docs/mapa-del-sitio.md](docs/mapa-del-sitio.md) | Secciones y páginas del sitio nuevo |
+| [docs/diseno.md](docs/diseno.md) | Colores, tipografía y elementos del diseño |
 | [docs/inventario.md](docs/inventario.md) | Qué hay hoy en icfconnect.net: páginas, entradas, archivos y formularios |
 | [docs/cuentas.md](docs/cuentas.md) | Qué cuentas y servicios usa el sitio y quién los administra (sin contraseñas) |
 | [CLAUDE.md](CLAUDE.md) | Instrucciones para Claude al trabajar en este repositorio |

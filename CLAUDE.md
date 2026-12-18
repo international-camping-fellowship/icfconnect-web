@@ -19,6 +19,8 @@ Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técni
 - **Idiomas:** `en` (por defecto), `es`, `ru`, `zh`. Están definidos en `src/i18n/config.ts`.
   Todo texto visible debe existir en los 4 idiomas; los textos fijos de la interfaz van en `src/app/[lang]/dictionaries/*.json`,
   con las mismas claves que `en.json`.
+- El menú y las páginas salen de `src/content/site-map.ts` (títulos y resúmenes en los 4 idiomas). Ver `docs/mapa-del-sitio.md`.
+- Colores y tipografía: `src/app/globals.css` y `docs/diseno.md`. Usa los colores del tema (forest, leaf, sun, sand, mint).
 - Todas las rutas viven bajo `src/app/[lang]/`. `src/proxy.ts` redirige a la versión de idioma correcta.
 - Esta versión de Next.js es más nueva que tu entrenamiento: consulta `node_modules/next/dist/docs/` (ver AGENTS.md).
   Por ejemplo, `middleware` ahora se llama `proxy`.
