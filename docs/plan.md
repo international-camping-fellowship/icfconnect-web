@@ -43,9 +43,9 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 
 ## Etapa 4: Migración del contenido (empezada en paralelo; ver `migracion.md`)
 - [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
-- [ ] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
+- [x] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
 - [ ] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
-  - [x] 2026: 52 noticias traducidas y revisadas (rama `migracion-traducciones`); falta subirlas
+  - [ ] 2026: 52 noticias traducidas y revisadas; subida al panel en curso
   - [ ] 2025 y anteriores: 182 noticias
 - [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
 - [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress
@@ -53,7 +53,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
   - [x] Recibidas en `icf-fotos` (privado) y revisadas: 79 elegidas y optimizadas (59 para rotar), ver `galeria/LEEME.md` en ese repositorio
-  - [ ] Subirlas al panel (necesita la llave de Sanity)
+  - [x] Subidas al panel como fotos aprobadas (`scripts/subir-galeria.ts`), sin logos de campamentos
+  - [ ] Mostrar la Galería en el sitio (página de galería y fotos que rotan con `featured`)
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
 ## Etapa 5: Miembros, formularios y zonas privadas

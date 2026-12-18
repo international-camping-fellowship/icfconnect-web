@@ -7,7 +7,7 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 
 | Contenido | Cantidad | Estado |
 |---|---|---|
-| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido (52) · ⏳ falta la llave de escritura de Sanity para subirlas |
+| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido (52), subida en curso · ⏳ 2025 y anteriores (182) de Sanity para subirlas |
 | Noticias "archivar" / "revisar" | 10 | Esperan la decisión del comité |
 | Páginas | 87 "migrar" | ⏳ Después de las noticias: se agrupan según `src/content/site-map.ts` (`oldUrls`) |
 
@@ -58,6 +58,13 @@ al terminar. Trabaja con `git worktree add ../mig migracion-traducciones` y usa 
 3. `node scripts/migrar-noticias.ts --subir DIR [--solo 15121,15100]` → sube imágenes (las recuerda en
    `DIR/imagenes-subidas.json` para no repetirlas) y crea o reemplaza cada noticia con sus idiomas. Es seguro repetirlo.
 4. Revisar en el staging (`/es/news/latest`) y marcar avances en `docs/plan.md`.
+
+## Fotos de la Galería
+
+Las fotos de la ICF viven en el repositorio **privado** `icf-fotos` (nunca en este, que es público). La selección
+aprobada está en su carpeta `galeria/` (ver su `LEEME.md`). Regla de la ICF: **sin logos de campamentos** impresos en la
+foto; se recorta la orilla y, si no se puede, se quita la foto. Para subir:
+`node scripts/subir-galeria.ts ../icf-fotos/galeria` (crea cada foto ya aprobada; se puede repetir sin duplicar).
 
 ## Límites a vigilar
 
