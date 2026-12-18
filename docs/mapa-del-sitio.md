@@ -83,4 +83,6 @@ donde está ese contenido hoy. Así el comité puede revisar la estructura sin e
 2. ¿Falta alguna página importante o sobra alguna?
 3. ¿"Para madres y padres" va en "Sobre la ICF" o merece estar en otro lugar?
 4. ¿Queremos el calendario de eventos como página propia? (Hoy existe pero está vacío.)
-5. Cambios en "Mi información": ¿se publican al instante o los revisa alguien de la ICF antes?
+5. ~~Cambios en "Mi información": ¿al instante o con revisión?~~ **Decidido (18/12/2026): al instante.** Cada campamento
+   es responsable de su información; el directorio y "Mi información" muestran un aviso de que aparecer en el listado
+   no hace a la ICF responsable del campamento ni constituye una recomendación.

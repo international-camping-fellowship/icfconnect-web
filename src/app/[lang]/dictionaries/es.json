@@ -111,7 +111,8 @@
     "listTitle": "¿No aparece tu campamento?",
     "listBody": "Los campamentos miembros aparecen en el directorio como parte de su membresía.",
     "listCta": "Hazte campamento miembro",
-    "cityNote": "La búsqueda es por país. Si el nuevo formulario de membresía pide la ciudad, podremos agregar un filtro por ciudad."
+    "cityNote": "La búsqueda es por país. Si el nuevo formulario de membresía pide la ciudad, podremos agregar un filtro por ciudad.",
+    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información, ni constituye una recomendación."
   },
   "account": {
     "title": "Mi información",
@@ -124,6 +125,8 @@
     "photo": "Logo o foto principal",
     "contact": "Correo de contacto",
     "save": "Guardar cambios",
-    "zone": "Actualiza tus datos y tu ficha"
+    "zone": "Actualiza tus datos y tu ficha",
+    "instant": "Los cambios se publican al instante. Eres responsable de que tu información sea correcta.",
+    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información, ni constituye una recomendación."
   }
 }

@@ -33,7 +33,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Ajuste de estructura: Biblioteca (abierta + miembros), zonas de alumni del ICDC y de representantes de asociaciones, Encuentra un campamento
 - [ ] Recibir más fotos de la ICF (campamentos de distintos países, ICDC, congresos)
 - [x] Elegir el CMS: **Sanity** (ver `cms.md`); panel configurado en el código en `/studio`
-- [ ] Crear la cuenta y el proyecto de Sanity con el correo de la ICF y conectarlo a Vercel (pasos en `cms.md`)
+- [x] Crear la cuenta y el proyecto de Sanity con el correo de la ICF (`8z5zhs0u`) y configurar CORS
+- [x] Conectar el panel `/studio` al proyecto
 - [ ] Invitar al equipo editorial al panel
 
 ## Etapa 4: Migración del contenido
@@ -50,7 +51,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Formulario de inscripción al ICDC y comunidad de alumni
 - [ ] Registro de asociaciones y representantes, y su zona privada
 - [ ] Encuentra un campamento con los campamentos miembros reales, por país (ciudad, si el nuevo formulario de membresía la incluye)
-- [ ] Mi información: cada persona edita sus datos y su ficha del directorio
+- [ ] Mi información: cada persona edita sus datos y su ficha del directorio (se publica al instante, con aviso de responsabilidad)
 - [ ] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos

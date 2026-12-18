@@ -72,7 +72,9 @@ export default async function FindACampPage() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-sand-100 p-6">
+        <p className="mt-8 border-l-2 border-forest-800/20 pl-4 text-xs leading-relaxed text-ink/60">{t.disclaimer}</p>
+
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-sand-100 p-6">
           <div>
             <p className="font-serif text-xl text-forest-800">{t.listTitle}</p>
             <p className="mt-1 text-sm text-ink/70">{t.listBody}</p>

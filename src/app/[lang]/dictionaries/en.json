@@ -111,7 +111,8 @@
     "listTitle": "Is your camp missing?",
     "listBody": "Camp members are listed in the directory as part of their membership.",
     "listCta": "Become a camp member",
-    "cityNote": "Search is by country. If the new membership form collects the city, we can add a city filter."
+    "cityNote": "Search is by country. If the new membership form collects the city, we can add a city filter.",
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information, nor does it constitute a recommendation."
   },
   "account": {
     "title": "My information",
@@ -124,6 +125,8 @@
     "photo": "Logo or main photo",
     "contact": "Contact email",
     "save": "Save changes",
-    "zone": "Update your details and your listing"
+    "zone": "Update your details and your listing",
+    "instant": "Changes are published immediately. You are responsible for keeping your information accurate.",
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information, nor does it constitute a recommendation."
   }
 }

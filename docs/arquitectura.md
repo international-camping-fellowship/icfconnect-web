@@ -7,7 +7,7 @@
 | Sitio web | **Next.js** (React), en este repositorio | Funcionando (página temporal) |
 | Idiomas | Rutas por idioma: `/en`, `/es`, `/ru`, `/zh` | Funcionando |
 | Hosting + staging | **Vercel** (plan Hobby, gratuito) mientras se construye; staging en https://icfconnect-web.vercel.app | Funcionando |
-| Contenido editorial | **Sanity** (plan gratuito), panel en `/studio`, 4 idiomas por campo. Ver `cms.md` | Configurado en el código; falta crear el proyecto |
+| Contenido editorial | **Sanity** (plan gratuito), proyecto `8z5zhs0u`, panel en `/studio`, 4 idiomas por campo. Ver `cms.md` | Proyecto creado y conectado |
 | Miembros, accesos y datos | **Supabase** (base de datos y acceso por código de correo) | Por crear (etapa 5) |
 | Membresías hoy | Google Sheets + Apps Script + Stripe / PayPal | Se mantiene por ahora |
 | Dominio | Registrado en NameSilo (en transferencia a una cuenta de la ICF); DNS en Hetzner | Sin cambios hasta la etapa 7 |
@@ -112,4 +112,7 @@ Reparto de datos:
 ## Mi información
 
 Tras entrar con correo + código, cada persona edita **solo sus propios datos** y su ficha del directorio.
-Por definir con el comité si los cambios se publican al instante o pasan por revisión.
+Los cambios **se publican al instante** (decisión de la ICF, 18/12/2026): cada campamento es responsable de su información.
+El directorio y "Mi información" muestran un aviso de deslinde de responsabilidad de la ICF.
+
+Solo los **miembros** pueden subir fotos a la galería (no visitantes), para evitar fotos inadecuadas o sin permiso.

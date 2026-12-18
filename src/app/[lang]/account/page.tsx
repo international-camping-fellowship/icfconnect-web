@@ -27,7 +27,9 @@ export default async function AccountPage() {
             <label className="block"><span className="text-sm font-medium text-forest-800">{a.photo}</span><input disabled type="file" className={field} /></label>
             <label className="block"><span className="text-sm font-medium text-forest-800">{a.contact}</span><input disabled type="email" className={field} /></label>
           </div>
-          <button type="button" disabled className="mt-8 cursor-not-allowed rounded-full bg-forest-800/50 px-6 py-3 font-semibold text-white">{a.save}</button>
+          <p className="mt-8 rounded-xl bg-sun-300/40 px-4 py-3 text-sm text-forest-900">{a.instant}</p>
+          <p className="mt-3 text-xs leading-relaxed text-ink/60">{a.disclaimer}</p>
+          <button type="button" disabled className="mt-6 cursor-not-allowed rounded-full bg-forest-800/50 px-6 py-3 font-semibold text-white">{a.save}</button>
         </form>
         <div><AccessNotice access="members" locale={locale} dict={dict} /></div>
       </div>
