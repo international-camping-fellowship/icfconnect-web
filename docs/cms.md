@@ -44,7 +44,8 @@ Para volver a traducir un idioma (por ejemplo, después de cambiar mucho el ingl
 
 Requisitos y costo:
 - Una cuenta en la **Claude Console** (platform.claude.com) a nombre de la ICF. Es distinta del plan de Claude que
-  se usa para chatear: se paga por uso, con crédito prepagado. Una noticia típica cuesta unos pocos centavos de dólar.
+  se usa para chatear: se paga por uso, con crédito prepagado. Traducir una noticia típica a los 3 idiomas cuesta
+  unos 10 a 20 centavos de dólar (modelo Claude Opus 5.5: US$4 por millón de tokens de entrada y US$20 de salida).
 - Una llave de API guardada en Vercel como variable de entorno **`ANTHROPIC_API_KEY`** (secreta, nunca en el repositorio).
 - Sin la llave, el botón avisa que la traducción automática no está activada; el resto del panel funciona igual.
 
