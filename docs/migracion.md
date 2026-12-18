@@ -7,7 +7,7 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 
 | Contenido | Cantidad | Estado |
 |---|---|---|
-| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido (52), subida en curso · ⏳ 2025 y anteriores (182) de Sanity para subirlas |
+| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido y subido (52) · ⏳ 2025 y anteriores (182) de Sanity para subirlas |
 | Noticias "archivar" / "revisar" | 10 | Esperan la decisión del comité |
 | Páginas | 87 "migrar" | ⏳ Después de las noticias: se agrupan según `src/content/site-map.ts` (`oldUrls`) |
 

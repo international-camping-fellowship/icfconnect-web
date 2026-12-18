@@ -45,7 +45,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
 - [x] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
 - [ ] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
-  - [ ] 2026: 52 noticias traducidas y revisadas; subida al panel en curso
+  - [x] 2026: 52 noticias traducidas, revisadas y subidas al panel (se ven en el staging)
   - [ ] 2025 y anteriores: 182 noticias
 - [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
 - [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress
