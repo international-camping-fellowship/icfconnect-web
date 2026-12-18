@@ -41,9 +41,13 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] (Opcional, requiere aprobación del Board por costo) Usar Claude para traducir
 - [ ] Invitar al equipo editorial al panel
 
-## Etapa 4: Migración del contenido
-- [ ] Pasar todo el contenido al CMS
-- [ ] Traducciones a es / ru / zh
+## Etapa 4: Migración del contenido (empezada en paralelo; ver `migracion.md`)
+- [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
+- [ ] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
+- [ ] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
+- [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
+- [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
+- [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
 ## Etapa 5: Miembros, formularios y zonas privadas

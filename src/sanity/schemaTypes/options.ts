@@ -30,4 +30,11 @@ export const newsCategories = [
   { title: "ICDC", value: "icdc" },
   { title: "President's remarks", value: "president" },
   { title: "Newsletter article", value: "newsletter" },
+  { title: "News briefs / Noticias breves", value: "news-briefs" },
+  { title: "Meet our members / Conoce a nuestros miembros", value: "members" },
+  { title: "Camp tours / Tours de campamentos", value: "study-tours" },
+  { title: "Nominations & elections / Nominaciones y elecciones", value: "elections" },
+  { title: "Partnerships / Alianzas", value: "partnerships" },
+  { title: "Podcasts", value: "podcasts" },
+  { title: "Research / Investigación", value: "research" },
 ];

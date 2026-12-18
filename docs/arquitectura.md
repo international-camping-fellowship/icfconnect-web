@@ -52,6 +52,10 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
   activar. Llena solo los idiomas vacíos y deja un borrador para revisión humana, porque nadie del equipo editorial
   lee los 4 idiomas. La ruta solo atiende a editores con sesión en el panel. Cada párrafo va completo con etiquetas
   `<x i="n">` para conservar el formato. Si un idioma falta, el sitio muestra el inglés con aviso.
+- Migración del contenido (ver `migracion.md`): `scripts/migrar-noticias.ts` lee la API pública de WordPress, convierte
+  el HTML a Portable Text (párrafos, títulos, listas, enlaces, imágenes; videos como enlace) y sube a Sanity con `_id`
+  fijos (`post-wp-<id>`) para poder repetirlo. Las noticias viejas las traduce Claude en la sesión (sin costo extra), para
+  no gastar la cuota gratuita de DeepL que usa el equipo editorial. Los scripts no entran en la compilación del sitio.
 - `src/app/[lang]/news/[page]/`: dentro de "Noticias" atiende tanto las páginas del mapa del sitio (latest, gallery…) como
   cada noticia de Sanity por su dirección (`/es/news/<direccion>`). Las demás secciones usan `[section]/[page]`;
   ambas comparten `src/components/ContentPageView.tsx`.
