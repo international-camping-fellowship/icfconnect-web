@@ -9,7 +9,7 @@ export default function Logo({ className = "" }: { className?: string }) {
         alt="ICF – International Camping Fellowship"
         width={1400}
         height={891}
-        priority
+        preload
         className={className}
       />
       <span aria-hidden className="absolute -right-2 top-[64%] text-[8px] font-semibold leading-none text-forest-800">™</span>

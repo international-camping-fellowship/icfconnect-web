@@ -56,11 +56,11 @@
     },
     "newsTitle": "Latest news",
     "newsAll": "All news",
-    "newsNote": "Preview: these articles still live on the current site.",
+    "newsNote": "Preview: news published in the new site appears here; the rest still links to the current site (in English).",
     "comingSoon": "Coming soon",
-    "findTitle": "Find a camp near you",
-    "findBody": "Discover ICF member camps in more than 100 countries.",
-    "findCta": "Search camps",
+    "findTitle": "ICF member camps around the world",
+    "findBody": "Find camps in more than 100 countries that are members of ICF.",
+    "findCta": "See member camps",
     "libraryTitle": "The ICF Library",
     "libraryBody": "Guides, research and ICF Academy recordings — open to everyone, with an extra collection for members.",
     "libraryOpen": "Open library",
@@ -112,12 +112,12 @@
     "listBody": "Camp members are listed in the directory as part of their membership.",
     "listCta": "Become a camp member",
     "cityNote": "Search is by country. If the new membership form collects the city, we can add a city filter.",
-    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information, nor does it constitute a recommendation."
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information."
   },
   "account": {
     "title": "My information",
     "lead": "Keep your details and your directory listing up to date. Sign in with your registered email to edit them.",
-    "listing": "Your listing in “Find a camp”",
+    "listing": "Your listing in “Member camps”",
     "name": "Camp or organization name",
     "country": "Country",
     "website": "Website",
@@ -127,6 +127,13 @@
     "save": "Save changes",
     "zone": "Update your details and your listing",
     "instant": "Changes are published immediately. You are responsible for keeping your information accurate.",
-    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information, nor does it constitute a recommendation."
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information."
+  },
+  "news": {
+    "empty": "No news has been published yet.",
+    "back": "All news",
+    "notTranslated": "This news item is not yet available in English; it is shown in its original language.",
+    "notTranslatedTo": "This news item is not yet available in your language; it is shown in English.",
+    "readMore": "Read more"
   }
 }

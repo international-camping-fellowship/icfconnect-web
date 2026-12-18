@@ -1,0 +1,58 @@
+import Link from "next/link";
+import type { Locale } from "@/i18n/config";
+import type { SiteSection, SitePage } from "@/content/site-map";
+import type { Dictionary } from "@/app/[lang]/dictionaries";
+import PageHero from "@/components/PageHero";
+import OldContentNotice from "@/components/OldContentNotice";
+import PageBadges from "@/components/PageBadges";
+import AccessNotice from "@/components/AccessNotice";
+import { LockIcon } from "@/components/Icons";
+
+// Página de contenido del mapa del sitio: encabezado, contenido y menú lateral de la sección.
+// Si recibe `children` (p. ej. la lista de noticias), los muestra en lugar del aviso "se está renovando".
+export default function ContentPageView({
+  section, page, locale, dict, children,
+}: { section: SiteSection; page: SitePage; locale: Locale; dict: Dictionary; children?: React.ReactNode }) {
+  return (
+    <>
+      <PageHero
+        crumbs={[
+          { href: `/${locale}`, label: dict.nav.home },
+          { href: `/${locale}/${section.slug}`, label: section.title[locale] },
+          { href: `/${locale}/${section.slug}/${page.slug}`, label: page.title[locale] },
+        ]}
+        title={page.title[locale]}
+        summary={page.summary[locale]}
+        badges={(page.access || page.form || page.auto) ? <PageBadges page={page} dict={dict} dark /> : undefined}
+      />
+      <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
+        <div className="min-w-0 space-y-6">
+          {page.access && <AccessNotice access={page.access} locale={locale} dict={dict} />}
+          {children ?? <div className="max-w-3xl"><OldContentNotice dict={dict} oldUrls={page.oldUrls} /></div>}
+        </div>
+        <aside>
+          <p className="text-sm font-semibold uppercase tracking-wider text-forest-600">{dict.page.inThisSection}</p>
+          <ul className="mt-3 space-y-1 border-l border-forest-800/15">
+            {section.children.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/${locale}/${section.slug}/${p.slug}`}
+                  aria-current={p.slug === page.slug ? "page" : undefined}
+                  className={
+                    "-ml-px block border-l-2 py-1.5 pl-4 text-sm " +
+                    (p.slug === page.slug ? "border-leaf-500 font-semibold text-forest-800" : "border-transparent text-ink/70 hover:text-forest-800")
+                  }
+                >
+                  <span className="inline-flex items-center gap-1.5">
+                    {p.title[locale]}
+                    {p.access && <LockIcon className="h-3 w-3 text-forest-600" />}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      </div>
+    </>
+  );
+}

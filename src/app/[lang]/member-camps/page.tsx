@@ -8,7 +8,7 @@ import { PinIcon } from "@/components/Icons";
 import { getDictionary, getLocale } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return { title: findSection("find-a-camp")!.title[await getLocale()] };
+  return { title: findSection("member-camps")!.title[await getLocale()] };
 }
 
 // DISEÑO DE MUESTRA. El directorio real se llenará solo desde la base de membresías (campamentos miembros).
@@ -20,16 +20,16 @@ const exampleCards = [
   { country: "ES", image: "/images/campistas.webp" },
 ];
 
-export default async function FindACampPage() {
+export default async function MemberCampsPage() {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
-  const section = findSection("find-a-camp")!;
+  const section = findSection("member-camps")!;
   const t = dict.findCamp;
   const countryName = new Intl.DisplayNames([locale], { type: "region" });
 
   return (
     <>
       <PageHero
-        crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/find-a-camp`, label: section.title[locale] }]}
+        crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/member-camps`, label: section.title[locale] }]}
         title={section.title[locale]}
         summary={section.summary[locale]}
         badges={<PageBadges page={section} dict={dict} dark />}

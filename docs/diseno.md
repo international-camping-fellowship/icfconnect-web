@@ -40,7 +40,7 @@ Están definidos en `src/app/globals.css`.
 - **Páginas de sección** con tarjetas y **páginas interiores** con un menú lateral de la sección.
 - **Acceso**: diseño del ingreso con correo + código y lista de zonas privadas (todavía no funciona; se conecta en la etapa 5).
 - **Zonas privadas**: candado 🔒 en el menú y en las tarjetas; dentro, un aviso para entrar con el correo.
-- **Encuentra un campamento**: diseño del buscador por país, con tarjetas de ejemplo (todavía sin datos reales).
+- **Campamentos miembros** (antes "Encuentra un campamento"): diseño del directorio por país, con tarjetas de ejemplo (todavía sin datos reales).
 - **Ícono del sitio** (pestaña del navegador): la mariposa.
 
 ## Imágenes

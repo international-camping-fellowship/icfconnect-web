@@ -16,7 +16,7 @@ El sitio actual tiene 106 páginas en una estructura que creció con los años. 
 | **Sobre la ICF** | Quiénes somos · Historia y la mariposa · Consejo y gobierno · Voluntariado · Informe anual · Para madres y padres | About ICF, History, Governance, Board 2026–2029, Volunteers, Annual Report, Parents |
 | **Programas** | Congreso (ICC) · Curso de Directores (ICDC) · **Inscripción al ICDC** 📝 · **Comunidad de alumni del ICDC** 🔒 · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
 | **Membresía** | Tipos y cómo unirte 📝 · Red de asociaciones · **Zona de representantes de asociaciones** 🔒📝 · Empresas afiliadas · Patrocinadores Premium 📝 | Membership, How to join, solicitud, Association Network, Business Affiliates, Premium Supporter |
-| **Encuentra un campamento** | Buscador de campamentos miembros **por país** (por ciudad solo si el nuevo formulario de membresía la pide) | Nuevo |
+| **Campamentos miembros** | Directorio de los campamentos miembros de la ICF en el mundo, **por país** (por ciudad solo si el nuevo formulario de membresía la pide) | Nuevo |
 | **Biblioteca** | Biblioteca abierta · **Biblioteca para miembros** 🔒 · Recursos y archivo | Camp Resources, Research, episodios de ICF Academy, material de COVID-19 |
 | **Noticias y medios** | Últimas noticias · Boletín · Comparte tu historia · **Galería de la comunidad** · **Sube tus fotos** 🔒📝 · Videos · Sala de prensa | News (244 entradas), E-Newsletter, Your Stories, ICF Media (galerías de fotos), Press Room |
 
@@ -25,7 +25,7 @@ El sitio actual tiene 106 páginas en una estructura que creció con los años. 
 En el pie de página: Contacto, Aviso de privacidad, Términos de uso y el aviso de marca del logo.
 
 Además, al entrar con **Acceso**, cada persona tiene **Mi información** (`/account`): edita sus datos de contacto y su ficha
-en "Encuentra un campamento" (nombre, país, sitio web, descripción, logo o foto).
+en "Campamentos miembros" (nombre, país, sitio web, descripción, logo o foto).
 
 El detalle completo (qué URL vieja va a cada página nueva) está en `src/content/site-map.ts` y en `inventario/contenido.csv`.
 
@@ -50,20 +50,20 @@ Se entra desde el botón **Acceso** con el correo registrado y un código de un 
 | Inscripción al ICDC | Registro de participantes; al terminar el curso, pasan a ser alumni con acceso a la comunidad |
 | Registro de asociaciones y representantes | Red de asociaciones (directorio público) y acceso a la zona de representantes |
 | Solicitud de Patrocinador Premium | Base de miembros |
-| Mi información (editar datos y ficha) | Base de miembros y directorio "Encuentra un campamento" |
+| Mi información (editar datos y ficha) | Base de miembros y directorio "Campamentos miembros" |
 | Sube tus fotos (con etiquetas) | Galería (Sanity), pendiente de aprobación |
 
 ## Páginas que se actualizarán solas
 
 Marcadas en el sitio con "Se actualiza sola con la base de miembros":
 
-- **Encuentra un campamento**: los campamentos miembros, por país (aparecer en el directorio es un beneficio de la membresía de campamento).
+- **Campamentos miembros** (`/member-camps`): los campamentos miembros, por país (aparecer en el directorio es un beneficio de la membresía de campamento).
 - **Red de asociaciones**: lista de asociaciones miembro.
 - **Empresas afiliadas** y **Patrocinadores Premium**: perfiles a partir de la base de membresías.
 - **Premios**: lista de premiados por año.
 - **Galería de la comunidad**: fotos aprobadas, con filtro por etiqueta (campamento, alberca, ICDC, ICC…).
 - **Fotos que rotan**: las fotos de la galería marcadas para ello aparecen y van cambiando en distintas secciones del sitio
-  (portada, encabezados de sección, "Encuentra un campamento").
+  (portada, encabezados de sección, "Campamentos miembros").
 
 ## Direcciones (URLs)
 
@@ -85,4 +85,5 @@ donde está ese contenido hoy. Así el comité puede revisar la estructura sin e
 4. ¿Queremos el calendario de eventos como página propia? (Hoy existe pero está vacío.)
 5. ~~Cambios en "Mi información": ¿al instante o con revisión?~~ **Decidido (18/12/2026): al instante.** Cada campamento
    es responsable de su información; el directorio y "Mi información" muestran un aviso de que aparecer en el listado
-   no hace a la ICF responsable del campamento ni constituye una recomendación.
+   no hace a la ICF responsable del campamento. Para no sugerir que la ICF recomienda campamentos, la sección se llama
+   **"Campamentos miembros"** ("encuentra campamentos en el mundo que son miembros de la ICF"), no "Encuentra un campamento".

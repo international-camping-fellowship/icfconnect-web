@@ -21,6 +21,21 @@ y la galería de fotos, en los 4 idiomas, sin tocar código.
 Lo que **no** vive en Sanity: los datos de miembros (correos, membresías, inscripciones al ICDC, fichas de campamentos).
 Esos van en la base de datos de miembros (Supabase), porque son datos personales y se conectan con el acceso.
 
+## Dónde ver lo que se publica
+
+- Al pulsar **Publish** en el panel, la noticia aparece en el sitio en **1 a 2 minutos**: en la portada
+  ("Últimas noticias"), en **Noticias y medios → Últimas noticias** (`/es/news/latest`) y en su propia página,
+  `/<idioma>/news/<dirección>` (la "Address / Dirección" de la noticia; por ejemplo `/es/news/this-is-a-test`).
+- Si una noticia no tiene texto en un idioma, en ese idioma se muestra **en inglés con un aviso** ("todavía no está traducida").
+- Las fechas futuras no se muestran hasta ese día (sirve para programar).
+
+## Traducción a los 4 idiomas
+
+Quien publica puede escribir solo en inglés (o en su idioma): el sitio muestra el inglés en los idiomas que falten.
+Propuesta para completar los demás idiomas sin saberlos: un botón **"Traducir"** en el panel que llena las pestañas
+vacías con traducción automática (DeepL o un modelo de IA), y la persona solo revisa y publica. Requiere una cuenta del
+servicio de traducción y una llave guardada como secreto en Vercel. **Pendiente de decisión** (ver `plan.md`).
+
 ## Proyecto de la ICF
 
 - **Project ID:** `8z5zhs0u` (público, no es secreto) · **Dataset:** `production`
@@ -47,6 +62,10 @@ Esos van en la base de datos de miembros (Supabase), porque son datos personales
 
 - Configuración: `src/sanity/config.ts`; tipos de contenido: `src/sanity/schemaTypes/`; datos públicos del proyecto: `src/sanity/env.ts`.
 - Validar los tipos de contenido: `NEXT_PUBLIC_SANITY_PROJECT_ID=<id> npx sanity schema validate`.
+- Lectura en el sitio: `src/sanity/client.ts`, `src/sanity/news.ts` (caché de 1 minuto), `src/sanity/localize.ts` (idioma con respaldo en inglés).
+- El entorno `icfconnect-web` de Claude ya permite `8z5zhs0u.api.sanity.io`, `8z5zhs0u.apicdn.sanity.io` y `cdn.sanity.io`.
+  En el contenedor, Node necesita `NODE_USE_ENV_PROXY=1` para usar el proxy; el optimizador de imágenes de `next start`
+  no funciona ahí (no hay DNS directo), pero sí en Vercel.
 - Para leer o escribir contenido desde una sesión de Claude, el entorno debe permitir el host `8z5zhs0u.api.sanity.io`
   (y para el panel en el navegador, también `*.sanity.io`, `core.sanity-cdn.com`). Para escribir (migración) hace falta un
   token de API con permiso de escritura, que se guarda como secreto, **nunca** en el repositorio.

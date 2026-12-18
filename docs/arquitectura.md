@@ -42,8 +42,14 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
   Las rutas `src/app/[lang]/[section]/` y `[section]/[page]/` generan todas las páginas a partir de él.
 - `src/app/[lang]/dictionaries/*.json`: textos fijos de la interfaz y de la portada.
 - `src/components/`: encabezado, pie, selector de idioma, aviso de contenido en migración, etc.
-- `src/content/sample-news.ts`: noticias de muestra (temporal, hasta tener el CMS).
-- Páginas propias: `src/app/[lang]/find-a-camp/` (buscador) y `src/app/[lang]/sign-in/` (acceso).
+- `src/content/sample-news.ts`: noticias del sitio actual que completan la portada mientras haya menos de 3 noticias en Sanity (temporal).
+- `src/sanity/news.ts` y `src/sanity/client.ts`: lectura de noticias publicadas en Sanity (solo lectura, sin llaves).
+  Se guardan en caché con `"use cache"` y se vuelven a pedir cada minuto (`cacheLife`), así lo publicado aparece en 1–2 minutos
+  sin volver a desplegar. `src/sanity/localize.ts` elige el idioma y, si falta, usa el inglés (la página avisa).
+- `src/app/[lang]/news/[page]/`: dentro de "Noticias" atiende tanto las páginas del mapa del sitio (latest, gallery…) como
+  cada noticia de Sanity por su dirección (`/es/news/<direccion>`). Las demás secciones usan `[section]/[page]`;
+  ambas comparten `src/components/ContentPageView.tsx`.
+- Páginas propias: `src/app/[lang]/member-camps/` (directorio de campamentos miembros; `/find-a-camp` redirige ahí) y `src/app/[lang]/sign-in/` (acceso).
 - Estos textos viven en el código mientras se elige el CMS; luego el contenido editorial pasará al CMS.
 
 ## Herramientas de apoyo

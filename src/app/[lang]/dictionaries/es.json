@@ -56,11 +56,11 @@
     },
     "newsTitle": "Últimas noticias",
     "newsAll": "Todas las noticias",
-    "newsNote": "Vista previa: estos artículos siguen en el sitio actual (en inglés).",
+    "newsNote": "Vista previa: aquí aparecen las noticias publicadas en el sitio nuevo; las demás aún enlazan al sitio actual (en inglés).",
     "comingSoon": "Próximamente",
-    "findTitle": "Encuentra un campamento cerca de ti",
-    "findBody": "Descubre campamentos miembros de la ICF en más de 100 países.",
-    "findCta": "Buscar campamentos",
+    "findTitle": "Campamentos miembros de la ICF en el mundo",
+    "findBody": "Encuentra campamentos en más de 100 países que son miembros de la ICF.",
+    "findCta": "Ver campamentos miembros",
     "libraryTitle": "La Biblioteca de la ICF",
     "libraryBody": "Guías, investigación y grabaciones de ICF Academy, abiertas a todo público, con una colección adicional para miembros.",
     "libraryOpen": "Biblioteca abierta",
@@ -112,12 +112,12 @@
     "listBody": "Los campamentos miembros aparecen en el directorio como parte de su membresía.",
     "listCta": "Hazte campamento miembro",
     "cityNote": "La búsqueda es por país. Si el nuevo formulario de membresía pide la ciudad, podremos agregar un filtro por ciudad.",
-    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información, ni constituye una recomendación."
+    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información."
   },
   "account": {
     "title": "Mi información",
     "lead": "Mantén al día tus datos y tu ficha en el directorio. Entra con tu correo registrado para editarlos.",
-    "listing": "Tu ficha en “Encuentra un campamento”",
+    "listing": "Tu ficha en “Campamentos miembros”",
     "name": "Nombre del campamento u organización",
     "country": "País",
     "website": "Sitio web",
@@ -127,6 +127,13 @@
     "save": "Guardar cambios",
     "zone": "Actualiza tus datos y tu ficha",
     "instant": "Los cambios se publican al instante. Eres responsable de que tu información sea correcta.",
-    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información, ni constituye una recomendación."
+    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información."
+  },
+  "news": {
+    "empty": "Todavía no se han publicado noticias.",
+    "back": "Todas las noticias",
+    "notTranslated": "Esta noticia todavía no está disponible en inglés; se muestra en su idioma original.",
+    "notTranslatedTo": "Esta noticia todavía no está traducida al español; se muestra en inglés.",
+    "readMore": "Leer más"
   }
 }
