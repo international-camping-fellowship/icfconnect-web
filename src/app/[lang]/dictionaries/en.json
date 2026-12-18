@@ -103,7 +103,6 @@
     "join": "Join ICF"
   },
   "findCamp": {
-    "searchLabel": "Search by camp name or city",
     "countryLabel": "Country",
     "allCountries": "All countries",
     "exampleNote": "Design preview: the directory will list real ICF member camps automatically from our membership database.",
@@ -111,6 +110,20 @@
     "visit": "Visit website",
     "listTitle": "Is your camp missing?",
     "listBody": "Camp members are listed in the directory as part of their membership.",
-    "listCta": "Become a camp member"
+    "listCta": "Become a camp member",
+    "cityNote": "Search is by country. If the new membership form collects the city, we can add a city filter."
+  },
+  "account": {
+    "title": "My information",
+    "lead": "Keep your details and your directory listing up to date. Sign in with your registered email to edit them.",
+    "listing": "Your listing in “Find a camp”",
+    "name": "Camp or organization name",
+    "country": "Country",
+    "website": "Website",
+    "description": "Short description",
+    "photo": "Logo or main photo",
+    "contact": "Contact email",
+    "save": "Save changes",
+    "zone": "Update your details and your listing"
   }
 }

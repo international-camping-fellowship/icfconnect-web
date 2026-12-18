@@ -32,7 +32,9 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Fotos del sitio actual autorizadas; precios de membresía confirmados
 - [x] Ajuste de estructura: Biblioteca (abierta + miembros), zonas de alumni del ICDC y de representantes de asociaciones, Encuentra un campamento
 - [ ] Recibir más fotos de la ICF (campamentos de distintos países, ICDC, congresos)
-- [ ] Elegir el CMS para el equipo editorial (ver `arquitectura.md`)
+- [x] Elegir el CMS: **Sanity** (ver `cms.md`); panel configurado en el código en `/studio`
+- [ ] Crear la cuenta y el proyecto de Sanity con el correo de la ICF y conectarlo a Vercel (pasos en `cms.md`)
+- [ ] Invitar al equipo editorial al panel
 
 ## Etapa 4: Migración del contenido
 - [ ] Pasar todo el contenido al CMS
@@ -47,7 +49,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)
 - [ ] Formulario de inscripción al ICDC y comunidad de alumni
 - [ ] Registro de asociaciones y representantes, y su zona privada
-- [ ] Encuentra un campamento con los campamentos miembros reales, por país
+- [ ] Encuentra un campamento con los campamentos miembros reales, por país (ciudad, si el nuevo formulario de membresía la incluye)
+- [ ] Mi información: cada persona edita sus datos y su ficha del directorio
+- [ ] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación
+- [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 
 ## Etapa 6: Revisión
@@ -63,6 +68,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Apuntar `icfconnect.net` a Vercel **conservando los registros de correo**
 - [ ] Verificar redirecciones y certificado SSL
 - [ ] Dejar el WordPress viejo accesible unas semanas (por ejemplo en `old.icfconnect.net`)
+
+## Ideas para más adelante
+- [ ] **Intercambios**: un espacio para que campamentos de distintos países se encuentren y coordinen intercambios
+      de staff o de campers (publicar ofertas y búsquedas, por país y fechas, con contacto entre campamentos miembros).
 
 ## Después: Pagos y automatizaciones
 - [ ] Mover pagos (Stripe, PayPal), recordatorios y certificados del Apps Script al sistema nuevo

@@ -36,6 +36,15 @@ export default async function SignInPage() {
         <div className="text-white">
           <p className="font-serif text-2xl">{t.unlocks}</p>
           <ul className="mt-6 space-y-4">
+            <li>
+              <Link href={`/${locale}/account`} className="group flex gap-4 rounded-2xl bg-white/5 p-4 ring-1 ring-white/10 hover:bg-white/10">
+                <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-leaf-400 text-forest-900"><LockIcon /></span>
+                <span>
+                  <span className="block font-semibold group-hover:underline">{dict.account.title}</span>
+                  <span className="mt-0.5 block text-sm text-white/70">{dict.account.zone}</span>
+                </span>
+              </Link>
+            </li>
             {zones.map(({ section, page }) => (
               <li key={page.slug}>
                 <Link href={`/${locale}/${section.slug}/${page.slug}`} className="group flex gap-4 rounded-2xl bg-white/5 p-4 ring-1 ring-white/10 hover:bg-white/10">

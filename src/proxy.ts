@@ -35,6 +35,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // No tocar archivos internos, la API ni archivos con extensión (imágenes, favicon, etc.)
-  matcher: ["/((?!_next|api|.*\\..*).*)"],
+  // No tocar archivos internos, la API, archivos con extensión (imágenes, favicon, etc.)
+  // ni el panel editorial (/studio).
+  matcher: ["/((?!_next|api|studio|.*\\..*).*)"],
 };

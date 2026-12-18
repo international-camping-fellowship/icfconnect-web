@@ -11,7 +11,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 | App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
 | Vercel | Hosting y staging (plan Hobby, gratis) | Cuenta "ICF Connect", correo de la ICF | 1 (Hobby no permite más) | ✅ Proyecto `icfconnect-web` publicado en https://icfconnect-web.vercel.app |
 | Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
-| CMS | Edición de contenido | — | — | ⏳ Por decidir |
+| Sanity | Panel editorial (CMS), plan gratuito | — | — | ⏳ Por crear (pasos en `cms.md`) |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |
 | Hetzner | DNS de `icfconnect.net` | — | — | ✅ Con acceso |
 | WordPress actual | Sitio actual (fuente del contenido) | — | — | ✅ Con acceso de administrador |

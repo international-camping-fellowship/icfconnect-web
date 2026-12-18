@@ -20,6 +20,7 @@ Nuevo sitio web de la **International Camping Fellowship (ICF)**, que reemplazar
 | [docs/arquitectura.md](docs/arquitectura.md) | Cómo está construido y por qué |
 | [docs/mapa-del-sitio.md](docs/mapa-del-sitio.md) | Secciones y páginas del sitio nuevo |
 | [docs/diseno.md](docs/diseno.md) | Colores, tipografía y elementos del diseño |
+| [docs/cms.md](docs/cms.md) | El panel editorial (Sanity): qué se edita ahí y cómo conectarlo |
 | [docs/inventario.md](docs/inventario.md) | Qué hay hoy en icfconnect.net: páginas, entradas, archivos y formularios |
 | [docs/cuentas.md](docs/cuentas.md) | Qué cuentas y servicios usa el sitio y quién los administra (sin contraseñas) |
 | [CLAUDE.md](CLAUDE.md) | Instrucciones para Claude al trabajar en este repositorio |

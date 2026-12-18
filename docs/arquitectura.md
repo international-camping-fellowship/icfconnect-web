@@ -7,7 +7,7 @@
 | Sitio web | **Next.js** (React), en este repositorio | Funcionando (página temporal) |
 | Idiomas | Rutas por idioma: `/en`, `/es`, `/ru`, `/zh` | Funcionando |
 | Hosting + staging | **Vercel** (plan Hobby, gratuito) mientras se construye; staging en https://icfconnect-web.vercel.app | Funcionando |
-| Contenido editorial | CMS con soporte de varios idiomas | Por decidir (etapa 3) |
+| Contenido editorial | **Sanity** (plan gratuito), panel en `/studio`, 4 idiomas por campo. Ver `cms.md` | Configurado en el código; falta crear el proyecto |
 | Miembros, accesos y datos | **Supabase** (base de datos y acceso por código de correo) | Por crear (etapa 5) |
 | Membresías hoy | Google Sheets + Apps Script + Stripe / PayPal | Se mantiene por ahora |
 | Dominio | Registrado en NameSilo (en transferencia a una cuenta de la ICF); DNS en Hetzner | Sin cambios hasta la etapa 7 |
@@ -92,10 +92,24 @@ para que los Apps Script de recordatorios y certificados sigan funcionando.
 2. **Etapa 5:** una sincronización copia la hoja a Supabase (solo lectura) para que el sitio sepa quién es miembro y de qué tipo.
 3. **Después:** pagos, recordatorios y certificados se mueven al sistema nuevo y Supabase pasa a ser la fuente de verdad.
 
-## CMS: opciones a decidir en la etapa 3
+## CMS: Sanity (decidido el 18/12/2026)
 
-Requisitos: fácil para 3 personas no técnicas, 4 idiomas, buen costo para una organización sin fines de lucro.
+Ver `cms.md`. Se eligió por su panel amigable para personas no técnicas, el manejo de 4 idiomas en cada campo y su plan gratuito.
+Se descartaron Payload (más trabajo técnico, panel menos cómodo en 4 idiomas) y Decap (poco cómodo en 4 idiomas).
 
-- **Sanity:** panel en la nube muy amigable, buen manejo de idiomas, plan gratuito para equipos pequeños.
-- **Payload:** se instala dentro de este mismo proyecto y guarda el contenido en la base de Supabase; sin servicio extra, pero más trabajo técnico.
-- **Decap / archivos en el repositorio:** el más simple y gratuito, pero menos cómodo para editar en 4 idiomas.
+Reparto de datos:
+- **Sanity:** contenido público y editorial (páginas, noticias, Biblioteca, galería).
+- **Supabase:** datos de personas (miembros, accesos, inscripciones ICDC, representantes, fichas del directorio).
+
+## Galería de la comunidad
+
+- Los miembros suben fotos desde "Sube tus fotos" (zona privada) con etiquetas, país y crédito, y confirman que tienen
+  permiso para compartirlas (incluidas las personas que aparecen; especial cuidado con menores de edad).
+- Cada foto entra a Sanity como **"Por revisar"**; el equipo editorial la aprueba o la rechaza. Solo las aprobadas se ven.
+- Las fotos marcadas como "usar en fotos que rotan" alimentan las imágenes de distintas secciones del sitio, que cambian
+  cada cierto tiempo (por ejemplo, en cada visita o cada día).
+
+## Mi información
+
+Tras entrar con correo + código, cada persona edita **solo sus propios datos** y su ficha del directorio.
+Por definir con el comité si los cambios se publican al instante o pasan por revisión.

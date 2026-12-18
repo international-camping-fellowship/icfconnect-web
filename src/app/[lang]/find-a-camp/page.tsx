@@ -35,17 +35,14 @@ export default async function FindACampPage() {
         badges={<PageBadges page={section} dict={dict} dark />}
       />
       <div className="mx-auto w-full max-w-7xl px-6 py-12">
-        <div className="grid gap-4 rounded-2xl border border-forest-800/10 bg-white p-5 md:grid-cols-[2fr_1fr]">
-          <label className="block">
-            <span className="text-sm font-medium text-forest-800">{t.searchLabel}</span>
-            <input disabled className="mt-1 w-full rounded-xl border border-forest-800/20 bg-sand-50 px-4 py-3 disabled:cursor-not-allowed" placeholder="…" />
-          </label>
-          <label className="block">
+        <div className="rounded-2xl border border-forest-800/10 bg-white p-5">
+          <label className="block max-w-md">
             <span className="text-sm font-medium text-forest-800">{t.countryLabel}</span>
             <select disabled className="mt-1 w-full rounded-xl border border-forest-800/20 bg-sand-50 px-4 py-3 disabled:cursor-not-allowed">
               <option>{t.allCountries}</option>
             </select>
           </label>
+          <p className="mt-3 text-xs text-ink/60">{t.cityNote}</p>
         </div>
 
         <div className="mt-5 flex flex-wrap gap-2">

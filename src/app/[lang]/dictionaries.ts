@@ -17,7 +17,7 @@ const dictionaries: Record<Locale, () => Promise<Dictionary>> = {
 
 export async function getLocale(): Promise<Locale> {
   const value = await lang();
-  if (!isLocale(value)) notFound();
+  if (!value || !isLocale(value)) notFound();
   return value;
 }
 

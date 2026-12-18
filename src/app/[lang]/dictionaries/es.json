@@ -103,7 +103,6 @@
     "join": "Únete a la ICF"
   },
   "findCamp": {
-    "searchLabel": "Busca por nombre o ciudad",
     "countryLabel": "País",
     "allCountries": "Todos los países",
     "exampleNote": "Vista previa del diseño: el directorio mostrará automáticamente los campamentos miembros reales a partir de nuestra base de membresías.",
@@ -111,6 +110,20 @@
     "visit": "Visitar sitio web",
     "listTitle": "¿No aparece tu campamento?",
     "listBody": "Los campamentos miembros aparecen en el directorio como parte de su membresía.",
-    "listCta": "Hazte campamento miembro"
+    "listCta": "Hazte campamento miembro",
+    "cityNote": "La búsqueda es por país. Si el nuevo formulario de membresía pide la ciudad, podremos agregar un filtro por ciudad."
+  },
+  "account": {
+    "title": "Mi información",
+    "lead": "Mantén al día tus datos y tu ficha en el directorio. Entra con tu correo registrado para editarlos.",
+    "listing": "Tu ficha en “Encuentra un campamento”",
+    "name": "Nombre del campamento u organización",
+    "country": "País",
+    "website": "Sitio web",
+    "description": "Descripción breve",
+    "photo": "Logo o foto principal",
+    "contact": "Correo de contacto",
+    "save": "Guardar cambios",
+    "zone": "Actualiza tus datos y tu ficha"
   }
 }

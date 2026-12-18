@@ -103,7 +103,6 @@
     "join": "加入ICF"
   },
   "findCamp": {
-    "searchLabel": "按营地名称或城市搜索",
     "countryLabel": "国家",
     "allCountries": "所有国家",
     "exampleNote": "设计预览：名录将根据会员数据库自动显示真实的ICF会员营地。",
@@ -111,6 +110,20 @@
     "visit": "访问网站",
     "listTitle": "没有找到你的营地？",
     "listBody": "营地会员将作为会员权益列入名录。",
-    "listCta": "成为营地会员"
+    "listCta": "成为营地会员",
+    "cityNote": "按国家搜索。如果新的会员表格收集城市信息，我们可以增加按城市筛选。"
+  },
+  "account": {
+    "title": "我的信息",
+    "lead": "及时更新你的资料和名录信息。使用注册邮箱登录即可编辑。",
+    "listing": "你在“查找营地”中的信息",
+    "name": "营地或机构名称",
+    "country": "国家",
+    "website": "网站",
+    "description": "简介",
+    "photo": "标志或主图",
+    "contact": "联系邮箱",
+    "save": "保存更改",
+    "zone": "更新你的资料和名录信息"
   }
 }
