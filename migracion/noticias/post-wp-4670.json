@@ -1,0 +1,720 @@
+{
+ "_id": "post-wp-4670",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "CAMP EDUCATION INDUSTRY CONFERENCE 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "camp-education-industry-conference-2021"
+ },
+ "publishedAt": "2021-04-03T13:55:42Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/CEIC-website-header-5.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The second Camp Education Industry Conference hosting a Research and Practice Education Summit was held in Beijing, China (March 27-28). This conference was sponsored by the China Red Culture Research Association, Research and Study Tour Working Committee and the Camp Education Network. It was supported…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjsb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjsc",
+       "text": "The second Camp Education Industry Conference hosting a Research and Practice Education Summit was held in Beijing, China (March 27-28).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjse",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjsf",
+       "text": "This conference was sponsored by the China Red Culture Research Association, Research and Study Tour Working Committee and the Camp Education Network. It was supported and guided by the joint meeting of China Foundation for Poverty Alleviation, China Forestry Society, China Red Culture Research Association, and Research Travel Association.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjsk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjsl",
+       "text": "Strengthening, Integration, and Empowerment",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjsn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjso",
+       "text": "The conference theme of “strengthening, integration, and empowerment” delivered opportunity for industry exchanges, integration and collaboration. Discussions centered around educating delegates on ways to share the responsibility for effective education, best practices and professional ethics. It is the responsibility of every educator and every citizen to seek intellectual, physical, esthetic and emotional health and to allow every child to do the same. The conference also provided focus on post-pandemic recovery and research.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjsq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjsr",
+       "text": "Participants and Presenters",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjst",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjsu",
+       "text": "Conference participants included ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjsv",
+       "text": "Mr. Yang Dongquan",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjsw",
+       "text": ", the former director of the Central Archives and the former director of the National Archives Bureau; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjsx",
+       "text": "Mr. Guo Yongfu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjsy",
+       "text": ", executive Vice President, consultant of the Innovative Talent Education Research Association; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjsz",
+       "text": "Mr. Zhidong He",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt0",
+       "text": ", the judge of the National Primary and Secondary School Student Research and Practice Education Base (Camp) Evaluation Committee of the Ministry of Education; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt1",
+       "text": "Mr. Chen Xingliang",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt2",
+       "text": ", Vice President and Secretary-General of the Chinese Society of Forestry, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt3",
+       "text": "Mr. Duan Hua",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt4",
+       "text": ", Vice President of China Green Times, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt5",
+       "text": "Mr. Wang Jun",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt6",
+       "text": ", Deputy Secretary-General of China Foundation for Poverty Alleviation, Distinguished Researcher of Research and Practice Education Institute of Education Development Center, Ministry of Education, (Xi’an) ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt7",
+       "text": "Mr. Han Xin",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt8",
+       "text": ", Director of the Youth Practice Education Committee of the Municipal Education Society; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjt9",
+       "text": "John Jorgenson, ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjta",
+       "text": "past-President of International Camp Fellowship (ICF); ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtb",
+       "text": "Ms. Liu Ting",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtc",
+       "text": ", Psychological Chairperson of the CCEA; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtd",
+       "text": "Ms. Cao Li",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjte",
+       "text": ", deputy director, professor and doctoral supervisor of the Department of Economics; ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtf",
+       "text": "Mr. Liu Shenghai",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtg",
+       "text": ", the founder of the Camp Education Network; and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjth",
+       "text": "Mr. Hu Chengjun",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjti",
+       "text": ", the former deputy director of the Red Association Office of the National Tourism Administration. The meeting was chaired by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtj",
+       "text": "Yang Xiuzhen",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtk",
+       "text": ", Deputy Director and Secretary-General of the Research and Travel Working Committee of the China Red Culture Research Society, and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtl",
+       "text": "Liu Yang",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjtm",
+       "text": " from Camp Education Network.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjto",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111343.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjtp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjtq",
+       "text": "John Jorgenson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjts",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjtt",
+       "text": "In addition to the main forum (opening ceremony), the conference offered six themed sub-forums: Aviation, Science and Technology, Natural Education, Labor Education, Red Studies, and Traditional Culture Education. Social events included a “Celebrity Square” and the 2020 Pan-camp Education Annual General Appraisal Awards Ceremony and Acknowledgements, banquets and evening parties.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjtv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjtw",
+       "text": "Camp Research",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjtz",
+       "text": "There have been many encouraging policies for research in camp education in recent years. More and more institutions have recognized the importance of collaboration on research. Although the 2020 epidemic has pressed the pause button for the industry, hope and persistence points to a re-birth. Survival, self-rescue and transformation of business methods are both possible and achievable. Some camp institutions practiced internal skill development and re-structuring during the epidemic, constantly updating the content of courses and are now fully prepared for the recovery after the epidemic!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkju1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkju2",
+       "text": "During this conference, more than 20 exhibitors and roadshow organizations such as Wisdom Research and Learning were present to support and empower industry recovery. Camp education industries are facing unusual structural differentiation with resources that are concentrated on the supply and demand sides of the industry. Service organizations must look for breakthroughs and development on both vertical and horizontal planes. On the one hand, businesses seek the value of rigid demand and are building core products in depth. On the other hand, they are, carrying out horizontal industrial integration and exploring innovative operation service models – all while keeping their focus on quality education for children.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkju6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkju7",
+       "text": "The clear message for everyone who is alert enough to hear it is that risks and opportunities coexist. We must forge ahead to the light at the end of the tunnel!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjud",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111258.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjug",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjuh",
+       "text": "CEIC 14",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjuq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111303.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjut",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjuu",
+       "text": "CEIC 13",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjv3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111308.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjv6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjv7",
+       "text": "CEIC 12",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjvg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111313.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjvj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjvk",
+       "text": "CEIC 11",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjvt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111318.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjvw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjvx",
+       "text": "CEIC 10",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjw6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111323.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjw9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjwa",
+       "text": "CEIC 9",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjwj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111328.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjwm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjwn",
+       "text": "CEIC 8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjww",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111332.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjwz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjx0",
+       "text": "CEIC 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjx9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111337.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjxc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjxd",
+       "text": "CEIC 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjxm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111347.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjxp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjxq",
+       "text": "CEIC 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjxz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111343.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjy2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjy3",
+       "text": "CEIC 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjyc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111356.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjyf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjyg",
+       "text": "CEIC 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjyp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111352.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjys",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjyt",
+       "text": "CEIC 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjz2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111247.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjz5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjz6",
+       "text": "CEIC 15",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjzf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WeChat-Image_20210401111359.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjzi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjzj",
+       "text": "CEIC 1",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/camp-education-industry-conference-2021/"
+}

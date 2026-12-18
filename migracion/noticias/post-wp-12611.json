@@ -1,0 +1,255 @@
+{
+ "_id": "post-wp-12611",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Letter from the ICF President – September 18, 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "letter-from-the-icf-president-sep-18-2026"
+ },
+ "publishedAt": "2026-09-18T08:00:02Z",
+ "categories": [
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/3-letter-from-the-ICF-President.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, The countdown to our upcoming ICC Congress in China is on, and I can already feel the excitement building! We have an extraordinary Congress ahead of us, with amazing speakers from China and from all around the world waiting to share their…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk26s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26t",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk26v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26w",
+       "text": "The countdown to our upcoming ICC Congress in China is on, and I can already feel the excitement building!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk26y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26z",
+       "text": "We have an extraordinary Congress ahead of us, with amazing speakers from China and from all around the world waiting to share their knowledge, experience, and passion with us. It will be a wonderful opportunity to learn, connect, exchange ideas, and, most importantly, enjoy being together as the ICF community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk273",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk274",
+       "text": "I would also like to take a moment to highlight the importance of our ICF Premium Supporters. Their commitment and support are essential to the continued growth and strength of our association, and we are truly grateful for their contribution.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk277",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk278",
+       "text": "As a special thank-you, President-Elect Pablo Casas and I are very much looking forward to hosting a special reception for our ICF Premium Supporters during the Congress. It will be a great opportunity to meet, celebrate, and personally express our appreciation for their support.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk27c",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-premium-supporter/"
+      },
+      {
+       "_key": "kkk27f",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27b",
+       "text": "If you would like to become an ICF Premium Supporter and join us at this special reception, please check our web site ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk27d",
+       "text": "https://www.icfconnect.net/membership/icf-premium-supporter/",
+       "marks": [
+        "kkk27c"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk27e",
+       "text": " or contact Alexia Sideri at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk27g",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk27f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk27h",
+       "text": " for more information.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27k",
+       "text": "I look forward to seeing you all in China. Let’s make this ICC Congress a memorable one!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27n",
+       "text": "Warmest regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27q",
+       "text": "Fahri Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27t",
+       "text": "President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk27v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk27w",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk280",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/3-ICC2023-PREMIUM-SUPPORTERS.jpg",
+     "alt": "Celebrating our ICF Premium Supporters on stage alongside the ICF President at ICC 2023 in Spain!"
+    },
+    {
+     "_type": "block",
+     "_key": "kkk282",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk283",
+       "text": "Celebrating our ICF Premium Supporters on stage alongside the ICF President at ICC 2023 in Spain!",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/letter-from-the-icf-president-sep-18-2026/"
+}

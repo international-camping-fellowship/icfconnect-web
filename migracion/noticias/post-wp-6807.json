@@ -1,0 +1,403 @@
+{
+ "_id": "post-wp-6807",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ANEACAMP meeting in Madrid"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "aneacamp-meeting-in-madrid"
+ },
+ "publishedAt": "2023-01-31T23:25:35Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/ANEACAMP-WEBSITE-BANNER-FINALLY_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The National Association of Summer Camps in Spain (ANEACAMP) held their annual meeting in January in Madrid. It was followed by a conference for Spanish camp professionals. Approximately 70 of ANEACAMP’s member camps attended the meeting. More than 100 representatives of the top Spanish leisure…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkeg3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeg5",
+       "_type": "link",
+       "href": "https://icfconnect.net/aneacamp-meeting-in-madrid/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeg4",
+       "text": "The National Association of Summer Camps in Spain (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeg6",
+       "text": "ANEACAMP",
+       "marks": [
+        "kkkeg5",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeg7",
+       "text": ") held their annual meeting in January in Madrid. It was followed by a conference for Spanish camp professionals. Approximately 70 of ANEACAMP’s member camps attended the meeting.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeg9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkega",
+       "text": "More than 100 representatives of the top Spanish leisure and free-time businesses gathered in Madrid on January 27, 2023, with the dual goals of building new and stronger collaboration relations and continuing to build a unified front for the sector’s recovery.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkegc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkegd",
+       "text": "ANEACAMP invited its members, sponsors, suppliers, and businesses in the sector to this event on January 27 that not only celebrated the complex but evident recovery of the sector but also provided a space for networking, marketing, and collaboration. This event coincided with the General Meeting of the Association the day before.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkegf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkegg",
+       "text": "The day’s events included a roundtable discussion with general directors of youth organizations from several autonomous communities, a TED Talk by lvaro Merino on talent recruitment, a forum for debate and exchange between professionals in the camp sector dealing with the issues that most affect them and a space for top-level suppliers specialized in the sector in which they offered their promotions for 2023.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkegi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkegj",
+       "text": "The ICC 2023 Organizing Committee President, Carolina Fleix Wright, was present on both days to extend an invitation to all attendees.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326822297_542168334556424_4719125358337585966_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326959973_1428525521018889_8833098811298761566_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/327626956_703677341222727_5241405509366424910_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkego",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/327628966_911775193509690_4990446261221882919_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkegp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkegq",
+       "text": "We hope to them all in Tarragona this October!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/323417118_716712556462828_3692795425782388645_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326789075_525844586043313_7971730674359096279_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/323165308_951398882495774_4582186765726416207_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/321958710_592002339405969_1847943013443318088_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/323413279_563454688986661_404203395205701633_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326516303_740018824388928_3891740154086159241_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/327089247_3235723700074257_2021319473231393172_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkegz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326924896_595298301994717_2961916402803838752_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326861512_713794336785447_8445717967227675232_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326861512_713794336785447_8445717967227675232_n-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326401804_6542990949051287_3366228670622384296_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326152869_1344956629658116_1381955815812239438_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326115043_1379307762841581_6037755325450258343_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/326095844_838659337237150_7807720564390945777_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325928856_921244459233368_4222310394018103179_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325890657_930731111634432_2305003416811934113_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325788139_975455603417078_7252115318322322113_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeh9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325785253_722043336213787_2763710718093655336_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeha",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325760138_957090875675293_7996967568423956361_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkehb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325435845_680302807127407_3666294601156349130_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkehc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325399283_911527386708185_4523114725360397307_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkehd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325397445_1173983513485564_2020493523102945262_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkehe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/325391896_543824124392938_8794139951595668941_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkehf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/324729171_678721860603487_2989036224408804563_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkehg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkehi",
+       "_type": "link",
+       "href": "https://aneacamp.com/congreso-nacional/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkehh",
+       "text": "More photos from this event ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkehj",
+       "text": "here",
+       "marks": [
+        "kkkehi"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkehk",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkehm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeho",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkehr",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/lafuerzadelaunion?__eep__=6&__cft__%5b0%5d=AZX5ugHdy7C1DL_w1m5VHfA76C2usr7eblvC7Nb5nf2O1QNiFDK-7jP3ygL8uiqbY83vSlVUsbDQ7LWJEi5LWS3SwCAkdDbXMZs88P49IgbcNWK_iOUZzLrhgkvLZBNyYfXwvps3kud7y6cAh00N9W7D9cjgoQ6qWC2dfwBrz5jnjo5py8Kk8ctmgcSwXd50luU&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkehn",
+       "text": "#icc2023spain #icf_camping_fellowship #earlybirdregistration #internationalcampingfellowship @internationalcampingfellowship #internationalcampingcongress #thankstocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkehp",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkeho"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkehq",
+       "text": " #ANEACAMP #Tarragona #Spain ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkehs",
+       "text": "#lafuerzadelaunion",
+       "marks": [
+        "kkkehr"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeht",
+       "text": " #congresonacionaldelocioyeltiempolibre #aneacamp #empresasdeocio #empresasdecampamentos #ocioeducativo #ocioytiempolibre #colectivo #presenteyfuturo #solossomosreferencia #juntossomosinfluencia #ocioinfantil #ociojuvenil #experienciasparatodalavida",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/aneacamp-meeting-in-madrid/"
+}

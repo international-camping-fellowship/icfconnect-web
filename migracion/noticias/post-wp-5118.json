@@ -1,0 +1,168 @@
+{
+ "_id": "post-wp-5118",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "С днем рождения!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "galina"
+ },
+ "publishedAt": "2021-09-13T16:12:42Z",
+ "categories": [
+  "association-news",
+  "members",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/GALINA-BANNER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "On July 16, 2021, the Russian community of organizers of children’s recreation celebrated the 75th birthday of the legendary person and friend of camping – Galina Sukhoveyko. Galina began her pedagogical path as a counselor in a simple Soviet school, her formation took place within…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkif6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkif7",
+       "text": "On July 16, 2021, the Russian community of organizers of children’s recreation celebrated the 75th birthday of the legendary person and friend of camping – Galina Sukhoveyko.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkifb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkifc",
+       "text": "Galina began her pedagogical path as a counselor in a simple Soviet school, her formation took place within the walls of the pedagogical institute. She gained extensive experience in organizing work in various state structures that worked with young people. A special page in the biography of Galina is the work of the head of a camp in the International Children’s Centre Artek.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkife",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiff",
+       "text": "Today, Galina Sukhoveyko is the executive director of the major organization camp organization “Promotion of Children’s Recreation”. She directs, supports and helps all children’s camp in Russia. She is the mouthpiece of children’s camps in Russia at many different levels of government. She is the soul and conscience of this large community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkifh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkifi",
+       "text": "A significant and traditional event, the heart of which is Galina Sukhoveyko, is the traditional Conference of the organizers of children’s recreation. It is here that the leaders of different camps from all over Russia summarize the results of the summer season and share their experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkifk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkifl",
+       "text": "Galina has and is a special friend to the international camp family. In 2017 at the International Camping Conference in Sochi, Russia, Galina was presented with ICF’s highest recognition: the Abbott Fenn Druzhba Award. This year, in addition to many other awards, Galina was presented with the Russian recognition: ‘Camp without Borders Award’.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkifp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/GALINA-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkift",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkifx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkig4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkig8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkigc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-6.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkigj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkign",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkigr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Galina-9.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/galina/"
+}

@@ -1,0 +1,241 @@
+{
+ "_id": "post-wp-5097",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Outdoor Education in Three Asian countries"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "outdoor-education-in-three-asian-countries"
+ },
+ "publishedAt": "2021-09-13T14:06:19Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/JAPAN-SEMINAR-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Outdoor Education in Three Asian countries History and overview of “Outdoor Education” in the context of some Asian countries Presenters: Dr MAETA Kazushi, Hokkaido University of Education (JAPAN); Dr Susanna Ho, Ministry of Education (SINGAPORE); Ms Ruth Feng CEO Jingle International Education (CHINA) Organisers: TAKANO Takako,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkii3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkii4",
+       "text": "Outdoor Education in Three Asian countries",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkii6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkii7",
+       "text": "History and overview of “Outdoor Education” in the context of some Asian countries",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkii9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiia",
+       "text": "Presenters: Dr MAETA Kazushi, Hokkaido University of Education (JAPAN); Dr Susanna Ho, Ministry of Education (SINGAPORE); Ms Ruth Feng CEO Jingle International Education (CHINA)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiie",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiif",
+       "text": "Organisers",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiig",
+       "text": ": TAKANO Takako, AOKI Kotaro, OKADA Masahiro, HARIGAYA Masako, HAMATANI Hiroshi, MAETA Kazushi",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiii",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiij",
+       "text": "October 16, 2021 – 11am – 12:30pm; Time Zone: Japanese Standard Time (UTC +9 hours)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiim",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiin",
+       "text": "This session aims to provide a broad understanding about the roots, current situation and practices of “outdoor education” in selected Asian countries (Japan, Singapore, and China) will talk about the roots, current situation, and practices of “outdoor education” in their respective countries in the context of their culture, tradition, and social background.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiip",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiir",
+       "_type": "link",
+       "href": "https://www.marjon.ac.uk/research/outdoor-education-conference/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiiq",
+       "text": "More information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiis",
+       "text": "https://www.marjon.ac.uk/research/outdoor-education-conference/",
+       "marks": [
+        "kkkiir"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiiu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiiw",
+       "_type": "link",
+       "href": "https://zoom.us/meeting/register/tJIkdeGhpz4rGdEhcS8jPamEN6d9UN19m4-2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiiv",
+       "text": "Free registration here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiix",
+       "text": "https://zoom.us/meeting/register/tJIkdeGhpz4rGdEhcS8jPamEN6d9UN19m4-2",
+       "marks": [
+        "kkkiiw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkij1",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Online-Seminar-in-Japan2021_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkij4",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Online-Seminar-in-Japan2021_page-0002.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkij6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkij7",
+       "text": "Click below for the presentations:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkijb",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Social-Meanings-of-Outdoor-Education-Prof.-Kazushi-MAETA-_-Japan_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkije",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Outdoor-Education-in-Singapore-Dr.-Susanna-HO-_-Singapore_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkijh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Outdoor-Education-in-China_page-0001.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/outdoor-education-in-three-asian-countries/"
+}

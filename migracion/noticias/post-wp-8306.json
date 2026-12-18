@@ -1,0 +1,748 @@
+{
+ "_id": "post-wp-8306",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S5 E1: Stop, Start, Continue: Summer Recap for 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s5-e1-stop-start-continue-summer-recap-for-2024"
+ },
+ "publishedAt": "2024-10-22T23:30:21Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/10/ICF-Academy-S5E1_page-0001-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Stop, Start, Continue: Summer Recap for 2024 October 22, 2024 Session description In this kickoff episode of Season 5, we reflect on the highlights and challenges of summer at camp. Let’s debrief the highs and lows of summer camp and how we can use those…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkka2l",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka2m",
+       "text": "Stop, Start, Continue: Summer Recap for 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka2o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka2p",
+       "text": "October 22, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka2r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka2s",
+       "text": "Session description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka2u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka2v",
+       "text": "In this kickoff episode of Season 5, we reflect on the highlights and challenges of summer at camp. Let’s debrief the highs and lows of summer camp and how we can use those lessons to grow. Join us as we break down what worked, what didn’t, and what we’ll be taking forward using the powerful ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka2w",
+       "text": "“Start, Stop, Continue”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka2x",
+       "text": " technique. Whether you are a leader looking to refine your strategies or simply curious about how to improve through reflection, this episode is packed with valuable insights. Share your summer adventures with us and get ready to dive into key leadership lessons!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka2z",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka30",
+       "text": "Facilitator",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka32",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka33",
+       "text": "Kate Taylor (camp consultant, 20+ years in the camp industry, ICF volunteer)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkka35",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka36",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode: Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka39",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka3a",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3b",
+       "text": "▶ Video",
+       "marks": [
+        "kkka3a"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3d",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3e",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3h",
+       "text": "38 participants joined for the live episode, from 10 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3k",
+       "text": "Canada, England, Greece, Mexico, Nigeria, Pakistan, Peru, Spain, USA, Venezuela.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3n",
+       "text": "The mean participation time was 70 minutes out of a total of 82 minutes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3t",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka3v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka3x",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFABPBLXCIKW7HMccFBfpX2iRtERq7xeXffA6OBIjUeZYWySA60iKld412RE9jzcoFHNXZMx1zInfjGwcytFJy8NbLi1KVBk0gjMI09_E-obDHiYEx3MJRleN0v6QjxvG28y80E4CYUTCrt6NwoB8i1UB-YdY_CnAbmqSS8tq-xTF7-Hyfd3Sas5DPGlgcAxruYGZIeNgyHS_O"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka3w",
+       "text": "ICF Newsletter sign up ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka3y",
+       "text": "HERE",
+       "marks": [
+        "kkka3x"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka40",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka42",
+       "_type": "link",
+       "href": "https://docs.google.com/spreadsheets/d/1NMjj7VeNiPZRO4Dix_fw_e5i7s1aXyt1/edit?usp=sharing&ouid=113254575872562733395&rtpof=true&sd=true"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka41",
+       "text": "Free resource! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka43",
+       "text": "START, STOP, CONTINUE guide and template HERE",
+       "marks": [
+        "kkka42"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka48",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka49",
+       "_type": "link",
+       "href": "kate@stephanerichard.ca"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka4a",
+       "text": "Kate Taylor",
+       "marks": [
+        "kkka49"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4b",
+       "text": " – Camp Consultant",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka4d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka4f",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka4e",
+       "text": "Support ICF by becoming a member: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4g",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkka4f"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka4i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka4k",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka4j",
+       "text": "Don’t forget to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4l",
+       "text": "subscribe to the ICF YouTube channel",
+       "marks": [
+        "kkka4k"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4m",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka4t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkka4v",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkka4y",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkka51",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkka54",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkka57",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkka5a",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkka5d",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      },
+      {
+       "_key": "kkka5g",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/planforcamp"
+      },
+      {
+       "_key": "kkka5j",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morethanjustfun"
+      },
+      {
+       "_key": "kkka5m",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/becauseofcamp"
+      },
+      {
+       "_key": "kkka5p",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/sendmetocamp"
+      },
+      {
+       "_key": "kkka5s",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vamosdecampamento"
+      },
+      {
+       "_key": "kkka5v",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/graciasalcamp"
+      },
+      {
+       "_key": "kkka5y",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vivelescamps"
+      },
+      {
+       "_key": "kkka61",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thingswemissfromcamp"
+      },
+      {
+       "_key": "kkka64",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morepeopleoutdoorsmoreoften"
+      },
+      {
+       "_key": "kkka67",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkka6a",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka4u",
+       "text": "#StartStopContinue #LeadershipSkills #LeadershipTools #campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4w",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkka4v"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4x",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka4z",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkka4y"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka50",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka52",
+       "text": "#icfconnect",
+       "marks": [
+        "kkka51"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka53",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka55",
+       "text": "#icfacademy",
+       "marks": [
+        "kkka54"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka56",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka58",
+       "text": "#icfnews",
+       "marks": [
+        "kkka57"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka59",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5b",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkka5a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5c",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5e",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkka5d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5h",
+       "text": "#planforcamp",
+       "marks": [
+        "kkka5g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5k",
+       "text": "#morethanjustfun",
+       "marks": [
+        "kkka5j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5l",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5n",
+       "text": "#becauseofcamp",
+       "marks": [
+        "kkka5m"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5o",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5q",
+       "text": "#sendmetocamp",
+       "marks": [
+        "kkka5p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5r",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5t",
+       "text": "#VamosDeCampamento",
+       "marks": [
+        "kkka5s"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5u",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5w",
+       "text": "#graciasalcamp",
+       "marks": [
+        "kkka5v"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5x",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka5z",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkka5y"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka60",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka62",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkka61"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka63",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka65",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkka64"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka66",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka68",
+       "text": "#womenincamping",
+       "marks": [
+        "kkka67"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka69",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka6b",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkka6a"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s5-e1-stop-start-continue-summer-recap-for-2024/"
+}

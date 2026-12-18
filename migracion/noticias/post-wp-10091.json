@@ -1,0 +1,677 @@
+{
+ "_id": "post-wp-10091",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF at the 2026 ACA National Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-at-2026-aca-national-conference"
+ },
+ "publishedAt": "2026-02-26T11:19:59Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICF-AT-ACA-2026-NATIONAL-CONFERENCE_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Global Connections and Shared Traditions: ICF at the 2026 ACA National Conference The International Camping Fellowship (ICF) was thrilled to bring a global perspective to the 2026 ACA National Conference in San Diego! This year, we moved our home base to the main lobby near…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5cx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5cy",
+       "text": "Global Connections and Shared Traditions: ICF at the 2026 ACA National Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5d0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5d1",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5d2",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5d3",
+       "text": " was thrilled to bring a global perspective to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5d4",
+       "text": "2026 ACA National Conference",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5d5",
+       "text": " in San Diego! This year, we moved our home base to the main lobby near the bookstore, providing better access and extended hours to connect with friends old and new.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5d7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5d8",
+       "text": "From cultural exchanges to sneak peeks at future congresses, our presence was a testament to the power of the global camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5da",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5db",
+       "text": "A Home Away from Home",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5dd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5de",
+       "text": "Our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5df",
+       "text": "Hospitality Room",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dg",
+       "text": ", expertly managed by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dh",
+       "text": "Cheryl Gans",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5di",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dj",
+       "text": "Robert Qian",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dk",
+       "text": ", served as the central hub for our international guests. It was a space for meaningful conversation, networking, and a quiet moment of connection amidst the conference excitement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5dm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5dn",
+       "text": "Play and Song: The Universal Language",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5dp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5dr",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/icfconnect/permalink/10164269997366815/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5dq",
+       "text": "A massive “Thank You” to everyone who joined us for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ds",
+       "text": "International Song & Games workshop",
+       "marks": [
+        "kkk5dr",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dt",
+       "text": "! Under the energetic leadership of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5du",
+       "text": "Robert Tsien",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dv",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dw",
+       "text": "Cheryl Foree Gans",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5dx",
+       "text": ", we saw firsthand how play transcends borders. There’s no better way to build community than through the shared joy of a new game or a traditional camp song.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5dz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5e0",
+       "text": "Looking Ahead: ICC 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5e2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5e3",
+       "text": "Interest in the upcoming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5e4",
+       "text": "International Camping Congress (ICC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5e5",
+       "text": " is soaring! For those who missed him at the table, feel free to connect with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5e6",
+       "text": "Robert Qian",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5e7",
+       "text": " to learn more about the 2026 Congress and how you can join us for this premier global event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5e9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ea",
+       "text": "Celebrating Our Global Delegates",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ec",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5ee",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/icfconnect/permalink/10164264841376815/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ed",
+       "text": "One of the week’s true highlights was the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ef",
+       "text": "reception honoring our international delegates",
+       "marks": [
+        "kkk5ee"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5eg",
+       "text": ". We were proud to represent a diverse cohort from:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ej",
+       "text": "Americas:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ek",
+       "text": " Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5em",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5en",
+       "text": "Europe:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5eo",
+       "text": " Germany, Scotland, Spain",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5eq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5er",
+       "text": "Middle East/Asia:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5es",
+       "text": " China, Israel, Japan, Taiwan, Turkey, Uzbekistan",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5eu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ev",
+       "text": "Oceania:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ew",
+       "text": " Australia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ey",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ez",
+       "text": "It was a privilege to have ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5f0",
+       "text": "ACA CEO Henry DeHart",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5f1",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5f2",
+       "text": "Board Chair Steve Baskins",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5f3",
+       "text": " join us to honor these delegates, reinforcing the strong bond between our organizations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5f5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-10.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5f6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5f7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-19.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5f8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-18.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5f9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-15.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-14.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-13.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-12.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ff",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-11.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICF-AT-ACA-2026-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-9.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-8.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-7.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-6.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICF-AT-ACA-2026-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5fq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5fr",
+       "text": "Gratitude and Recognition",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5fv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ACA-2026-NATIONAL-CONFERENCE-PLANNING-TEAM.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5fx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5fy",
+       "text": "We owe a debt of gratitude to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5fz",
+       "text": "ACA 2026 National Conference Planning Team",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5g0",
+       "text": " for their tireless work in making this event a success. Thank you for your hospitality and for providing a platform where the world can come together for the sake of the camp experience.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-at-2026-aca-national-conference/"
+}

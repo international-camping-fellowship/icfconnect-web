@@ -1,0 +1,196 @@
+{
+ "_id": "post-wp-4377",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF is on Clubhouse!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-is-on-clubhouse"
+ },
+ "publishedAt": "2021-03-01T12:02:29Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/clubhouse-banner-for-website-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The ICF hosted its first successful clubhouse room on February 25th, 2021, with over 20 countries and nearly every continent represented! Heartfelt exchanges were made about our tumultuous time handling covid and educational programs. Join us every week at our Club: Camps, Outdoor Ed &…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkl2j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl2k",
+       "text": "The ICF hosted its first successful clubhouse room on February 25th, 2021, with over 20 countries and nearly every continent represented! Heartfelt exchanges were made about our tumultuous time handling covid and educational programs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl2n",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/WhatsApp-Image-2021-02-23-at-11.13.31-AM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl2p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl2q",
+       "text": "Join us every week at our Club: Camps, Outdoor Ed & Play!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl2s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl2t",
+       "text": "Every week we bring you new topics and new voices. Join the live podcasting / discussion app everyone is talking about. Currently available on IOS (Apple) only.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl2v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl2w",
+       "text": "If you need an invitation, please let us know!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl2y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl2z",
+       "text": "Follow @marcdamian or @zimonziz to stay posted.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl32",
+       "text": "#ICFclubhouse #ICFAcademy #ICFConnect #ThanksToCamp #InternationalCampingFellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl37",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl38",
+       "text": "Clubhouse",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl39",
+       "text": " is an audio-only social media ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl3a",
+       "text": "app",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl3b",
+       "text": " for sharing constructive conversations between industry professionals and celebrities. Once you’re inside the ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl3c",
+       "text": "Clubhouse",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl3d",
+       "text": ", you can contribute to conversations, eavesdrop on others conversations and stir up conversations of your own. Currently available only on IOS.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-is-on-clubhouse/"
+}

@@ -1,0 +1,423 @@
+{
+ "_id": "post-wp-9669",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – January 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-jan-2026"
+ },
+ "publishedAt": "2026-01-08T18:41:00Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/presidents-remarks-JAN-2026_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, As we step into 2026, I would like to begin by wishing each of you a very happy, healthy, and inspiring New Year. Wherever you are in the world—leading camps, training staff, supporting young people, or advocating for the power of outdoor…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk60x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk60y",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk611",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk614",
+       "text": "As we step into 2026, I would like to begin by wishing each of you a very happy, healthy, and inspiring New Year. Wherever you are in the world—leading camps, training staff, supporting young people, or advocating for the power of outdoor education—I hope this new year brings renewed energy, meaningful connections, and moments of joy around the campfire.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk613",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/Fahri-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk616",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk617",
+       "text": "The start of a new year is always a time for reflection and intention-setting. Looking back, our global camp community has shown remarkable resilience, creativity, and solidarity. Looking ahead, 2026 promises to be a defining year for the International Camping Fellowship, filled with opportunities to learn together, lead together, and strengthen the global voice of camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk619",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk61d",
+       "_type": "link",
+       "href": "https://icc2026china.org/campfire"
+      },
+      {
+       "_key": "kkk61g",
+       "_type": "link",
+       "href": "https://icc2026china.org/presenters/cell"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk61a",
+       "text": "One of our greatest milestones on the horizon is the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61b",
+       "text": "13th International Camping Congress – ICC 2026 in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61c",
+       "text": ". With early registration now open, the excitement is building across continents. ICC is more than a congress—it is a global gathering of ideas, cultures, friendships, and shared purpose. From the Early Bird registration opportunity to the inspiring ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61e",
+       "text": "Torchbearer (Campfire Relay) Program",
+       "marks": [
+        "kkk61d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61f",
+       "text": " and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61h",
+       "text": "Global Call for Presenters",
+       "marks": [
+        "kkk61g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61i",
+       "text": ", ICC 2026 invites every one of us to play a role in shaping the future of camp education worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk61k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk61l",
+       "text": "At the heart of ICF is participation and shared leadership. This January, we come together for our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61m",
+       "text": "Annual General Meeting",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61n",
+       "text": ", an important moment to reflect on our progress and look boldly toward the future. I encourage eligible members to ensure their membership is up to date so they can take part in this vital conversation. In the same spirit, nominations for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61o",
+       "text": "2026 ICF Board of Directors",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61p",
+       "text": " are now open. Strong, diverse leadership is essential to our mission, and I invite you to consider how you—or a colleague—might contribute.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk61r",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk61t",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/strategic-planning-survey/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk61s",
+       "text": "As we plan ahead, your voice matters. Our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61u",
+       "text": "ICF Strategic Planning Survey",
+       "marks": [
+        "kkk61t"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61v",
+       "text": " is a key step in shaping the next five years of our organization. Whether you are a long-time camp director or new to the field, your insights help guide our collective path forward.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk61x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk621",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk61y",
+       "text": "Professional development remains a cornerstone of our work. In 2026, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk61z",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk620",
+       "text": " will be offered in multiple countries, culminating in the highly anticipated ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk622",
+       "text": "ICDC Trainer Course in China",
+       "marks": [
+        "kkk621",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk623",
+       "text": ", held in conjunction with ICC 2026. These programs represent the highest standards of training and certification in our field, and I am proud of the global faculty and alumni who continue to elevate camp leadership worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk625",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk629",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/icf-academy/icf-academy-season-6/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk626",
+       "text": "Learning and connection also continue through the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk627",
+       "text": "ICF Academy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk628",
+       "text": ", with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk62a",
+       "text": "Season 6",
+       "marks": [
+        "kkk629"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk62b",
+       "text": " addressing real-world challenges faced by camp professionals. These conversations—rooted in experience, honesty, and shared wisdom—remind us that even in difficult times, camp remains a powerful force for growth and resilience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk62d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk62f",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/100-years-of-camping-in-mongolia/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk62e",
+       "text": "Beyond ICF programs, I am inspired by the momentum we see around the world: from ICF’s presence at international conferences, to the celebration of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk62g",
+       "text": "100 years of camping in Mongolia",
+       "marks": [
+        "kkk62f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk62h",
+       "text": ", to increased advocacy and recognition of camps as essential contributors to youth development. These developments reinforce a simple truth: camp matters—locally, nationally, and globally.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk62l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk62m",
+       "text": "As we move forward into 2026, let us continue to lead with purpose, curiosity, and generosity. Thank you for the work you do every day, for the lives you touch, and for the spirit you bring to our global community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk62q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk62r",
+       "text": "With gratitude and warm wishes for the year ahead,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk62u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk62v",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk62x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk62y",
+       "text": "President, International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-jan-2026/"
+}

@@ -1,0 +1,419 @@
+{
+ "_id": "post-wp-5406",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mexican Camp Directors’ Retreat – 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexican-camp-directors-retreat-2021"
+ },
+ "publishedAt": "2021-11-09T12:04:45Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/ICF-WEBSITE-BANNER-FINAL.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "This October (11-13 Oct. 2021), 18 camp directors from the Mexican Camp Association had the pleasure to share an incredible experience at Ecoparque del Marques, at Huasca de Ocampo, Hidalgo. Ecoparque del Marques welcomed them with wonderful prepared activities and games that combined perfectly with…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkguv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkguw",
+       "text": "This October (11-13 Oct. 2021), 18 camp directors from the Mexican Camp Association had the pleasure to share an incredible experience at Ecoparque del Marques, at Huasca de Ocampo, Hidalgo.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkguy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkguz",
+       "text": "Ecoparque del Marques welcomed them with wonderful prepared activities and games that combined perfectly with the work sessions they had planned. These sessions focused on different topics according to the necessities of the Association.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgv3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/AMC-1-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgv7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/AMC-2-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgvb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/image-1-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgvf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/image-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgvj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/image-2-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgvn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/AMC-3-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgvr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/AMC-4-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgvw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgvx",
+       "text": "The Mexican camp directors strive to find the best and efficient way to operate safe camps, and to focus on what is important: that kids find the best way to reconnect and gain the best abilities and skills that camps offer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgvz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgw0",
+       "text": "The directors held a discussion about the efficiency of the Covid-19 protocols during camps’ sessions and a new commission was formed to revise and update the current document.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgw2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgw3",
+       "text": "Besides having a great time with the activities of rope course, an amazing water slide and zip line, the directors had the opportunity to express what the importance of camp industry means in Mexico for them and for the staff members. That it needs to be recognized as a professional industry, so their purpose is to find a new vision to achieve this goal.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgw5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgw6",
+       "text": "There is no better way to celebrate and begin a new year of camp operation of school camps session than with a wonderful campfire and ‘Neon-party’ at Ecoparque del Marques. The horizon looks favorable for school camps, so Mexican Camps are ready to operate even more safe and successful camp sessions in the year ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgw9",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/11/AMC-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwc",
+       "text": "The General Meeting of the Association was held on November 4th in order to appoint the new Board members of the AMC. They are looking forward to a new vision of operation and goals to fulfill their purpose, to professionalize the camp industry in Mexico.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwh",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgwi",
+       "text": "new board",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgwj",
+       "text": " of the Mexican Camp Association:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwm",
+       "text": "President: Jessica Lajud – Camp Bonding",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwp",
+       "text": "Vice President: Roberto Galland – Camp Alpinia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgws",
+       "text": "Secretary: Maria José Mendez – Camp Cetia ti",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwv",
+       "text": "Treasurer: Teodoro Goldberg – Camp Lago y Tierra",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgwx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgwy",
+       "text": "And ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgwz",
+       "text": "the new Executive Committee",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgx0",
+       "text": " of the AMC is the following:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgx2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgx3",
+       "text": "Communication: José Eduardo Gómez / Ecoparque El Marqués",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgx5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgx6",
+       "text": "Quality Standards: Ursula Martinez / Santa Ursula",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgx8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgx9",
+       "text": "Training: Martha Elena López / Aventura Paphijos",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxc",
+       "text": "International affairs: Oscar Bücheler/ Cetia-ti",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxf",
+       "text": "Legal: Alejandra Roldán / Lago y Tierra",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxi",
+       "text": "Public strategy: Lourdes Hernández / México Verde",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxl",
+       "text": "Past president – Pablo Casas Alatriste Parlange",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxo",
+       "text": "General Manager – Diana Ramírez",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgxr",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/11/Foto-Retiro-de-DIrctores-2021.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexican-camp-directors-retreat-2021/"
+}

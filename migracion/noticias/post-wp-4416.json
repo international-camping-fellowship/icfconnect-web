@@ -1,0 +1,927 @@
+{
+ "_id": "post-wp-4416",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S1 E2 – Top 10 Interactive & Trust Building Exercises"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s1-e2-top-10-interactive-trust-building-exercises"
+ },
+ "publishedAt": "2021-03-08T17:15:51Z",
+ "categories": [
+  "association-news",
+  "events",
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-IG-POSTS-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S1 E2 – Top 10 Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust with Mark Collard – March 2nd, 2021   ICF has developed a training series of free online/live educational workshops designed to inform and support the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkktq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkktr",
+       "text": "ICF Academy S1 E2 – Top 10 Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust with Mark Collard – March 2nd, 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkktw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkktx",
+       "text": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These series take place under the umbrella of ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkku1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkku2",
+       "text": "The more we learn from each other the better we can support one another!",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkku5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkku6",
+       "text": "We have several types of learning opportunities planned!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkku8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkku9",
+       "text": "Webinars with facilitation by presenters.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkub",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuc",
+       "text": "Workshops.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuf",
+       "text": "Roundtable discussions (using a town hall meeting format).",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkui",
+       "text": "Camp virtual tours.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkul",
+       "text": "The second event of ICF Academy took place on March 2nd, 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkup",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuq",
+       "text": "Title: S1 E2 Top 10 Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkut",
+       "text": "Presenter",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkuu",
+       "text": ": Mark Collard (Australia)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkux",
+       "text": "ICF Academy team:",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv0",
+       "text": "Gabrielle Raill (Canada) / Gwynn Powell (USA) / Simon Sambrano (Venezuela) / Alexia Sideri (Greece) / Pablo Casas (Mexico)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv3",
+       "text": "Fun facts",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkv4",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv7",
+       "text": "161 participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkva",
+       "text": "25 countries (even Turkey where it was 4am!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvd",
+       "text": "People stayed for an average time of 88 mins (out of a total of 100 min)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvg",
+       "text": "93% of the participants say that they will be able to use what they learned in S1 E2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvj",
+       "text": "96% of the participants said that S1 E2 was excellent and “the best”!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvm",
+       "text": "68% of the participants said that they will definitely participate at the next episode of ICF Academy (29% said they will think about it!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvp",
+       "text": "Favorite quote of the event",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkvq",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvv",
+       "text": "Your primary responsibility as a camp leader is to create an environment in which your campers can make appropriate choices.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvz",
+       "text": "In this highly-interactive session will Mark shared ten of his most successful group games & activities that invite campers (and staff) to connect and build trust. This series of outrageously fun exercises are very simple, most of them do not require equipment and appeal to all ages. Naturally, all of them will work online.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkw1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkw2",
+       "text": "Mark presented the activities and discusses how they can be easily integrated into existing camping programs to not only invite participation but to develop critical interpersonal skills such as collaboration, communication, trust and leadership skills. In particular, Mark will shared the latest science that speaks to the benefits of inviting “connection before content” for any program in which a leadr is responsible for the wellbeing of others.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkw4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkw5",
+       "text": "Mark Collard also shared the following swag with all participants:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkw7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkw8",
+       "text": "Info about the free Group Games app.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkwa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwb",
+       "text": "7-Day Free Trial membership in playmeo.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkwd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwe",
+       "text": "Exclusive discount coupon (30% off any annual plan in playmeo).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkwg",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkkwi",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwh",
+       "text": "Video recording of S1 E2 Top 10 Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust: It can be found in the Resource Library of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkwj",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkkwi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkwl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwm",
+       "text": "The video recording of S1 E2, as well as any translations and the links that were mentioned during the event, will be available in the Resource Library of ICF Connect. You may log in to access them. If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkwr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-13.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkwu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwv",
+       "text": "S1 E2 POST 13",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkx4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-12.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkx7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkx8",
+       "text": "S1 E2 POST 12",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkxh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-10.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkxk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkxl",
+       "text": "S1 E2 POST 10",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkxu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-9.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkxx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkxy",
+       "text": "S1 E2 POST 9",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkky7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-8.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkya",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkyb",
+       "text": "S1 E2 POST 8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkyk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-7.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkyn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkyo",
+       "text": "S1 E2 POST 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkyx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkz0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkz1",
+       "text": "S1 E2 POST 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkza",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkzd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkze",
+       "text": "S1 E2 POST 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkzn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkzq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkzr",
+       "text": "S1 E2 POST 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl00",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl03",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl04",
+       "text": "S1 E2 POST 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl0d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-5.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl0g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl0h",
+       "text": "S1 E2 POST 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl0q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-POST-6.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl0t",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl0u",
+       "text": "S1 E2 POST 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl13",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E2-IG-POSTS.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl16",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl17",
+       "text": "S1 E2 IG POSTS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl1g",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkl1i",
+       "_type": "link",
+       "href": "http://myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl1h",
+       "text": "See you on March 16th, 2021 for S1 E3: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl1j",
+       "text": "Building a trusting team in 2021",
+       "marks": [
+        "kkkl1i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl1k",
+       "text": " with Michelle Cummings – USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl1m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl1n",
+       "text": "S1 E3 description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl1p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl1q",
+       "text": "Building trust with your staff and campers begins early, and now that being virtual is part of the norm, we can start building that trust event sooner. This workshop will focus on icebreaker activities and staff training activities you can do in the virtual space before they even step foot on your property. Many of the activities can also be done in-person, so you can utilize what you learn in both environments. Come prepared to laugh and learn in an engaging session.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl1s",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl1u",
+       "_type": "link",
+       "href": "https://www.trainingwheelsgear.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl1t",
+       "text": "Attendees will receive a discount code for 10% off anything in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl1v",
+       "text": "Online Store: https://www.trainingwheelsgear.com/",
+       "marks": [
+        "kkkl1u"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl1x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl1y",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl1z",
+       "text": "More info here",
+       "marks": [
+        "kkkl1y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl21",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl22",
+       "_type": "link",
+       "href": "myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl23",
+       "text": "Register here",
+       "marks": [
+        "kkkl22"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl27",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl2b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-4.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s1-e2-top-10-interactive-trust-building-exercises/"
+}

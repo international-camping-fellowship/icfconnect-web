@@ -1,0 +1,354 @@
+{
+ "_id": "post-wp-13337",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Letter from the ICF President – October 12, 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "letter-from-the-icf-president-oc-12-2026"
+ },
+ "publishedAt": "2026-10-12T08:54:40Z",
+ "categories": [
+  "president"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/5-letter-from-the-ICF-President-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, The countdown to ICC2026 in China has begun, and I can tell you one thing: we are preparing for a breathtaking experience! Imagine opening our Congress on a mountaintop, surrounded by the spectacular scenery of a ski resort, reaching the venue by…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1x9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xa",
+       "text": "Dear ICF Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xd",
+       "text": "The countdown to ICC2026 in China has begun, and I can tell you one thing: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1xe",
+       "text": "we are preparing for a breathtaking experience!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xh",
+       "text": "Imagine opening our Congress on a mountaintop, surrounded by the spectacular scenery of a ski resort, reaching the venue by cable car. What a way to begin our gathering! I am sure this will be an opening ceremony we will remember for a long time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xk",
+       "text": "And this is only the beginning.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xn",
+       "text": "Our Chinese colleagues are working incredibly hard to prepare an amazing Congress. The program, the speakers, the opportunities to learn from one another, and the chance to reconnect with camp friends from around the world will make this a very special experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xq",
+       "text": "And, of course, ICC is not only about what happens in conference rooms. We will have several pubs and lovely restaurants where we can sit together, catch up with old friends, make new ones, share stories and enjoy those wonderful moments that make our international camp family so special.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xt",
+       "text": "Many of us will meet in Beijing before the Congress to explore this fascinating city. Others will continue their journey afterwards to discover the Greater Bay Area and visit wonderful Chinese camps. China offers so much to discover, and I encourage you to take every opportunity to make the most of your time there.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1xx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1xy",
+       "text": "If you have not registered yet, you still have time to join us!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1y1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1y3",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1y2",
+       "text": "Please visit the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1y4",
+       "text": "Congress website",
+       "marks": [
+        "kkk1y3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1y5",
+       "text": ", explore the program and check all the details. Look at the pre- and post-Congress opportunities, plan your journey and make the most of this incredible opportunity to experience China and connect with our colleagues in the Chinese camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1y7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1y8",
+       "text": "A few important reminders for those who are already registered:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ya",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yb",
+       "text": "Please make sure you share your flight information with the Congress organizing team so they can coordinate your arrival and transportation.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ye",
+       "text": "Do not forget to complete your online travel forms.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yh",
+       "text": "Check the Congress website regularly for the latest information and practical details.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yk",
+       "text": "My friends, we have been meeting every three years to learn, share, inspire one another and celebrate the power of camp. These gatherings remind us that, whatever challenges we face in our own countries, we are part of something much bigger: a global community of people who believe in the value of camp and the difference we can make in the lives of children and young people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ym",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yn",
+       "text": "I cannot wait to see you all in China. I look forward to the conversations, the laughter, the new ideas, the unexpected friendships and, of course, the hugs!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yq",
+       "text": "You still have time to register. If you have not yet made up your mind, trust me: you will not regret joining us!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ys",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yt",
+       "text": "Let’s make ICC2026 an unforgettable gathering together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yw",
+       "text": "With warmest regards and great excitement,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1yy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1yz",
+       "text": "Fahri Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1z0",
+       "text": "\n President\n International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/letter-from-the-icf-president-oc-12-2026/"
+}

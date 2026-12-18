@@ -1,0 +1,308 @@
+{
+ "_id": "post-wp-6319",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – May 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-may-2022"
+ },
+ "publishedAt": "2022-05-12T08:46:44Z",
+ "categories": [
+  "icf-news",
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/05/Presidents-remarks-May-2022-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, It is such a pleasure to hear news from all over the world that in allmost all countries, camps are opening. Even though in many countries there was a shorter time than previous years for marketing and registrations, it will definately be…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfd8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfd9",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdc",
+       "text": "It is such a pleasure to hear news from all over the world that in allmost all countries, camps are opening.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfde",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdf",
+       "text": "Even though in many countries there was a shorter time than previous years for marketing and registrations, it will definately be a better year than 2021. The Camp community has survived in the last 2 years and this short time is something we can get over by working hard.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdi",
+       "text": "And we miss working hard and having ‘normal’ camps, don’t we?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdl",
+       "text": "ICF Visits",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfdm",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/05/Fahri-Philip.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdp",
+       "text": "Last month, ICF Academy had an amazing virtual visit to Delphicamp in Greece. We had ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfdq",
+       "text": "visitors from 23 different countries in our chat room",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfdr",
+       "text": ". Please follow our social media and newsletter for upcoming camp visits.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfdu",
+       "text": "In my effort to stay in touch with ICF members, I participate in online meetings and visits. During April and May, I made two visits to get together with ICF members. First visit was to Kazan and it was a pleasure to meet with hundreds of camp professionals and counselors in Tatarstan. My second trip was to International Summer Camp Montana in Switzerland. It was such a joy to meet with our long years ICF member Phillippe Studer again and discuss the camps industry in Switzerland and international interest on European camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfdz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfe0",
+       "text": "International Camping Congress",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfe1",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/05/8.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfe3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfe4",
+       "text": "Our next International Camp Congress will be held in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfe5",
+       "text": "Spain in 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfe6",
+       "text": ". Our congress organizing committee is working hard. Our special thanks to ICF Board Member Carolina Fleix Wright for leading the Congress Chair amazingly by overlooking the work in Spain and outside. Carolina and all ICC organizing committee members are dedicated to run the best ICC congress in the history of ICF. I personally believe 2023 will be a highlight and milestone for camp congresses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfe8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfe9",
+       "text": "The ICF Board Members are very excited to bring the world of outdoor education in beautiful Tarragona at ICC 2023 Spain. Our congress web site www.icc2023Spain.org is available in English and 4 other languages are coming in a few weeks.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfeb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfec",
+       "text": "Stay in touch!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfee",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfef",
+       "text": "We would like to stay in touch during the summer. Please share your stories with us and we will be happy to share them with our members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfeh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfei",
+       "text": "On behalf of the ICF board members, I wish all the friends in camps around the world, a very succesful and safe summer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfek",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfel",
+       "text": "Best,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfen",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfeo",
+       "text": "Fahrettin Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfeq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfer",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-may-2022/"
+}

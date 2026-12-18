@@ -1,0 +1,1313 @@
+{
+ "_id": "post-wp-8107",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S4 E5: ICF Camp Study Tours – English Summer S.A. in Spain"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s4-e5-camp-tour-spain"
+ },
+ "publishedAt": "2024-05-22T19:56:33Z",
+ "categories": [
+  "academy",
+  "study-tours",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/S4-E5-BANNER-1_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S4 E5: ICF Camp Study Tours – English Summer S.A. in Spain May 21, 2024 Session description Join us to meet Carolina Fleix-Wright, the co-owner and director of English Summer S.A. camp in Spain and to take a tour of camp. We will…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkaiz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaj0",
+       "text": "ICF Academy S4 E5: ICF Camp Study Tours – English Summer S.A. in Spain",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaj2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaj3",
+       "text": "May 21, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaj5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaj6",
+       "text": "Session description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaj8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaj9",
+       "text": "Join us to meet Carolina Fleix-Wright, the co-owner and director of English Summer S.A. camp in Spain and to take a tour of camp. We will look behind the program successes and learn about all aspects of the English Summer S.A. camp operation – from history to administration, services to operations, camp operations in Spain and more. Learn how your camp can join the ICF Camp Study Tour Program and be featured in future episodes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajc",
+       "text": "In the ongoing effort to build a catalog of video tours of ICF camps around the world, we visit some of the host camp(s) of ICC 2023 under the guidance of the directors and ICF Board member Carolina Fleix-Wright. English Summer operates on five sites in the region of Catalonia in Spain and uses a traditional summer camp model to enrich English teaching alongside cultural and character development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaje",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajf",
+       "text": "Spotlight: ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkajg",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkajh",
+       "text": "Harness Technology to Be a More Human Camp Director – with Travis Allison",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajk",
+       "text": "As a camp director, your personal touch keeps families returning year after year. But manual marketing and administrative tasks can pull you away from meaningful interactions with parents and campers. Learn how AI and automation tools can handle the repetitive work, giving you more time to build real relationships. Discover easy-to-implement strategies, from personalized video messages to streamlined registration, showing your camp families how much, you care.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajn",
+       "text": "Speakers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajq",
+       "text": "John (Jorgi) Jorgenson, Past ICF, OCA and CCA President, and Past Camp Tawingo director.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajt",
+       "text": "Carolina Fleix-Wright, ICF Board Member, and English Summer S.A. owner/director.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkajv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkajw",
+       "text": "Travis Allison, a driven, passionate and charismatic multi-media professional. He is active as professional speaker, marketeer, consultant and photographer catering to diverse customers, including summer camps and private schools.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkak1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkak2",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode: Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkak4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkak5",
+       "text": "YouTube link: https://youtu.be/PxeA0EkCQPs",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkak8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkak9",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaka",
+       "text": "▶ Video",
+       "marks": [
+        "kkkak9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkakc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakd",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkakf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakg",
+       "text": "44 participants joined for the live episode, from 13 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakj",
+       "text": "Canada, China, Greece, Japan, Mexico, Nigeria, Russia, Singapore, Spain, Switzerland, Türkiye, USA, Venezuela.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkakl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakm",
+       "text": "The mean participation time was 60 minutes out of a total of 90 minutes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkako",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakp",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkakr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkakt",
+       "_type": "link",
+       "href": "https://youtu.be/pO-GYPk9vIk"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaks",
+       "text": "ICF Camp Study Tours – English Summer S.A. in Spain – English Subtitles: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaku",
+       "text": "https://youtu.be/pO-GYPk9vIk",
+       "marks": [
+        "kkkakt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkakw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkaky",
+       "_type": "link",
+       "href": "https://youtu.be/0-tRl8bFJCA"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkakx",
+       "text": "ICF Camp Study Tours – English Summer S.A. in Spain – Spanish Subtitles:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkakz",
+       "text": " https://youtu.be/0-tRl8bFJCA",
+       "marks": [
+        "kkkaky"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkal1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkal3",
+       "_type": "link",
+       "href": "https://youtu.be/uGPws8fJtKc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkal2",
+       "text": "ICF Camp Study Tours – English Summer S.A. in Spain – Chinese Subtitles:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkal4",
+       "text": " https://youtu.be/uGPws8fJtKc",
+       "marks": [
+        "kkkal3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkal6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkal8",
+       "_type": "link",
+       "href": "https://youtu.be/LVgC6eZKE-Y"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkal7",
+       "text": "ICF Camp Study Tours – English Summer S.A. in Spain – Russian Subtitles:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkal9",
+       "text": " https://youtu.be/LVgC6eZKE-Y",
+       "marks": [
+        "kkkal8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkalb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkalc",
+       "text": "Apply to host a future ICF Camp Study Tour:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkale",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkalf",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkalg",
+       "text": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform",
+       "marks": [
+        "kkkalf"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkali",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkalk",
+       "_type": "link",
+       "href": "https://www.englishsummer.com/en/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkalj",
+       "text": "English Summer S.A.: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkall",
+       "text": "https://www.englishsummer.com/en/",
+       "marks": [
+        "kkkalk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaln",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkalp",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/icf-camp-tours/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkalo",
+       "text": "ICF Camp Study Tours: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkalq",
+       "text": "https://www.icfconnect.net/icf-programs/icf-camp-tours/",
+       "marks": [
+        "kkkalp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkals",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkalu",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkalt",
+       "text": "Support ICF by becoming a member: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkalv",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkalu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkalx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkalz",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaly",
+       "text": "Find Travis at: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkam0",
+       "text": "https://gocamp.pro/",
+       "marks": [
+        "kkkalz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkam2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkam4",
+       "_type": "link",
+       "href": "https://go-camp-pro.ck.page/icf-oraas"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkam3",
+       "text": "Get a personalized video message from Travis here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkam5",
+       "text": "https://go-camp-pro.ck.page/icf-oraas",
+       "marks": [
+        "kkkam4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkam7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkam9",
+       "_type": "link",
+       "href": "https://www.amazon.com/Camper-Recruitment-Retention-Playbook-Joanna/dp/1738132307"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkam8",
+       "text": "Find Travis’ book here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkama",
+       "text": "https://www.amazon.com/Camper-Recruitment-Retention-Playbook-Joanna/dp/1738132307",
+       "marks": [
+        "kkkam9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkame",
+       "_type": "link",
+       "href": "about:blank"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkamd",
+       "text": "Don’t forget to subscribe to the ICF YouTube channel!",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkamf",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkame"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkami",
+       "text": "ICF LINKS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkamm",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaml",
+       "text": "To become an ICF member or to renew your membership please email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkamn",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkamm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkamq",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkamr",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkamu",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkamv",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkamx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkamy",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkamz",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkan1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkan2",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkan3",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkan5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkan6",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkan7",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkan9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkana",
+       "text": "#ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkanc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkane",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkand",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkanf",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkane"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkanh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkanj",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkani",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkank",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkanj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkanm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkano",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkann",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkanp",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkano"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkanr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkant",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkans",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkanu",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkant"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkanz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkao1",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkkao4",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkkao7",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkkaoa",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkkaod",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkkaog",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkkaoj",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      },
+      {
+       "_key": "kkkaom",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/planforcamp"
+      },
+      {
+       "_key": "kkkaop",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morethanjustfun"
+      },
+      {
+       "_key": "kkkaos",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/becauseofcamp"
+      },
+      {
+       "_key": "kkkaov",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/sendmetocamp"
+      },
+      {
+       "_key": "kkkaoy",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vamosdecampamento"
+      },
+      {
+       "_key": "kkkap1",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/graciasalcamp"
+      },
+      {
+       "_key": "kkkap4",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vivelescamps"
+      },
+      {
+       "_key": "kkkap7",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thingswemissfromcamp"
+      },
+      {
+       "_key": "kkkapa",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morepeopleoutdoorsmoreoften"
+      },
+      {
+       "_key": "kkkapd",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkapg",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkao0",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao2",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkkao1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao5",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkkao4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao6",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao8",
+       "text": "#icfconnect",
+       "marks": [
+        "kkkao7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkao9",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaob",
+       "text": "#icfacademy",
+       "marks": [
+        "kkkaoa"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoc",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoe",
+       "text": "#icfnews",
+       "marks": [
+        "kkkaod"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaof",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoh",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkkaog"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoi",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaok",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkkaoj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaol",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaon",
+       "text": "#planforcamp",
+       "marks": [
+        "kkkaom"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoo",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoq",
+       "text": "#morethanjustfun",
+       "marks": [
+        "kkkaop"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaor",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaot",
+       "text": "#becauseofcamp",
+       "marks": [
+        "kkkaos"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaou",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaow",
+       "text": "#sendmetocamp",
+       "marks": [
+        "kkkaov"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaox",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaoz",
+       "text": "#VamosDeCampamento",
+       "marks": [
+        "kkkaoy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap0",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap2",
+       "text": "#graciasalcamp",
+       "marks": [
+        "kkkap1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap5",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkap4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap6",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap8",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkap7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkap9",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkapb",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkapa"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkapc",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkape",
+       "text": "#womenincamping",
+       "marks": [
+        "kkkapd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkapf",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaph",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkkapg"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s4-e5-camp-tour-spain/"
+}

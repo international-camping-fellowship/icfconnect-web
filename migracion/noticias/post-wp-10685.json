@@ -1,0 +1,1336 @@
+{
+ "_id": "post-wp-10685",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Leadership Honors 100 Years of Mongolian Camping"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-leadership-honors-100-years-of-mongolian-camping"
+ },
+ "publishedAt": "2026-04-24T12:51:24Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICF-in-Mongolia-2026-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "A Global Gathering in Ulaanbaatar: ICF Leadership Honors 100 Years of Mongolian Camping In a landmark celebration of heritage and growth, the International Camping Fellowship (ICF) leadership—including Past President John Jorgenson and current ICF President, Fahri Gozet, and Board members Ruth Feng, Tennant Kiu, and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk45q",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk45r",
+       "text": "A Global Gathering in Ulaanbaatar: ICF Leadership Honors 100 Years of Mongolian Camping",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk45t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk45u",
+       "text": "In a landmark celebration of heritage and growth, the International Camping Fellowship (ICF) leadership—including Past President John Jorgenson and current ICF President, Fahri Gozet, and Board members Ruth Feng, Tennant Kiu, and Valeriy Dolgikh—convened at the Ministry of Foreign Affairs in Mongolia to commemorate the centennial anniversary of the nation’s camping movement. The conference was anchored by a powerful opening address from the ICF President, who explored the profound global impact of camping and shared an exciting preview of the upcoming International Camping Congress (ICC 2026).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk45w",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk45x",
+       "text": "Insights and Honors: ICF Board Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk45z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk460",
+       "text": "Beyond the keynote, ICF board members and John Jorgenson provided their unique expertise through a series of insightful presentations on the evolution of organized camping. The event reached a heartfelt peak as ICF Awards were bestowed upon Chultem Byambasuren, Tulshig Tuvshin, and the iconic Nairamdal camp, alongside a special token of appreciation presented to the National Camp Association of Mongolia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk462",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk463",
+       "text": "Professional Growth: The 1st ICDC in Mongolia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk465",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk469",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-mongolia-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk466",
+       "text": "For those interested in the broader impact of this gathering, more information about the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk467",
+       "text": "1st International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk468",
+       "text": " that took place in Mongolia can be found ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46a",
+       "text": "here",
+       "marks": [
+        "kkk469"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46b",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk46d",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk46e",
+       "text": "A New Era: The Memorandum of Collaboration",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk46g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk46h",
+       "text": "In a landmark step toward the future of youth development, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46i",
+       "text": "Family, Child and Youth Development Office",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46j",
+       "text": ", the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46k",
+       "text": "Directorate of Education",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46l",
+       "text": ", and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46m",
+       "text": "Mongolian National Camps Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46n",
+       "text": " have officially signed a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46o",
+       "text": "Memorandum of Collaboration",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46p",
+       "text": ". This strategic partnership between three vital pillars aims to transition the traditional camping model from simple recreation into a comprehensive system of “living intelligence” and personal growth. By integrating the resources of state and non-governmental organizations, the initiative will establish new standards for child protection, enhance program accessibility, and ensure that every camp serves as a safe, creative environment for shaping the citizens of tomorrow.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk46r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk46s",
+       "text": "Event Highlights: Presidential Speech and Gallery",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk46u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk46v",
+       "text": "Below, we present the full text of the President’s opening speech and a gallery of photos capturing this historic moment of international fellowship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk46x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk46y",
+       "text": "ICF President’s Opening Address at the 100th Anniversary of Camping in Mongolia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk472",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk473",
+       "text": "Distinguished Ministers,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk477",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk478",
+       "text": "Dear friends, colleagues, and members of our global camping family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk47c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk47d",
+       "text": "Today, we are not just celebrating 100 years.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk47h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk47i",
+       "text": "We are celebrating 100 years of transformation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk47m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk47n",
+       "text": "Because camps do not just create memories—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk47r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk47s",
+       "text": "they create people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk47w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk47x",
+       "text": "I would like to begin by expressing my sincere gratitude to the Mongolian Camps Association for their vision and dedication, and to the Ministry of Family, Labour and Social Protection for their leadership and support.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk481",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk482",
+       "text": "What you have built here in Mongolia is not just a camping tradition.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk486",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk487",
+       "text": "It is a legacy of shaping lives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48c",
+       "text": "Around the world, camps may look simple from the outside.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48h",
+       "text": "But inside, something extraordinary happens.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48m",
+       "text": "A child discovers confidence.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48r",
+       "text": "A child learns to trust.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48w",
+       "text": "A child realizes they belong.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk490",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk491",
+       "text": "These may seem like small moments, but they change everything.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk495",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk496",
+       "text": "Because when these moments are multiplied across generations, they build stronger, more connected societies.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk49b",
+       "text": "Today’s children are more connected than ever, but often less connected to each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk49g",
+       "text": "And that is why camps matter more than ever.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk49l",
+       "text": "Because camps do not just teach skills—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk49q",
+       "text": "they teach life.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk49v",
+       "text": "At camp, children learn empathy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk49z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4a0",
+       "text": "They learn respect.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4a4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4a5",
+       "text": "They learn resilience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4a9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4aa",
+       "text": "But most importantly, they learn who they are.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ae",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4af",
+       "text": "And here in Mongolia, this vision lives in one very special place: Nairamdal.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4aj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ak",
+       "text": "Nairamdal is not just a camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ao",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ap",
+       "text": "It is a symbol.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4at",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4au",
+       "text": "A symbol of friendship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ay",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4az",
+       "text": "A symbol of peace.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4b3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4b4",
+       "text": "A symbol of international understanding.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4b8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4b9",
+       "text": "For decades, it has brought together children from different cultures, turning differences into connection and strangers into lifelong friends.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4bd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4be",
+       "text": "For the International Camping Fellowship, Nairamdal holds a very special place.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4bi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4bj",
+       "text": "It represents the very heart of our mission: building bridges between cultures and shaping a generation that sees the world with understanding.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4bn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4bo",
+       "text": "As we celebrate this remarkable 100-year journey, we must also look forward.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4bs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4bt",
+       "text": "Because our responsibility is not only to honor this legacy—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4bx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4by",
+       "text": "it is to expand it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4c2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4c3",
+       "text": "To reach more children.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4c7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4c8",
+       "text": "To include every background.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4cc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4cd",
+       "text": "To ensure that every child has the chance to experience camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ch",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ci",
+       "text": "Because somewhere, right now, there is a child waiting for their first camp experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4cm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4cn",
+       "text": "And that experience may change their life forever.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4cr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4cs",
+       "text": "The first 100 years built a legacy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4cw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4cx",
+       "text": "The next 100 years will shape the future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4d1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4d2",
+       "text": "And that future begins with every child we inspire today.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4d6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4d7",
+       "text": "Camps do not just create memories—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4db",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4dc",
+       "text": "they create people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4dg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4dh",
+       "text": "Thank you.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4do",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ds",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4du",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4dz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-18.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-19.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-21.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-22.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-23.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-24.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-25.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4e9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-26.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ea",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-27.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-28.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ec",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-29.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ed",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-30.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ee",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-31.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ef",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-33.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-34.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ei",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-35.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ej",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-36.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ek",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-37.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4el",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-38.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4em",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-39.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4en",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-40.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-41.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ep",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-42.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-43.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4er",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-44.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4es",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-45.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4et",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-46.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4eu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-47.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ev",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-48.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ew",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-49.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ex",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-50.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ey",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-51.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ez",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-52.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-53.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-54.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-55.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-57.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-58.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-59.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-60.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-61.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4f9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-62.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4fa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-63.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4fb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-64.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4fc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/MONGOLIA-65.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-leadership-honors-100-years-of-mongolian-camping/"
+}

@@ -1,0 +1,141 @@
+{
+ "_id": "post-wp-9206",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy Season 6: A New Season of Learning Begins in October"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-season-6"
+ },
+ "publishedAt": "2025-09-12T12:46:17Z",
+ "categories": [
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/ICF-ACADEMY-S6-WEBSITE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The ICF Academy is thrilled to announce the launch of its highly anticipated Season 6, with the first episode set to air on October 21, 2025. This season continues our mission to support and inform the international camping community through free, high-quality educational workshops. Since…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7wq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wr",
+       "text": "The ICF Academy is thrilled to announce the launch of its highly anticipated Season 6, with the first episode set to air on October 21, 2025. This season continues our mission to support and inform the international camping community through free, high-quality educational workshops.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7wt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wu",
+       "text": "Since its inception in 2020, the ICF Academy has served as a vital resource during a time of global crisis for camps. Our series of online workshops was designed to create a platform for sharing knowledge and fostering a sense of community. The core belief behind this initiative is simple yet powerful: the more we learn from each other, the better we can support one another.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ww",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wx",
+       "text": "Our primary goals for Season 6 remain the same: to encourage the cross-pollination of ideas, showcase the incredible diversity of camps around the world, and feature a wide range of speakers from different countries, ages, and experience levels.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7wz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7x0",
+       "text": "We invite all ICF members and non-members to join us for these valuable sessions. This is a perfect opportunity to connect with peers, gain new insights, and contribute to the collective knowledge of our global community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7x2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7x3",
+       "text": "To ensure you don’t miss a single episode, please email info@icfconnect.net to receive the links for the upcoming workshops. We look forward to a season of shared learning and connection with you all!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7x5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7x7",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/icf-academy/icf-academy-season-6/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7x6",
+       "text": "The schedule and topics of Season 6 will be posted ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7x8",
+       "text": "here",
+       "marks": [
+        "kkk7x7"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-season-6/"
+}

@@ -1,0 +1,748 @@
+{
+ "_id": "post-wp-4346",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S1 E1 – Association Executives Town Hall"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s1-e1-association-executives-town-hall"
+ },
+ "publishedAt": "2021-02-23T16:52:36Z",
+ "categories": [
+  "association-news",
+  "events",
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/1-town-hall-banner-1-e1614100048239.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These series will take place under the umbrella of ICF Academy. We have several types of learning opportunities planned! Webinars with facilitation by presenters. Workshops…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkl3f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3g",
+       "text": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These series will take place under the umbrella of ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl3j",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/02/SOCIAL-MEDIA-POST-QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl3l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3m",
+       "text": "We have several types of learning opportunities planned!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl3o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3p",
+       "text": "Webinars with facilitation by presenters.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl3r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3s",
+       "text": "Workshops.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl3u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3v",
+       "text": "Roundtable discussions (using a town hall meeting format).",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl3x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl3y",
+       "text": "Camp virtual tours.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl40",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl41",
+       "text": "The first event of ICF Academy took place on February 16th, 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl45",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl46",
+       "text": "Title",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl47",
+       "text": ": S1 E1 Town Hall – Industry leaders talk about camps around the world for 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl49",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4a",
+       "text": "Presenters",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl4b",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4e",
+       "text": "Tom Rosenberg – USA – President/CEO of the American Camp Association",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4h",
+       "text": "Pablo Casas – Mexico – President of the Mexican Camp Association",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4k",
+       "text": "Hardy Wang – China – CCEA (Children’s Camp Education Alliance) General Secretary",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4n",
+       "text": "Carolina Fleix – Spain – ICF Board Member – Congress Liaison – Founding member of ANEACAMP (Spanish Camp Association)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4p",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4q",
+       "text": "ICF Academy team:",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4t",
+       "text": "Gabrielle Raill – Canada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4w",
+       "text": "Gwynn Powell – USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl4y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl4z",
+       "text": "Simon Sambrano – Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl51",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl52",
+       "text": "Alexia Sideri – Greece",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl54",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl55",
+       "text": "Fun facts",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl56",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl58",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl59",
+       "text": "100+ participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5c",
+       "text": "23 countries (even Australia where it was 2am!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5f",
+       "text": "Great engagement! People stayed for an average time of 89mins (out of a total of 100 min)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5i",
+       "text": "72,7% of the participants say that they will be able to use what they learned in S1 E1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5l",
+       "text": "90,9% of the participants said that the Town Hal was excellent and “the best”!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5o",
+       "text": "90% of the participants said that they will definitely participate at the next episode of ICF Academy (10% said they will think about it!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5q",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5r",
+       "text": "Favorite quote of the event",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl5s",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl5v",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/02/13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl5x",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkl5z",
+       "_type": "link",
+       "href": "https://youtu.be/zFQNEcKXup4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl5y",
+       "text": "Video recording of the Town Hall: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl60",
+       "text": "https://youtu.be/zFQNEcKXup4",
+       "marks": [
+        "strong",
+        "kkkl5z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl63",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl64",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl65",
+       "text": "▶ Video",
+       "marks": [
+        "kkkl64"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl67",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl6f",
+       "_type": "link",
+       "href": "https://www.myicfconnect.net/resource-library/folder/icf-academy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl68",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl69",
+       "text": "video",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6a",
+       "text": " recording of the Town Hall, as well as the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6b",
+       "text": "translations",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6c",
+       "text": " of the presentation and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6d",
+       "text": "links",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6e",
+       "text": " that were mentioned during the event, will be available in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6g",
+       "text": "Resource Library of ICF Connect",
+       "marks": [
+        "kkkl6f",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl6h",
+       "text": ". You may log in to access them. If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl6l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/Tom-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl6p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/26.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl6t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/24.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl6x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl74",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl78",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl7c",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/Hardy-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl7g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/02/Tom-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl7l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl7m",
+       "text": "See you on March 2nd, 2021 for",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl7o",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkl7q",
+       "_type": "link",
+       "href": "http://myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl7p",
+       "text": "S1 E2: ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl7r",
+       "text": "Top Ten Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust",
+       "marks": [
+        "kkkl7q",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl7s",
+       "text": " with Mark Collard – Australia",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl7u",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkl7v",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl7w",
+       "text": "More info here",
+       "marks": [
+        "strong",
+        "kkkl7v"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl7y",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkl7z",
+       "_type": "link",
+       "href": "myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl80",
+       "text": "Register here",
+       "marks": [
+        "strong",
+        "kkkl7z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl84",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/02/S1-E2-PROMO-PHOTO-1.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s1-e1-association-executives-town-hall/"
+}

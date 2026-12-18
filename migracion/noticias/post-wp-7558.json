@@ -1,0 +1,1505 @@
+{
+ "_id": "post-wp-7558",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S4 E2: The Role of Camps in Green Education"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s4-e2-sustainability"
+ },
+ "publishedAt": "2023-12-13T17:59:09Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/12/S4-E2-website-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "December 12, 2023 Session description This session provides a professional look at environmentally sustainable practices at camp. How can we walk the talk in sustainability, both in education and in practice. Speakers Kiky Amirullah (Green Camp Bali, ICF Ambassador, Indonesia) Danny Sudman (Executive Director &…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbzy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzz",
+       "text": "December 12, 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc01",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc02",
+       "text": "Session description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc04",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc05",
+       "text": "This session provides a professional look at environmentally sustainable practices at camp. How can we walk the talk in sustainability, both in education and in practice.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc07",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc08",
+       "text": "Speakers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0b",
+       "text": "Kiky Amirullah (Green Camp Bali, ICF Ambassador, Indonesia)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0e",
+       "text": "Danny Sudman (Executive Director & Founder of greencamps.org, USA)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0h",
+       "text": "Daniel Kasnick (D&D Camp, Peru)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0k",
+       "text": "Joel Thompson (Island Energy, ICF Board Member, Australia)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0n",
+       "text": "Brendan Smith (YMCA Victoria, ICF Ambassador, Australia)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0q",
+       "text": "Spotlight: ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc0r",
+       "text": "Women In Camp (WIC)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0u",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc0v",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0w",
+       "text": "▶ Video",
+       "marks": [
+        "kkkc0v"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc0y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc0z",
+       "text": "Did you like this episode? Support ICF and ICF Academy with an amount of your choice here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc11",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc12",
+       "_type": "link",
+       "href": "https://ko-fi.com/icfacademy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc13",
+       "text": "https://ko-fi.com/icfacademy",
+       "marks": [
+        "kkkc12"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc15",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc16",
+       "text": "Contributions are placed in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc17",
+       "text": "ICF Butterfly Fund",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc18",
+       "text": " and are used for ongoing ICF initiatives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1b",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1e",
+       "text": "Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1h",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1k",
+       "text": "55 participants joined for the live episode, from 15 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1n",
+       "text": "Belgium, Canada, China, Colombia, Greece, Indonesia, Japan, Mexico, Mongolia, Peru, Russia, Spain, Turkey, United States, Venezuela.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1q",
+       "text": "The mean participation time was 75 minutes out of a total of 90 minutes (83% participation retention)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1t",
+       "text": "Highlights from the chat",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc1x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc1y",
+       "text": "Every session with ICF is another highlight in developing our camp organization; the energy, the know-how, the communication are all very inspiring and rich. Thank you. I am so grateful to be part of this amazing community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc21",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc22",
+       "text": "We are in the process of building our own boutique campsite at the moment, and all knowledge we have gone through today served as amazing reminders on what to prioritize and how to apply the sustainability principles in an accessible manner, so we can involve a wider community and have a wider effect. Thank you!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc26",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc27",
+       "text": "I feel so lucky to have attended that first Camp Directorship course in Hong Kong many years ago, so I can be here today among all of you. Thank You, thank You!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2b",
+       "text": "Es nuestra conexión a la naturaleza lo que nos inspira a protegerla.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2g",
+       "text": "To Know – To Care – To Act",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2k",
+       "text": "What?! mud wrestling as environmental green education?!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2p",
+       "text": "Consumir responsablemente es tan importante, sobretodo cuando nos influenciamos fácilmente en rrss.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2t",
+       "text": "Connecting camper learning experiences to educational content!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc2x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc2y",
+       "text": "Brújula de la sostenibilidad: Naturaleza, economía, bienestar y Sociedad",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc32",
+       "text": "Un buen comienzo es llevarlos a enamorarse de la naturaleza a través de nuestros programas y esto abrirá el corazón de cada uno de ellos para cuidarla y respetarla….",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc36",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc37",
+       "text": "We need thought leaders and proof of practical steps that can move us to greener actions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3b",
+       "text": "Sustainability cannot forget that it is not only about environmental issues but also regarding the economic and cultural issues. Each region should think of ways to provide positive impact regarding particular needs. For example, in our region, poverty and cultural issues must be prioritized over the environmental ones.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3g",
+       "text": "No question that we are all starting in different places. The question is whether we can move forward from wherever we are but towards the same goal. The path forward to the goal may be different but we each must chart a path to the same destination.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3k",
+       "text": "Invite community members into your green team to be a part of the conversation. (Parents, Business Owners, Government Officials, etc). This provides an opportunity to understand how your community understands/defines sustainability and provide engaging education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3p",
+       "text": "A full nature/environmental/green program is integrated into the main body of camp program – alongside the higher energy activities of swimming, canoeing, sports, out tripping, etc.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3t",
+       "text": "We have found very important to connect all our providers to our sustainable politics. Now, after 10 years, food providers, transportation providers and others need to change their own politics in their own operations to serve our CAMP politics.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc3x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc3y",
+       "text": "Educational Signage! Imagine the power of a camper looking at a recycling/composting/landfill sign, collecting information and then making an informed decision about where to toss their item. Same with turning off lights, turning off water, reporting water leaks, etc.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc41",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc42",
+       "text": "Partner with local organizations who are mission aligned",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc46",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc47",
+       "text": "SHERO: “Share. Hear. Empower. Raise. Own.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4b",
+       "text": "Thank you everyone who put amazing work into this session!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4d",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4e",
+       "text": "Links mentioned in the video",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc4h",
+       "_type": "link",
+       "href": "https://www.acacamps.org/research/special-projects/camp-school-partnership-demonstration-project"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4i",
+       "text": "https://www.acacamps.org/research/special-projects/camp-school-partnership-demonstration-project",
+       "marks": [
+        "kkkc4h"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4k",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc4l",
+       "_type": "link",
+       "href": "https://campfriendship.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4m",
+       "text": "https://campfriendship.com/",
+       "marks": [
+        "kkkc4l"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc4p",
+       "_type": "link",
+       "href": "http://www.greencamps.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4q",
+       "text": "www.greencamps.org",
+       "marks": [
+        "kkkc4p"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4s",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc4t",
+       "_type": "link",
+       "href": "http://www.greencamps.org/research"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4u",
+       "text": "www.greencamps.org/research",
+       "marks": [
+        "kkkc4t"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc4w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc4y",
+       "_type": "link",
+       "href": "https://www.greencamps.org/2019/11/19/the-equi-distance-game/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc4x",
+       "text": "The Equi-Distance Game: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc4z",
+       "text": "https://www.greencamps.org/2019/11/19/the-equi-distance-game/",
+       "marks": [
+        "kkkc4y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc51",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc53",
+       "_type": "link",
+       "href": "https://www.acacamps.org/article/camping-magazine/influencing-green-behavior-your-camp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc52",
+       "text": "Influencing Green Behavior at Your Camp: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc54",
+       "text": "https://www.acacamps.org/article/camping-magazine/influencing-green-behavior-your-camp",
+       "marks": [
+        "kkkc53"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc56",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc58",
+       "_type": "link",
+       "href": "https://unesdoc.unesco.org/ark:/48223/pf0000383615"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc57",
+       "text": "Youth demands for quality climate change education – UNESCO report: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc59",
+       "text": "https://unesdoc.unesco.org/ark:/48223/pf0000383615",
+       "marks": [
+        "kkkc58"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5b",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5c",
+       "text": "WOMEN IN CAMP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5e",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc5g",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5f",
+       "text": "Women in Camp Summit website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc5h",
+       "text": "https://www.womenincampsummit.com/",
+       "marks": [
+        "kkkc5g"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5j",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc5l",
+       "_type": "link",
+       "href": "https://www.wicspopup.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5k",
+       "text": "Women in Camping pop up website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc5m",
+       "text": "https://www.wicspopup.com/",
+       "marks": [
+        "kkkc5l"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc5q",
+       "_type": "link",
+       "href": "https://www.instagram.com/womenincamping/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5p",
+       "text": "Women in Camping IG: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc5r",
+       "text": "https://www.instagram.com/womenincamping/",
+       "marks": [
+        "kkkc5q"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc5v",
+       "_type": "link",
+       "href": "https://www.facebook.com/womenincamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5u",
+       "text": "Women in Camping FB: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc5w",
+       "text": "https://www.facebook.com/womenincamp",
+       "marks": [
+        "kkkc5v"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc5y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc5z",
+       "text": "ICF LINKS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc61",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc63",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc62",
+       "text": "To become an ICF member or to renew your membership go to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc64",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkc63"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc66",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc68",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc67",
+       "text": "For ICF membership questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc69",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkc68"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc6b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc6d",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc6c",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc6e",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkc6d"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc6g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc6i",
+       "_type": "link",
+       "href": "https://youtube.com/playlist?list=PLBYn098zGD_D3aJbV4qzh4_XLceJ_0sM5&si=X9k1PG1Zn4Oi_rEK"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc6h",
+       "text": "ICF Academy YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc6j",
+       "text": "https://youtube.com/playlist?list=PLBYn098zGD_D3aJbV4qzh4_XLceJ_0sM5&si=X9k1PG1Zn4Oi_rEK",
+       "marks": [
+        "underline",
+        "kkkc6i"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc6l",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc6n",
+       "_type": "link",
+       "href": "https://www.facebook.com/InternationalCampingFellowship"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc6m",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc6o",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "kkkc6n",
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc6q",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc6s",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/42182136814"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc6r",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc6t",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "kkkc6s",
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc6v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc6x",
+       "_type": "link",
+       "href": "https://twitter.com/ICFButterfly"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc6w",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc6y",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "kkkc6x",
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc70",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc72",
+       "_type": "link",
+       "href": "https://www.instagram.com/icf_camping_fellowship"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc71",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc73",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "kkkc72",
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc75",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc77",
+       "_type": "link",
+       "href": "https://www.linkedin.com/company/235446"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc76",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc78",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "kkkc77",
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc7a",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc7b",
+       "text": "#ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc7d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc7f",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc7e",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc7g",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkc7f"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc7i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc7k",
+       "_type": "link",
+       "href": "https://youtu.be/CEAzNzTJU8k?si=TBmpJN6yutP2UR6W"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc7j",
+       "text": "#Thanks to Camp – Léa’s Story (American Sign Language): ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc7l",
+       "text": "https://youtu.be/CEAzNzTJU8k?si=TBmpJN6yutP2UR6W",
+       "marks": [
+        "kkkc7k"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc7n",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc7p",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc7o",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc7q",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkc7p"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc7s",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc7u",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc7t",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc7v",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkc7u"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc80",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc82",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/wicspopup?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkc85",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/wics2k23?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkc88",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkc8b",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincampsummit?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkc8e",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/wics2023?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkc8h",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc81",
+       "text": "#campprofessionals #environmentaleducation #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #thankstocamp #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc83",
+       "text": "#wicspopup",
+       "marks": [
+        "kkkc82"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc84",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc86",
+       "text": "#wics2k23",
+       "marks": [
+        "kkkc85"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc87",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc89",
+       "text": "#womenincamping",
+       "marks": [
+        "kkkc88"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8a",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8c",
+       "text": "#womenincampsummit",
+       "marks": [
+        "kkkc8b"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8d",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8f",
+       "text": "#wics2023",
+       "marks": [
+        "kkkc8e"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8g",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8i",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkkc8h"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc8j",
+       "text": " #campstandards #bestpractices #lifelonglearning #environment #sustainability #greeneducation #environmental education #greenjobs",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s4-e2-sustainability/"
+}

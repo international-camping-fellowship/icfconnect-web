@@ -1,0 +1,747 @@
+{
+ "_id": "post-wp-8606",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Guangzhou China 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-guangzhou-china-2024"
+ },
+ "publishedAt": "2024-10-17T13:45:30Z",
+ "categories": [
+  "icdc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/ICDC-China-Oct-2024_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkka6d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6e",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6h",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka6i",
+       "text": ": October 12 – 16 2024 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka6j",
+       "text": "Location",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka6k",
+       "text": ": Lingnan Impression Garden, Guangzhou, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6n",
+       "text": "ICDC Faculty:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6q",
+       "text": "Tennant Kiu (SGP)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6t",
+       "text": "Feng Xinru (Ruth) 封歆茹 （CHN）",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6w",
+       "text": "Duan Diandian 段典典 (CHN)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkka6y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka6z",
+       "text": "Zhao Meng (Vivian) 赵梦 (CHN)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkka71",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka73",
+       "text": "ICDC Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka75",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka76",
+       "text": "Name",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka77",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka78",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkka79",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkka7a",
+       "text": "Certificate Number",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka7c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka7d",
+       "text": "HUANG Dongxia 黄东霞 · CHN · CN20241001",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka7j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka7k",
+       "text": "LIANG Baorong 梁宝荣 · CHN · CN20241002",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka7q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka7r",
+       "text": "HE Bin 何斌 · CHN · CN20241003",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka7x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka7y",
+       "text": "HE Huile 何辉乐 · CHN · CN20241004",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka84",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka85",
+       "text": "CAI Hongguang 蔡红光 · CHN · CN20241005",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka8b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka8c",
+       "text": "WANG Yaxin 王雅鑫 · CHN · CN20241006",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka8i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka8j",
+       "text": "KANG Jialei 康佳磊 · CHN · CN20241007",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka8p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka8q",
+       "text": "ZENG Tao 曾涛 · CHN · CN20241008",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka8w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka8x",
+       "text": "ZHAO Guofu 赵国富 · CHN · CN20241009",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka93",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka94",
+       "text": "TIAN Hui 田晖 · CHN · CN20241010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka9b",
+       "text": "WANG Jiaqing 王嘉庆 · CHN · CN20241011",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka9h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka9i",
+       "text": "ZHANG Jin 张瑾 · CHN · CN20241012",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka9o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka9p",
+       "text": "LIANG Ting 梁廷 · CHN · CN20241013",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkka9v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkka9w",
+       "text": "YANG Fan 杨帆 · CHN · CN20241014",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaa2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaa3",
+       "text": "HUANG Weiyao 黄伟瑶 · CHN · CN20241016",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaa9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaaa",
+       "text": "GAO Beifu 高北富 · CHN · CN20241017",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaag",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaah",
+       "text": "LIN Kexin 林可欣 · CHN · CN20241018",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaan",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaao",
+       "text": "YANG Erzi 杨二子 · CHN · CN20241019",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaau",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaav",
+       "text": "ZHOU Youmei 周有美 · CHN · CN20241024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkab1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkab2",
+       "text": "MENG Lihua 孟丽华 · CHN · CN20241030",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkab8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkab9",
+       "text": "Emerging Camp Leaders – Youth Participants:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkabb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkabc",
+       "text": "Name",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkabd",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkabe",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkabf",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkabg",
+       "text": "Certificate Number",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkabi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkabj",
+       "text": "LIU Kun 刘堃 · CHN · CN20241020",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkabp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkabq",
+       "text": "DENG Weilin 邓伟林 · CHN · CN20241021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkabw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkabx",
+       "text": "ZHONG Wei 钟炜 · CHN · CN20241022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkac3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkac4",
+       "text": "ZHANG Qingping 张青萍 · CHN · CN20241023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaca",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkacb",
+       "text": "KUANG Chenxi 旷晨晰 · CHN · CN20241025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkach",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaci",
+       "text": "LIN Qiurui 林秋蕊 · CHN · CN20241026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaco",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkacp",
+       "text": "ZHANG Jie 张杰 · CHN · CN20241027",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkacv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkacw",
+       "text": "DENG Yushuo 邓宇硕 · CHN · CN20241028",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkad2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkad3",
+       "text": "YANG Yifeng 杨逸峰 · CHN · CN20241029",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkad9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkada",
+       "text": "* There is no CN20241015.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkadc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/DSC07400-opq3246858346.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkadd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/Image_20241016160451.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkade",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/Αρχείο-εικόνας-WhatsApp-2024-10-12-στις-12.16.24_fd7ed308.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkadf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkadg",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-media/icf-photos/icdc-courses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkadh",
+       "text": "More photos here",
+       "marks": [
+        "kkkadg"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-guangzhou-china-2024/"
+}

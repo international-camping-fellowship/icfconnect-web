@@ -1,0 +1,189 @@
+{
+ "_id": "post-wp-6799",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "General Assembly of the Greek Camp Association (PELK)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "general-assembly-pelk"
+ },
+ "publishedAt": "2023-01-31T23:02:28Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/PELK-WEBSITE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The General Assembly of the Greek Camp Association took place on January 14, 2023. Elections for the new Board were conducted and the new Board of Directors of PELK was formed as follows: Dimitris Skouras, Chairman of the Board of Directors Magdaleni Alexopoulou, Vice President…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkehw",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/01/PELK.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkehy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkehz",
+       "text": "The General Assembly of the Greek Camp Association took place on January 14, 2023.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkei1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkei2",
+       "text": "Elections for the new Board were conducted and the new Board of Directors of PELK was formed as follows:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkei4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkei5",
+       "text": "Dimitris Skouras, Chairman of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkei7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkei8",
+       "text": "Magdaleni Alexopoulou, Vice President of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeia",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeib",
+       "text": "Andreas Michaloudis, Secretary of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeid",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeie",
+       "text": "Efthymia Koutroubis, Treasurer of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeig",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeih",
+       "text": "Georgios Pitsas, member of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeij",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeik",
+       "text": "Theology Alabatzias, member of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeim",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkein",
+       "text": "Francesca Lelouda, member of the Board of Directors",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/general-assembly-pelk/"
+}

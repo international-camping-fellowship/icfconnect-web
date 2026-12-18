@@ -1,0 +1,559 @@
+{
+ "_id": "post-wp-9726",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Australia Launches New International Volunteer Program"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "australia-international-volunteer-program"
+ },
+ "publishedAt": "2026-01-16T09:12:04Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/AUTRALIA-VOLUNTEERS_page-0001-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Global Opportunities: Australia Launches New International Volunteer Program The International Camping Fellowship (ICF) is excited to share a significant development from our colleagues at the Australian Camps Association (ACA). For those in our global community looking to strengthen international ties or for young leaders seeking…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5ya",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5yb",
+       "text": "Global Opportunities: Australia Launches New International Volunteer Program",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5yd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ye",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yf",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yg",
+       "text": " is excited to share a significant development from our colleagues at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yh",
+       "text": "Australian Camps Association (ACA)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yi",
+       "text": ". For those in our global community looking to strengthen international ties or for young leaders seeking life-changing experiences abroad, a new compliant pathway to the Australian bush has officially opened.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5yk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5yl",
+       "text": "A New Gateway to Australian Camping",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5yn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5yo",
+       "text": "The ACA has been formally approved by the Australian Department of Home Affairs as a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yp",
+       "text": "Temporary Activities Sponsor",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yq",
+       "text": ". This landmark approval paves the way for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yr",
+       "text": "Australian Camps International Volunteer and Cultural Exchange Program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ys",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5yu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5yv",
+       "text": "Designed specifically for the camp sector, this program offers a structured and legal framework for international volunteers to contribute to Australian camps under the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yw",
+       "text": "Temporary Activity (subclass 408) visa",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5yx",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5yz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5z0",
+       "text": "Key Program Highlights",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5z2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5z3",
+       "text": "Cultural Exchange:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5z4",
+       "text": " Volunteers spend up to 12 months immersed in Australian camp culture, sharing their own heritage, language, and skills with young Australians.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5z6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5z7",
+       "text": "Expert Partnership:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5z8",
+       "text": " The program is a collaboration between the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5z9",
+       "text": "ACA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5za",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zb",
+       "text": "New Ventures Worldwide (NVW)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zc",
+       "text": ". While the ACA manages sponsorship and oversight, NVW handles recruitment, screening, and ongoing pastoral care.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ze",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zf",
+       "text": "Sector-Specific Design:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zg",
+       "text": " Unlike general visa pathways, this program is tailored to the unique needs of residential camp environments, ensuring high standards of safeguarding and supervision.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5zi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zj",
+       "text": "Why This Matters Globally",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5zl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zm",
+       "text": "For the ICF community, this represents a fantastic opportunity for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zn",
+       "text": "cross-pollination",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zo",
+       "text": ". Whether you are an international camp looking to create a “sister camp” relationship or a young professional looking to expand your horizons, this program provides a secure, organized route to experience the “Land Down Under.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5zq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zr",
+       "text": "How to Get Involved",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5zt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zu",
+       "text": "If your organization is interested in how this program works, or if you have staff/participants interested in heading to Australia, the ACA is hosting an online briefing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5zw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5zx",
+       "text": "What:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5zy",
+       "text": " Australian Camps International Volunteer Program Information Session",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk600",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk601",
+       "text": "When:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk602",
+       "text": " Tuesday, 27 January",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk604",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk605",
+       "text": "Where:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk606",
+       "text": " Online via Microsoft Teams",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk608",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk60f",
+       "_type": "link",
+       "href": "https://www.newventuresworldwide.org/home/australia/"
+      },
+      {
+       "_key": "kkk60k",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/about/latest-news/australian-camps-international-volunteer-program-approved"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk609",
+       "text": "Note:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60a",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60b",
+       "text": "This online information session is for camp professionals and operators only",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60c",
+       "text": ". International operators are welcome, however, the content will be specific to the program in Australia and will be delivered in English only. This is ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60d",
+       "text": "not a session for individuals looking to volunteer",
+       "marks": [
+        "em",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60e",
+       "text": " at Australian Camps. If you are an individual looking to volunteer, ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60g",
+       "text": "please click here",
+       "marks": [
+        "em",
+        "kkk60f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60h",
+       "text": ".\n For more details and to register for the session, please visit the ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60l",
+       "text": "Australian Camps Association website",
+       "marks": [
+        "em",
+        "kkk60k"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk60m",
+       "text": ".",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk60q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/AUTRALIA-VOLUNTEER-PROGRAM.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk60s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk60t",
+       "text": "#InternationalCamping #LeadershipDevelopment #CulturalExchange #AustraliaCamps #WorkAbroad",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/australia-international-volunteer-program/"
+}

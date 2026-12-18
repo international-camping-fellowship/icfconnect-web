@@ -1,0 +1,487 @@
+{
+ "_id": "post-wp-3809",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "SCamp Con 3 Third Annual Online  Summer Camp Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "scamp-con-3-third-annual-online-summer-camp-conference"
+ },
+ "publishedAt": "2020-12-21T14:23:04Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/SCampCon-3-banner-2.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Summer Camp Con (SCampCon) is a virtual conference for summer camp professionals. It was created three years ago as an alternative to in-person attendance at typical camp conferences. The intention was to create a professional sharing and education platform without heavy financial or travel restrictions…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmmk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmml",
+       "text": "Summer Camp Con (SCampCon) is a virtual conference for summer camp professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmmn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmmo",
+       "text": "It was created three years ago as an alternative to in-person attendance at typical camp conferences. The intention was to create a professional sharing and education platform without heavy financial or travel restrictions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmmq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmmr",
+       "text": "This third conference, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmms",
+       "text": "SCampCon 3",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmmt",
+       "text": ", is a departure from the past events as it the format sees sessions spread out over a 4 month period to include over 90 presentations. The event is free for those attending live with an option to register for a fee for the Summit Access Pass and All-Access Pass to access the content after the live presentation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmmv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmmx",
+       "_type": "link",
+       "href": "https://summercampcon.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmmw",
+       "text": "Link to more information: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmmy",
+       "text": "https://summercampcon.com/",
+       "marks": [
+        "kkkmmx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmn0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmn1",
+       "text": "Two months down, another two to go!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmn3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmn4",
+       "text": "During the first two months of this year’s Conference, over 1000 delegates from 27 countries have registered and participated. USA, Canada and Venezuela have the highest number of registrations. Other countries represented are Australia, Botswana, Brazil, China, Czech Republic, Dominican Republic, Finland, Georgia, Greece, Israel, Kenya, Mexico, Netherlands, New Zealand, Panama, Peru, Romania, Russia, South Africa, Spain, Taiwan, Turkey, and Ukraine.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmn6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmn7",
+       "text": "The program for the January and February presentations include:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmn9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmna",
+       "text": "January 4-5 The Administration Summit ",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmnb",
+       "text": "(sponsored by CampBrain)",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmnd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmne",
+       "text": "January 7-8 The Social Distance Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmng",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnh",
+       "text": "January 11-12 The Revenue Beyond Registration Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmnj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnk",
+       "text": "January 14-15 The Makers Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmnm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnn",
+       "text": "January 18-19 The Youth Development Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmnp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnq",
+       "text": "January 25-26 The Day Camp Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmns",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnt",
+       "text": "January 28-29 The Youth Leadership Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmnv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnw",
+       "text": "February 1-2 The Director Development Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmny",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmnz",
+       "text": "February 4-5 The Staff Training Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmo1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmo2",
+       "text": "February 8-9 The Special Needs Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmo4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmo5",
+       "text": "February 11-12 The Programming Grab Bag Summit – Part 2",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmo7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmo8",
+       "text": "February 15-16 The Staff Supervision and Recognition Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmoa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmob",
+       "text": "February 18-19 The Virtual Programming Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmod",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmoe",
+       "text": "February 22-23 The Variety Summit",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmoj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmol",
+       "_type": "link",
+       "href": "https://summercampcon.com/calendar-of-events/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmok",
+       "text": "To view the detailed schedule: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmom",
+       "text": "https://summercampcon.com/calendar-of-events/",
+       "marks": [
+        "kkkmol"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmor",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmos",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/12/Andy-Pritikin.mp4?_=1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmot",
+       "text": "▶ Video",
+       "marks": [
+        "kkkmos"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmou",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmov",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/12/Luis-Rivero.mp4?_=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmow",
+       "text": "▶ Video",
+       "marks": [
+        "kkkmov"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/scamp-con-3-third-annual-online-summer-camp-conference/"
+}

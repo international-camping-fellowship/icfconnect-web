@@ -1,0 +1,277 @@
+{
+ "_id": "post-wp-7665",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "2nd Chinese-Russian Forum of Children’s Camps"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "2nd-chinese-russian-forum-of-childrens-camps"
+ },
+ "publishedAt": "2024-02-26T17:53:34Z",
+ "categories": [
+  "association-news",
+  "events"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/ICE_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "2nd Chinese-Russian Forum of Children’s Camps March 19 – 21, 2024 – Beijing The Second Chinese-Russian Forum of Children’s Camps will be held from March 19 to 21 in Beijing. Camp tours will follow from March 21 to 24 in different provinces of China (Qufu,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbqe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqf",
+       "text": "2nd Chinese-Russian Forum of Children’s Camps",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqi",
+       "text": "March 19 – 21, 2024 – Beijing",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbqm",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/02/The-2nd-CHINESE-RUSSIAN-CHILDRENS-CAMPS-FORUM-2_page-0002.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqp",
+       "text": "The Second Chinese-Russian Forum of Children’s Camps will be held from March 19 to 21 in Beijing. Camp tours will follow from March 21 to 24 in different provinces of China (Qufu, Nanjing and Hangzhou).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqs",
+       "text": "Organizer: Institute of Camp Education (ICE) in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqv",
+       "text": "Main focus:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqy",
+       "text": "The forum is aimed at uniting professionals, teachers and enthusiasts involved in children’s camps from China, Russia, Mongolia, Uzbekistan and some other countries. It provides a unique platform for exchanging ideas, promoting collaboration, and exploring opportunities to improve the experience of camp leaders and educators in our countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbr0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbr1",
+       "text": "Key moments:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbr3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbr4",
+       "text": "Interesting key lectures and panel discussions, plenary conference.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbr6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbr7",
+       "text": "Networking opportunities, visiting the new China Expo children’s camp. Master classes, promotions, communication with management teams of children’s camps.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbr9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbra",
+       "text": "Formation of business proposals for interaction and cooperation of associations and children’s camps between the regions of the Russian Federation and China.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbrc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrd",
+       "text": "Participation in an exhibition of proposals from the Russian and Chinese sides to each other.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbrf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrg",
+       "text": "Visiting camps, participating in an exhibition of goods and services for children’s camps in the city of Hangzhou.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbri",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrj",
+       "text": "Expected results:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbrl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrm",
+       "text": "A long-term plan for mutual fruitful cooperation between Chinese and Russian associations of children’s camps, regional professional communities, children’s camps and its implementation in the very near future from 2024.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbro",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrp",
+       "text": "Interested in participating?",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbrq",
+       "text": " Email: duandd@campedu.org",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/2nd-chinese-russian-forum-of-childrens-camps/"
+}

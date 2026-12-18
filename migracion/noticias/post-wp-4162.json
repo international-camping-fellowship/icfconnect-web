@@ -1,0 +1,542 @@
+{
+ "_id": "post-wp-4162",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "“Dialogues of Professionals” in Russia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "dialogues-of-professionals-in-russia"
+ },
+ "publishedAt": "2021-01-20T20:24:34Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/tyumen-March-3.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "‘We Are Together’ Regional Conference, Tyumen, Russia “Dialogues of Professionals” Drivers of Growth and Development in the Camp Sector “Olimpiyskaya Rebyachka”, Tyumen, Russia 18-20 March 2021 Three eventful days of quality education, professional discussions, access to professional events and master-classes aimed at improving the professional…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkl86",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl87",
+       "text": "‘We Are Together’ Regional Conference, Tyumen, Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl89",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8a",
+       "text": "“Dialogues of Professionals”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8c",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8d",
+       "text": "Drivers of Growth and Development in the Camp Sector",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8g",
+       "text": "“Olimpiyskaya Rebyachka”, Tyumen, Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8j",
+       "text": "18-20 March 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8m",
+       "text": "Three eventful days of quality education, professional discussions, access to professional events and master-classes aimed at improving the professional level of all participants. The seminar will have an international section in which participants will be able to discuss conditions, share experiences, and discover new methods for work under their respective regulations. International speakers are invited to join us and to submit a presentation proposal. Visa support and compensation for transportation costs is available by the organizing committee.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl8r",
+       "_type": "link",
+       "href": "http://seminar72.ru/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8p",
+       "text": "More information:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl8q",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl8s",
+       "text": "http://seminar72.ru/",
+       "marks": [
+        "kkkl8r"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl8u",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkl8z",
+       "_type": "link",
+       "href": "http://seminar72.ru/#registration"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl8v",
+       "text": "Link to Registration (deadline is March 15th):",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl8y",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl90",
+       "text": "http://seminar72.ru/#registration",
+       "marks": [
+        "kkkl8z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl95",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl96",
+       "text": "Larisa Vladimirovna Shilova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl97",
+       "text": " – President of the Association “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl98",
+       "text": "We are Together",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl99",
+       "text": "“, General Director of the ODOOC “Children’s Republic”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl9d",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/01/Larissa-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl9f",
+       "text": "“",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl9i",
+       "text": "The seminar is an opportunity to join with like-minded people — professionals in their field… to be inspired by new ideas, knowledge, to prepare qualitatively for the summer health campaign… to hear important words and thoughts on topical issues in the field of children’s recreation… and, of course, to network with friends to make this seminar productive and energizing. See you on the Tyumen region!”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl9m",
+       "text": "Confirmed Speakers & Topics",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl9t",
+       "text": "Shilova Larisa Vladimirovna (Tyumen)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkl9s",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/01/Larissa-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkl9w",
+       "text": "“The Role of a public organization to ensure the Rights of Children to ensure Quality Camp Experiences: a Regional Model” – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkl9x",
+       "text": "innovative approaches to the organization of camps in the Tyumen region, their role and importance in the implementation of national projects",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkl9z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkla0",
+       "text": "“Tools for support and motivation of administrative and pedagogical personnel”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkla7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkla9",
+       "text": "Olga Vasilievna Ogorodnova (Tyumen)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkla8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/01/Olga-Vasilievna-Ogorodnova.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklae",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklaf",
+       "text": "“Social and emotional learning: foreign and domestic concepts and practices”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklai",
+       "text": "“How to teach children of primary school age self-government and responsible decision-making”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklar",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklas",
+       "_type": "link",
+       "href": "https://dl.dropboxusercontent.com/s/k7slf3od6toyl01/%D0%A1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%8B%20-%20%D0%BD%D0%B0%20%D1%88%D0%B0%D0%B3%20%D0%B2%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D0%B4%D0%B0%20%28%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8C%2C%202019%2C%20%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C%29.mp4?dl=0"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklat",
+       "text": "Promo Video",
+       "marks": [
+        "kkklas"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklau",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklax",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklay",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklaz",
+       "text": "▶ Video",
+       "marks": [
+        "kkklay"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklb1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklb2",
+       "text": "ICF’s perspective",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklb4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklb5",
+       "text": "Here is a video from ICF’s President Fahrettin Gozet’s and ICF’s Former President Valery Kostin’s visit to Russia in March 2021, to support the camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklb7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklb8",
+       "text": "They both did their best to spread the word that camp is safe and great – in tv channels, radio stations, newspapers, to governors and opinion leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklba",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklbb",
+       "_type": "link",
+       "href": "https://youtu.be/Jo5ckgLy_Ng"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbc",
+       "text": "https://youtu.be/Jo5ckgLy_Ng",
+       "marks": [
+        "kkklbb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklbg",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbh",
+       "text": "▶ Video",
+       "marks": [
+        "kkklbg"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/dialogues-of-professionals-in-russia/"
+}

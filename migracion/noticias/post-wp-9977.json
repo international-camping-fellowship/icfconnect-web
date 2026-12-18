@@ -1,0 +1,436 @@
+{
+ "_id": "post-wp-9977",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Global Partnership Bolsters the Future of the Australian Camping Experience"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "ausca-icf-partnership"
+ },
+ "publishedAt": "2026-02-11T17:00:25Z",
+ "categories": [
+  "association-news",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/Header-ACA-Doc-Banner-ACA-ICF.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "MELBOURNE, AUSTRALIA – The Australian Camps Association (ACA) and the International Camping Fellowship (ICF) are proud to announce a new strategic alliance aimed at elevating the standards, reach, and impact of outdoor experiences both in Australia and across the globe. This educational alliance brings together…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5kd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ke",
+       "text": "MELBOURNE, AUSTRALIA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kf",
+       "text": " – The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kg",
+       "text": "Australian Camps Association (ACA)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kh",
+       "text": " and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ki",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kj",
+       "text": " are proud to announce a new strategic alliance aimed at elevating the standards, reach, and impact of outdoor experiences both in Australia and across the globe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5kl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5km",
+       "text": "This educational alliance brings together two powerhouses in the camping industry to foster international understanding through exchange, professional development, and shared resources.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5kp",
+       "text": "Australia’s National Peak Body",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5kr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ks",
+       "text": "Central to this partnership is the recognition of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kt",
+       "text": "Australian Camps Association (ACA) as the National Camp Association of Australia.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ku",
+       "text": " As the country’s “for purpose” peak body, the ACA remains the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kv",
+       "text": "primary and definitive point of contact",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kw",
+       "text": " for all matters related to camping and outdoor providers within Australia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ky",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5kz",
+       "text": "The ACA is dedicated to developing and promoting camp experiences that deliver vital community, social, and personal outcomes. This new agreement ensures that Australian providers remain connected to global best practices while solidified under the leadership of their national authority.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5l1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5l2",
+       "text": "A Shared Global Vision",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5l4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5l5",
+       "text": "By partnering with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5l6",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5l7",
+       "text": ", the ACA joins a worldwide network committed to fostering international harmony through camp education. The ICF serves as a global bridge, bringing together outdoor professionals to share insights and promote the transformative power of the camp environment.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5l9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5la",
+       "text": "Key Highlights of the Alliance:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5lc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ld",
+       "text": "Mutual Value",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5le",
+       "text": ": An agreement designed to leverage the unique strengths of both organisations.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5lg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5lh",
+       "text": "Educational Growth:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5li",
+       "text": " Enhanced access to international professional development and communication channels for members.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5lk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ll",
+       "text": "Global Connection:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5lm",
+       "text": " Australian camps will have a stronger voice on the world stage, facilitated through the ACA’s leadership.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5lq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5lr",
+       "text": "“This alliance marks a significant step forward in our mission to support the Australian camping community. By joining forces with the ICF, we are ensuring that the Australian camp sector remains world-class, while doubling down on our role as the central hub for all things camps in this country.” – ACA CEO Peter McDougall",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5lx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/Peter-McDougall.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5m1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5m2",
+       "text": "“The International Camping Fellowship is pleased to formalize this alliance with the Australian Camps Association, a respected national leader in the camp sector. ACA’s role as the unified voice for Australian camps aligns with ICF’s mission to foster international understanding through camp education and collaboration. Together, we look forward to strengthening global connections and sharing best practice in support of camps across Australia and worldwide.” – ICF President Fahri Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5m8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/FAHRI-GOZET.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5mb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5me",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5mc",
+       "text": "About the Australian Camps Association (ACA)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5md",
+       "text": " The ACA is the national peak body for camps and associated providers in Australia. It supports the delivery of high-quality outdoor experiences that benefit the physical and mental well-being of all participants – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5mf",
+       "text": "auscamps.asn.au",
+       "marks": [
+        "kkk5me"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5mj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/ACA-AUS-LOGO.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ml",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5mo",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5mm",
+       "text": "About the International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5mn",
+       "text": " The ICF is an international non-profit association based in Ontario, Canada. Its mission is to foster international understanding through the outdoor experience and to coordinate a global network of camping professionals – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5mp",
+       "text": "icfconnect.net",
+       "marks": [
+        "kkk5mo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5mt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/ICF-LOGO.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/ausca-icf-partnership/"
+}

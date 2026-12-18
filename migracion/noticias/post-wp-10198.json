@@ -1,0 +1,1170 @@
+{
+ "_id": "post-wp-10198",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Summer Camps in China: Current Status and Challenges in AI Era"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s6e5-summer-camps-in-china"
+ },
+ "publishedAt": "2026-03-17T17:00:12Z",
+ "categories": [
+  "academy"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6E5-WEBSITE-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S6E5 Summer Camps in China: Current Status and Challenges in AI Era March 17, 2026 @8am ET Facilitator: Gabrielle Raill Featured Panelists: Robert (Fangyang) Qian, John (Jorgi) Jorgenson Session Description Join us for an in-depth exploration of the rapidly evolving summer camp industry…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk56z",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk570",
+       "text": "ICF Academy S6E5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk572",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk573",
+       "text": "Summer Camps in China: Current Status and Challenges in AI Era",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk575",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk576",
+       "text": "March 17, 2026 @8am ET",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk578",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk579",
+       "text": "Facilitator: Gabrielle Raill",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57c",
+       "text": "Featured Panelists: Robert (Fangyang) Qian, John (Jorgi) Jorgenson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57f",
+       "text": "Session Description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57i",
+       "text": "Join us for an in-depth exploration of the rapidly evolving summer camp industry in China, which is projected to exceed a market size of 100 billion yuan by 2025. This session will trace the industry’s journey from its early days of public welfare and simple supervision (1990-2005) through its expansive period of international influence (2006-2018) to the current era of high-quality transformation driven by national “Double Reduction” policies.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57l",
+       "text": "As the market shifts toward a younger demographic—with children in preschool and primary school now accounting for 45% of participants—parents are increasingly prioritizing educational value and safety over simple recreation. We will analyze diverse case studies, ranging from AI programming and cultural research camps to high-intensity character-building and wilderness survival programs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57o",
+       "text": "A significant portion of this session will be dedicated to the impact of Artificial Intelligence on youth development. We will discuss the critical challenges facing today’s youth, including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57r",
+       "text": "Cognitive Reshaping: Addressing information overload and the potential weakening of critical thinking and originality.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57u",
+       "text": "Social and Emotional Health: Understanding the risk of social skill degradation and loss of empathy due to excessive machine interaction.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk57x",
+       "text": "Future Preparedness: Redefining “core competitiveness” in an era where AI replaces traditional jobs, focusing instead on soft skills like leadership and complex problem-solving.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk57z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk580",
+       "text": "Security Risks: Navigating the threats of personal privacy leakage and the abuse of Deepfake technology.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk582",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk583",
+       "text": "The session will conclude with a forward-looking perspective on how technology can be harnessed for immersive experiences and smart security while maintaining deep educational integrity.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk585",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk586",
+       "text": "Session Highlights:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk588",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk589",
+       "text": "Evolutionary Overview: From public service to a multi-billion dollar professional industry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58c",
+       "text": "Market Insights: Data on the booming demand in third and fourth-tier cities and the rising expectations of post-80s and 90s parents.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58f",
+       "text": "AI Era Strategies: How camp organizers can adapt to the challenges of information overload and career uncertainty.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58i",
+       "text": "Future Trends: The shift toward theme segmentation, standardized regulation, and tech-enabled quality upgrades.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58l",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk58m",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58n",
+       "text": "▶ Video",
+       "marks": [
+        "kkk58m"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58p",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk58r",
+       "_type": "link",
+       "href": "https://youtu.be/BSLdV6e9sfo"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58q",
+       "text": "YouTube link: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk58s",
+       "text": "https://youtu.be/BSLdV6e9sfo",
+       "marks": [
+        "kkk58r"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58v",
+       "text": "A special “Thank you!” to Lucy and Mava for all their help with translations of the slides and the live interpretations in Spanish!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk58x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk58y",
+       "text": "Camps in China: A Personal Journey by Jorgi",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk590",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk591",
+       "text": "In this introductory segment from ICF Academy’s S6E5, Jorgi shares a firsthand account of his journey through the Chinese camp landscape. From early meetings in Mongolia to the founding of major organizations like IDEAS and the CCEA, Jorgi reflects on the “many faces” of camp. Explore how creative site design, international training (ICDC), and a commitment to core principles have shaped a world-class camping culture in China as we look forward to ICC 2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk594",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk595",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk596",
+       "text": "▶ Video",
+       "marks": [
+        "kkk595"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk598",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk599",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk59b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk59c",
+       "text": "33 participants joined for the live episode, from 17 countries (Belgium, Brazil, Canada, China, Greece, Hong Kong, Indonesia, Ireland, Mexico, Nigeria, Peru, Singapore, Spain, Taiwan, Türkiye, United States, Venezuela).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk59e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk59f",
+       "text": "Mean participation time was 51 mins out of 65 mins.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0013.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0014.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0015.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0016.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0017.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0018.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0019.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0020.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0021.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0022.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0023.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0024.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0025.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0026.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0027.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0028.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0029.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0030.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk59z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0031.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0032.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0033.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0034.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0035.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0036.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0037.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0038.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0039.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0040.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5a9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0041.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5aa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0042.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ab",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0043.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ac",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0044.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ad",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/S6-E5-Slides_page-0045.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ae",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5af",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ai",
+       "text": "Congress website: icc2026china.org",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ak",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5am",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5al",
+       "text": "Find ICDC and Trainer ICDC information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5an",
+       "text": "https://icc2026china.org/programs/training",
+       "marks": [
+        "kkk5am"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ap",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5ar",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5aq",
+       "text": "Info on the Congress tours here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5as",
+       "text": "https://icc2026china.org/programs/congressTours",
+       "marks": [
+        "kkk5ar"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5au",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5aw",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5av",
+       "text": "Build your own thanks to camp campaign! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ax",
+       "text": "https://www.thankstocamp.org/",
+       "marks": [
+        "kkk5aw"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5az",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5b1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/business-affiliates/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5b0",
+       "text": "ICF Business Affiliates: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5b2",
+       "text": "https://www.icfconnect.net/membership/business-affiliates/",
+       "marks": [
+        "kkk5b1"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5b4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5b6",
+       "_type": "link",
+       "href": "https://shorturl.at/TuMa3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5b5",
+       "text": "Sign up to the ICF newsletter to receive the recording of this session, as well as the next ICF Newsletter! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5b7",
+       "text": "https://shorturl.at/TuMa3",
+       "marks": [
+        "kkk5b6"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5b9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5bb",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ba",
+       "text": "Support ICF by becoming a member! Start or renew your membership here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5bc",
+       "text": "https://www.icfconnect.net/membership/icf-online-membership-application-form/",
+       "marks": [
+        "kkk5bb"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5be",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5bg",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5bf",
+       "text": "Questions? Email Pablo at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5bh",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk5bg"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5bj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5bl",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/internationalcampingcongress"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5bk",
+       "text": "International Camping Congress Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5bm",
+       "text": "https://www.facebook.com/groups/internationalcampingcongress",
+       "marks": [
+        "kkk5bl"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5bo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5bq",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5bp",
+       "text": "Subscribe to the ICF YouTube channel to be notified when new videos are uploaded:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5br",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkk5bq"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5bt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5bu",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5bv",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5bx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5by",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5bz",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5c1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5c3",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkk5c6",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkk5c9",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkk5cc",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkk5cf",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkk5ci",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkk5cl",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5c2",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5c4",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkk5c3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5c5",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5c7",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkk5c6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5c8",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ca",
+       "text": "#icfconnect",
+       "marks": [
+        "kkk5c9"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5cb",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5cd",
+       "text": "#icfacademy",
+       "marks": [
+        "kkk5cc"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ce",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5cg",
+       "text": "#icfnews",
+       "marks": [
+        "kkk5cf"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ch",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5cj",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkk5ci"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ck",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5cm",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkk5cl"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s6e5-summer-camps-in-china/"
+}

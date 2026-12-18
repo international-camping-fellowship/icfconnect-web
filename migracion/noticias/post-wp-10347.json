@@ -1,0 +1,530 @@
+{
+ "_id": "post-wp-10347",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Uruguay to Host the ICDC for the First Time"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Uruguay será sede del ICDC por primera vez"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "uruguay-icdc-2026"
+ },
+ "publishedAt": "2026-03-28T10:23:10Z",
+ "categories": [
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "We are pleased to announce that the prestigious International Camp Directors Course (ICDC) will arrive in Uruguay in April 2026. Campamento Buscabichos, at its Petrel headquarters in Salinas, will serve as the host site for this world-class training endorsed by the International Camping…"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Nos complace anunciar que el prestigioso International Camp Directors Course (ICDC) llegará a Uruguay en abril de 2026. El Campamento Buscabichos, en su sede Petrel (Salinas), será el anfitrión de esta formación de nivel mundial avalada por la International Camp Fellowship (ICF)."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk54k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk54l",
+       "text": "We are pleased to announce that the prestigious ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54m",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54n",
+       "text": " will arrive in Uruguay in April 2026. Campamento Buscabichos, at its Petrel headquarters in Salinas, will serve as the host site for this world-class training endorsed by the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54o",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54p",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk54r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk54s",
+       "text": "This intensive four-day course (from April 24 to April 27) is specifically designed for camp directors, coordinators, and owners with previous experience who seek to professionalize their management. Through an active and experiential methodology, participants will cover 17 key modules including leadership, risk management, finance, human resources, and program design.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk54u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk54v",
+       "text": "The training will be facilitated by international instructors with extensive careers: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54w",
+       "text": "Dr. Simón Sambrano",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54x",
+       "text": " and Psych. Luis Rivero. Upon completion, attendees will receive an international professional certification, allowing them not only to improve their local operations but also to connect with the global camping community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk54z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk550",
+       "text": "Key Details:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk552",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk553",
+       "text": "Investment",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk554",
+       "text": ": US$ 350 (Early bird registration until March 29).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk556",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk557",
+       "text": "Includes",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk558",
+       "text": ": Accommodation, meals, work materials, and airport transfers.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55b",
+       "text": "Duration",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk55c",
+       "text": ": 45 contact hours.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55f",
+       "text": "Registration",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk55g",
+       "text": ": campamentobuscabichos@gmail.com.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk55j",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY-2026-PROGRAM.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55k",
+       "text": "Find the program .pdf here",
+       "marks": [
+        "kkk55j"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk55n",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY-2026.mp4?_=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55o",
+       "text": "▶ Video",
+       "marks": [
+        "kkk55n"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "es",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk53n",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk53o",
+       "text": "Uruguay será sede por primera vez del Curso Internacional para Directores de Campamentos (ICDC)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk53q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk53r",
+       "text": "Nos complace anunciar que el prestigioso ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk53s",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk53t",
+       "text": " llegará a Uruguay en abril de 2026. El Campamento Buscabichos, en su sede Petrel (Salinas), será el anfitrión de esta formación de nivel mundial avalada por la ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk53u",
+       "text": "International Camp Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk53v",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk53x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk53y",
+       "text": "Este curso intensivo de cuatro días (del 24 al 27 de abril) está diseñado específicamente para directores, coordinadores y propietarios de campamentos con experiencia previa que buscan profesionalizar su gestión. A través de una metodología activa y vivencial, los participantes abordarán 17 módulos clave que incluyen liderazgo, gestión de riesgos, finanzas, recursos humanos y diseño de programas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk540",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk541",
+       "text": "La formación será facilitada por instructores internacionales de gran trayectoria: el ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk542",
+       "text": "Dr. Simón Sambrano",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk543",
+       "text": " y el Psic. Luis Rivero. Al finalizar, los asistentes recibirán una certificación profesional internacional que les permitirá no solo mejorar sus operaciones locales, sino también conectar con la comunidad global de campamentos.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk545",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk546",
+       "text": "Detalles clave:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk548",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk549",
+       "text": "Inversión:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54a",
+       "text": " USS 350 (inscripción temprana hasta el 29 de marzo).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk54c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk54d",
+       "text": "Incluye:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54e",
+       "text": " Alojamiento, comidas, materiales de trabajo y traslados desde el aeropuerto.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk54g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk54h",
+       "text": "Inscripciones:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk54i",
+       "text": " campamentobuscabichos@gmail.com.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk55j",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY-2026-PROGRAM.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55k",
+       "text": "Encuentra aquí el programa en .pdf",
+       "marks": [
+        "kkk55j"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk55n",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY-2026.mp4?_=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55o",
+       "text": "▶ Video",
+       "marks": [
+        "kkk55n"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/uruguay-icdc-2026/"
+}

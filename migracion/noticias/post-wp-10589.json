@@ -1,0 +1,682 @@
+{
+ "_id": "post-wp-10589",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Mongolia 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-mongolia-2026"
+ },
+ "publishedAt": "2026-04-23T16:50:22Z",
+ "categories": [
+  "events",
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "A Century of Camping: ICDC Mongolia 2026 Concludes in Ulaanbaatar The echoes of laughter and the spirit of global collaboration still linger at the International Children’s Complex Nairamdal (ICCN). From April 19–23, 2026, history was made as Mongolia hosted its very first International Camp Directors…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4fd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4fe",
+       "text": "A Century of Camping: ICDC Mongolia 2026 Concludes in Ulaanbaatar",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4fg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4fh",
+       "text": "The echoes of laughter and the spirit of global collaboration still linger at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fi",
+       "text": "International Children’s Complex Nairamdal (ICCN)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fj",
+       "text": ". From ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fk",
+       "text": "April 19–23, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fl",
+       "text": ", history was made as Mongolia hosted its very first ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fm",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fn",
+       "text": ", marking a dual milestone: the professionalization of local camp leadership and the grand ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fo",
+       "text": "100th anniversary",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fp",
+       "text": " of the establishment of children’s camps in Mongolia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4fr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4fs",
+       "text": "A Landmark Celebration",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4fu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4fv",
+       "text": "In a year dedicated to honoring a century of Mongolian camping heritage, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fw",
+       "text": "National Camping Association of Mongolia (NCAM)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fx",
+       "text": ", in partnership with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fy",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4fz",
+       "text": ", brought this world-class training to the heart of Central Asia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4g1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4g2",
+       "text": "The event kicked off with powerful opening addresses that set a tone of pride and progress:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4g4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4g5",
+       "text": "Ms. Tuvshin",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4g6",
+       "text": ", President of the NCAM, highlighted the evolution of Mongolian camps from their humble beginnings to modern-day educational hubs.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4g8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4g9",
+       "text": "Ms. Baljinnyam Bayarsaikhan",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ga",
+       "text": ", Director of the General Authority of Child and Family Development Protection, emphasized the government’s commitment to child safety and development.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4gc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gd",
+       "text": "Tennant Kiu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ge",
+       "text": ", ICF Board Member and ICDC Liaison, officially welcomed Mongolia into the prestigious global network of ICDC host nations.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4gg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gh",
+       "text": "The Program: Global Standards, Local Impact",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4gj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gk",
+       "text": "The ICDC is an intensive, immersive curriculum designed exclusively by the ICF for camp directors and management teams. Over the five-day residency at Nairamdal, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gl",
+       "text": "32 dedicated participants",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gm",
+       "text": " engaged in a rigorous exchange of ideas, focusing on:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4go",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gp",
+       "text": "Risk Management & Safety:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gq",
+       "text": " Protecting the next generation of campers.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4gs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gt",
+       "text": "Program Design:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gu",
+       "text": " Integrating Mongolian culture with modern experiential learning.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4gw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4gx",
+       "text": "Staff Leadership:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gy",
+       "text": " Building resilient teams to guide young minds.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4h0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4h1",
+       "text": "Global Networking:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4h2",
+       "text": " Connecting Ulaanbaatar to a network of over 1,000 alumni worldwide.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4h4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4h5",
+       "text": "“To host the ICDC during our centennial year is not just a celebration of the past, but a bridge to the future. Our directors are now equipped with international certification and a global perspective.” — ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4h6",
+       "text": "NCAM Representative",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4h8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4h9",
+       "text": "Joining the Global Alumni",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4hb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4hc",
+       "text": "By completing this course, the 32 graduates join an elite group of professionals from countries including Canada, Spain, Singapore, and Australia. As they return to their respective camps across the Mongolian steppes and beyond, they carry with them the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4hd",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4he",
+       "text": " spirit and the tools to ensure the next 100 years of camping are even more impactful than the last.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4hg",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk4hh",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/05/ICDC-report-20260419-23-Mongolia.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4hi",
+       "text": "Congratulations to the Class of 2026! (list of participants here)",
+       "marks": [
+        "kkk4hh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-8.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ho",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-5.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-6.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-7.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-9.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ht",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-10.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-11.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-12.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-13.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-14.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-15.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4hz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-16.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-17.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-18.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-19.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-20.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-21.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-22.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-23.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-24.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-25.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4i9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-26.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ia",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-27.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ib",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-28.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ic",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Mongolia-2026-29.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4id",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ie",
+       "text": "#зуслан100 #ThanksToCamp #ICDC #CampProfessional @icf_campingfellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-mongolia-2026/"
+}

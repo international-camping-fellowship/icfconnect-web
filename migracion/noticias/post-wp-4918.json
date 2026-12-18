@@ -1,0 +1,297 @@
+{
+ "_id": "post-wp-4918",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Virtual Winter Tech Camp, a Fresh and Fruitful Experience"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "virtual-winter-tech-camp-a-fresh-and-fruitful-experience"
+ },
+ "publishedAt": "2021-05-11T13:26:21Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/TECH-CAMP-WEBSITE-HEADER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Youth Development Center, YourAward and Sun Yat-sen University in China reached an agreement to collaborate and provide programs and service to youth and young people towards cultivating their scientific and technological literacy, leadership and team spirit. Two sessions of virtual camp were delivered over the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkj0e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0f",
+       "text": "Youth Development Center, YourAward and Sun Yat-sen University in China reached an agreement to collaborate and provide programs and service to youth and young people towards cultivating their scientific and technological literacy, leadership and team spirit.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0i",
+       "text": "Two sessions of virtual camp were delivered over the Chinese New Year break: (January 28 – February 1 and February 4 – February 8).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0k",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0l",
+       "text": "Tech Camp participation:",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0o",
+       "text": "Over 600 campers from high schools and middle schools all over China joined the online camps and 80 staff were involved in delivering the program.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0r",
+       "text": "Yet again it was evident that young people can benefit from camp for their growth and for the mental and emotional health.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0t",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0u",
+       "text": "Keeping the Camp Feeling:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0x",
+       "text": "In the design of this program, the general structure of the in-person camp program was preserved and many camp elements were included. A professional camp team created the program, referring to the camp program as they developed ideas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj10",
+       "text": "Participants were “campers”, the organizing staff “counselors” and the program itself “Virtual Tech Camp”.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj12",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj13",
+       "text": "There was an opening ceremony, virtual camp tour, gathering of all campers, optional activities, presentations and sharing, closing ceremony – just like an in-person camp.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj15",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj16",
+       "text": "Staff training before the launch was based upon the materials and documents from an established training program for camp counselors.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj18",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj19",
+       "text": "‘Camp-in-a-box’ packages with the necessary materials were sent to campers and counselors before the start of the program.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj1b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj1c",
+       "text": "Instead of “teaching” and directing the campers using a traditional school method, the counselors provided support and guidance to campers attending the activities, thus contributing to the feeling of camp.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj1e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj1f",
+       "text": "Emphasis was given to team work, self-presentation and self-discovery, which made the campers and counselors realize the value of camp from this experience.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj1h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj1i",
+       "text": "Parents, counselors and campers were very satisfied with the program and gave very positive feedback.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj1k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj1l",
+       "text": "Specifically, the parents asked for more programs like this; the counselors said they learned a lot and improved their own leadership during the experience; and the campers said the program was great fun, helped them build self-confidence, provided a sense of purpose and generated new friendships.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj1p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/program-schedule.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj1t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/materials.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj1x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/get-to-work.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj24",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/counselors-daily-log.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj28",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/delivering-the-tech-course.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/virtual-winter-tech-camp-a-fresh-and-fruitful-experience/"
+}

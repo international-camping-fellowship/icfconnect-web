@@ -1,0 +1,544 @@
+{
+ "_id": "post-wp-7591",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC In Guangzhou China – November 2018"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-china-nov-2018"
+ },
+ "publishedAt": "2018-11-05T20:55:48Z",
+ "categories": [
+  "icdc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-China-2018_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkknjl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknjm",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkknjq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/01/ICDC-Guangzhou-China-2018-3.jpg",
+     "alt": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers."
+    },
+    {
+     "_type": "block",
+     "_key": "kkknjs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknjt",
+       "text": "Date",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkknju",
+       "text": ": 1 – 4 November 2018 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknjv",
+       "text": "Venue",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkknjw",
+       "text": ": Guangzhou, China ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknjx",
+       "text": "Language of Instruction",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkknjy",
+       "text": ": Chinese",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknk0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknk1",
+       "text": "Trainers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknk3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknk4",
+       "text": "Hank Yap · Lead Trainer · Malaysia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknka",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknkb",
+       "text": "Andrew McGuckian · Lead Trainer · Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknkh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknki",
+       "text": "Tennant Kiu · Lead Trainer · Singapore",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknkp",
+       "text": "封欣茹Ruth Feng · Trainer · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknkv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknkw",
+       "text": "王启波Wang Qi Bo · Trainer · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknl2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknl3",
+       "text": "Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknl5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknl6",
+       "text": "陈茂铭 CHEN Maoming · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknla",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknlb",
+       "text": "邱炜 QIU Wei (Alex) · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknlf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknlg",
+       "text": "朱晓涛 ZHU Xiaotao · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknlk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknll",
+       "text": "王惠文 WANG Huiwen Kevin · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknlp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknlq",
+       "text": "姜晶 JIANG Jing Leona · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknlu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknlv",
+       "text": "王颖 WANG Ying Vivian · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknlz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknm0",
+       "text": "罗丹 LUO Dan Crystal · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknm4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknm5",
+       "text": "李海波 LI Haibo Kyle · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknm9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknma",
+       "text": "姜鹏 JIANG Peng Fritz · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknme",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknmf",
+       "text": "陈冲 CHEN Chong · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknmj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknmk",
+       "text": "贾珂 Jia Ke Jake · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknmo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknmp",
+       "text": "侯沐天HOU Mutian Joey · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknmt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknmu",
+       "text": "刘静岚 LIU Jinglan · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknmy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknmz",
+       "text": "化若蘅 HUA Ruoheng · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknn3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknn4",
+       "text": "彭润鑫 PENG Runxin Ric · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknn8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknn9",
+       "text": "王树 WANG Shu Warda · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknnd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknne",
+       "text": "李秋婷 LI Qiuting Cicy · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknni",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknnj",
+       "text": "李文意 LI Wenyi Amy · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknnn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknno",
+       "text": "潘淑开 PAN Shukai Sunny · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknns",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknnt",
+       "text": "范继平 FAN Jiping Fiona · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknnx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknny",
+       "text": "韩磊 HAN Lei Stone · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkno2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkno3",
+       "text": "胡斌 HU Bin · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkno7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkno8",
+       "text": "金晓友 JIN Xiaoyou · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkknoi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Guangzhou-China-2018-2.jpg",
+     "alt": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers."
+    },
+    {
+     "_type": "image",
+     "_key": "kkknom",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Guangzhou-China-2018-1.jpg",
+     "alt": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers."
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-china-nov-2018/"
+}

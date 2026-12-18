@@ -1,0 +1,332 @@
+{
+ "_id": "post-wp-14235",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Camping Fellowship Selects Querétaro, Mexico to Host ICC2029"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-selects-mexico-to-host-icc2029"
+ },
+ "publishedAt": "2026-11-09T13:44:45Z",
+ "categories": [
+  "association-news",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2029-MEXICO.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "International Camping Fellowship Announces Querétaro, Mexico as Host for the 14th International Camping Congress (ICC2029) CHONGLI, CHINA — November 9, 2026 — The International Camping Fellowship (ICF) is proud to announce that the vibrant city of Querétaro, Mexico, will host the 14th International Camping Congress…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkkd3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkd4",
+       "text": "International Camping Fellowship Announces Querétaro, Mexico as Host for the 14th International Camping Congress (ICC2029)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkd6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkd7",
+       "text": "CHONGLI, CHINA — November 9, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkd8",
+       "text": " — The International Camping Fellowship (ICF) is proud to announce that the vibrant city of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkd9",
+       "text": "Querétaro, Mexico",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkda",
+       "text": ", will host the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdb",
+       "text": "14th International Camping Congress (ICC2029)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdc",
+       "text": " in November 2029. The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdd",
+       "text": "Asociación Mexicana de Campamentos (AMC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkde",
+       "text": " will serve as the official host and organizer for this premier global gathering of outdoor education and camp professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdh",
+       "text": "The milestone was formalized during the 13th International Camping Congress (ICC2026) in China, where leadership representatives from both the ICF and the AMC signed a Memorandum of Understanding (MoU). The partnership was officially unveiled to the global camp community on stage during the ICC2026 Closing Ceremony on November 9, 2026. In a moving symbolic moment, ICC2026 Organizing Committee President ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdi",
+       "text": "Alex Wang",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdj",
+       "text": " passed the iconic ICF Butterfly to the ICC2029 organizers, marking the official transition to the next chapter of the global camp movement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdm",
+       "text": "The ICF extends its deepest gratitude to Alex Wang and the entire Chinese organizing committee for hosting an extraordinary and inspiring ICC2026, setting a remarkable standard of hospitality and collaboration as the torch passes to Mexico.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdp",
+       "text": "Held every three years, the International Camping Congress brings together camp directors, outdoor educators, youth development specialists, researchers, and suppliers from dozens of countries to share best practices, explore emerging trends, and strengthen international connections.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkds",
+       "text": "ICC2029 marks a triumphant return to Mexico, building on a proven legacy following the tremendous success of ICC2014 in Mexico City. Situated in the heart of Mexico, Querétaro is a premier hub for the country’s camping industry, surrounded by numerous established camps, rich cultural heritage, and diverse natural landscapes—making it an ideal and authentic setting for the global camp community to gather.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdv",
+       "text": "“The signing of this MoU represents a wonderful continuation of our global journey,” said ICF leadership. “Passing the ICF Butterfly from China to Querétaro underscores the truly international spirit of the Fellowship. Having seen Mexico’s passion and organizational excellence firsthand in 2014, we have full confidence in the Asociación Mexicana de Campamentos to deliver an unforgettable, innovative, and welcoming congress in November 2029.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdy",
+       "text": "Representatives from the AMC expressed their enthusiasm for welcoming the world back to Mexico, noting that preparations in Querétaro will focus on fostering meaningful connections, experiential learning, and showcasing the warmth and hospitality of Mexican camp culture.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkke0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkke2",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAAJzUcYobDJqzoUsa9yYquz4en3d28C0RE_PlmAGQCoYltZGTCHruHvsSj_SpZV7WqijeUd6tHOYjNt9Y_FrVZ_YL8wQ2crFK6nJlLKSxTgbQ87BwGLJBbpF_EoZEIc-99Vr9pHYrPZE4T_gvZPo4H6G_fR--eXMIGBT7qzvJNOGxe6xeHiXY7tha1WXQt83t_rBFlgwK6E7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkke1",
+       "text": "Further details regarding the exact dates, congress theme, venue highlights, and early registration timelines for ICC2029 will be announced in the coming months. To be the first to receive updates, speaker announcements, and registration news, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkke3",
+       "text": "subscribe to the official ICF Newsletter",
+       "marks": [
+        "kkkke2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkke4",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkke8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-47.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkec",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-46.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkeg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-110.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkken",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-111.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkker",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-112.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkev",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-113.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkf2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-115.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkf6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-116.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-117.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-118.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-119.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-120.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-121.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-selects-mexico-to-host-icc2029/"
+}

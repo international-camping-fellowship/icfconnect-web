@@ -1,0 +1,522 @@
+{
+ "_id": "post-wp-10645",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Australia 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-australia-2026"
+ },
+ "publishedAt": "2026-04-17T07:10:50Z",
+ "categories": [
+  "association-news",
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-Australia-2026-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "RECAP: The 2026 International Camp Directors Course Australia Four Days of Connection and Leadership at Camp Cottermouth The 2026 International Camp Directors Course (ICDC) has officially concluded! From April 14–17, camp leaders from across Australia gathered near Canberra for four days of intensive learning, professional…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4k7",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4k8",
+       "text": "RECAP: The 2026 International Camp Directors Course Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ka",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4kb",
+       "text": "Four Days of Connection and Leadership at Camp Cottermouth",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4kd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ke",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kf",
+       "text": "2026 International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kg",
+       "text": " has officially concluded! From ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kh",
+       "text": "April 14–17",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ki",
+       "text": ", camp leaders from across Australia gathered near Canberra for four days of intensive learning, professional growth, and industry networking.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4kk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4kl",
+       "text": "The Australian Camps Association hosted participants from three different states at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4km",
+       "text": "Camp Cottermouth",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kn",
+       "text": ". This year’s ICDC brought an incredible energy to the program, proving once again that the camping industry is stronger when we learn together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4kp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4kq",
+       "text": "The Highlights",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ks",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4kt",
+       "text": "The ICDC is a globally recognized intensive, and this year did not disappoint. Over the course of the week, participants tackled ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ku",
+       "text": "17 core topics",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kv",
+       "text": " vital to successful camp management, including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4l0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4l1",
+       "text": "Operations & Safety:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4l3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4l4",
+       "text": "Navigating modern risk management.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4lb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4lc",
+       "text": "Leadership:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4le",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4lf",
+       "text": "Best practices for staff recruitment and training.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4lm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ln",
+       "text": "Programming:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4lp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4lq",
+       "text": "Creating impactful experiences for the next generation of campers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4lx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ly",
+       "text": "Business Growth:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4m0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4m1",
+       "text": "Financial and marketing strategies for the outdoor sector.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4m5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4m6",
+       "text": "More importantly, the course allowed industry colleagues to step away from their daily operations to build ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4m7",
+       "text": "lasting connections",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4m8",
+       "text": " that will support their professional journeys for years to come.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ma",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4mb",
+       "text": "A Heartfelt Thank You",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4md",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4me",
+       "text": "This event wouldn’t have been possible without our dedicated facilitators and the warm hospitality of the team at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mf",
+       "text": "Camp Cottermouth",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mg",
+       "text": ". Thank you for being such generous hosts to our 2026 participants!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4mi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4mj",
+       "text": "Join the Next ICDC",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ml",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4mm",
+       "text": "If you missed out this year, it’s never too early to plan for the future. ICDC is the premier certification for anyone serious about a career in camp management.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4mo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4mt",
+       "_type": "link",
+       "href": "mailto:info@auscamps.asn.au"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4mp",
+       "text": "Express your interest for the next course:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mq",
+       "text": " Contact ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mr",
+       "text": "Jess",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ms",
+       "text": ", ACA Events & Communications Manager, at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mu",
+       "text": "info@auscamps.asn.au",
+       "marks": [
+        "kkk4mt"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4mv",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4mx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4mz",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/events/icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4my",
+       "text": "For more details on what the course entails, visit our website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4n0",
+       "text": "auscamps.asn.au/events/icdc",
+       "marks": [
+        "kkk4mz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-1A.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-1B.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-1C.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-2A.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-2B.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4n7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-AUS-3.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-australia-2026/"
+}

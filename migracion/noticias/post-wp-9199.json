@@ -1,0 +1,275 @@
+{
+ "_id": "post-wp-9199",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC China November 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-china-nov-2025"
+ },
+ "publishedAt": "2025-09-12T12:29:03Z",
+ "categories": [
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/ICDC-CHINA-NOV-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The global camp community is looking ahead to the upcoming International Camp Directors’ Course (ICDC), which is scheduled to take place from November 9th to 13th, 2025, in Guangzhou, China. This highly anticipated event offers a prime opportunity for camp professionals to enhance their skills…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7y2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7y3",
+       "text": "The global camp community is looking ahead to the upcoming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y4",
+       "text": "International Camp Directors’ Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y5",
+       "text": ", which is scheduled to take place from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y6",
+       "text": "November 9th to 13th, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y7",
+       "text": ", in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y8",
+       "text": "Guangzhou, China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y9",
+       "text": ". This highly anticipated event offers a prime opportunity for camp professionals to enhance their skills and expand their global network.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7yb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7yc",
+       "text": "The course, which will be instructed in both ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yd",
+       "text": "Chinese and English with Chinese translation",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ye",
+       "text": ", is led by a distinguished international faculty. The lead trainers are ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yf",
+       "text": "Tennant Kiu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yg",
+       "text": " (Singapore), ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yh",
+       "text": "Simon Sambrano",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yi",
+       "text": " (Venezuela), and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yj",
+       "text": "Brendan Smith",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yk",
+       "text": " (Australia). They will be joined by trainer ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yl",
+       "text": "Ruth Feng",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ym",
+       "text": " (China), ensuring a rich blend of global and local expertise.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7yo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7yp",
+       "text": "The ICDC curriculum is a professional development course for camp managers, directors, and other experienced administrative staff. It covers 17 core modules on camp management, providing participants with a comprehensive and interactive learning experience. The course aims to foster an exchange of successful international practices while adapting to local cultural contexts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7yr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ys",
+       "text": "This training is not only about learning new skills but also about building a stronger community of professionals. Attendees will have the chance to connect with peers, share knowledge, and develop lasting relationships that will strengthen the camp industry as a whole.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7yu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7yw",
+       "_type": "link",
+       "href": "mailto:tkiu@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7yv",
+       "text": "To host an ICDC, email Tennant Kiu at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yx",
+       "text": "tkiu@icfconnect.net",
+       "marks": [
+        "kkk7yw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7yz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7z0",
+       "text": "This video provides an overview of the ICDC, highlighting its purpose and how it helps camp leaders grow professionally.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7z3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7z4",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7z5",
+       "text": "▶ Video",
+       "marks": [
+        "kkk7z4"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-china-nov-2025/"
+}

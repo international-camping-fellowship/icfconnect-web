@@ -1,0 +1,509 @@
+{
+ "_id": "post-wp-11414",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Torchbearer Relay Stop #1: Anhui Province"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "torchbearer-relay-1-anhui"
+ },
+ "publishedAt": "2026-05-10T18:12:52Z",
+ "categories": [
+  "events",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/TORCHBEARER-ARTICLE-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3gt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gu",
+       "text": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across China to experience the ICC2026 Torchbearer Program firsthand. This special series of articles follows his journey from province to province, offering an insider’s look at how Chinese camp professionals are blending rich cultural heritage, diverse landscapes, and innovative educational models to shape the future of camp education. Join us as we trace the steps of the Torchbearer Relay, celebrating the local leadership and unique youth experiences paving the way to the Congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gx",
+       "text": "Torchbearer Relay Stop #1: Anhui Province",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h0",
+       "text": "The camp industry in China is emerging from a long history of tourism and study tours by families, groups, and students. Consequently, the term “camp education” is one that is easily understood in China. The term is also gaining popularity in other countries as we begin to articulate the learning opportunities that camp truly provides for children and young people beyond simple recreation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3h2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h3",
+       "text": "One excellent example of this model took place in Anhui Province over the May holiday break. Traveling by bus from Hefei to Qianshan, we joined a group of children, parents, and counselors under the leadership of Super Torchbearer, Dingfan. An experienced camp director and study tour operator, Dingfan gathered a dedicated group of fellow professionals to organize and oversee a complex, interwoven program that beautifully combined ceremony, intangible cultural heritage experiences, history, and physical activity. Most of the program took place in and around the stunning Tianzhushan UNESCO Global Geopark.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3h5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h6",
+       "text": "Upon our arrival at a recreational campground for a two-night stay, the children quickly dispersed to set up their tents before gathering for supper. The following morning, the entire group headed to a historic site in the nearby town of Qianshan, where the formal Torchbearer Relay ceremony took place. Local officials were in attendance alongside colorful reenactors dressed in traditional Ming Dynasty attire. Following the requisite speeches and photos, the children set off on a cultural and historical scavenger hunt that involved artwork, exploration, and lively interaction with the historic reenactors along a nearby heritage street.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3h8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h9",
+       "text": "After lunch, we visited a massive camp education and study tour complex: the Qianshan Comprehensive Practice Education Camp, which is capable of hosting 1,000 children in residence at one time. The practical education portion of this complex spans five floors of activity classrooms, offering learning opportunities on everything from rocketry and robotics to flower arrangement and civil emergency awareness. The children settled into two of these rooms to try their hand at working with clay. This pottery experience was the perfect prelude to our next stop of the day—the historic Doumu Pottery Kilns. Doumu pottery boasts a history reaching back 6,000 years, and the site is famous for its Dragon Kiln, which stretches to an incredible length of 100 meters.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hc",
+       "text": "From this hands-on pottery experience, the camp moved to a more rural setting where local entrepreneurs hosted the children with treats and activities before their return to camp. After supper, the campers were treated to a traditional puppet show and live Chinese opera, with local townsfolk joining in to enjoy the performances. The themes of these shows beautifully introduced topics that would be central to the following day’s activities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3he",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hf",
+       "text": "The next morning, the group packed up for a short journey to a small rural village at the foot of Tianzhushan, where the campers spent the day interacting with villagers and learning about everything from gardening and foraging to fireflies and sustainability. The village is currently being developed as a permanent site for camp activities, as well as a firefly research program.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hi",
+       "text": "Following lunch, the campers built traditional lanterns and parade items. They dressed in traditional costumes and learned firsthand some of the physical skills associated with Chinese opera performances.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hl",
+       "text": "After supper, the entire group gathered in the village square for a spectacular, torchlit Dragon Dance Parade through the streets, with the children proudly carrying their handmade parade items. The procession included a massive fireworks display before the Dragon entered a Ming Dynasty heritage building to symbolically scare away bad luck. As the parade made its way back to the central village square, the villagers surprised everyone by bringing out eight large Chinese drums, delivering a rousing performance as the campers marched the fiery dragon around the square one last time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ho",
+       "text": "The next day marked the final leg of the “Intangible Cultural Heritage Camp Experience” as we moved directly to the foot of Tianzhushan. Tianzhushan Mountain, known as the “Heavenly Pillar,” is a giant granite block rising almost 1,500 meters above the valley floor. The peak is approached by a cable lift from one of three directions, but reaching the very top is far from an easy trip. It requires navigating kilometers of glass walkways, twisting trails, and seemingly countless stone steps that lead through historic routes and past the beautiful Liandan (Alchemy) Lake. We enjoyed breathtaking views at every turn until the group finally stood on Tianchi Peak, looking across at the majestic Sky Pillar itself. The journey back down was just as spectacular—and thankfully, somewhat easier on the legs!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hr",
+       "text": "The Qianshan Intangible Cultural Heritage Camp Experience may not look like an ordinary camp by some traditional Western standards, but its potential is impossible to ignore. Its unique blend of culture, history, and nature—coupled with deep immersion and active education—provided a wonderful opportunity for both personal and community growth. Parents loved seeing their children so fully engaged, and the children returned home with a camp full of memories and new friendships that they will carry forward into their lives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ht",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hu",
+       "text": "There is still so much more to see and do at camps in China!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hz",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hx",
+       "text": "Learn more about ICC 2026 and register here:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3hy",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3i0",
+       "text": "https://icc2026china.org/",
+       "marks": [
+        "kkk3hz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3i2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3i3",
+       "text": "Next stop: Guangzhou",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3i6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3i7",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3i8",
+       "text": "▶ Video",
+       "marks": [
+        "kkk3i7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ia",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115540_801.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ib",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115544_137.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ic",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115546_721.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3id",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115549_393.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ie",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115552_037.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3if",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115554_848.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ig",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115557_444.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ih",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115600_863.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ii",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115603_827.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ij",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115606_365.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ik",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115609_059.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3il",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115612_385.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3im",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115615_317.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3in",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115618_294.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3io",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115621_095.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ip",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115624_073.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115627_774.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ir",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115630_625.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3is",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115632_749.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3it",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115635_241.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115638_098.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115640_707.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115644_387.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ix",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115647_291.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115650_887.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3iz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115654_023.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115657_248.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115700_240.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115703_903.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115708_018.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115711_113.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115713_875.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115719_585.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115722_488.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3j8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_115725_713.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/torchbearer-relay-1-anhui/"
+}

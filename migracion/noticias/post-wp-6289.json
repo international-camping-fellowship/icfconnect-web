@@ -1,0 +1,179 @@
+{
+ "_id": "post-wp-6289",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "“Let’s live!” – A children’s Online Meeting"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "lets-live"
+ },
+ "publishedAt": "2022-05-10T08:39:00Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/05/let-live-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Russian Federal Children’s Centres Artek, Orlyonok, Ocean, and Smena together with national partner-centres Zubryonok (Belarus), Baldauren (Kazakhstan), Children of Mongolia and Russian movement of schoolchildren from Sevastopol (Crimea) gathered together to share stories about children, whose social initiatives had actually changed the world. All in…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfiq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfir",
+       "text": "Russian Federal Children’s Centres Artek, Orlyonok, Ocean, and Smena together with national partner-centres Zubryonok (Belarus), Baldauren (Kazakhstan), Children of Mongolia and Russian movement of schoolchildren from Sevastopol (Crimea) gathered together to share stories about children, whose social initiatives had actually changed the world. All in all, 200 children took part in the event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfiu",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/05/6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfiw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfix",
+       "text": "“In modern times, it is very important for us to talk about those who are able to express their willingness to help others selflessly. If children get to know such people among their peers, it shows them that we might change the world on our own initiative every day. The stories we have heard today really inspire positive changes, help us to believe in our own strength and in the importance of good deeds. We should all look up to the best and take an example from those who, in difficult times, showed the most powerful personal qualities — honor, courage and indomitable spirit,” Alexander Dzheus, the director of Russian Children’s Centre Orlyonok, said.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfj0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/05/4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfj2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfj3",
+       "text": "During the online meeting, the children discussed the importance of children’s initiative, and also talked about peers whose initiatives helped make the world a better and kinder place. For example, the campers from Artek recalled the story of an American schoolgirl Samantha Smith, who became the youngest goodwill ambassador. In November 1982, ten-year-old Samantha wrote a letter to the Soviet leader Yuriy Andropov to find out why the relations between the United States and the USSR were being so tense. Her act gave rise to the warming of relations between the United States and the USSR.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfj5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfj6",
+       "text": "The campers of Baldauren introduced the winner of the essay contest “A world without nuclear weapons” Akmaral Manapova. The girl had received an award at the hands of the mayor of Nagasaki city (Japan) Tomihisa Taue.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfj8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfj9",
+       "text": "The campers from the Russian Children’s Centre Smena presented a story about Katya Lycheva, a Soviet schoolgirl who visited the USA in 1986 with a “peace mission”. The girl met with the USA President Ronald Reagan. That trip was widely covered by the Soviet media.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfjb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfjc",
+       "text": "The children also learned about such children-heroes as Boyan Slat, Ryan Hreljak, Davaasuren Huchitbaatar, Roman Kogodovsky.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfje",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfjf",
+       "text": "“I was talking about Lilia Glushko from the Republic of Crimea, a camper of the 2019 “Warm Hearts” session. I was impressed by her story. The girl became an author of a project aimed at preserving the memory of the heroes who died in the II World War. It’s great to know that Lilia Glushko is also an Orlyonok camper, like me. I am glad that camp is a place to host such initiative young people, who have an active civil position from a young age. This really gives us an inspiration for achievements, and fills us with confidence that everyone is able to contribute to the establishment of peace, harmony and the habit of mutual assistance between people,” Yana Efimovskaya, an Orlyonok camper, said.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfjh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfji",
+       "text": "At the end of the meeting, the children proposed to post stories on social networks under the hashtag #MyBeautifulHomeland.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfjm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/05/1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfjq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/05/2.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/lets-live/"
+}

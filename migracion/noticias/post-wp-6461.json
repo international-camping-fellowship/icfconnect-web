@@ -1,0 +1,782 @@
+{
+ "_id": "post-wp-6461",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S3 E1 – Let’s Talk: Celebrate and Commiserate about Summer"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s3-e1-lets-talk-celebrate-and-commiserate-about-summer"
+ },
+ "publishedAt": "2022-10-27T12:24:23Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/S3-E1-ICF-WEBSITE-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Session Description Let’s talk about last summer.  Join in a discussion facilitated by Ruby Compton to explore the successes and challenges of summer 2022.  We will share in breakout rooms about campers, staff, program, marketing and more, then join back together to hear reports from…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkf51",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf52",
+       "text": "Session Description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf54",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf55",
+       "text": "Let’s talk about last summer. Join in a discussion facilitated by Ruby Compton to explore the successes and challenges of summer 2022. We will share in breakout rooms about campers, staff, program, marketing and more, then join back together to hear reports from the room hosts. Thanks to camp we can celebrate and learn.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf57",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf58",
+       "text": "Running camp is hard. Today you can share what made your summer difficult or what is creating stress for you as you think about next summer in a judgment-free zone. And you can share among peers who have a unique understanding of the struggles of the work we do.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5a",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5b",
+       "text": "Speakers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5e",
+       "text": "Ruby Compton and our worldwide community",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5h",
+       "text": "Date",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5k",
+       "text": "October 25, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5n",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf5o",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5p",
+       "text": "▶ Video",
+       "marks": [
+        "kkkf5o"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5s",
+       "text": "About Ruby",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5v",
+       "text": "Ruby Compton has worked over fifteen years in the outdoor industry in summer camp and environmental education. She has special interests in work cultures, staff training and development, productivity, and systems and processes. Ruby presents at conferences around the world and is one of the hosts of the staff training podcast Camp Code.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf5x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf5y",
+       "_type": "link",
+       "href": "http://www.rubyoutdoors.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf5z",
+       "text": "www.rubyoutdoors.com",
+       "marks": [
+        "kkkf5y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf61",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf62",
+       "_type": "link",
+       "href": "http://camphacker.tv/camp-code"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf63",
+       "text": "http://camphacker.tv/camp-code",
+       "marks": [
+        "kkkf62"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf65",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf66",
+       "_type": "link",
+       "href": "http://www.womenincamping.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf67",
+       "text": "www.womenincamping.com",
+       "marks": [
+        "kkkf66"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf69",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6a",
+       "text": "Some statistics:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6d",
+       "text": "10 countries participated: (Canada, China, Greece, Japan, Mexico, Mongolia, Russia, USA, Venezuela, Vietnam)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6g",
+       "text": "75% of the participants said the they loved this episode!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6j",
+       "text": "75% of the participants said that this session was relevant to their job.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6m",
+       "text": "75% of the participants said that they will be able to use what they learned.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6p",
+       "text": "When asked about a short impression of the session, we got the following answers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6u",
+       "text": "All we have the same troubles around the world",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf6y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf6z",
+       "text": "Interesting to see how we share similar difficulties.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf73",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf74",
+       "text": "Huge experience of English-speaking opportunities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf78",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf79",
+       "text": "I felt closer to camp leaders from around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7c",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7d",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7f",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf7h",
+       "_type": "link",
+       "href": "http://www.icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7g",
+       "text": "International Camping Congress website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf7i",
+       "text": "www.icc2023spain.org",
+       "marks": [
+        "kkkf7h"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7k",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf7m",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7l",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf7n",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkf7m"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7p",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7q",
+       "text": "ICF social media",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7s",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf7u",
+       "_type": "link",
+       "href": "http://www.icfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7t",
+       "text": "ICF website:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf7v",
+       "text": " www.icfconnect.net",
+       "marks": [
+        "kkkf7u"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf7x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf7z",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf7y",
+       "text": "ICF Connect members’ area:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf80",
+       "text": " www.myicfconnect.net",
+       "marks": [
+        "kkkf7z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf82",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf84",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf83",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf85",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkf84"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf87",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf88",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf89",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8c",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf8d",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8g",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf8h",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8k",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf8l",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8o",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf8p",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8s",
+       "text": "ICF Membership",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8u",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf8w",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf8v",
+       "text": "Support ICF with a one to three-year individual or camp membership: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf8x",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkf8w"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf8z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf91",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf90",
+       "text": "For membership related questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf92",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkf91"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf94",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/S3E1-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf95",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/S3E1_25OCT2022_CCaboutSummer-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf96",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/S3E1_25OCT2022_CCaboutSummer-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf97",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf98",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf99",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/S3E1_25OCT2022_CCaboutSummer-5.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s3-e1-lets-talk-celebrate-and-commiserate-about-summer/"
+}

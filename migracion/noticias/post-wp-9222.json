@@ -1,0 +1,312 @@
+{
+ "_id": "post-wp-9222",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – September 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "presidents-remarks-sept-2025"
+ },
+ "publishedAt": "2025-09-19T13:16:07Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/presidents-remarks-Sept-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, With summer in the Northern Hemisphere coming to an end, we celebrate the thousands of camps across the world that have just completed another remarkable season. From Canada to Mexico, Russia to Australia, and every country in between, the stories and friendships…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7u7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7u8",
+       "text": "Dear ICF Friends,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7uc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/Αρχείο-εικόνας-WhatsApp-2025-09-17-στις-19.56.23_e63ce7c0.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7uf",
+       "text": "Mexican Camps Association’s former President and ICF Board Member, Genaro Ortiz Tirado, recently visited ICF President Fahrettin Gözet in Türkiye. It was a wonderful reunion that highlighted the strong connections within the ICF community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7uh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ui",
+       "text": "With summer in the Northern Hemisphere coming to an end, we celebrate the thousands of camps across the world that have just completed another remarkable season. From Canada to Mexico, Russia to Australia, and every country in between, the stories and friendships created this summer remind us once again of the power of camp to inspire, connect, and transform lives. Thank you to every director, staff member, volunteer, and camper who made this season unforgettable.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7uk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ul",
+       "text": "This August, I was especially honored to join Murat Gözet, President of the Turkish Camps Association, in presenting the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7um",
+       "text": "ICF Butterfly Award",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7un",
+       "text": " to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7uo",
+       "text": "Professor Şükrü Hatun",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7up",
+       "text": " during the Type 1 Diabetes Family Camp in Türkiye. Prof. Hatun’s lifelong commitment to children and families living with diabetes is a shining example of how the camp spirit can extend far beyond summer. His leadership reminds us that camp is not only about fun and friendship, but also about creating healthier, more compassionate communities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ur",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7us",
+       "text": "Looking ahead, we are excited to share important updates from within the ICF community:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7uu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7uv",
+       "text": "ICDC China (November 2025):",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7uw",
+       "text": " Preparations are well underway for the International Camp Directors’ Course in Guangzhou, where global and local trainers will come together to share best practices and strengthen our profession.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7uy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7uz",
+       "text": "ICF Academy Season 6 (October 2025):",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7v0",
+       "text": " Our online learning community continues with new workshops that highlight the diversity and creativity of camps around the world.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7v2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7v3",
+       "text": "ICC 2026 in China:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7v4",
+       "text": " The countdown continues to the 13th International Camping Congress at Thaiwoo Ski Resort. Stay tuned for registration details and early bird opportunities. At the same time, we have opened the call for bids for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7v5",
+       "text": "ICC 2029",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7v6",
+       "text": " – an opportunity for a national camp association to host the world’s largest campfire.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7v8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7v9",
+       "text": "I also want to recognize the important gatherings happening within our national associations, such as the Mexican Camp Directors’ Gathering and the Australian Camps Association’s National Conference. These events strengthen not only local communities but also the global fabric of our fellowship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vc",
+       "text": "Finally, in this issue, you’ll also find a moving story about Samantha Smith, whose courage and curiosity remind us that even one young voice can build bridges and change history. It is a powerful reminder of why we do what we do: to give young people the chance to imagine, connect, and create a better world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ve",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vf",
+       "text": "As we move into a new season, let us carry forward the joy of summer and the momentum of our community. I encourage each of you to renew your membership, engage with ICF Academy, and share your stories so we can continue to shine a light on the power of camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vi",
+       "text": "With gratitude and hope,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vl",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7vm",
+       "text": "\n President, International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/presidents-remarks-sept-2025/"
+}

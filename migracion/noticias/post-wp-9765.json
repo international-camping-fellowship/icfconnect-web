@@ -1,0 +1,662 @@
+{
+ "_id": "post-wp-9765",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S6E3: Leading Under Pressure: A Global Masterclass in Crisis Management"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s6e3-leading-under-pressure"
+ },
+ "publishedAt": "2026-01-27T20:00:05Z",
+ "categories": [
+  "academy"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/ICF-ACADEMY-S6E3-WEBSITE-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "S6E3: Leading Under Pressure: A Global Masterclass in Crisis Management January 27, 2026 @8am ET Email info@icfconnect.net for the zoom link to this session Description: How do you lead when the unexpected strikes? Join us for an exclusive look behind the curtain at how camp…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5uw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ux",
+       "text": "S6E3: Leading Under Pressure: A Global Masterclass in Crisis Management",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5uz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5v0",
+       "text": "January 27, 2026 @8am ET",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5v2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5v4",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5v3",
+       "text": "Email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5v5",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk5v4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5v6",
+       "text": " for the zoom link to this session",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5v8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5v9",
+       "text": "Description:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5va",
+       "text": " How do you lead when the unexpected strikes? Join us for an exclusive look behind the curtain at how camp leaders navigate the complex “triple threat” of political shifts, economic instability, and natural disasters. This session features a high-level panel of global camp professionals who will share their battle-tested strategies for maintaining operational excellence during the most challenging circumstances. To conclude, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vb",
+       "text": "Tony Tan (Singapore)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vc",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vd",
+       "text": "Dr. Simon Sambrano (Venezuela)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ve",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vf",
+       "text": "Carolina Fleix-Wright (Spain)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vg",
+       "text": " will lead an interactive discussion, offering personal insights into what works when the stakes are high and the path forward is unclear.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5vj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5vk",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5vl",
+       "text": "▶ Video",
+       "marks": [
+        "kkk5vk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5vn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5vo",
+       "text": "Find the presentation slides here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5vs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/S6E3-post-BANNER-COVER-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5vu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5vv",
+       "text": "Facilitator:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5vx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5vy",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5vz",
+       "text": " – Canada – Camp Owner/Director",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5w1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5w2",
+       "text": "Gabrielle has combined her passion for education, as well as her experience as the director of Camp Ouareau, an all-girls summer camp, to develop a wide range of educational and developmental programs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5w4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5w5",
+       "text": "She has consulted with several organizations such as",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5w7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5w8",
+       "text": "The International Camping Fellowship",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5wb",
+       "text": "Concordia University, and,",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5we",
+       "text": "NASA,",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5wh",
+       "text": "providing expertise on creating positive community dynamics, geared toward setting up frameworks that support creative learning and diverse thinking.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5wk",
+       "text": "Since completing her B.A. in Human Relations at Concordia University, Gabrielle has become a world traveler, sharing these values and programs with an internationally diverse audience, including a recent TEDx talk about ‘What it means to be smart’.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5wn",
+       "text": "Featured Panelists",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5wq",
+       "text": "Tony Tan (Singapore)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5wr",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ws",
+       "text": "CEO, Innotrek Pte Ltd",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5wt",
+       "text": " Tony is an accomplished leader in the outdoor education and sports sectors. He notably navigated Innotrek through the global pandemic while prioritizing staff welfare and maintaining organizational stability. Beyond his corporate role, Tony serves as the President of the Outdoor Learning & Adventure Education Association and is a member of Singapore’s National Outdoor Adventure Education Council (MCCY). A certified behavioral consultant, he combines operational expertise with a passion for fostering industry standards across the Asia-Pacific region.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5wv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ww",
+       "text": "Carolina Fleix-Wright (Spain)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5wx",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5wy",
+       "text": "Co-Owner & Director, English Summer S.A.",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5wz",
+       "text": " Carolina oversees one of Spain’s premier camp organizations, managing four properties that serve over 21,000 students annually. A specialist in language immersion and international education, she is a foundational figure in the Spanish camping industry, having helped establish ANEACAMP (Spanish National Association of Camps) in response to an industry-wide crisis of need during the COVID pandemic.. She currently serves as the Congress Liaison on the International Camping Fellowship (ICF) Board, leveraging her deep experience in large-scale management to foster global community connections.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5x1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5x2",
+       "text": "Dr. Simon Sambrano (Venezuela)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5x3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5x4",
+       "text": "Director & Owner, Iguanas Outdoor Education",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5x5",
+       "text": " With over 25 years of industry experience, Dr. Sambrano brings a unique perspective as both a General Surgeon and a global Leadership Consultant. He has impacted over 50,000 participants across four continents, specializing in technology detox programs and social-emotional learning. As an ICF Board Member and ICDC Lead Trainer, Dr. Sambrano focuses on providing professional mentorship and elevating industry standards for developing camping organizations worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5x7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5x8",
+       "text": "A special “Thank you!” to Lucy and Mave for all their help with translations of the slides and the live interpretations in Spanish!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xb",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xe",
+       "text": "89 participants joined for the live episode, from 17 countries (Belgium, Canada, China, Colombia, France, Greece, Indonesia, Ireland, Japan, Mexico, Peru, Portugal, Russia, Singapore, Türkiye, United States, Venezuela).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xh",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xk",
+       "text": "Congress website: icc2026china.org",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5xo",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xn",
+       "text": "Find ICDC and Trainer ICDC information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5xp",
+       "text": "https://icc2026china.org/programs/training",
+       "marks": [
+        "kkk5xo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5xt",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xs",
+       "text": "Info on the Congress tours here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5xu",
+       "text": "https://icc2026china.org/programs/congressTours",
+       "marks": [
+        "kkk5xt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5xw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5xy",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/business-affiliates/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5xx",
+       "text": "ICF Business Affiliates: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5xz",
+       "text": "https://www.icfconnect.net/membership/business-affiliates/",
+       "marks": [
+        "kkk5xy"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5y1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5y3",
+       "_type": "link",
+       "href": "https://shorturl.at/TuMa3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5y2",
+       "text": "Sign up to the ICF newsletter to receive the recording of this session, as well as the next ICF Newsletter! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5y4",
+       "text": "https://shorturl.at/TuMa3",
+       "marks": [
+        "kkk5y3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5y8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/S6E3-post-BANNER-WITH-TIMES.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s6e3-leading-under-pressure/"
+}

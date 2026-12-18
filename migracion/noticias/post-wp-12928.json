@@ -1,0 +1,220 @@
+{
+ "_id": "post-wp-12928",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "TAC 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "tac-2026"
+ },
+ "publishedAt": "2026-09-20T17:17:06Z",
+ "categories": [
+  "association-news",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-2026-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Taller Anual de Campamentos (TAC) 2026, hosted by the Asociación Mexicana de Campamentos (AMC), concluded on September 19, 2026, in San Miguel de Allende. Positioned as the premier annual gathering for Mexico’s organized camping sector, this year’s event centered on the core theme “Campamento…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk22y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk22z",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk230",
+       "text": "Taller Anual de Campamentos (TAC) 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk231",
+       "text": ", hosted by the Asociación Mexicana de Campamentos (AMC), concluded on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk232",
+       "text": "September 19, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk233",
+       "text": ", in San Miguel de Allende. Positioned as the premier annual gathering for Mexico’s organized camping sector, this year’s event centered on the core theme ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk234",
+       "text": "“Campamento Seguro”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk235",
+       "text": " (Safe Camp), emphasizing that operational safety begins with every individual staff member and leader.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk237",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk238",
+       "text": "The gathering featured special international representation with the attendance of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk239",
+       "text": "Pablo Casas Alatriste",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk23a",
+       "text": ", President-Elect of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk23b",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk23c",
+       "text": ". Throughout the event, camp directors, staff, and outdoor education professionals gathered to exchange best practices through specialized workshops, practical training, and keynote sessions focused on risk management, camper safety, and emergency protocols. TAC 2026 served as a key platform for strengthening standards across participating organizations and reinforcing the collective commitment to delivering safe, high-quality outdoor experiences nationwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-2026.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Pablo-at-the-TAC.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/directors-retreat.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAC-3.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/tac-2026/"
+}

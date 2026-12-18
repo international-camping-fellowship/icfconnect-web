@@ -1,0 +1,380 @@
+{
+ "_id": "post-wp-4776",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "National Outdoor Education Conference 2021 – Australia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "national-outdoor-education-conference-2021"
+ },
+ "publishedAt": "2021-04-23T10:26:21Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/NOEC-2021-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The National Outdoor Education Conference (known as NOEC) will be hosted in NSW in 2021, its 21st year of being held since its inception. The venue is the beautiful Fairmont Resort and Spa in Leura, located within the spectacular Blue Mountains. Jointly hosted by Outdoors NSW…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjca",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjcb",
+       "text": "The National Outdoor Education Conference (known as NOEC) will be hosted in NSW in 2021, its 21st year of being held since its inception.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjcd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjce",
+       "text": "The venue is the beautiful ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjcf",
+       "text": "Fairmont Resort and Spa in Leura",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjcg",
+       "text": ", located within the spectacular Blue Mountains.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjci",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjcj",
+       "text": "Jointly hosted by Outdoors NSW & ACT and Outdoor Education Australia, this jam-packed event will reconnect the industry to strive for success as we join together on the same issues and challenges. The theme of Reconnecting for the Future aims at uniting efforts and voice to make a difference.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjcn",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/National-Outdoor-Education-Conference-2021-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjcp",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkjcq",
+       "_type": "link",
+       "href": "https://www.outdoorsnswact.org/noec-program"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjcr",
+       "text": "THE PROGRAM",
+       "marks": [
+        "kkkjcq",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjcs",
+       "text": " SUMMARY",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjcu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjcv",
+       "text": "Tuesday 28th September",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjcx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjcy",
+       "text": "– Registration starts at 12pm",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjd0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjd1",
+       "text": "– Niche area workshops with leaders in the field",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjd3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjd4",
+       "text": "– Conference commences at 3:30pm with Afternoon Tea",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjd6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjd7",
+       "text": "– Welcome to Country and keynote address",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjd9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjda",
+       "text": "– Welcome Cocktail Party",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdd",
+       "text": "​",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjde",
+       "text": "Wednesday 29th September",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdh",
+       "text": "– Full-day Conference with incredible keynote speakers and thought generating case studies and discussions",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdk",
+       "text": "– Followed by the Celebratory Dinner",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdn",
+       "text": "​Thursday 30th September",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdr",
+       "text": "– Full-day Conference, again with incredible keynotes and topics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdu",
+       "text": "– The National Awards presentation and Closing Ceremony",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjdw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjdx",
+       "text": "​",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjdy",
+       "text": "Friday 1st October",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkje0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkje1",
+       "text": "– Outdoors in Practise – choose from passive or active activities that will each have their own lessons and innovations to share with attendees.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkje3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkje4",
+       "_type": "link",
+       "href": "https://www.outdoorsnswact.org/noec2021"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkje5",
+       "text": "https://www.outdoorsnswact.org/noec2021",
+       "marks": [
+        "kkkje4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkje8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/National-Outdoor-Education-Conference-2021.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/national-outdoor-education-conference-2021/"
+}

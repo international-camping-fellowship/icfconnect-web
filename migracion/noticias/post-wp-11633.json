@@ -1,0 +1,982 @@
+{
+ "_id": "post-wp-11633",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Torchbearer Relay Stop #3: Yulin, Shaanxi Province"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "torchbearer-relay-3-yulin"
+ },
+ "publishedAt": "2026-05-12T06:58:33Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-ARTICLE-3-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk37x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37y",
+       "text": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across China to experience the ICC2026 Torchbearer Program firsthand. This special series of articles follows his journey from province to province, offering an insider’s look at how Chinese camp professionals are blending rich cultural heritage, diverse landscapes, and innovative educational models to shape the future of camp education. Join us as we trace the steps of the Torchbearer Relay, celebrating the local leadership and unique youth experiences paving the way to the Congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk380",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk381",
+       "text": "Torchbearer Relay Stop #3: Yulin, Shaanxi Province",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk383",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk384",
+       "text": "Yulin, Shaanxi is a remarkable city for many reasons. Historically, it served as a vital garrison town at the edge of the empire and a major strategic outpost along the Ming Dynasty’s Great Wall. Just a few kilometers north of the city lies the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk385",
+       "text": "Zhenbeitai Fortress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk386",
+       "text": ", a beautifully preserved four-story watchtower. Standing at its summit, it is easy to imagine ancient soldiers scanning the dry northern landscape for approaching riders, while simultaneously overseeing the bustling commercial trade in the walled market below—historically known as the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk387",
+       "text": "Hongshan Market",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk388",
+       "text": " (the Horse Trade Market).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38b",
+       "text": "Today, the region is also celebrated as a flagship success story of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38c",
+       "text": "“Great Green Wall.”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38d",
+       "text": " Through a monumental, region-wide commitment to forestry and agriculture, what was once a harsh, desert climate has been transformed. Driven by immense investments of time and resources from schoolchildren, families, corporations, and the regional government, this former desert has been converted into a productive, livable green space ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38e",
+       "text": "three times the size of Greater London",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38f",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38h",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38i",
+       "text": "The Rise of China’s Camp Industry",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38l",
+       "text": "History and culture are the bedrock of Chinese society, with preservation, education, exploration, and tourism serving as the primary engines of regional development. Study tours, camp-based learning, and youth camps have become major vehicles for achieving these educational objectives. Consequently, the Chinese camp industry is receiving a level of media attention, policy support, and academic research that would be the envy of many countries around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38o",
+       "text": "Future Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38p",
+       "text": " is a prime example of this momentum. Built on the site of a rural village just outside Yulin, this wonderful project is operated by Shaanxi’s Super Torchbearer, Guan Feifei. In just a few short years, the project has expanded local waterways, repurposed original village buildings, established green play spaces, and implemented highly successful camp programs. Today, students and visitors explore these vibrant green spaces almost continuously, learning new skills and forging new relationships during both day and residential stays.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38s",
+       "text": "A Confluence of Academia and Industry",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38v",
+       "text": "Amidst the historic village millstones that still dot the campus, new forests are growing and a vibrant camp community is thriving.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38y",
+       "text": "During my visit, we gathered for a series of presentations and milestone events. Alongside Mr. Guan, the gathering hosted an impressive cohort of local leadership:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk390",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk391",
+       "text": "The Dean of the School of Management (Yulin University)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk393",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk394",
+       "text": "The Director of the Yuyang District Cultural and Tourism Bureau",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk396",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk397",
+       "text": "The Director of the Yuyang District Education and Sports Bureau",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk399",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39a",
+       "text": "The President of the Yulin City Tourism Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39d",
+       "text": "Postgraduate students from Yulin University’s School of Tourism",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39g",
+       "text": "A major highlight was when Dean Kangxiong of Yulin University’s School of Management officially recognized Future Camp with a plaque, designating it a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39h",
+       "text": "“Postgraduate Practice Teaching Base.”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39i",
+       "text": " This partnership bridges academic research with industry practice. Beyond generating fresh data, it will cultivate a pipeline of trained professionals and specialized talent to advance camp education throughout Shaanxi and Northwest China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39l",
+       "text": "Following the formal presentations and interviews, we settled into an intimate circle chat to discuss the profound impact of the camp experience on personal development and the vision required to bring such camps to life.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39n",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39o",
+       "text": "Global Connections and Local Hospitality",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39r",
+       "text": "Camp is a universal language. This truth is never more evident than when watching camp-aged children running joyfully through Future Camp. Their fascination with the old man from another country—",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39s",
+       "text": "“Ca-Na-Da”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39t",
+       "text": "—was matched only by my own fascination with how rapidly a camp environment can unlock pure, unadulterated joy in children.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39w",
+       "text": "I cannot share the story of this visit without emphasizing the extraordinary kindness and hospitality I encountered at every turn in China—but particularly in Yulin. While the camp itself was a masterclass for those of us from international camping backgrounds, the surrounding region offers an unforgettable cultural tapestry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39z",
+       "text": "Unmissable Cultural Highlights",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3a1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3a2",
+       "text": "The Ancient City Pedestrian Street:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a3",
+       "text": " A evening stroll down this two-kilometer historic avenue is magical. Far from a mere tourist trap, it is a bustling, community-driven commercial street. Here, friendly merchants sell fresh produce, local artisans display intangible cultural heritage skills, and welcoming restaurateurs serve incredible Shaanxi cuisine. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a4",
+       "text": "(Be sure to try local specialties like ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a5",
+       "text": "Pin San Xian",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a6",
+       "text": ", ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a7",
+       "text": "Youxuan",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a8",
+       "text": ", and the famous ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3a9",
+       "text": "Yulin Tofu",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3aa",
+       "text": "!)",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ab",
+       "text": " The street is crowned by towering, majestic gates and flanked by historic side alleys, making it particularly enchanting beneath the evening lights.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ad",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ae",
+       "text": "Hongshixia (Red Stone Gorge):",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3af",
+       "text": " Tucked away just a few kilometers outside the city, this hidden gem cuts dramatically through a river valley. The gorge is famous for hundreds of ancient cliff-face inscriptions, grottoes, and shrines carved directly into the red rock. As the sun sets, the iron oxide in the stone catches the light, making the canyon walls appear to glow from within.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ai",
+       "text": "The Shanbei Folk Song Museum:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3aj",
+       "text": " This massive, world-class institution is the first museum in China dedicated exclusively to Northern Shanxi folk music. It features spectacular design, interactive audio tours, and deep historical galleries. The absolute highlight? As you are guided through the different eras—from ancient work songs and village festival music to modern adaptations—live artists suddenly step out from the exhibits to sing iconic, powerful ballads that match the gallery you are standing in. It is absolutely brilliant.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3al",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3am",
+       "text": "The Verdict",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ao",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ap",
+       "text": "For camp professionals worldwide, the directive is simple:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ar",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3as",
+       "text": "Come for the Congress. Come for the Camps. Come for the Cuisine. Come for the Communities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3au",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3av",
+       "text": "For many, a trip to China is a once-in-a-lifetime journey, and you must make the absolute most of it. As for me, I have never visited a place in China that I wouldn’t happily return to in a heartbeat.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ax",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ay",
+       "text": "Next stop:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3az",
+       "text": " Chengdu, Sichuan (Panda Country!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3b2",
+       "text": "Previous stops:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3b6",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wandering-canadian/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3b5",
+       "text": "Un Canadien errant (A wandering Canadian): ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3b7",
+       "text": "https://www.icfconnect.net/wandering-canadian/",
+       "marks": [
+        "kkk3b6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3bb",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-1-anhui/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ba",
+       "text": "Torchbearer Relay Stop #1: Anhui Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bc",
+       "text": "https://www.icfconnect.net/torchbearer-relay-1-anhui/",
+       "marks": [
+        "kkk3bb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3be",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3bg",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bf",
+       "text": "Torchbearer Relay Stop #2: Guangdong Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bh",
+       "text": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/",
+       "marks": [
+        "kkk3bg"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3bl",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-3-yulin/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bk",
+       "text": "Torchbearer Relay Stop #3: Yulin, Shaanxi Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bm",
+       "text": "https://www.icfconnect.net/torchbearer-relay-3-yulin/",
+       "marks": [
+        "kkk3bl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3bq",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3br",
+       "text": "▶ Video",
+       "marks": [
+        "kkk3bq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173739_710.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173742_076.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173744_676.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173747_869.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173750_213.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3by",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173752_966.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173758_635.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173800_990.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173804_525.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173807_686.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173811_653.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173815_148.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173817_894.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173820_746.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173824_168.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173826_938.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3c9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173830_204.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ca",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173833_391.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173840_265.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173843_732.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173846_529.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ce",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173849_468.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173852_089.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173854_647.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ch",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173857_631.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ci",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173900_221.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173902_813.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ck",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_173910_077.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/torchbearer-relay-3-yulin/"
+}

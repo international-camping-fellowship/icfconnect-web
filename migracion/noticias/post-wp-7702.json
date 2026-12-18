@@ -1,0 +1,209 @@
+{
+ "_id": "post-wp-7702",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Training Workshop in Mongolia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "international-training-workshop-in-mongolia"
+ },
+ "publishedAt": "2024-03-01T16:35:10Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Nairamdal_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "International Training Workshop for Camp Educators SOCIAL RESPONSIBILITY: MAKING A DIFFERENCE TO THE WORLD Venue: International Children’s.Complex” Nairamdal” Website: nairamdal.mn Theme: Social Responsibility: Make a difference in the world Dates: 8 May, 2024 Participation fee: US$400. It includes accommodation at Nairamdal, meals, camp tour and sightseeing…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbly",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblz",
+       "text": "International Training Workshop for Camp Educators",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbm1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbm2",
+       "text": "SOCIAL RESPONSIBILITY: MAKING A DIFFERENCE TO THE WORLD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbm4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbm5",
+       "text": "Venue: International Children’s.Complex” Nairamdal”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbm7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbm9",
+       "_type": "link",
+       "href": "http://nairamdal.mn"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbm8",
+       "text": "Website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbma",
+       "text": "nairamdal.mn",
+       "marks": [
+        "kkkbm9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbmc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmd",
+       "text": "Theme: Social Responsibility: Make a difference in the world",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbmf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmg",
+       "text": "Dates: 8 May, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbmi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmj",
+       "text": "Participation fee: US$400. It includes accommodation at Nairamdal, meals, camp tour and sightseeing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbml",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmm",
+       "text": "Organizers: The National Camping Association of Mongolia International Children’s Complex” Nairamdal”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbmo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmp",
+       "text": "International Children’s Complex Nairamdal invites you to the International Training Workshop for camp educators that will take place on 8th May, 2024 at the International Children’s Complex Nairamdal in Mongolia. It’s going to be fun-filled, informative celebratory and they would be honored to have you there!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbmt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbmu",
+       "text": "Join us in fostering a sense of social responsibility and collaboration among camp educators worldwide. Together, let’s make a difference to the world!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbn2",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/03/Nairamdal-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbn6",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/03/Nairamdal-2.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/international-training-workshop-in-mongolia/"
+}

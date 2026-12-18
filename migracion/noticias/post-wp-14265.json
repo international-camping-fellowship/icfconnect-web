@@ -1,0 +1,1776 @@
+{
+ "_id": "post-wp-14265",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Bringing Camp to Life: ICC 2026 Qilu Regional Event & YAA Summit"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2026-qilu-event-yaa-summit"
+ },
+ "publishedAt": "2026-11-05T19:30:45Z",
+ "categories": [
+  "events",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/QILU-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camp community gathered for the 13th International Camping Congress (ICC 2026), delegates enjoyed an extraordinary prelude to the main event through a series of immersive pre-Congress programs across China. Among the most anticipated highlights was the Qilu Regional Event & YAA Values…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk14b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14c",
+       "text": "As the global camp community gathered for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14d",
+       "text": "13th International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14e",
+       "text": ", delegates enjoyed an extraordinary prelude to the main event through a series of immersive pre-Congress programs across China. Among the most anticipated highlights was the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14f",
+       "text": "Qilu Regional Event & YAA Values Ambassador Summit",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14g",
+       "text": ", held from November 3 to 5, 2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk14i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14j",
+       "text": "Set against the rich cultural backdrop of Shandong Province—the historic heart of Qilu culture—this exclusive pre-Congress program brought together a multi-national cohort of camp leaders, educators, and youth development professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk14l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14m",
+       "text": "Immersive Exploration at G Camp",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk14o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14p",
+       "text": "Special heartfelt thanks go to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14q",
+       "text": "G Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14r",
+       "text": " in Weifang, Shandong Province, for hosting this remarkable gathering. G Camp provided a world-class setting that perfectly blended innovative camp education models with rich local heritage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk14t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14u",
+       "text": "During their time at G Camp, international participants experienced firsthand how modern camp education thrives in China. The program featured:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk14w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk14x",
+       "text": "Behind-the-Scenes Operations:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk14y",
+       "text": " In-depth site visits and professional exchanges exploring leading Chinese camp practices and curriculum design.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk150",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk151",
+       "text": "Technology & Innovation:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk152",
+       "text": " Insightful excursions showcasing connections with cutting-edge regional developments and tech enterprises.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk154",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk155",
+       "text": "Cultural Immersion:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk156",
+       "text": " Traditional activities celebrating the deep-rooted culture and heritage of Shandong Province, demonstrating how camp programs weave seamlessly into local community identity.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk158",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk159",
+       "text": "Empowering Global Youth: The YAA Values Ambassador Summit",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk15b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk15f",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/youth-achievement-award/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk15c",
+       "text": "A cornerstone of the gathering was the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15d",
+       "text": "YAA Values Ambassador Summit",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15e",
+       "text": ", spotlighting the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15g",
+       "text": "Youth Achievement Award (YAA)",
+       "marks": [
+        "strong",
+        "kkk15f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15h",
+       "text": "—a transformative youth development initiative endorsed by the International Camping Fellowship (ICF).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk15j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk15k",
+       "text": "Grounded in the philosophy of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15l",
+       "text": "“Bring Camp to Life,”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15m",
+       "text": " the YAA program empowers young people to cultivate character, leadership, resilience, and global citizenship through their camp experiences, translating those vital lessons into everyday life. The summit served as a dynamic platform for global leaders to exchange ideas, share best practices, and lay the groundwork for expanding values-based youth development frameworks worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk15o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk15p",
+       "text": "Onward to Thaiwoo for ICC 2026",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk15r",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk15t",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026-concludes/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk15s",
+       "text": "Following an unforgettable three days of professional dialogue, cultural discovery, and relationship-building in Shandong, the participants transitioned directly to Thaiwoo Resort. There, they joined hundreds of global peers to participate as official delegates at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15u",
+       "text": "ICC2026 Main Congress",
+       "marks": [
+        "strong",
+        "kkk15t"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk15v",
+       "text": "—carrying forward the insights, partnerships, and inspirations sparked during their time at G Camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk15y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk15z",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk160",
+       "text": "▶ Video",
+       "marks": [
+        "kkk15z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk165",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04776-452-opq5169468424.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk168",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk169",
+       "text": "DSC04776-452-opq5169468424",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk16i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04791-466-opq5169468495.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk16l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk16m",
+       "text": "DSC04791-466-opq5169468495",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk16v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04794-468-opq5169501014.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk16y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk16z",
+       "text": "DSC04794-468-opq5169501014",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk178",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04796-470-opq5169459906.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk17b",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk17c",
+       "text": "DSC04796-470-opq5169459906",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk17l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04806-476-opq5169468530.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk17o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk17p",
+       "text": "DSC04806-476-opq5169468530",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk17y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04809-478-opq5169487554.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk181",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk182",
+       "text": "DSC04809-478-opq5169487554",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk18b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04820-488-opq5169468577.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk18e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk18f",
+       "text": "DSC04820-488-opq5169468577",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk18o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04828-496-opq5169459988.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk18r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk18s",
+       "text": "DSC04828-496-opq5169459988",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk191",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04847-506-opq5169487684.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk194",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk195",
+       "text": "DSC04847-506-opq5169487684",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk19e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04854-510-opq5169501162.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk19h",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk19i",
+       "text": "DSC04854-510-opq5169501162",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk19r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04860-514-opq5169468665.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk19u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk19v",
+       "text": "DSC04860-514-opq5169468665",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1a4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04868-521-opq5169501199.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1a7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1a8",
+       "text": "DSC04868-521-opq5169501199",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ah",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04884-535-opq5169501237.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ak",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1al",
+       "text": "DSC04884-535-opq5169501237",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1au",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04885-536-opq5169520110.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ax",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ay",
+       "text": "DSC04885-536-opq5169520110",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1b7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04888-538-opq5169520111.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ba",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1bb",
+       "text": "DSC04888-538-opq5169520111",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1bk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04897-546-opq5169470915.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1bn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1bo",
+       "text": "DSC04897-546-opq5169470915",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1bx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04907-555-opq5169522370.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1c0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1c1",
+       "text": "DSC04907-555-opq5169522370",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ca",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04949-588-opq5169490142.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1cd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ce",
+       "text": "DSC04949-588-opq5169490142",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1cn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04975-609-opq5169503556.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1cq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1cr",
+       "text": "DSC04975-609-opq5169503556",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1d0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04977-611-opq5169503568.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1d3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1d4",
+       "text": "DSC04977-611-opq5169503568",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1dd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04978-612-opq5169503569.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1dg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1dh",
+       "text": "DSC04978-612-opq5169503569",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1dq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04993-626-opq5169471068.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1dt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1du",
+       "text": "DSC04993-626-opq5169471068",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1e3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04994-627-opq5169490237.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1e6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1e7",
+       "text": "DSC04994-627-opq5169490237",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1eg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04998-629-opq5169503583.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ej",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ek",
+       "text": "DSC04998-629-opq5169503583",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1et",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05008-638-opq5169522544.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ew",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ex",
+       "text": "DSC05008-638-opq5169522544",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1f6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05020-647-opq5169471152.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1f9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1fa",
+       "text": "DSC05020-647-opq5169471152",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1fj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05022-649-opq5169503640.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1fm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1fn",
+       "text": "DSC05022-649-opq5169503640",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1fw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05031-655-opq5169490306.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1fz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1g0",
+       "text": "DSC05031-655-opq5169490306",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1g9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05035-659-opq5169522602.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1gc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gd",
+       "text": "DSC05035-659-opq5169522602",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1gm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05046-669-opq5169490345.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1gp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gq",
+       "text": "DSC05046-669-opq5169490345",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1gz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05057-678-opq5169471253.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1h2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1h3",
+       "text": "DSC05057-678-opq5169471253",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1hc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05066-687-opq5169471276.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1hf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1hg",
+       "text": "DSC05066-687-opq5169471276",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1hp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05075-696-opq5169471300.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1hs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ht",
+       "text": "DSC05075-696-opq5169471300",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1i2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05081-702-opq5169522740.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1i5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1i6",
+       "text": "DSC05081-702-opq5169522740",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1if",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05088-709-opq5169490466.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ii",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ij",
+       "text": "DSC05088-709-opq5169490466",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1is",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05095-715-opq5169522780.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1iv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1iw",
+       "text": "DSC05095-715-opq5169522780",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1j5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05105-725-opq5169471408.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1j8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1j9",
+       "text": "DSC05105-725-opq5169471408",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ji",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05108-727-opq5169471409.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jm",
+       "text": "DSC05108-727-opq5169471409",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1jv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05126-741-opq5169522864.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jz",
+       "text": "DSC05126-741-opq5169522864",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1k8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC05154-767-opq5169503954.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1kb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1kc",
+       "text": "DSC05154-767-opq5169503954",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1kl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03845-184-opq5166045981.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ko",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1kp",
+       "text": "DSC03845-184-opq5166045981",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ky",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03852-190-opq5166065061.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1l1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1l2",
+       "text": "DSC03852-190-opq5166065061",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1lb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03857-194-opq5166037328.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1le",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1lf",
+       "text": "DSC03857-194-opq5166037328",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1lo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03883-215-opq5166037767.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1lr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ls",
+       "text": "DSC03883-215-opq5166037767",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1m1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03888-220-opq5166037872.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1m4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1m5",
+       "text": "DSC03888-220-opq5166037872",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1me",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03898-228-opq5166038063.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1mh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1mi",
+       "text": "DSC03898-228-opq5166038063",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1mr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03900-230-opq5166065953.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1mu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1mv",
+       "text": "DSC03900-230-opq5166065953",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1n4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03902-232-opq5166038130.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1n7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1n8",
+       "text": "DSC03902-232-opq5166038130",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1nh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03917-opq5166755203.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1nk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1nl",
+       "text": "DSC03917-opq5166755203",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1nu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03919-opq5166774869.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1nx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ny",
+       "text": "DSC03919-opq5166774869",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1o7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03921-opq5166755243.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1oa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ob",
+       "text": "DSC03921-opq5166755243",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ok",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03923-opq5166774918.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1on",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1oo",
+       "text": "DSC03923-opq5166774918",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ox",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03970-opq5166755700.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1p0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1p1",
+       "text": "DSC03970-opq5166755700",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1pa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03971-opq5166775384.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1pd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1pe",
+       "text": "DSC03971-opq5166775384",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1pn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC03983-opq5166755789.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1pq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1pr",
+       "text": "DSC03983-opq5166755789",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1q0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04088-opq5166756675.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1q3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1q4",
+       "text": "DSC04088-opq5166756675",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1qd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04103-opq5166776456.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1qg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qh",
+       "text": "DSC04103-opq5166776456",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1qq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04106-opq5166756842.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1qt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qu",
+       "text": "DSC04106-opq5166756842",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1r3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04112-opq5166776559.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1r6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1r7",
+       "text": "DSC04112-opq5166776559",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1rg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04129-opq5166757041.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rk",
+       "text": "DSC04129-opq5166757041",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1rt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04137-opq5166776772.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rx",
+       "text": "DSC04137-opq5166776772",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1s6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04173-opq5166757534.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1s9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1sa",
+       "text": "DSC04173-opq5166757534",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1sj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/DSC04188-opq5166757691.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1sm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1sn",
+       "text": "DSC04188-opq5166757691",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1sw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/GABZ.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1sz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1t0",
+       "text": "GABZ",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1t9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/Image_20261103084130_52_56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1td",
+       "text": "Image_20261103084130_52_56",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1tm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/Image_20261104083535_110_56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1tq",
+       "text": "Image_20261104083535_110_56",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1tz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/Image_20261104091358_112_56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1u2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1u3",
+       "text": "Image_20261104091358_112_56",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1uc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/Image_20261104172221_130_56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1uf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ug",
+       "text": "Image_20261104172221_130_56",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1up",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/Image_20261104172231_132_56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1us",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ut",
+       "text": "Image_20261104172231_132_56",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2026-qilu-event-yaa-summit/"
+}

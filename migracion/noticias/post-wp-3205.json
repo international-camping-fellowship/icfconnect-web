@@ -1,0 +1,89 @@
+{
+ "_id": "post-wp-3205",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Russian Camps Appeal to Government – Update"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "russian-camps-appeal-to-government-update"
+ },
+ "publishedAt": "2020-04-20T22:47:01Z",
+ "categories": [
+  "association-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "This update is on the current state of affairs and represents the response from the Russian Government in regards to supporting Camps from CoVID-19. The following update has been provided by Valery Dolgikh, ICF Russia Ambassador and the report was filed on April 18, 2020…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmym",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmyo",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/04/Russia-2020-04-18-1.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmyn",
+       "text": "This update is on the current state of affairs and represents the response from the Russian Government in regards to supporting Camps from CoVID-19. The following update has been provided by Valery Dolgikh, ICF Russia Ambassador and the report was filed on April 18, 2020. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmyp",
+       "text": "Update Response from Russia",
+       "marks": [
+        "kkkmyo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmyu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmyv",
+       "_type": "link",
+       "href": "https://icfconnect.net/news/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmyw",
+       "text": "Back to ICF News",
+       "marks": [
+        "strong",
+        "kkkmyv"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/russian-camps-appeal-to-government-update/"
+}

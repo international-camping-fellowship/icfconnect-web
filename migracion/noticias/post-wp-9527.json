@@ -1,0 +1,491 @@
+{
+ "_id": "post-wp-9527",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – November 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "presidents-remarks-nov-2025"
+ },
+ "publishedAt": "2025-11-17T09:03:41Z",
+ "categories": [
+  "association-news",
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/presidents-remarks-NOV-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, As summer now sits behind us and the global camp community enters a new season of preparation, our focus naturally turns toward what lies ahead — especially the road to ICC 2026. This past month has been an exciting milestone on that…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk6oo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6op",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6or",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6os",
+       "text": "As summer now sits behind us and the global camp community enters a new season of preparation, our focus naturally turns toward what lies ahead — especially the road to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ot",
+       "text": "ICC 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ou",
+       "text": ". This past month has been an exciting milestone on that journey.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6oy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/PRESIDENTS-REMARKS-nov-2025.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6p0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6p1",
+       "text": "From ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p2",
+       "text": "3–12 November",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p3",
+       "text": ", the ICF Board members conducted an official visit to China. Our first stop was the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p4",
+       "text": "ICC 2026 venue",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p5",
+       "text": ", including the Taiwoo Resort congress area and convention center. We held extensive meetings with the top executives of Thaiwoo Resort, and I must say: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p6",
+       "text": "their commitment, vision, and support for ICC 2026 are truly remarkable",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6p7",
+       "text": ". Their readiness gives us great confidence that this congress will be one of the most memorable in ICF’s history.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6p9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6pa",
+       "text": "Our second stop took us to Weifang, Shandong for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pb",
+       "text": "ICC 2026 Exchange Event and Forum at G Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pc",
+       "text": ". The energy we experienced there was incredible. The G Camp team, educators, and participants from across China showed tremendous enthusiasm for international collaboration.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6pg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ph",
+       "text": "Their passion for camp education reaffirmed the importance of building bridges and learning from one another.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6pk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6pl",
+       "text": "We concluded our visit at the 9th Annual CCEA Camp Education Conference, organized by our partners CCEA at – the official host association of ICC 2026 — and graciously hosted by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pm",
+       "text": "Will Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pn",
+       "text": ". Being together with hundreds of camp professionals from all over China was both inspiring and deeply encouraging. Their dedication to advancing the camp movement gives us great optimism for the Congress to come.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6pp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6pt",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6pq",
+       "text": "We left China with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pr",
+       "text": "new friendships, meaningful conversations, unforgettable experiences, and a powerful sense of hope",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ps",
+       "text": " for the upcoming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pu",
+       "text": "International Camping Congress, 6–10 November 2026",
+       "marks": [
+        "kkk6pt",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6pv",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6px",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6py",
+       "text": "IMPORTANT ANNOUNCEMENT",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6q0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6q1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026-registration-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6q2",
+       "text": "Registrations",
+       "marks": [
+        "kkk6q1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q3",
+       "text": " for ICC 2026 are now ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q4",
+       "text": "open",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q5",
+       "text": ", and a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q6",
+       "text": "super early-bird rate",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q7",
+       "text": " is available ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q8",
+       "text": "only until November 30th",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6q9",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6qb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6qc",
+       "text": "Please note that these fees ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qd",
+       "text": "include the full congress program AND accommodation",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qe",
+       "text": "—a rare opportunity for our members around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6qg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6qi",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6qh",
+       "text": "I encourage all of you to visit the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qj",
+       "text": "ICC2026 website",
+       "marks": [
+        "kkk6qi"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qk",
+       "text": ", secure your spot, and take advantage of this limited-time offer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6qo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6qp",
+       "text": "It is heartwarming to see strong international interest already coming from every region. We believe that ICC 2026 will be a major moment for global learning, sharing, and building meaningful business and educational connections with China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6qs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6qt",
+       "text": "As we approach ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qu",
+       "text": "Thanksgiving, Christmas, and the New Year",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6qv",
+       "text": ", I want to extend my warmest wishes to each of you. May the final weeks of 2025 be filled with good health, meaningful work, and joyful moments with loved ones.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6qx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6qy",
+       "text": "With appreciation and excitement for the year ahead,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6r0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6r1",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6r2",
+       "text": "\n President, International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/presidents-remarks-nov-2025/"
+}

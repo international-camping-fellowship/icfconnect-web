@@ -1,0 +1,272 @@
+{
+ "_id": "post-wp-5812",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Morio Chen (1945-2020)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "morio-chen"
+ },
+ "publishedAt": "2022-01-10T16:47:40Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Morio-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF friends will note with sadness the passing or an inspirational leader and colleague, Professor Morio Chen. With his roots deeply embedded in scouting and a strong commitment to camping, Morio represented Taiwan camping on the international scene. In collaboration with Professor Fumio Morooka, then…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkg8c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg8d",
+       "text": "ICF friends will note with sadness the passing or an inspirational leader and colleague, Professor Morio Chen. With his roots deeply embedded in scouting and a strong commitment to camping, Morio represented Taiwan camping on the international scene. In collaboration with Professor Fumio Morooka, then President of the Asia Oceania Camping Fellowship, Morio and his team of enthusiastic committee members hosted the 3rd Asia Oceania Camping Congress in Taipei in 2009.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg8h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg8i",
+       "text": "In addition to inspiring sessions at the local university, delegates participated in a host of cultural activities including a trip to a school to enjoy an indigenous dance troupe, local night markets, fine food, local campgrounds and nearby nature preserves. Handcrafts – particularly with natural materials were a distinctive feature of the event and Morio’s touch and love of the outdoors came through the entire event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg8l",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg8m",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg8n",
+       "text": "▶ Video",
+       "marks": [
+        "kkkg8m"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg8u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03802.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg8w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg8x",
+       "text": "ICF President Valery Kostin and Professor Chen greet one another at an opening social event",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg91",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03815.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg93",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg94",
+       "text": "Professor Chen’s team consisted of energetic students from the university as well as other camp professionals in the field.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg98",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03821.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg9b",
+       "text": "Professor Chen addresses the ICF Board at an opening dinner",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg9i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03823.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg9k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg9l",
+       "text": "Members of the ICF Board, AOCF Board and the AOCC Organizing Committee raise a glass to a successful Congress event",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg9p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03826.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg9r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg9s",
+       "text": "Committee volunteers were tireless – working all day and hosting delegates and guests well into the evening. Here we are on a stroll through a night market in Taipei.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg9w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/DSC03977.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg9y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg9z",
+       "text": "Anthony Po (Chair of the 4th AOCC in Hong Kong – 2011) and Morio Chen (Chair of the 3rd AOCC in Taiwan – 2009) invite delegates to the Hong Kong event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkga6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/HK-Taiwan-2009-637.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkga8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkga9",
+       "text": "Delegates gather outside Taipei University in anticipation of the opening ceremonies of the 3rd Congress of the Asia Oceania Camping Fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgad",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/HK-Taiwan-2009-866.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgaf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgag",
+       "text": "Moro and Morio – Professor Fumio Morooka, President of AOCF, thanks Professor Morio Chen and his team at the conclusion of the highly successful 3rd AOCC.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgak",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/HK-Taiwan-2009-885.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgam",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgan",
+       "text": "At the ICF Annual Meeting and closing event of the AOCC, Valery Kostin invites Morio to draw a winning number for a prize.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/morio-chen/"
+}

@@ -1,0 +1,240 @@
+{
+ "_id": "post-wp-8614",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – December 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "presidents-remarks-dec-2024"
+ },
+ "publishedAt": "2024-12-20T11:50:42Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/presidents-remarks-Dec-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Members, As the year draws to a close, I want to take this moment to reflect on what we’ve achieved together in 2024 and share my hopes as we step into 2025. This year has been an inspiring journey for the ICF community…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkk9jl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/dream-inspire-lead-LinkedIn-Banner_page-0001.jpg",
+     "alt": "banner with mountains a a tag line the rads dream inspire lead"
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9jn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9jo",
+       "text": "Dear ICF Members,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9jq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9jr",
+       "text": "As the year draws to a close, I want to take this moment to reflect on what we’ve achieved together in 2024 and share my hopes as we step into 2025.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9jt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ju",
+       "text": "This year has been an inspiring journey for the ICF community. From our impactful trainings to the remarkable work of our members in advancing the camping movement globally, 2024 was a year of collaboration, innovation, and growth. The International Camping Congress (ICC) 2026 in China is shaping up to be an extraordinary event, and I encourage all of you to keep it on your radar as we move forward.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9jy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/12/Fahri-newsletter.jpg",
+     "alt": "Fahri Gozet in a tux"
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9k0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9k2",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/icf-academy/icf-academy-season-5/"
+      },
+      {
+       "_key": "kkk9k5",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/international-camp-director-course/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9k1",
+       "text": "I also want to express gratitude to everyone who contributed to the success of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9k3",
+       "text": "ICF Academy",
+       "marks": [
+        "kkk9k2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9k4",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9k6",
+       "text": "ICDC initiatives",
+       "marks": [
+        "kkk9k5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9k7",
+       "text": ", and regional gatherings. Your dedication keeps our mission alive and thriving. As we honored past leaders and welcomed new initiatives, we proved once again that the strength of our community lies in our shared passion for making a difference in the lives of children and youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9k9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ka",
+       "text": "As we prepare for 2025, I invite you to carry forward the momentum we’ve built this year. Let’s continue creating opportunities for growth, learning, and connection within our global network. Together, we can make the year ahead even more impactful.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9kc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9kd",
+       "text": "Wishing you all a joyous holiday season and a prosperous New Year filled with health, happiness, and meaningful adventures.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9kh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ki",
+       "text": "May 2025 bring new opportunities to dream, inspire, and lead in the camping movement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9kl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9km",
+       "text": "Warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9kq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Fahris-signature-white.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ks",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9kt",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9kv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9kw",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/presidents-remarks-dec-2024/"
+}

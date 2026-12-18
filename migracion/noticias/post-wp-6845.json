@@ -1,0 +1,921 @@
+{
+ "_id": "post-wp-6845",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S3 E4: Staff Training and All Camp Games: a report"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "staff-training"
+ },
+ "publishedAt": "2023-03-03T07:59:11Z",
+ "categories": [
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/S3-E4-REPORT-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "February 28 @8am EST This 2 in 1 session showcases the latest thinking about staff training (to help you review your plans and launch new ideas) and introduces you to the magic of all camp games (to build community spirit) Beth Allison, After 42 years in…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkea9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeaa",
+       "text": "February 28 @8am EST",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeac",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkead",
+       "text": "This 2 in 1 session showcases the latest thinking about staff training (to help you review your plans and launch new ideas) and introduces you to the magic of all camp games (to build community spirit)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeaf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeag",
+       "text": "Beth Allison, ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeah",
+       "text": "After 42 years in the Camp industry, Beth Allison is more passionate than ever about intentional leadership training and building solid, supportive community. She began her full-time camp career as a Co-Director in Ontario, Canada and, 10 years later, became the Executive Director of five summer camps. She has gone on to create CampHacker with her husband, Travis, became a founding member of GoCampPro, and is now an author, trainer, international speaker, and one of the hosts of Camp Code, a podcast dedicated to leadership training.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeaj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeak",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeal",
+       "text": ", Gabrielle has combined her passion of group dynamics in summer camps and graphic design to educate future staff, parents and organizations about the long-term benefits of camp. As an internationally recognized speaker amongst camp professionals on leadership and training, she is also one of the founders of the Women in Camp Summit and the Thanks to Camp movement.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkean",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeao",
+       "text": "John (Jorgi) Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeap",
+       "text": ", Past ICF, OCA and CCA President, and Past Camp Tawingo director.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeas",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeat",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeau",
+       "text": "▶ Video",
+       "marks": [
+        "kkkeat"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeaw",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkeay",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeax",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeaz",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkeay"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeb4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeb5",
+       "text": "Handouts",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeb7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeb9",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy-season-3/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeb8",
+       "text": "Find all of Jorgi’s handouts here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeba",
+       "text": "https://icfconnect.net/icf-programs/icf-academy-season-3/",
+       "marks": [
+        "kkkeb9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkebc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkebe",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/02/Paar-Lauf-Relay.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkebd",
+       "text": "Paar Lauf Relay handout: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkebf",
+       "text": "https://icfconnect.net/wp-content/uploads/2023/02/Paar-Lauf-Relay.pdf",
+       "marks": [
+        "kkkebe"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkebh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkebj",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/02/Top-Training-Tips.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkebi",
+       "text": "Top Training Tips handout: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkebk",
+       "text": "https://icfconnect.net/wp-content/uploads/2023/02/Top-Training-Tips.pdf",
+       "marks": [
+        "kkkebj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkebm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkebn",
+       "text": "Some statistics:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkebp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkebq",
+       "text": "63 participants from 18 countries:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkebs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkebt",
+       "text": "Brazil, Canada, France, Greece, Indonesia, Japan, Mexico, Mongolia, Panama, Peru, Romania, Russia, Singapore, Spain, Turkey, Ukraine, USA, Venezuela.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeby",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/ARTICLE-1.png",
+     "alt": "Staff Training by Beth Allison"
+    },
+    {
+     "_type": "block",
+     "_key": "kkkec1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkec2",
+       "text": "Beth Allison",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkecb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/ARTICLE-2.png",
+     "alt": "Staff Training by Gabrielle Raill"
+    },
+    {
+     "_type": "block",
+     "_key": "kkkece",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkecf",
+       "text": "Gabrielle Raill",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeco",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/ARTICLE-3.png",
+     "alt": "Staff Training by John Jorgenson"
+    },
+    {
+     "_type": "block",
+     "_key": "kkkecr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkecs",
+       "text": "John Jorgenson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkked1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkked2",
+       "text": "Links mentioned in the video:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkked4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkked5",
+       "_type": "link",
+       "href": "https://www.camphacker.tv/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkked6",
+       "text": "https://www.camphacker.tv/",
+       "marks": [
+        "kkked5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkked8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkked9",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeda",
+       "text": "https://gocamp.pro/",
+       "marks": [
+        "kkked9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkedd",
+       "_type": "link",
+       "href": "https://gocamp.pro/campcode"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkede",
+       "text": "https://gocamp.pro/campcode",
+       "marks": [
+        "kkkedd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkedh",
+       "_type": "link",
+       "href": "https://www.en.ouareau.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkedi",
+       "text": "https://www.en.ouareau.com/",
+       "marks": [
+        "kkkedh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkedl",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkedm",
+       "text": "https://www.womenincampsummit.com/",
+       "marks": [
+        "kkkedl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkedq",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkedp",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkedr",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkedq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkedv",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkedu",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkedw",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkedv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkedy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkee0",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkedz",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkee1",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkee0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkee3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkee5",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkee4",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkee6",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkee5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkee8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeea",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/program/#icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkee9",
+       "text": "International Camp Directors Course (ICDC) information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeeb",
+       "text": "https://www.icc2023spain.org/program/#icdc",
+       "marks": [
+        "kkkeea"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeed",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeef",
+       "_type": "link",
+       "href": "http://www.icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeee",
+       "text": "ICC website, information and registrations: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeeg",
+       "text": "www.icc2023spain.org",
+       "marks": [
+        "kkkeef"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeei",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeek",
+       "_type": "link",
+       "href": "mailto:info@icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeej",
+       "text": "ICC contact email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeel",
+       "text": "info@icc2023spain.org",
+       "marks": [
+        "kkkeek"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeen",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeep",
+       "_type": "link",
+       "href": "https://fb.me/e/1Vd5Vbxk7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeeo",
+       "text": "ICC facebook event: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeeq",
+       "text": "https://fb.me/e/1Vd5Vbxk7",
+       "marks": [
+        "kkkeep"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkees",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeeu",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/455212286763010/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeet",
+       "text": "ICC facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeev",
+       "text": "https://www.facebook.com/groups/455212286763010/",
+       "marks": [
+        "kkkeeu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeez",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkef0",
+       "text": "Subscribe to the ICC 2023 newsletter here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkef2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkef3",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/#newsletter"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkef4",
+       "text": "https://www.icc2023spain.org/#newsletter",
+       "marks": [
+        "kkkef3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkef6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkef7",
+       "text": "and get the latest information!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkefa",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkefd",
+       "_type": "link",
+       "href": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkefb",
+       "text": "ICC 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefc",
+       "text": " YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefe",
+       "text": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S",
+       "marks": [
+        "kkkefd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkefj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkefl",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkefo",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkefr",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkefk",
+       "text": "#icc2023spain #icf_camping_fellowship #ICFAcademy #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefm",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkefl"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefn",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefp",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkefo"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefq",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkefs",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkefr"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/staff-training/"
+}

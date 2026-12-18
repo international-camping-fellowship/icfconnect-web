@@ -1,0 +1,1079 @@
+{
+ "_id": "post-wp-8168",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "National Camp Workshop (TNC) – Venezuela"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "tnc-2024"
+ },
+ "publishedAt": "2024-05-18T20:00:21Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/TNC-2024_page-0001-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "National Camp Workshop (TNC) 2024 – Venezuela 18 May 2024 The National Camp Workshop (TNC), an esteemed annual event of the Venezuelan Camp Association (ASOVECAMP) since 1991, serves as a cornerstone for the camping community. It provides a unique platform for camp professionals and enthusiasts…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkaqv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqw",
+       "text": "National Camp Workshop (TNC) 2024 – Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqz",
+       "text": "18 May 2024",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkar1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkar2",
+       "text": "The National Camp Workshop (TNC), an esteemed annual event of the Venezuelan Camp Association (ASOVECAMP) since 1991, serves as a cornerstone for the camping community. It provides a unique platform for camp professionals and enthusiasts to come together, fostering an environment of learning and collaboration. The primary objective of TNC is to update participants on the latest practices, exchange valuable experiences, and stay informed about potential and actual legal changes affecting the industry. This annual gathering is dedicated to promoting, enhancing, and professionalizing the camp experience for all involved.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkar4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkar5",
+       "text": "The host of the National Camp Workshop 2024 was Iguanas!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkar7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkar8",
+       "text": "TNC in numbers: +650 participants, 100 volunteers, +50 presenters and 20 sponsors",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkard",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.04_21326dc1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkarg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkarh",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkarq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.17_803af1ab.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkart",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaru",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkas3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.06_cdb5cd27.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkas6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkas7",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkasg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.29_b89e98e8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkasj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkask",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkast",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.29_714c0bfe.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkasw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkasx",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkat6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.28_aa066b34.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkat9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkata",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkatj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.27_f52a3f44.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkatm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkatn",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkatw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.26_e1aae3de.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkatz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkau0",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkau9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.24_d8e975ea.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkauc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaud",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaum",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.21_5f3e7bf9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaup",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkauq",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkauz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.20_93300ce4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkav2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkav3",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkavc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.18_f34f64b4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkavf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkavg",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkavp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.18_54f4b4b7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkavs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkavt",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaw2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.16_26b96da9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaw5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaw6",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkawf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.15_33d07cba.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkawi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkawj",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaws",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.14_9e795986.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkawv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaww",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkax5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.12_15a9ea14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkax8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkax9",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaxi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.10_11e1ebc2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaxl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaxm",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaxv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.09_0520c4ec.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaxy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaxz",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkay8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.08_fa00b998.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkayb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkayc",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkayl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.07_ff297a3b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkayo",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkayp",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkayy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.05_e18fcd5b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaz1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaz2",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkazb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.16.03_d35bec65.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaze",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkazf",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkazo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.57_46c94a68.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkazr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkazs",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb01",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.55_6c94caa2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb04",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb05",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb0e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.54_6f1beb9d.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb0h",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb0i",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb0r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.51_8d3b4256.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb0u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb0v",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb14",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.50_a53c5a52.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb17",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb18",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb1h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.15.48_3fdd92ee.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb1k",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb1l",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb1u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.12.34_bf5c80f5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb1x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb1y",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb27",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.12.30_dec03640.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb2a",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb2b",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb2k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/06/Αρχείο-εικόνας-WhatsApp-2024-06-01-στις-16.11.03_0c976310.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb2n",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb2o",
+       "text": "TNC 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb2u",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkb2v",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2024/05/@MGCampamento.mp4?_=3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb2w",
+       "text": "▶ Video",
+       "marks": [
+        "kkkb2v"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb30",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkb32",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/conmispanaseniguanas/"
+      },
+      {
+       "_key": "kkkb35",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/innovacioneducativa/"
+      },
+      {
+       "_key": "kkkb38",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/aprendizajeexperiencial/"
+      },
+      {
+       "_key": "kkkb3b",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/campamentoencaracas/"
+      },
+      {
+       "_key": "kkkb3e",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/educaci%C3%B3nalairelibre/"
+      },
+      {
+       "_key": "kkkb3i",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/summercamp/"
+      },
+      {
+       "_key": "kkkb3l",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/caracasconni%C3%B1os/"
+      },
+      {
+       "_key": "kkkb3o",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/campamentosvenezuela/"
+      },
+      {
+       "_key": "kkkb3r",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/outdooreducation/"
+      },
+      {
+       "_key": "kkkb3u",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/aprendizajesocioemocional/"
+      },
+      {
+       "_key": "kkkb3x",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/alairelibre/"
+      },
+      {
+       "_key": "kkkb40",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/salirencaracas/"
+      },
+      {
+       "_key": "kkkb44",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/educaci%C3%B3nexperiencial/"
+      },
+      {
+       "_key": "kkkb47",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/campamentocaracas/"
+      },
+      {
+       "_key": "kkkb4a",
+       "_type": "link",
+       "href": "https://www.instagram.com/explore/tags/campamentosvenezuela/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb31",
+       "text": "#TNConexión2024 @asovencamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb33",
+       "text": "#ConMisPanasEnIguanas",
+       "marks": [
+        "kkkb32"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb34",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb36",
+       "text": "#InnovacionEducativa",
+       "marks": [
+        "kkkb35"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb37",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb39",
+       "text": "#AprendizajeExperiencial",
+       "marks": [
+        "kkkb38"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3a",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3c",
+       "text": "#CampamentoEnCaracas",
+       "marks": [
+        "kkkb3b"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3d",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3f",
+       "text": "#EducaciónAlAireLibre",
+       "marks": [
+        "kkkb3e"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3g",
+       "text": "\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3j",
+       "text": "#SummerCamp",
+       "marks": [
+        "kkkb3i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3k",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3m",
+       "text": "#CaracasConNiños",
+       "marks": [
+        "kkkb3l"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3n",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3p",
+       "text": "#CampamentosVenezuela",
+       "marks": [
+        "kkkb3o"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3q",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3s",
+       "text": "#OutdoorEducation",
+       "marks": [
+        "kkkb3r"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3t",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3v",
+       "text": "#AprendizajeSocioEmocional",
+       "marks": [
+        "kkkb3u"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3w",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3y",
+       "text": "#AlAireLibre",
+       "marks": [
+        "kkkb3x"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb3z",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb41",
+       "text": "#SalirEnCaracas",
+       "marks": [
+        "kkkb40"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb42",
+       "text": "\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb45",
+       "text": "#EducaciónExperiencial",
+       "marks": [
+        "kkkb44"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb46",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb48",
+       "text": "#CampamentoCaracas",
+       "marks": [
+        "kkkb47"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb49",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4b",
+       "text": "#CampamentosVenezuela",
+       "marks": [
+        "kkkb4a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4c",
+       "text": "#icf_camping_fellowship #icfconnect #thankstocamp",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/tnc-2024/"
+}

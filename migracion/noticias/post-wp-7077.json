@@ -1,0 +1,379 @@
+{
+ "_id": "post-wp-7077",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC 2023 Announcement – May 2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2023-announcement-may-23"
+ },
+ "publishedAt": "2023-05-25T12:52:09Z",
+ "categories": [
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/05/ANNOUNCEMENT-MAY-23-1_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The 12th International Camping Congress (ICC) will be held in Tarragona, Spain from October 4-8, 2023. The early registration for the Congress has far exceeded all expectations with hundreds of delegates already registered. These initial registrations represent delegates from 27 (!) countries and 6 continents (Africa,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkdjw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdjx",
+       "text": "The 12th International Camping Congress (ICC) will be held in Tarragona, Spain from October 4-8, 2023.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdk1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdk2",
+       "text": "The early ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk3",
+       "text": "registration",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk4",
+       "text": " for the Congress has ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk5",
+       "text": "far exceeded",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk6",
+       "text": " all expectations with hundreds of delegates already registered. These initial registrations represent delegates from 27 (!) countries and 6 continents (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk7",
+       "text": "Africa, Asia, Australia/Oceania, Europe, North America, and South America",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdk8",
+       "text": ").",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdka",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkdkc",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/05/ICC-2023-list-of-presenters-1.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdkb",
+       "text": "The interest from program and workshop ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkd",
+       "text": "speakers",
+       "marks": [
+        "kkkdkc",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdke",
+       "text": " ",
+       "marks": [
+        "kkkdkc"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkf",
+       "text": "has also ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkg",
+       "text": "far exceeded",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkh",
+       "text": " expectations. The Congress Program Committee has been overwhelmed by the interest from camping professionals to share their knowledge, experience, and expertise. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdki",
+       "text": "Final program decisions",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkj",
+       "text": " are currently being made.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdkn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdko",
+       "text": "The ICC Organizing Committee is pleased to announce that the",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdkq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdkr",
+       "text": "Early Bird discount rate",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdkt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdku",
+       "text": "will now be available until",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdkw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkdkx",
+       "_type": "link",
+       "href": "http://www.icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdky",
+       "text": "Friday, June 30, 2023",
+       "marks": [
+        "kkkdkx",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdkz",
+       "text": ".",
+       "marks": [
+        "kkkdkx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdl2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdl3",
+       "text": "Please also note that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdl4",
+       "text": "hotel rooms",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdl5",
+       "text": " are filling quickly at our primary Congress hotel venue (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdl6",
+       "text": "Hotel Port Aventura",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdl7",
+       "text": "). Be sure to book your room as soon as possible. There are other hotels available for Congress delegates at PORTAVENTURA WORLD once the primary Congress hotel has filled.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdl9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdla",
+       "text": "We can’t wait to bring together the world of outdoor experience yet again in Spain.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdle",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdlf",
+       "text": "As the Congress theme celebrates:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdlh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdli",
+       "text": "“Fem Pinya – Come Together to Rise Higher!”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdll",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdlm",
+       "text": "We look forward to seeing ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdln",
+       "text": "YOU",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdlo",
+       "text": " in Spain!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdlv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/05/ICC_2023_FemPinya.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2023-announcement-may-23/"
+}

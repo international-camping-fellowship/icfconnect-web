@@ -1,0 +1,172 @@
+{
+ "_id": "post-wp-7206",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mexican Camp Directors’ Annual Meeting!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexican-camp-directors-annual-meeting"
+ },
+ "publishedAt": "2023-09-13T10:00:10Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/09/Mexican-Camp-Directors-Meeting_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The meeting is organized by the Mexican Camp Association and it took place on 8-9 September, 2023, in Malinalco, a beautiful town near Mexico City in a camp site called Camper Club. There were 45 camp directors from 20 different camps and another other 10…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkd51",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd52",
+       "text": "The meeting is organized by the Mexican Camp Association and it took place on 8-9 September, 2023, in Malinalco, a beautiful town near Mexico City in a camp site called Camper Club.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd54",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd55",
+       "text": "There were 45 camp directors from 20 different camps and another other 10 camps participated virtually.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd57",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd58",
+       "text": "During the three days of the meeting, the participants worked on their annual work plan, and reviewed important topics. The most prominent were:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5b",
+       "text": "– mental and psychological health of campers and staff",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5e",
+       "text": "– how to deal with overprotecting parents",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5h",
+       "text": "– camp staff training",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5k",
+       "text": "– accounting and finances and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5n",
+       "text": "– the upcoming congress in Spain!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkd5p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/09/Αρχείο-εικόνας-WhatsApp-2023-09-09-στις-04.09.10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkd5q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/09/Αρχείο-εικόνας-WhatsApp-2023-09-09-στις-04.09.10-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkd5r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/09/Αρχείο-εικόνας-WhatsApp-2023-09-09-στις-04.09.10-2.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexican-camp-directors-annual-meeting/"
+}

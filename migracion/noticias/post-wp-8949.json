@@ -1,0 +1,1082 @@
+{
+ "_id": "post-wp-8949",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Chengdu China 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-chengdu-china-2025"
+ },
+ "publishedAt": "2025-04-02T14:06:35Z",
+ "categories": [
+  "events",
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-China-MARCH-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICDC Headlines Landmark Dual-Certification Camp Director Course in Chengdu, March 2025 In March 24-27, 2025, Chengdu hosted a groundbreaking “Dual-Certificate Camp Director Course,” featuring the prestigious ICDC International Camp Director Course, in collaboration with the Chinese Mountaineering Association. This unique event, alongside the “2025 National…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk84v",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84w",
+       "text": "ICDC Headlines Landmark Dual-Certification Camp Director Course in Chengdu, March 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84z",
+       "text": "In March 24-27, 2025, Chengdu hosted a groundbreaking “Dual-Certificate Camp Director Course,” featuring the prestigious ICDC International Camp Director Course, in collaboration with the Chinese Mountaineering Association. This unique event, alongside the “2025 National Youth Mountaineering and Outdoor Sports Development Conference,” offers camp managers an unparalleled learning experience, bridging international expertise with local insights.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk851",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk852",
+       "text": "At the core of this dual-course initiative is the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk853",
+       "text": "ICDC International Camp Director Course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk854",
+       "text": ", the sole ICF-certified program designed for camp leadership. Drawing from established methodologies across 11 countries, ICDC delivers 17 professional modules encompassing manager leadership, curriculum construction, human resources, and business finance. By integrating benchmark cases from global leaders like Canada and Japan, ICDC empowers participants with international management perspectives and facilitates global networking through cross-cultural discussions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk856",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk857",
+       "text": "Complementing ICDC, the Chinese Mountaineering Association’s Camp Director Training Course provides a localized approach, utilizing the “Nine Camp Views” framework to analyze camp operations within the Chinese context. It addresses practical challenges in safety, finance, and activity design, offering solutions tailored to the domestic market.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk859",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85a",
+       "text": "This collaborative “dual-track empowerment” model, conceived by Li Li (Chinese Mountaineering Association) and Tennant Kiu (ICDC), ensured a dynamic exchange between global best practices and local expertise. The program integrated a “theory + tool + practice” approach, exemplified by the use of ICDC’s risk assessment models alongside domestic case studies in safety management. Graduates earned dual certifications from both ICDC and the Chinese Mountaineering Association, becoming highly sought-after professionals within the industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk85e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-China-MARCH-2025_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85h",
+       "text": "The International Camp Director Course (ICDC)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85k",
+       "text": "The International Camp Director Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85n",
+       "text": "Dates of the International Camp Director Course (ICDC)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85q",
+       "text": "24 – 27 March 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85t",
+       "text": "Location",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85w",
+       "text": "JC International Starlight Wood Camp, Chengdu, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85z",
+       "text": "ICDC Faculty",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk861",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk862",
+       "text": "Tennant Kiu (SGP)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk864",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk865",
+       "text": "Feng Xinru (Ruth) 封歆茹 （CHN）",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk867",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk868",
+       "text": "ICDC Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk86a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk86b",
+       "text": "No.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86c",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86d",
+       "text": "Name",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86e",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86f",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86g",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86h",
+       "text": "Certificate Number",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk86j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk86k",
+       "text": "1 · 熊静 XIONG Jing · CHN · No. CN20250301",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk86s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk86t",
+       "text": "2 · 彭淼 PENG Miao · CHN · No. CN20250302",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk871",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk872",
+       "text": "3 · 曾现强 ZENG Xianqiang · CHN · No. CN20250303",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk87a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk87b",
+       "text": "4 · 唐明 TANG Ming · CHN · No. CN20250304",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk87j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk87k",
+       "text": "5 · 张锦锦 ZHANG Jinjin · CHN · No. CN20250305",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk87s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk87t",
+       "text": "6 · 郭书廷 GUO Shuting · SGP · No. CN20250306",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk881",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk882",
+       "text": "7 · 钱方洋 QIAN Fangyang · CHN · No. CN20250307",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk88a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk88b",
+       "text": "8 · 吕晓慧 LV Xiaohui · CHN · No. CN20250308",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk88j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk88k",
+       "text": "9 · 杨邦利 YANG Bangli · CHN · No. CN20250309",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk88s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk88t",
+       "text": "10 · 睢亚楠 SUI Yanan · CHN · No. CN20250310",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk891",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk892",
+       "text": "11 · 唐明 TANG Ming · CHN · No. CN20250311",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk89a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk89b",
+       "text": "12 · 冯晓昀 FENG Xiaoyun · CHN · No. CN20250312",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk89j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk89k",
+       "text": "13 · 汤宇锟 TANG Yukun · CHN · No. CN20250313",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk89s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk89t",
+       "text": "14 · 蒋学俐 JIANG Xueli · CHN · No. CN20250314",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8a1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8a2",
+       "text": "15 · 宋晓雯 SONG Xiaowen · CHN · No. CN20250315",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8aa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ab",
+       "text": "16 · 何新文 HE Xinwen · CHN · No. CN20250316",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8aj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ak",
+       "text": "17 · 李立 LI Li · CHN · No. CN20250317",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8as",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8at",
+       "text": "18 · 刘欣 LIU Xin · CHN · No. CN20250318",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8b1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8b2",
+       "text": "19 · 乔梁 QIAO Liang · CHN · No. CN20250319",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ba",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8bb",
+       "text": "Read more about it here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8bd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8be",
+       "_type": "link",
+       "href": "https://mp.weixin.qq.com/s/ndJQXP9ePFnzSVmVHTsxpw"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8bf",
+       "text": "https://mp.weixin.qq.com/s/ndJQXP9ePFnzSVmVHTsxpw",
+       "marks": [
+        "kkk8be"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/07aabb5f981c2f80dc4b17a61664737.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/08400fc5b3f2bf12233d6d0e38fc68d.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/97570a1de3cc06931faca9fba690859.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/886871231294f9b4c3ca99672f15e47.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/bff176918ca2ddea7c0fe8b871f15e8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/f7c34646090b800f2731c976c0dba2b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8br",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ICDC-Chengdu-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Image_20250328142624.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8by",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743087021357.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8bz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147203168.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147204486-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147204486.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147205832.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147207330.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147208660.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147210048.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147211272.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147212488.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147213662.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8c9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147214992.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ca",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147216345.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147217527.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147218945.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147219788.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ce",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147220670.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147222040.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147223288.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ch",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147224554.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ci",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147225853.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147227097.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ck",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147228665.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147231238.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147233642.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147234958.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8co",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147237573.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147238924.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147241396.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147242658.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147243593.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ct",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147247199.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147248334.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147249708.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147251008.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147252171.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147254563.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8cz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147255916.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147257142.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147258499.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147259717.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/mmexport1743147262284.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Ruth-and-Robert.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-25-στις-03.08.08_cdf19ac0.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-02.17.51_a51bf345.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-02.17.52_53b9a679.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-02.17.52_875ddd7f.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8d9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-02.17.52_a6f84e00.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8da",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.57_69aa41c1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8db",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.58_02292e65.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8dc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.58_cefde2ef.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8dd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.58_fca7a36e.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8de",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.59_844066d8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8df",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.25.59_db5fb89b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8dg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.26.00_7d5e4e39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8dh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.26.00_e7c5661b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8di",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Αρχείο-εικόνας-WhatsApp-2025-03-27-στις-15.26.01_27af8b3b.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-chengdu-china-2025/"
+}

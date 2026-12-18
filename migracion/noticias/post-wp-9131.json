@@ -1,0 +1,109 @@
+{
+ "_id": "post-wp-9131",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "National Outdoor Education Conference 2025 – Singapore"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "national-outdoor-education-conference-2025-singapore"
+ },
+ "publishedAt": "2025-04-29T12:31:22Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Singapore-national-out-ed-conference-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The National Outdoor Education Conference, held on April 17, 2025, at Raffles Institution, marked a significant step in professionalizing Singapore’s Outdoor Adventure Education (OAE) sector. The event featured the launch of the Singapore Standard for OAE Activities, accompanied by workshops designed to deepen understanding of…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk81w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81x",
+       "text": "The National Outdoor Education Conference, held on April 17, 2025, at Raffles Institution, marked a significant step in professionalizing Singapore’s Outdoor Adventure Education (OAE) sector. The event featured the launch of the Singapore Standard for OAE Activities, accompanied by workshops designed to deepen understanding of its practical application. Attendees also gained insights from the OAE Sector Roadmap, which highlighted research on professional development and introduced a proposed competency framework for the industry. With Minister Edwin Tong as the guest of honor, the conference successfully engaged practitioners, program providers, and stakeholders in shaping the future direction of outdoor education in Singapore.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81z",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk821",
+       "_type": "link",
+       "href": "https://www.singaporeoae.sg/files/NOEC_2025_Conference_Booklet__For_Dissemination_.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk820",
+       "text": "Find the Conference Booklet ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk822",
+       "text": "here",
+       "marks": [
+        "kkk821"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk826",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/494328735_10162449985199471_4671895944655476327_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk82a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/494222793_10162449983484471_3900213446824186206_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk82e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk82i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/494350919_10162449983489471_5250185721139265052_n.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/national-outdoor-education-conference-2025-singapore/"
+}

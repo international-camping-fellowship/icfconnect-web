@@ -1,0 +1,1416 @@
+{
+ "_id": "post-wp-8568",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S5E2: You Asked, We Answered"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s5e2-you-asked-we-answered"
+ },
+ "publishedAt": "2024-11-27T09:19:20Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/S5E2-website-banner-FINAL.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "You Asked, We Answered: 5 burning questions, 16 camp pros, 80 answers November 26, 2024 Session description Join us for Season 5, Episode 2 of ICF Academy, where we pose five burning questions to 16 seasoned camp professionals, uncovering 80 insightful answers! This info-packed session promises a wealth of knowledge, and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk9mp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9mq",
+       "text": "You Asked, We Answered: 5 burning questions, 16 camp pros, 80 answers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ms",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9mt",
+       "text": "November 26, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9mv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9mw",
+       "text": "Session description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9my",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9mz",
+       "text": "Join us for Season 5, Episode 2 of ICF Academy, where we pose ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n0",
+       "text": "five",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n1",
+       "text": " burning questions to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n2",
+       "text": "16",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n3",
+       "text": " seasoned camp professionals, uncovering ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n4",
+       "text": "80",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9n5",
+       "text": " insightful answers! This info-packed session promises a wealth of knowledge, and we encourage you to bring your own experiences to the conversation. Don’t miss this opportunity to learn, share, and grow together!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9n7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9n8",
+       "text": "Facilitator",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9na",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9nb",
+       "text": "Gabrielle Raill",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ne",
+       "text": "Participation in the discussions from ICF members & camp professionals",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ng",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9nh",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode: Dr. Gwynn Powell, Gabrielle Raill, Kate Taylor, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9nk",
+       "text": "YouTube link:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9no",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9np",
+       "text": "▶ Video",
+       "marks": [
+        "kkk9no"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ns",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9nv",
+       "text": "56 participants joined for the live episode, from 19 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9nx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ny",
+       "text": "Australia",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9o0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9o1",
+       "text": "Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9o3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9o4",
+       "text": "France",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9o6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9o7",
+       "text": "Greece",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9o9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9oa",
+       "text": "Hong Kong",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9oc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9od",
+       "text": "Indonesia",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9of",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9og",
+       "text": "Japan",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9oi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9oj",
+       "text": "Malaysia",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ol",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9om",
+       "text": "Mexico",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9oo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9op",
+       "text": "Pakistan",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9or",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9os",
+       "text": "Panama",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ou",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ov",
+       "text": "Peru",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ox",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9oy",
+       "text": "Russia",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9p0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9p1",
+       "text": "Singapore",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9p3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9p4",
+       "text": "South Africa",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9p6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9p7",
+       "text": "Switzerland",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9p9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pa",
+       "text": "Türkiye",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pd",
+       "text": "UK",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pg",
+       "text": "USA",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pj",
+       "text": "The mean participation time was 59 minutes out of a total of 72 minutes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pm",
+       "text": "Comments from the chat:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9pq",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pr",
+       "text": "▶ Video",
+       "marks": [
+        "kkk9pq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9pu",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9pw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9py",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAJ4Z51k4RDd7qm0ib6yk7MMNnI_dgXmsBWJHllNOCELod14_6pc7YdxRlppyqhtYJfgzP8jOAO_3VI9pZx6rHwXPTt2yoiauR9mXi5XqfAantaiUkKJmpwwVmob4UFTjyA84guAMxJgeTMjpart03510zUziiK-YyhHU2eQZ4RcLmarxdTTKrEfN7ixwrIAdAdZjjhrKzGx7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9px",
+       "text": "ICF Newsletter sign up ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9pz",
+       "text": "HERE",
+       "marks": [
+        "kkk9py"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9q1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9q3",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9q2",
+       "text": "Support ICF by becoming a member: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9q4",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk9q3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9q6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9q8",
+       "_type": "link",
+       "href": "about:blank"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9q7",
+       "text": "Don’t forget to subscribe to the ICF YouTube channel!",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9q9",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkk9q8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qc",
+       "text": "ICF LINKS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qe",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9qg",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qf",
+       "text": "To become an ICF member or to renew your membership please email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9qh",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk9qg"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qk",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ql",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qo",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9qp",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qs",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9qt",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9qw",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9qx",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9qz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9r0",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9r1",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9r3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9r4",
+       "text": "#ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9r6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9r8",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9r7",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9r9",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkk9r8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9rd",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9rc",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9re",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkk9rd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9ri",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9rh",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9rj",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkk9ri"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9rn",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9rm",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ro",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkk9rn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9rr",
+       "text": "HASHTAGS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ru",
+       "text": "Please use any or all of the following # when posting on social media:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9rx",
+       "text": "#icf_camping_fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9rz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9s0",
+       "text": "#icfacademy",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9s2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9s3",
+       "text": "#thankstocamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9s5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk9s8",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkk9sb",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkk9se",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkk9sh",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkk9sk",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkk9sn",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkk9sq",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      },
+      {
+       "_key": "kkk9st",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/planforcamp"
+      },
+      {
+       "_key": "kkk9sw",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morethanjustfun"
+      },
+      {
+       "_key": "kkk9sz",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/becauseofcamp"
+      },
+      {
+       "_key": "kkk9t2",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/sendmetocamp"
+      },
+      {
+       "_key": "kkk9t5",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vamosdecampamento"
+      },
+      {
+       "_key": "kkk9t8",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/graciasalcamp"
+      },
+      {
+       "_key": "kkk9tb",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vivelescamps"
+      },
+      {
+       "_key": "kkk9te",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thingswemissfromcamp"
+      },
+      {
+       "_key": "kkk9th",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morepeopleoutdoorsmoreoften"
+      },
+      {
+       "_key": "kkk9tk",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkk9tn",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9s7",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9s9",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkk9s8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sa",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sc",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkk9sb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sd",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sf",
+       "text": "#icfconnect",
+       "marks": [
+        "kkk9se"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sg",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9si",
+       "text": "#icfacademy",
+       "marks": [
+        "kkk9sh"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sj",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sl",
+       "text": "#icfnews",
+       "marks": [
+        "kkk9sk"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sm",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9so",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkk9sn"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sp",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sr",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkk9sq"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ss",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9su",
+       "text": "#planforcamp",
+       "marks": [
+        "kkk9st"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sv",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sx",
+       "text": "#morethanjustfun",
+       "marks": [
+        "kkk9sw"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9sy",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t0",
+       "text": "#becauseofcamp",
+       "marks": [
+        "kkk9sz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t1",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t3",
+       "text": "#sendmetocamp",
+       "marks": [
+        "kkk9t2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t4",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t6",
+       "text": "#VamosDeCampamento",
+       "marks": [
+        "kkk9t5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t7",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9t9",
+       "text": "#graciasalcamp",
+       "marks": [
+        "kkk9t8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ta",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tc",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkk9tb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9td",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tf",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkk9te"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tg",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ti",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkk9th"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tj",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tl",
+       "text": "#womenincamping",
+       "marks": [
+        "kkk9tk"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9tm",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9to",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkk9tn"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s5e2-you-asked-we-answered/"
+}

@@ -1,0 +1,178 @@
+{
+ "_id": "post-wp-9203",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Remembering Samantha Smith: A Campfire Story That Changed the World"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "remembering-samantha-smith"
+ },
+ "publishedAt": "2025-09-12T12:40:01Z",
+ "categories": [
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/Samantha_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Forty years ago, in the midst of a Cold War that had nearly silenced all dialogue, an American schoolgirl named Samantha Smith did something extraordinary. She wrote a letter to Soviet leader Yuri Andropov, asking him a simple, profound question: “Why do you want to…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7xa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xb",
+       "text": "Forty years ago, in the midst of a Cold War that had nearly silenced all dialogue, an American schoolgirl named Samantha Smith did something extraordinary. She wrote a letter to Soviet leader Yuri Andropov, asking him a simple, profound question: “Why do you want to go to war?” Her act of courage, a single letter from a child, unexpectedly broke the ice and sparked a friendship that captivated the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xe",
+       "text": "Natalia Batova, a key figure in the Russian Center for Science and Culture and a personal acquaintance of Samantha’s, recently reflected on this pivotal moment. She remembers how Samantha’s parents, busy with their own evening, simply suggested she ask the Russians herself. What followed was an invitation from the Soviet leader for Samantha to visit the USSR.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xh",
+       "text": "Natalia was chosen to be the family’s guide, and she quickly discovered that Samantha was an exceptional young person—honest, open, and wise beyond her years. The bond they formed was so strong that Samantha’s mother, Jane, remains Natalia’s best American friend to this day.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xk",
+       "text": "A Camper’s Heart",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xn",
+       "text": "After a few days of official events in Moscow, Samantha and her family traveled to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7xo",
+       "text": "Artek",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7xp",
+       "text": ", a famous summer camp on the Black Sea. While a guest house was prepared for her, Samantha, with her characteristic bravery and desire for connection, insisted on staying with the other campers. She found her solace and joy among the children, quickly befriending a girl named Natasha Kashirina. Her parents were initially surprised by her choice, but they soon saw how spending time with the children was what she truly wanted. This experience in a summer camp became a powerful symbol of her mission to connect with people on a human level, outside the formal political stage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xs",
+       "text": "Samantha and her father tragically died in a plane crash on August 25, 1985. However, as Natalia Batova reminds us, her memory remains a living legacy in both countries. She is honored with events at Artek, and a film about her life will be shown at American University in Washington.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xv",
+       "text": "Samantha Smith’s story is a beautiful reminder that a single voice, a single act of kindness, can build bridges and create a ripple effect of peace. It’s a true campfire story—one of simple curiosity, a desire to understand, and the power of finding common ground, especially among young people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7xz",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7y0",
+       "text": "▶ Video",
+       "marks": [
+        "kkk7xz"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/remembering-samantha-smith/"
+}

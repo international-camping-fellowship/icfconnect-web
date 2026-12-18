@@ -1,0 +1,258 @@
+{
+ "_id": "post-wp-9537",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Promotes ICC2026 at the National Congress on Leisure and Free Time in Spain"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-promotes-icc2026-in-spain"
+ },
+ "publishedAt": "2026-01-30T15:15:04Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ANEA_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "28-30 January, 2026 ICF Participates in the IV ANEACAMP Congress 2026 From 28 to 30 January 2026, the International Camping Fellowship (ICF) participated in the IV ANEACAMP Congress, the 4th National Congress on Leisure and Free Time, held in Zaragoza, Spain and organised by the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5tj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5tk",
+       "text": "28-30 January, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5tm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5tn",
+       "text": "ICF Participates in the IV ANEACAMP Congress 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5tp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5tq",
+       "text": "From ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5tr",
+       "text": "28 to 30 January 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ts",
+       "text": ", the International Camping Fellowship (ICF) participated in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5tt",
+       "text": "IV ANEACAMP Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5tu",
+       "text": ", the 4th National Congress on Leisure and Free Time, held in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5tv",
+       "text": "Zaragoza, Spain",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5tw",
+       "text": " and organised by the Spanish National Association of Camp and Activity Providers (ANEACAMP).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5tz",
+       "text": "The congress, themed ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5u0",
+       "text": "“Leading the Present, Shaping the Future”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5u1",
+       "text": ", brought together professionals, organisations and experts from across Spain’s camp and educational leisure sector. It served as a valuable platform for sharing knowledge, experiences and perspectives on the present challenges and future direction of camps and outdoor education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5u3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5u4",
+       "text": "Key topics addressed during the congress included youth wellbeing, safety and risk prevention, digitalisation in camp management, labour conditions in the sector, and strategies to strengthen the quality and sustainability of educational leisure programmes. These discussions closely align with ICF’s mission to promote excellence, professionalism and positive impact in camps worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5u8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/CAROLINA-SPAIN-CONFERENCE.webp",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ud",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ue",
+       "text": "ICF values opportunities to engage with national associations such as ANEACAMP, as they reinforce collaboration and foster the exchange of best practices across borders. Participation in events like this contributes to a stronger, more connected global camping movement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ug",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5uh",
+       "text": "During the congress, ICF also announced the upcoming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ui",
+       "text": "13th International Camping Congress (ICC2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5uj",
+       "text": ", which will take place later this year in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5uk",
+       "text": "China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ul",
+       "text": ". ICC2026 will bring together camp professionals, researchers and leaders from around the world to share innovation, research and inspiration for the future of camping and outdoor education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5up",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/Carolina-spain-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ur",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5us",
+       "text": "ICF extends its thanks to ANEACAMP and all congress participants for their hospitality, insights and commitment to improving the lives of children and young people through high-quality camp experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5uu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ANEA-1.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-promotes-icc2026-in-spain/"
+}

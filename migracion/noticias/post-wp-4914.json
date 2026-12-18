@@ -1,0 +1,284 @@
+{
+ "_id": "post-wp-4914",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – May 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "president-remarks-may-2021"
+ },
+ "publishedAt": "2021-05-11T13:14:45Z",
+ "categories": [
+  "icf-news",
+  "president",
+  "newsletter"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, We are a just a few steps before the summer of 2021. The ICF leadership team has made a huge effort to stay in contact with the ICF members, to get updates on conditios in each country and to share them across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkj2e",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/FAHRI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2h",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2k",
+       "text": "We are a just a few steps before the summer of 2021. The ICF leadership team has made a huge effort to stay in contact with the ICF members, to get updates on conditios in each country and to share them across the ICF community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2n",
+       "text": "The good news from several countries warms our hearts and gives us hope for others. We are so glad to learn that in Australia, China, Russia, USA and most European countries, many camps are opening in some form or other. In other countries camps are either partly opening or remain in stand by mode.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2q",
+       "text": "During the pandemic, ICF has become a bridge of solidarity and information across the camps industry. Since March 2020, ICF has taken part in and supported several national camp conferences in different countries by participating virtually or in person.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2t",
+       "text": "As President, I have made a second visit to Russia in March 2021. With the help of Russian colleagues, we did our best to reinforce for everyone that camp is safe and important. We put out these messages in television segments, press interviews and at meetings with governmental officials and opinion leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2w",
+       "text": "ICF has recently completed the 2021 #ThanksToCamp campaign with an emotional closing campfire on zoom. In less than a year, this second campaign showed incredible results. Interactions grew from 2K to 41.1K people and our reach expanded from 500K to over 2.5 Million. With the help of our translation team, we communicated our campaign in 8 languages – truly amazing effort by committed volunteers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj2y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj2z",
+       "text": "I would like to take this opportunity to thank a few special people who were the heroes of this campaign: ICF Board members John Jorgenson, Alexia Sideri, Simon Sambrano and Pablo Casas alongside ICF volunteers Gabrielle Raill, Kate Taylor, Gwynn Powell and Tamer Tombul.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj32",
+       "text": "ICF will continue keeping the campfire burning brightly and bringing people from all across the World around this fire with new projects. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj33",
+       "text": "ICF Camp Tours",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj34",
+       "text": " is a new Project and we are so excited about it. You will find detailed information in our newsletter and on our web site.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj36",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj37",
+       "text": "Our voice and our impact becomes stronger and stronger as we work and share in harmony to carry the ICF messages to the millions of children and families who need camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj39",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj3a",
+       "text": "Please follow all of our social media channels – Instagram, Youtube and Facebook. Please share your camp-related social media posts with ICF hashtags: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj3b",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj3c",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj3d",
+       "text": "#InternationalCampingFellowship",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj3e",
+       "text": ". This will help us follow you, others find us and grow our family.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj3g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj3h",
+       "text": "On behalf of the ICF Board I wish you all a safe and rewarding summer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj3j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj3k",
+       "text": "Yours in camping,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj3m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj3n",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj3p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj3q",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/president-remarks-may-2021/"
+}

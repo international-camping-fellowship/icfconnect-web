@@ -1,0 +1,248 @@
+{
+ "_id": "post-wp-6169",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – March 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-march-2022"
+ },
+ "publishedAt": "2022-03-04T05:30:29Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/03/Presidents-remarks-March-WEBSITE-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, It is a great pleasure to greet you in our March newsletter. Time flies and summer is just around the corner. In many countries, camp managers are working hard to get ready. It appears this year might be close to pre-Covid normality…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfpa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfpb",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfpd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfpe",
+       "text": "It is a great pleasure to greet you in our March newsletter. Time flies and summer is just around the corner. In many countries, camp managers are working hard to get ready. It appears this year might be close to pre-Covid normality. We are hoping for the best, and in the meantime allow me to update you all on what I’ve learned:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfpg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfph",
+       "text": "Most camp directors I’ve spoken with will have a mask-free camp. This is great news as it is crucial for us to see the smiles on the faces of our campers. Seeing them smile and happy is our biggest motivation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfpk",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/Fahri-signing-the-Viristar-agreement.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfpm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfpo",
+       "_type": "link",
+       "href": "https://icfconnect.net/membership/association-network/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfpn",
+       "text": "The ICF family is growing with new membership from across the world including friends in Sri Lanka! Our membership committee is also working diligently on partnerships and new ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpp",
+       "text": "association agreements",
+       "marks": [
+        "kkkfpo"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpq",
+       "text": " with a multitude of camp partners.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfps",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfpu",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/icf-academy-s2/"
+      },
+      {
+       "_key": "kkkfpx",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/icf-camp-study-tours/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfpt",
+       "text": "We are coming to the end of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpv",
+       "text": "ICF Academy Season 2",
+       "marks": [
+        "kkkfpu"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpw",
+       "text": ". This was a spectacular season for ICF Academy. We had speakers from outside of the camp industry who helped us view what we do from different angles and perspectives. Our next session will be ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpy",
+       "text": "a virtual camp tour to Greece on March 22nd",
+       "marks": [
+        "kkkfpx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfpz",
+       "text": "! Thank you so much for Delphi Camp making that happen.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfq1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfq2",
+       "text": "Our World and especially children are facing new challenges and traumas one after another. As educators, our main duty is to plant seeds for happy and healthy generations, and we are committed to doing this.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfq6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfq7",
+       "text": "‘’Peace at home, peace in the world’’",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqb",
+       "text": "Best,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqe",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqh",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-march-2022/"
+}

@@ -1,0 +1,524 @@
+{
+ "_id": "post-wp-3775",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Women in Camp Summit partners with ICF for Live Virtual Event"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "women-in-camp-summit-partners-with-icf-for-live-virtual-event"
+ },
+ "publishedAt": "2020-12-20T21:05:54Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/women-in-camp-summit-2020-logo-banner-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "“Positive change requires an effort of togetherness.” Guided by this statement, the planning team for the Women in Camp Summit understood how the unique challenges of gathering during a global pandemic would change the look of their conference this year. Inspired and motivated, they committed…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmox",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmoy",
+       "text": "“Positive change requires an effort of togetherness.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmp0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmp1",
+       "text": "Guided by this statement, the planning team for the Women in Camp Summit understood how the unique challenges of gathering during a global pandemic would change the look of their conference this year. Inspired and motivated, they committed to designing a virtual event that had the unique feel, bravery, and community similar to their in-person Summits of previous years.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmp3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmp4",
+       "text": "“Creating a space for women to connect, to share, to support, and to grow is essential”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmp6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmp7",
+       "text": "Since its inception, the Summit has been an international event in partnership with the American Camp Association, Illinois and leadership team members from the United States and Canada. Each year organizers hope participants will find more inspiration, more guidance, and more advocates and friends in the industry. This year, those friends came from even more countries across the globe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmpb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/women-in-camp-summit-2020.png",
+     "alt": "Women in Camp Summit logo"
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmpf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/ICf_WICS_map.jpg",
+     "alt": "The participants marked where in the world they were"
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmpj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/ICF_WICSLive_ScreenShot.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmpn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/word-cloud_WIC_ICF.jpg",
+     "alt": "Words used by the presenters of the international session"
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmpv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmpw",
+       "text": "Women in Camp Summit siezes the opportunity to partner with the International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmpy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmq0",
+       "_type": "link",
+       "href": "http://www.icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmpz",
+       "text": "With the Women in Camp Summit moving to a virtual platform in 2020, the opportunity to partner with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq1",
+       "text": "International Camping Fellowship",
+       "marks": [
+        "kkkmq0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq2",
+       "text": " quickly became a priority. A “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq3",
+       "text": "Women in Camp Around the World",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq4",
+       "text": "” panel discussion, led by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq5",
+       "text": "Dr. Gwynn Powell",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmq6",
+       "text": " (USA), offered Summit attendees an introduction to what it means to be a woman working in the camp industry in countries across the globe. Panelists were Tamara Awartani (Palestine), Rita Babatunde & Lucy Abiola (Nigeria), Ruth Feng (China), Carolina Fleix-Wright (Spain), Olga Golshuh (Russia), Mpumi Maesela (South Africa), Nazli Ozcelik Onsel (Turkey), and Alexia Sideri (Greece).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmq8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmqa",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=05Pq9afpTa8"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmq9",
+       "text": "To overcome challenges with time zones, connectivity, and other technological barriers, panelists submitted videos prior to the live showcase on December 2. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmqb",
+       "text": "You can view a compilation of their brave and powerful answers at this link",
+       "marks": [
+        "kkkmqa"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmqc",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmqf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmqg",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmqh",
+       "text": "▶ Video",
+       "marks": [
+        "kkkmqg"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmqj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmqk",
+       "text": "The Women in Camp Summit is much more than the two-day event. Across the world, all genders are having conversations about what the world will be like for future generations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmqo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmqp",
+       "text": "ACA Illinois Executive Director Colette Marquardt stated, “While the Summit hosts several conference style sessions, the mission is to further advance women in the field, break down barriers, address systemic issues facing women in camp, and be part of social change movements to better the world.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmqs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmqt",
+       "text": "Marquardt has been a driving force in the Women in Camp Summit becoming a reality. “We have an ethical obligation to those that came before us, those that will come after us, and most importantly to women currently standing and experiencing this world right now,” Marquart said.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmqv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmqw",
+       "text": "The Women in Camp Summit Live Virtual Event took place ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmqx",
+       "text": "December 2-3, 2020",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmqy",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmr0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmr1",
+       "text": "Bookended with keynotes from Dr. Deborah Gilboa and Roseann St. Aubin, the Summit also featured a talent show, trivia night, and ongoing online conversations via the Whova conference app. With topics ranging from anti-racism, finance, identity, and work-life balance, attendees had over thirty hours of professional development options to choose from. This year’s Summit gathered ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmr2",
+       "text": "211 attendees from eleven different countries",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmr3",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmr5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmr6",
+       "text": "ICF attendees said the following about their participation in the Women in Camp Summit Live Virtual Event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmrb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmrc",
+       "text": "“Thanks a lot! For each of you. That invited me to become a part of your great family. For your work and passion to build the better community. For your support and your hard work to make things happen.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmrj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmrk",
+       "text": "“Thanks so much for including me in the group it has been a great pleasure.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmrr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmrs",
+       "text": "“It was an honor to be with you all, and amazing to connect and hear all of your stories.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmrz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkms0",
+       "text": "“I feel so connected and supported with all your presence. And thank you for putting this all together.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkms4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkms6",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com"
+      },
+      {
+       "_key": "kkkms9",
+       "_type": "link",
+       "href": "https://www.wicspopup.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkms5",
+       "text": "To find out more about the Women in Camp Summit or how to host conversations in your community, check out ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkms7",
+       "text": "https://www.womenincampsummit.com",
+       "marks": [
+        "kkkms6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkms8",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsa",
+       "text": "https://www.wicspopup.com",
+       "marks": [
+        "kkkms9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmsc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmse",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com/becoming-allies-events"
+      },
+      {
+       "_key": "kkkmsh",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com/becoming-allies-events"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmsd",
+       "text": "Check out the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsf",
+       "text": "Becoming Allies Event series",
+       "marks": [
+        "kkkmse"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsg",
+       "text": " for more information about how the Women in Camp Summit partners with other camp-adjacent organizations to grow the conversation around equity in the camp industry: (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsi",
+       "text": "https://www.womenincampsummit.com/becoming-allies-events",
+       "marks": [
+        "kkkmsh"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsj",
+       "text": ").",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/women-in-camp-summit-partners-with-icf-for-live-virtual-event/"
+}

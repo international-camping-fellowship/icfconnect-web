@@ -1,0 +1,281 @@
+{
+ "_id": "post-wp-12495",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Letter from the ICF President – September 2, 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "letter-from-the-icf-president-september-2-2026"
+ },
+ "publishedAt": "2026-09-02T17:25:30Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/1-Letter-from-the-ICF-President-banner.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends As another summer camp season comes to an end around the world, I want to take a moment to congratulate and thank each and every one of you. Another summer means another season of early mornings, long days, countless activities, unexpected challenges,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2ar",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2as",
+       "text": "Dear ICF Friends",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2au",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2av",
+       "text": "As another summer camp season comes to an end around the world, I want to take a moment to congratulate and thank each and every one of you.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ax",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ay",
+       "text": "Another summer means another season of early mornings, long days, countless activities, unexpected challenges, tired teams, happy campers, and—most importantly—thousands of young people creating memories that will stay with them for a lifetime.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2b0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2b1",
+       "text": "Behind every successful camp is an enormous amount of hard work. I know how much dedication, energy, creativity, and love you have put into your camps this summer. Thank you for keeping the spirit of camp alive and for continuing to make a difference in the lives of young people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2b3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2b4",
+       "text": "And now, there is something very special waiting for us.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2b6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2b7",
+       "text": "The International Camp Congress in China is almost here!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2b9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ba",
+       "text": "I am incredibly excited that our ICF family will soon come together again. After all the work of the summer, it is time to meet, reconnect, learn from each other, celebrate our profession, and simply enjoy being together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bd",
+       "text": "I would especially like to recognize the tremendous efforts of the CCEA and Campfire Connection teams. They have been working tirelessly to prepare what promises to be an amazing Congress, together with an exciting and memorable post-Congress program. I know how much work happens behind the scenes to bring an international event like this together, and I am truly grateful for their commitment and hospitality.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bg",
+       "text": "For me, this Congress will be much more than a professional gathering. It will be a reunion with friends from all around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bj",
+       "text": "That is why I intend to be there for all the programs, from the very beginning until the very last moment. I do not want to miss a single opportunity to spend time with our ICF friends, meet new colleagues, share ideas, laugh together, and celebrate what makes our international camp community so special.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bm",
+       "text": "We have all worked hard this summer. Now it is time to come together, recharge our energy, and enjoy the incredible community we have built across borders and cultures.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2bp",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bq",
+       "text": "China, here we come!",
+       "marks": [
+        "kkk2bp",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bt",
+       "text": "I look forward to seeing each of you very soon.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2bv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bw",
+       "text": "With friendship and warm camp spirit,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2by",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2bz",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2c1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2c2",
+       "text": "President, International Camping Fellowship (ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2c6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/1-Letter-from-the-ICF-President.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/letter-from-the-icf-president-september-2-2026/"
+}

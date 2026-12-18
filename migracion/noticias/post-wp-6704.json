@@ -1,0 +1,1212 @@
+{
+ "_id": "post-wp-6704",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S3 E3: ICF Camp Study Tours – Camp Santa Ursula in Mexico"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s3-e3-icf-camp-study-tours-mexico"
+ },
+ "publishedAt": "2023-01-26T18:59:29Z",
+ "categories": [
+  "academy",
+  "study-tours",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/S3-E3-REPORT-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "SESSION DESCRIPTION: Join us to meet Ursula Martinez Lavin the owner and director of Camp Santa Ursula in Mexico and to take a tour of camp. We will look behind the program successes and learn about all aspects of the Camp Santa Ursula operation –…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkek4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkek5",
+       "text": "SESSION DESCRIPTION:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkek7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkek8",
+       "text": "Join us to meet Ursula Martinez Lavin the owner and director of Camp Santa Ursula in Mexico and to take a tour of camp. We will look behind the program successes and learn about all aspects of the Camp Santa Ursula operation – from history to administration, services to operations, camp operations in Mexico and more. Learn how your camp can join the ICF Camp Study Tour Program and be featured in future episodes. Stay with us for a panel discussion on camp standards with Joel Thomson and Stephane Richard!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeka",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkekb",
+       "text": "John (Jorgi) Jorgenson, Past ICF, OCA and CCA President, and Past Camp Tawingo director.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkekd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeke",
+       "text": "Ursula Martinez Lavin, ICF Member, and Camp Santa Ursula owner/director.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkekg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkekh",
+       "text": "A special “Thank you!” to Gabrielle Raill, Dr. Gwynn Powell, Alexia Sideri and Dr. Simon Sambrano for coordinating the presentation of this episode!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkekn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeko",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkekp",
+       "text": "▶ Video",
+       "marks": [
+        "kkkeko"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkekr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkekt",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeks",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeku",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkekt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkekw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkekx",
+       "text": "Some statistics:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkel1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkel2",
+       "text": "83 participants from 15 countries:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkel6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkel7",
+       "text": "Australia, Canada, China, Greece, Mexico, Mongolia, Nigeria, Pakistan, Russia, Singapore, Spain, Turkey, USA, Venezuela, Vietnam.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeld",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkele",
+       "text": "A small sample of the notes we were all keeping during the session!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkelf",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/01/backhand-index-pointing-down_1f447.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkelj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeln",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkelu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkely",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkem5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkem9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkemg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkemk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkemr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/01/QUOTE-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkemw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkemx",
+       "text": "Links mentioned in the video:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkemz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkken0",
+       "text": "ICF CAMP STUDY TOURS S3 E3",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkken2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkken4",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkken3",
+       "text": "Link to the application form to host a future ICF Camp Study Tour: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkken5",
+       "text": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform",
+       "marks": [
+        "kkken4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkken9",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/01/qr-code-CAMP-TOURS-APPLICATION.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkenb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkend",
+       "_type": "link",
+       "href": "https://www.campsantaursula.com/en-us/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkenc",
+       "text": "Camp Santa Ursula: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkene",
+       "text": "https://www.campsantaursula.com/en-us/",
+       "marks": [
+        "kkkend"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeng",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeni",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-camp-tours/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkenh",
+       "text": "ICF Camp Study Tours: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkenj",
+       "text": "https://icfconnect.net/icf-programs/icf-camp-tours/",
+       "marks": [
+        "kkkeni"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkenl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkenn",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkenm",
+       "text": "Mexican Camp Association: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeno",
+       "text": "https://www.campamentosdemexico.com/",
+       "marks": [
+        "kkkenn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkenq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkens",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=4dpl5QCNBW4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkenr",
+       "text": "AMC video: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkent",
+       "text": "https://www.youtube.com/watch?v=4dpl5QCNBW4",
+       "marks": [
+        "kkkens"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkenv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkenw",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/01/Mexican-Camping-Association-ICF-Camps-in-Mexico-2023.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkenx",
+       "text": "AMC presentation by Jessica Lajud",
+       "marks": [
+        "kkkenw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkenz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeo1",
+       "_type": "link",
+       "href": "https://forms.gle/gqxMhG6Wxto91t42A"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeo0",
+       "text": "Session feedback: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeo2",
+       "text": "https://forms.gle/gqxMhG6Wxto91t42A",
+       "marks": [
+        "kkkeo1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeo6",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/01/qr-code-S3-E3-session-feedback.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeo8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeo9",
+       "text": "INTERNATIONAL CAMPING CONGRESS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeob",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeod",
+       "_type": "link",
+       "href": "http://www.icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeoc",
+       "text": "ICC website, information and registrations: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeoe",
+       "text": "www.icc2023spain.org",
+       "marks": [
+        "kkkeod"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeog",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeoi",
+       "_type": "link",
+       "href": "mailto:info@icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeoh",
+       "text": "ICC contact email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeoj",
+       "text": "info@icc2023spain.org",
+       "marks": [
+        "kkkeoi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeol",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeon",
+       "_type": "link",
+       "href": "https://fb.me/e/1Vd5Vbxk7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeom",
+       "text": "ICC facebook event: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeoo",
+       "text": "https://fb.me/e/1Vd5Vbxk7",
+       "marks": [
+        "kkkeon"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeoq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeos",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/455212286763010/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeor",
+       "text": "ICC facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeot",
+       "text": "https://www.facebook.com/groups/455212286763010/",
+       "marks": [
+        "kkkeos"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeov",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeox",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/#newsletter"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeow",
+       "text": "Subscribe to the ICC 2023 newsletter here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeoy",
+       "text": "https://www.icc2023spain.org/#newsletter",
+       "marks": [
+        "kkkeox"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeoz",
+       "text": " and get the latest information first!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkep1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkep4",
+       "_type": "link",
+       "href": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkep2",
+       "text": "ICC 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkep3",
+       "text": " YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkep5",
+       "text": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S",
+       "marks": [
+        "kkkep4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkep7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkep8",
+       "text": "ICF LINKS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkepa",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkepc",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepb",
+       "text": "To become an ICF member or to renew your membership go to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepd",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkepc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkepf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeph",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepg",
+       "text": "For ICF membership questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepi",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkeph"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkepk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkepm",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepl",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepn",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkepm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkepp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepq",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepr",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkept",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepu",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepv",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkepx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkepy",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkepz",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeq1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeq2",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeq3",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeq5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeq6",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeq7",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeq9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqa",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeqe",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqd",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeqf",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkeqe"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeqj",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqi",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeqk",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkeqj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeqo",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqn",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeqp",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkeqo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeqt",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqs",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkequ",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkeqt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeqx",
+       "text": "Australia:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeqz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkker0",
+       "_type": "link",
+       "href": "https://www.vic.gov.au/camps-sports-and-excursions-fund"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkker1",
+       "text": "https://www.vic.gov.au/camps-sports-and-excursions-fund",
+       "marks": [
+        "kkker0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkker3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkker4",
+       "_type": "link",
+       "href": "https://australianaas.org.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkker5",
+       "text": "https://australianaas.org.au/",
+       "marks": [
+        "kkker4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkker7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkker8",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/01/Australia-S3E3-ICF-Jan-2023.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkker9",
+       "text": "Standards presentation by Joel Thomson",
+       "marks": [
+        "kkker8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkerc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/01/S2-E3-SM-POST-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkere",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkerg",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkerj",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkerm",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkerf",
+       "text": "#icc2023spain #campamentosdemexico #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #icfnews #internationalcampingcongress #thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkerh",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkerg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeri",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkerk",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkerj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkerl",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkern",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkerm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkero",
+       "text": " #campstandards #bestpractices",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s3-e3-icf-camp-study-tours-mexico/"
+}

@@ -1,0 +1,548 @@
+{
+ "_id": "post-wp-9474",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Global Call for Presenters: ICC 2026 in China!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "call-for-presenters-icc-2026-china"
+ },
+ "publishedAt": "2025-11-14T12:04:23Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/Call-for-presenters-BANNER-for-website-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Calling all Camp Professionals! The 13th International Camping Congress (ICC 2026) is in November 2026, and the Call for Presenters is officially OPEN! Share your expertise on the world stage and contribute to the future of camp education. Submit Sessions on These Key Tracks: Camp…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk6r8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6r9",
+       "text": "Calling all Camp Professionals!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6rc",
+       "text": "The 13th ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6rd",
+       "text": "International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6re",
+       "text": " is in November 2026, and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6rf",
+       "text": "Call for Presenters is officially OPEN!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ri",
+       "text": "Share your expertise on the world stage and contribute to the future of camp education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6rl",
+       "text": "Submit Sessions on These Key Tracks:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ro",
+       "text": "Camp & Technology",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6rr",
+       "text": "Camp & Culture",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ru",
+       "text": "Camp & Education",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6rx",
+       "text": "Camp & Diversity and Inclusion",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6rz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6s0",
+       "text": "Camp & Industrial Economy",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6s2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6s3",
+       "text": "China Camp & Global Insights",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6s5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6s6",
+       "text": "As a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6s7",
+       "text": "Featured Speaker",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6s8",
+       "text": ", you will:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sb",
+       "text": "Connect with over ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6sc",
+       "text": "2,000",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6sd",
+       "text": " camp leaders and educators from around the globe.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sg",
+       "text": "Showcase your achievements and gain valuable international partnership opportunities.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6si",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6sk",
+       "_type": "link",
+       "href": "https://icc2026china.org/presenters/cell"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sj",
+       "text": "Find out more on the official ICC2026 website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6sl",
+       "text": "https://icc2026china.org/presenters/cell",
+       "marks": [
+        "kkk6sk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6so",
+       "text": "Apply Now!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6ss",
+       "_type": "link",
+       "href": "https://jsj.top/f/aID7JV"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sr",
+       "text": "Submit your proposal via the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6st",
+       "text": "official form",
+       "marks": [
+        "kkk6ss"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sw",
+       "text": "Application Process:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6sy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6sz",
+       "text": "Complete the Form:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6t0",
+       "text": " Provide your content details and requirements.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6t2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6t3",
+       "text": "Review:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6t4",
+       "text": " Proposals are reviewed by the ICC 2026 Program Committee.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6t6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6t7",
+       "text": "Notification:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6t8",
+       "text": " Early applicants will be notified by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6t9",
+       "text": "December 31, 2025.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6tb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6tc",
+       "text": "Featured Speaker:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6td",
+       "text": " Upon approval, you are officially a Featured Speaker!",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6tf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6tg",
+       "text": "We look forward to reviewing your submissions and welcoming your invaluable insights to the global campfire!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ti",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6tk",
+       "_type": "link",
+       "href": "mailto:info@icc2026china.org?subject=Call%20for%20presenter%20question"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6tj",
+       "text": "Questions? Email Ruth Feng ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6tl",
+       "text": "here",
+       "marks": [
+        "kkk6tk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6tp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/Call-for-presenters-BANNER.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/call-for-presenters-icc-2026-china/"
+}

@@ -1,0 +1,126 @@
+{
+ "_id": "post-wp-3878",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "What’s in a Name – The inside story behind a camp’s name: KIN CAMP"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "whats-in-a-name-the-inside-story-behind-a-camps-name-kin-camp"
+ },
+ "publishedAt": "2020-12-21T18:51:47Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/KIN_CAMP_PHOTO_2-4.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "submitted by Pablo Casas, Director of KIN CAMP in Mexico The name and overarching theme of KIN CAMP is drawn from Mayan tradition. The word “KIN” means Day, Sun and Movement in the Mayan language. According to the Mayan calendar, the day/year one is born…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmav",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmaw",
+       "text": "submitted by Pablo Casas, Director of KIN CAMP in Mexico",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmay",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmaz",
+       "text": "The name and overarching theme of KIN CAMP is drawn from Mayan tradition. The word “KIN” means Day, Sun and Movement in the Mayan language. According to the Mayan calendar, the day/year one is born defines their “KIN” or main tribe. Campers and staff at KIN CAMP are assigned to KANES (red color), KAUAX (yellow), MULAX (green – originally white) or IXES (blue). These colors form the principal grouping for much of the activity at camp. Within each tribe there are a further 5 symbols that represent them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmb1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmb2",
+       "text": "For example, if a person is born on the 7th of October 1981, they are part of the LAND clan from the KANES family.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmb4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmb6",
+       "_type": "link",
+       "href": "https://www.mayanmajix.com/TZOLKIN/index.php"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmb5",
+       "text": "You can learn more about the Mayan calendar and astrology at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmb7",
+       "text": "https://www.mayanmajix.com/TZOLKIN/index.php",
+       "marks": [
+        "kkkmb6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmbb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/KIN_CAMP_PHOTO_2.jpeg.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmbf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/KIN_CAMP_PHOTO.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/whats-in-a-name-the-inside-story-behind-a-camps-name-kin-camp/"
+}

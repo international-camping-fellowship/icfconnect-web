@@ -1,0 +1,307 @@
+{
+ "_id": "post-wp-13893",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Canadian Camps Association Unites Leaders Coast-to-Coast at National Leadership Gathering"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "cca-leadership-gathering"
+ },
+ "publishedAt": "2026-10-23T22:52:06Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-Gathering-BANNER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "October 19 – 22, 2026 An inspiring wave of collaboration swept through Canada’s outdoor education and camping sector recently as leaders from across the country convened for the Canadian Camping Association (CCA) National Leadership Gathering. Held at the picturesque Canterbury Hills in Ontario, this multi-day event…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1uz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1v0",
+       "text": "October 19 – 22, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1v2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1v3",
+       "text": "An inspiring wave of collaboration swept through Canada’s outdoor education and camping sector recently as leaders from across the country convened for the Canadian Camping Association (CCA) National Leadership Gathering.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1v4",
+       "text": " Held at the picturesque Canterbury Hills in Ontario, this multi-day event served as a powerful testament to the strength of regional and national solidarity, bringing together provincial representatives under a shared mission: connecting coast to coast for the future of Canadian camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1v6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1v7",
+       "text": "As part of the global camping movement, the International Camping Fellowship is thrilled to highlight the impactful outcomes of this significant gathering. Leaders from various Provincial Camping Associations (PCAs) joined forces with the national CCA body to align strategies, exchange valuable industry knowledge, and deepen professional connections.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1v9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1va",
+       "text": "Key Pillars of Discussion and Alignment",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vd",
+       "text": "Throughout the immersive event, delegates tackled critical, forward-looking themes vital to the long-term success and sustainability of the sector:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vg",
+       "text": "Data & Strategy:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vh",
+       "text": " Representatives analyzed comprehensive insights from the national census to set unified priorities and map out data-driven goals for the industry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vk",
+       "text": "Cross-Provincial Collaboration:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vl",
+       "text": " Leadership teams actively shared regional best practices, ensuring a stronger, more consistent support network for accredited member camps nationwide.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vo",
+       "text": "Honoring Legacy & Celebrating the Future:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vp",
+       "text": " In a deeply meaningful community moment, attendees reconnected with the “Friends of the CCA” at the home of ICF Vice President and past Ontario Camps Association and CCA President, Jeff Bradshaw. The gathering celebrated the pioneers, past leaders, and partners who built the foundation of the movement, while simultaneously exploring cutting-edge developments in federal advocacy and national research.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vs",
+       "text": "Community & Teamwork:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vt",
+       "text": " Emphasizing the very core of camp culture, participants built strong interpersonal relationships through intense session discussions and experiential teamwork exercises on the local ropes course.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vw",
+       "text": "Looking Ahead",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vz",
+       "text": "Delegates departed Canterbury Hills inspired, strategically aligned, and fully equipped to continue their essential work. The shared energy from this gathering will undoubtedly propel ongoing efforts to promote accredited camping and maximize the profoundly positive impact outdoor experiences have on Canadian youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1w1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1w2",
+       "text": "The International Camping Fellowship commends the Canadian Camps Association, the provincial leadership teams, and all presenters whose vision and dedicated collaboration made this national gathering an outstanding success.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1w6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1wa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1we",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1wl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1wp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1wt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1x0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1x4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/CCA-GATHERING-8.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/cca-leadership-gathering/"
+}

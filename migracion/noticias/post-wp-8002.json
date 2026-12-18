@@ -1,0 +1,421 @@
+{
+ "_id": "post-wp-8002",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Jenny Bowker"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "jenny-bowker"
+ },
+ "publishedAt": "2024-04-18T10:04:28Z",
+ "categories": [
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/04/Jenny-Bowker-banner-1_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "It is with tremendous sadness that the International Camping Fellowship acknowledges the passing of past ICF President Jenny Bowker. Starting in the late 1970s, Jenny and her husband Bill built one of Australia’s (and the world’s) most impactful camping operations, Kangaroobie. Located along the breathtaking…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkba7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkba8",
+       "text": "It is with tremendous sadness that the International Camping Fellowship acknowledges the passing of past ICF President Jenny Bowker.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbac",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/04/Jenny-Bowker.jpg",
+     "alt": "Jenny Bowker"
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbae",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbaf",
+       "text": "Starting in the late 1970s, Jenny and her husband Bill built one of Australia’s (and the world’s) most impactful camping operations, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbag",
+       "text": "Kangaroobie",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbah",
+       "text": ". Located along the breathtaking Great Ocean Road, Kangaroobie continues to welcome, with open arms, generations of Australians and many (many) others from every corner of the globe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbaj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbak",
+       "text": "Jenny was an influential leader in the early days of the Australian Camps Association as a member of their inaugural Board, offering her insight and perspective to strengthen the Australian camping industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbam",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkban",
+       "text": "In the early days of their lives as camp owners and directors, Jenny & Bill committed wholeheartedly to the ideals of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbao",
+       "text": "international camping",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbap",
+       "text": ". “Bringing together the world of outdoor experience” was a rallying cry to do all they could to support their colleagues with insight, perspectives, resources and most significantly, their time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbar",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbas",
+       "text": "Following Bill’s passing in 2000, Jenny joined the ICF Board and continued ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbat",
+       "text": "the Bowker legacy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbau",
+       "text": " of leading with integrity and honour. Jenny was elected as ICF President at the Sixth International Camping Congress in Melbourne in 2003 and served until 2008. She was awarded the ICF’s Abbott Fenn Druzhba Award in 2016 for her significant and sustained contributions to international camping. Jenny was also inducted as an Australian Camps Association Life Member in 2008.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbaw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbax",
+       "text": "What Jenny meant to so many in the international camping community is difficult to put into words. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbay",
+       "text": "Jenny believed that everyone should be seen and heard and recognized and celebrated. And at every opportunity, Jenny did just that. ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbaz",
+       "text": " There was no better feeling than being in Jenny’s company and knowing that you were acknowledged and loved. Jenny made every stranger feel like a friend and every friend feel like family.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbb3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbb4",
+       "text": "On the occasion of Jenny’s 80",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbb6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbb7",
+       "text": "th",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbb9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbba",
+       "text": "birthday, son Matt wrote a beautiful, good natured and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbbd",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2024/04/80th-speech-Jennifer-Felicia-Antoinette-Bowker1.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbbe",
+       "text": "heartfelt tribute",
+       "marks": [
+        "kkkbbd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbbh",
+       "text": "to his Mum.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbbl",
+       "text": "Bill & Jenny Bowker Scholarship Fund",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbbr",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/bill-jenny-bowker-fund/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbbo",
+       "text": "As many are aware, ICF established a fund in Bill Bowker’s name in 2000 (renamed as the Bill & Jenny Bowker Scholarship Fund just a few months ago) ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbbp",
+       "text": "to support ICF members to attend International Camping Congresses",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbbq",
+       "text": " and other training events. For those interested in making a donation to honour Jenny, please visit: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbbs",
+       "text": "https://www.icfconnect.net/icf-programs/bill-jenny-bowker-fund/",
+       "marks": [
+        "kkkbbr"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbbv",
+       "text": "Join the celebration of Jenny’s life",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbbx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbc1",
+       "_type": "link",
+       "href": "https://www.facebook.com/100007808287051/videos/791844896212883/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbby",
+       "text": "A celebration of Jenny’s life took place at 1:30 pm AEST on Sunday, April 21st and it was ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbc2",
+       "text": "livestreamed here",
+       "marks": [
+        "kkkbc1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbc3",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbc5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbc6",
+       "text": "The international camping community stands as one to lovingly remember Jenny and her remarkable life and to send our deepest condolences to Matt & Soph, Kez & Jim and the Bowker family at this very difficult time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbc8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbc9",
+       "text": "April 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbcc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbcd",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbce",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbcd"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/jenny-bowker/"
+}

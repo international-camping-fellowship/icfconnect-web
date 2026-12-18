@@ -1,0 +1,629 @@
+{
+ "_id": "post-wp-11672",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Torchbearer Relay Stop #4: Chengdu, Sichuan Province"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "torchbearer-relay-4-chengdu"
+ },
+ "publishedAt": "2026-05-13T11:35:29Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/TORCHBEARER-ARTICLE-4_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk34x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk34y",
+       "text": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across China to experience the ICC2026 Torchbearer Program firsthand. This special series of articles follows his journey from province to province, offering an insider’s look at how Chinese camp professionals are blending rich cultural heritage, diverse landscapes, and innovative educational models to shape the future of camp education. Join us as we trace the steps of the Torchbearer Relay, celebrating the local leadership and unique youth experiences paving the way to the Congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk350",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk351",
+       "text": "Torchbearer Relay Stop #4: Chengdu, Sichuan Province",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk353",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk354",
+       "text": "The moment I stepped off the plane, I could sense the immense scale, significance, and vibrant energy of Chengdu. Moving through the airport, we found the giant panda celebrated at every turn—but more importantly, we saw a profound celebration of tourism’s role in the region. As I was soon to find out, pandas are only one part of this province’s massive vision for development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk356",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk357",
+       "text": "Bridging Industry and Government",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk359",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35a",
+       "text": "The Super Torchbearer for camping in Sichuan is Yang Qi (Pike), one of the founding directors of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35b",
+       "text": "Cedar Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35c",
+       "text": ". Cedar’s history beautifully spans both inbound travel (bringing international children into China) and outbound travel (sending Chinese youth to camps overseas). Though their site is located in Dali, Yunnan Province, Cedar boasts characteristics that will ring true for camp professionals worldwide: child-centered programming, pre-camp experiences, a dedicated CIT program, high return rates, lifelong learning, and robust staff development—all driven by core competencies at the heart of a strong mission statement. In both principle and practice, Pike and Cedar Camp can hold their own with any program I have known anywhere in the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35f",
+       "text": "Pike welcomed us at our hotel, and we traveled a short distance to an impressive office tower: the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35g",
+       "text": "Business and Innovation Centre for China-Europe Cooperation",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35h",
+       "text": ". This is home to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35i",
+       "text": "Chengdu Opening-Up and International Cooperation Centre (COICC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35j",
+       "text": ". We were greeted with a comprehensive tour, interviews, bilateral presentations on both the ICF/ICC and COICC, and an in-depth discussion on the services the center is ready to bring to bear for future cooperation in developing the Sichuan camp industry. It was an honor here to recognize Pike and Cedar Camp for their exceptional role in building these vital bridges between government and the camp industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35m",
+       "text": "Engineering Wonders and New Campsite Concepts",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35p",
+       "text": "As part of our time in Sichuan, we traveled to the Dujiangyan Region. Our first stop was a spectacular UNESCO World Heritage site: the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35q",
+       "text": "Dujiangyan Irrigation System",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35r",
+       "text": ". Constructed in 256 BC by engineer Li Bing, it is the world’s oldest no-dam irrigation project. It still defines water management for a vast portion of Sichuan and serves Chengdu itself, nearly 60 kilometers away. Undertaken over 2,000 years ago, the sheer scope of the project—coordinating water flow, managing silt accumulation, and controlling floods, all while preserving a perfect balance between nature and humans—is deeply humbling. Thousands of tourists visit daily, and study tours are a constant feature.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35u",
+       "text": "From there, we moved to a “model” campground, though it took me a little time to realize that COICC wanted to introduce me to a very different take on international camp cooperation! Each shelter, tent, cabin, and bungalow I was shown was more elaborate than the last. Eventually, I realized this wasn’t a traditional camp, but rather a commercial camp shelter manufacturer. While these beautiful structures would look wonderful in any traditional camp setting, this business is actually a global supplier of high-end vacation accommodations for remote locations as far away as Scandinavia, Africa, and America. If anyone needs top-tier “glamping” structures for their site, I now know exactly who can help!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35x",
+       "text": "Our last stop of the day was another very different sort of campground. This commercial facility came with a distinct touch of forest magic: winding walkways, waterways, picnic shelters, ground-misting machines, recreational equipment, and creative lighting. Accessible to all groups—individuals, families, and tour groups alike—it provides space for both short- and long-term stays. Nestled in a comfy camp chair, I was interviewed about my impressions of the day.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk360",
+       "text": "A Reflection on the Evolution of ‘Camp’",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk361",
+       "text": " China is clearly not constrained by any classic, rigid definition of the camp experience. I thought back to the early days of the ICF when we would discover “camp” in countries entirely new to us. Each culture develops its camps within its own unique milieu. Things are shared and borrowed, but they are almost always adapted to the setting. The definition of “camp” continues to evolve globally, and camp education is evolving right along with it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk363",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk364",
+       "text": "The Pandas of Chengdu",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk366",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk367",
+       "text": "With only a half-day left before our flight, it was time to visit the famous ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk368",
+       "text": "Chengdu Giant Panda Breeding Research Base",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk369",
+       "text": ". If you can get to Chengdu before or after the upcoming Congress, do not miss the opportunity to get close to these incredible animals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36c",
+       "text": "Though the Panda Base is located within the city limits, keep in mind that Chengdu’s population is over 20 million, so it may take a bit of travel time to get there! Once you arrive, the entire facility is a dedicated haven for Giant and Red Pandas. While the primary focus is on breeding, nurturing, and scientific research, the experience allows visitors to get remarkably close to the animals. Various enclosures let you view groups of adults, juveniles, cubs, and nursing females.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36f",
+       "text": "With theatres, museums, and gift shops galore, I challenge anyone to visit the base and resist the temptation to leave with at least one panda souvenir!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36i",
+       "text": "In the afternoon, we were off to the airport (proudly carrying my new souvenir) as we headed south to our final spot on this memorable May Torchbearer tour.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36l",
+       "text": "Next stop:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36m",
+       "text": " Another Yulin, Guangxi Province!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36p",
+       "text": "Previous stops:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36r",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk36t",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wandering-canadian/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36s",
+       "text": "Un Canadien errant (A wandering Canadian): ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36u",
+       "text": "https://www.icfconnect.net/wandering-canadian/",
+       "marks": [
+        "kkk36t"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk36y",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-1-anhui/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36x",
+       "text": "Torchbearer Relay Stop #1: Anhui Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36z",
+       "text": "https://www.icfconnect.net/torchbearer-relay-1-anhui/",
+       "marks": [
+        "kkk36y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk371",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk373",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk372",
+       "text": "Torchbearer Relay Stop #2: Guangdong Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk374",
+       "text": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/",
+       "marks": [
+        "kkk373"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk376",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk378",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-3-yulin/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk377",
+       "text": "Torchbearer Relay Stop #3: Yulin, Shaanxi Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk379",
+       "text": "https://www.icfconnect.net/torchbearer-relay-3-yulin/",
+       "marks": [
+        "kkk378"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37c",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk37d",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37e",
+       "text": "▶ Video",
+       "marks": [
+        "kkk37d"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212151_076.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212218_334.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212209_494.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212201_220.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212158_245.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212155_020.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212147_237.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212144_205.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212140_237.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212137_014.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212133_556.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212129_981.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212127_533.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212119_094.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212115_997.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212121_605.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk37w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_212113_733.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/torchbearer-relay-4-chengdu/"
+}

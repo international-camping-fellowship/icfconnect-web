@@ -1,0 +1,313 @@
+{
+ "_id": "post-wp-12592",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Building International Ties: ACA and ICF Renew Strategic Partnership"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "acausa-icf-partnership"
+ },
+ "publishedAt": "2026-09-22T15:00:10Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ACA-US-ICF-SEPT-2026.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The American Camp Association (ACA) and the International Camping Fellowship (ICF) are pleased to announce a renewed, three-year educational alliance. Effective September 1, 2026, this strategic agreement builds on a shared commitment to enrich lives through outdoor camp experiences and foster global understanding across the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk20r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20s",
+       "text": "The American Camp Association (ACA) and the International Camping Fellowship (ICF) are pleased to announce a renewed, three-year educational alliance. Effective September 1, 2026, this strategic agreement builds on a shared commitment to enrich lives through outdoor camp experiences and foster global understanding across the international camping community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20v",
+       "text": "Through this alliance, ACA and ICF will combine their collective strengths, expertise, and resources to offer enhanced value to their respective memberships and elevate professional development standards worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20y",
+       "text": "Key Highlights of the Agreement",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk210",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk211",
+       "text": "Through this agreement, ACA and ICF will work together to build a stronger global camp community. Designated leaders from both organizations will communicate regularly to plan and manage joint projects. Each organization will offer reciprocal organizational support to help strengthen both networks. They will also collaborate on major events by promoting each other’s conferences, welcoming international attendees, and offering special event access. Additionally, ACA and ICF will share training materials, research, and learning resources across their websites and online platforms to connect camp leaders worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk213",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk214",
+       "text": "Shared Vision for the Future",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk218",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk219",
+       "text": "“Camp has the power to connect people across cultures, communities, and borders. By renewing our partnership with ICF, we can expand access to shared knowledge, strengthen professional development opportunities, and support camp leaders in creating meaningful experiences for children and families around the world.” –",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk21b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk21c",
+       "text": "ACA CEO, Henry DeHart",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk21i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Henry-DeHart.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk21m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk21n",
+       "text": "“ICF was established with the vision of bringing together the world of outdoor experience. Strengthening our collaboration with the American Camp Association allows us to broaden our reach, build stronger international networks, and provide camp leaders across the globe with valuable knowledge and educational opportunities.” –",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk21p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk21q",
+       "text": "ICF President,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk21s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk21t",
+       "text": "Fahrettin Gozet",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk21z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/FAHRI-GOZET.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk225",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk226",
+       "text": "About the American Camp Association (ACA)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk228",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk22a",
+       "_type": "link",
+       "href": "https://www.acacamps.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk229",
+       "text": "The American Camp Association (ACA) is a nationwide, non-profit organization whose mission is to enrich the lives of children, youth, and adults through the camp experience. Serving as a primary knowledge center, ACA develops and implements educational programs for camp professionals and the public. Learn more at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk22b",
+       "text": "www.acacamps.org",
+       "marks": [
+        "kkk22a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk22c",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk22g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/2021-ACA-Logo-BLU-1200px.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk22l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk22m",
+       "text": "About the International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk22o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk22q",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk22p",
+       "text": "The International Camping Fellowship (ICF) is a worldwide assembly of camp and camp education professionals dedicated to fostering international understanding through outdoor experiences. ICF brings together camp communities through international exchanges, professional development, and cross-border communication. Learn more at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk22r",
+       "text": "www.icfconnect.net",
+       "marks": [
+        "kkk22q"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk22s",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk22w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/ICF-LOGO.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/acausa-icf-partnership/"
+}

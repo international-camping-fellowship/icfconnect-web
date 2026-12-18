@@ -1,0 +1,230 @@
+{
+ "_id": "post-wp-12809",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Bridging Cultures: Indian Volunteers Bring Global Fellowship to “Rebyachya Respublika”"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "bridging-cultures-indian-volunteers"
+ },
+ "publishedAt": "2026-08-31T20:55:49Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/INDIA-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Since June, the International Camping Fellowship family has grown a little closer through a vibrant cross-cultural exchange at the Regional Children’s Health and Education Center “Rebyachya Respublika” in the Tyumen Region. Two volunteers from India—Kajalban and Chintan—have joined the camp’s team, working across both the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2c8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2c9",
+       "text": "Since June, the International Camping Fellowship family has grown a little closer through a vibrant cross-cultural exchange at the Regional Children’s Health and Education Center “Rebyachya Respublika” in the Tyumen Region. Two volunteers from India—Kajalban and Chintan—have joined the camp’s team, working across both the main branch and the “Olimpiyskaya Rebyachka” site.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2cb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cc",
+       "text": "Kajalban and Chintan are transforming abstract global learning into hands-on, everyday experiences for campers of all ages.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ce",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cf",
+       "text": "Immersive Cultural Discovery",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2cg",
+       "text": " Rather than learning about India from a textbook, campers are experiencing it firsthand through interactive workshops and storytelling:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ci",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cj",
+       "text": "Traditions & Arts:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ck",
+       "text": " Children explore Indian folklore, practice mehndi design, paint mandalas, and join in national dances and games.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2cm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cn",
+       "text": "Mindfulness & Yoga:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2co",
+       "text": " Kajalban leads sessions on simple asanas, breathing techniques, and relaxation, offering campers a practical taste of Indian wellness practices.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2cq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cr",
+       "text": "Conversational English:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2cs",
+       "text": " English moves past the classroom format into interactive dialogues, language games, and casual camp chatter.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2cu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cv",
+       "text": "The “Journey Through India”:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2cw",
+       "text": " The current session is designed as a full cultural expedition—starting with geography and history, then progressing into creative arts, sports, and an upcoming celebration of Diwali, the festival of lights.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2cy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2cz",
+       "text": "A Two-Way Exchange",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2d0",
+       "text": " True camp magic happens when exchange flows both ways. Beyond introducing their homeland to the campers, Kajalban and Chintan have immersed themselves in local life. They have explored the city of Tyumen, learned about Russian history, and embraced classic camp traditions—from evening group gatherings and songs around the fire to energetic sports events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2d2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2d3",
+       "text": "Through joint activities, shared questions, and everyday friendship, Kajalban and Chintan are showing how camp remains one of the most powerful spaces for international goodwill, breaking down borders one conversation at a time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2d7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/INDIA-RUSSIA.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/bridging-cultures-indian-volunteers/"
+}

@@ -1,0 +1,831 @@
+{
+ "_id": "post-wp-3264",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Building a Board – Member at Large results"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "building-a-board-member-at-large-results"
+ },
+ "publishedAt": "2020-04-29T16:34:30Z",
+ "categories": [
+  "association-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF is pleased to announce and present the final additions to the ICF Advisory Board (October 2020-October 2023). These people have been elected or appointed into their positions by the ICF Ambassadors and the Elected Board as per Step Three and Step Four of “Steps…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmt5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmt7",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/governance-2017-2020/building-a-board-for-icf-2020-2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmt6",
+       "text": "ICF is pleased to announce and present the final additions to the ICF Advisory Board (October 2020-October 2023). These people have been elected or appointed into their positions by the ICF Ambassadors and the Elected Board as per ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmt8",
+       "text": " Step Three and Step Four",
+       "marks": [
+        "kkkmt7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmt9",
+       "text": " of “Steps to Building a Board”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmtb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmtc",
+       "text": "The current ICF Advisory Board will begin transfer of responsibility in September and October in advance of a shared orientation at the regular annual meeting of the Board in October.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmtf",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/04/Ruth-photo.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmtj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmtk",
+       "text": "Ruth Feng, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmtp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmtq",
+       "text": "ICF Board Member",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmti",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmts",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmtt",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmtx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmtz",
+       "_type": "link",
+       "href": "http://jinglecamps.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmty",
+       "text": "CEO – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmu0",
+       "text": " Jingle International Education ",
+       "marks": [
+        "kkkmtz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmu1",
+       "text": " 2013 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmu3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmu4",
+       "text": "Director – YourAward Youth Development Center (2013 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmu6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmu7",
+       "text": "Trainer – ICF International Camp Director Course",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmu9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmua",
+       "text": "Member – Organizing Committee ICC 2020",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmuf",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/04/MasakoHARIGAYA-photo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmuj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmuk",
+       "text": "Masako Harigaya, Japan",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmup",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmuq",
+       "text": "ICF Board Member",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmui",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmus",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmut",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmux",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmuy",
+       "text": "ICF Board Member 2017-2020",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmv0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmv2",
+       "_type": "link",
+       "href": "https://camping.or.jp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmv1",
+       "text": "Board Member – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmv3",
+       "text": " National Camping Association of Japan",
+       "marks": [
+        "kkkmv2"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmv5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmv6",
+       "text": "Associate Professor (several universities)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmv8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmv9",
+       "text": "Director of annual camps for children with special needs",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmve",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/04/Matvey-head-shot.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmvi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmvj",
+       "text": "Matvey Shparo, Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmvo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmvp",
+       "text": "ICF Board Member",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmvh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmvr",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmvs",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmvw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmvy",
+       "_type": "link",
+       "href": "http://www.shparo.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmvx",
+       "text": "Director of the children educational center “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmvz",
+       "text": "Adventure Club",
+       "marks": [
+        "kkkmvy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmw0",
+       "text": "“",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmw2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmw3",
+       "text": "ICC 2014 – Keynote Speaker; ICF-AOC 2019 – Keynote Speaker",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmw5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmw7",
+       "_type": "link",
+       "href": "http://www.shparo.com/camp_Kareliya/camp_description.htm"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmw6",
+       "text": "Founder, Network of children camps “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmw8",
+       "text": "Great Adventure",
+       "marks": [
+        "kkkmw7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmw9",
+       "text": "” Karelia and Krasnodar",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmwb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmwc",
+       "text": "Awarded State recognition by the Russian Federation",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmwh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/04/Anna.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmwl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmwm",
+       "text": "Anna Marget Tomasdottir, Iceland",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmwr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmws",
+       "text": "ICF Board Member",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmwk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmwu",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmwv",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmwz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmx0",
+       "text": "ICF Board Member 2017-2020",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmx2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmx4",
+       "_type": "link",
+       "href": "https://www.umfi.is/verkefni/ungmennabudir/camp-laugarvatn/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmx3",
+       "text": "Camp director in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmx5",
+       "text": "Camp Laugar",
+       "marks": [
+        "kkkmx4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmx6",
+       "text": ", Laugarvatn, Iceland. (2005-Present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmx8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmx9",
+       "text": "Active scout leader (2000-Present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmxb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmxc",
+       "text": "Graduate of pedagogy in Denmark and M.Ed in sociology and recreation in Iceland",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmxh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/04/Joel-Thompson-headshot.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmxl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmxm",
+       "text": "Joel Thompson, Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmxr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmxs",
+       "text": "ICF Board Member",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmxk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmxu",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmxv",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmxz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmy1",
+       "_type": "link",
+       "href": "https://www.outbeyond.com.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmy0",
+       "text": "Founder and Managing Director – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmy2",
+       "text": "OutBeyond",
+       "marks": [
+        "kkkmy1"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmy5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmy6",
+       "text": "International presenter across Asia and Australasia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmy8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmy9",
+       "text": "Past Board Member Australian Camps Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmyb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmyd",
+       "_type": "link",
+       "href": "https://www.schoolcampsaustralia.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmyc",
+       "text": "Founder – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmye",
+       "text": "School Camps Australia Group",
+       "marks": [
+        "kkkmyd"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmyi",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmyj",
+       "_type": "link",
+       "href": "https://icfconnect.net/news/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmyk",
+       "text": "Back to ICF News",
+       "marks": [
+        "strong",
+        "kkkmyj"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/building-a-board-member-at-large-results/"
+}

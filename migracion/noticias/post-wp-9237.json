@@ -1,0 +1,1318 @@
+{
+ "_id": "post-wp-9237",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC 2026 Torchbearer Program"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2026-torchbearer-program"
+ },
+ "publishedAt": "2025-10-02T15:21:01Z",
+ "categories": [
+  "events",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/TORCHBEARER-PROGRAM-BANNER_page-0001-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Ignite the Spirit: The Campfire Relay – ICC 2026 Torchbearer Program The concept of the “Campfire” holds a cherished place in the world of camp education, symbolizing friendship, sharing, and unity. It is a cultural totem embodying the shared values of camp educators globally, perfectly…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7mj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7mk",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ml",
+       "text": "▶ Video",
+       "marks": [
+        "kkk7mk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mo",
+       "text": "Ignite the Spirit: The Campfire Relay – ICC 2026 Torchbearer Program",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mr",
+       "text": "The concept of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ms",
+       "text": "“Campfire”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mt",
+       "text": " holds a cherished place in the world of camp education, symbolizing ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mu",
+       "text": "friendship, sharing, and unity",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mv",
+       "text": ". It is a cultural totem embodying the shared values of camp educators globally, perfectly aligning with the spirit of the 13th ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mw",
+       "text": "International Camping Congress (ICC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mx",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n0",
+       "text": "In 2026, the global camp community will convene in China for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7n1",
+       "text": "13th International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7n2",
+       "text": ". To nationally promote the Congress’s core message and ignite a consensus on camp values, the Congress Organizing Committee (ICC2026-OC), supported by the International Camping Fellowship (ICF) and CCEA (Children’s Camp Education Alliance), has launched the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7n3",
+       "text": "“Campfire Relay – ICC 2026 Torchbearer Program.”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7n5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n6",
+       "text": "Mission and Role of the Torchbearers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7n8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n9",
+       "text": "The mission of the Torchbearer Program is simple yet powerful: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7na",
+       "text": "“delivering the spirit of camp and igniting consensus on values.”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nb",
+       "text": " This project seeks to gather an influential, dedicated, and highly motivated group of camp education promoters across the world to become official ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nc",
+       "text": "“Torchbearers.”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ne",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nf",
+       "text": "These individuals will play a vital role during the preparation and promotion period of ICC 2026 by undertaking key tasks such as:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ni",
+       "text": "Conference promotion:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nj",
+       "text": " Spreading the official voice and message of the Congress.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nm",
+       "text": "Community organization",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nn",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7no",
+       "text": "regional linkage:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7np",
+       "text": " Building networks and activating the industry ecosystem locally.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ns",
+       "text": "Conference support:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nt",
+       "text": " Assisting with on-the-ground execution and resource provision.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nw",
+       "text": "Who Should Apply?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ny",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nz",
+       "text": "The ICC2026-OC is looking for passionate leaders who:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7o1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7o2",
+       "text": "Are ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7o3",
+       "text": "highly enthusiastic",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7o4",
+       "text": " and deeply concerned about the success of ICC 2026.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7o6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7o7",
+       "text": "Deeply identify",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7o8",
+       "text": " with the core values of camp education and are committed to the standardized development of China’s camp industry and of camps around the world.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7oa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ob",
+       "text": "Possess ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7oc",
+       "text": "solid practical experience, professional expertise, and resource reserves",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7od",
+       "text": " in their industry and region.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7of",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7og",
+       "text": "Exhibit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7oh",
+       "text": "excellent cross-scenario communication, systematic innovative thinking,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7oi",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7oj",
+       "text": "efficient teamwork skills.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7oo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7or",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7os",
+       "text": "1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7p1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7p4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7p5",
+       "text": "2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7pe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ph",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pi",
+       "text": "3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7pr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7pu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pv",
+       "text": "4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7q4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7q7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7q8",
+       "text": "5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qe",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qf",
+       "text": "Exclusive Benefits and Commitment",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qi",
+       "text": "Torchbearer Privileges",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ql",
+       "text": "Torchbearers are granted significant official recognition and exclusive access:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qo",
+       "text": "Official Identity and Authorization:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qp",
+       "text": " Obtain the honorary status of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qq",
+       "text": "“ICC2026 Torchbearer,”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qr",
+       "text": " officially authorized by ICF and ICC2026-OC. This includes the right to use the authorized ICC2026 logo series in external publicity, along with receiving official ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qs",
+       "text": "plaques",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qt",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qu",
+       "text": "certificates",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qv",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qy",
+       "text": "Full Media Exposure:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qz",
+       "text": " Enjoy nearly ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r0",
+       "text": "16 months of full media coverage",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r1",
+       "text": " across the ICC2026 matrix and gain priority participation in official content co-creation.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7r3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7r4",
+       "text": "Exclusive Conference Benefits:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7r8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7r9",
+       "text": "Invitation to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ra",
+       "text": "“Torchbearer Exclusive Session.”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rd",
+       "text": "Official thanks and on-site demonstration opportunities (e.g., the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7re",
+       "text": "Torchbearer Wall of Honor",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rf",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rg",
+       "text": "Social Zone",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rh",
+       "text": ").",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rk",
+       "text": "Participation in the symbolic ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rl",
+       "text": "Torch Lighting Ceremony",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rm",
+       "text": " during the ICC opening ceremony, where Torchbearers will jointly light the “Inheritance Torch.”",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ro",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rp",
+       "text": "Resource Empowerment:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rq",
+       "text": " Access the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rr",
+       "text": "ICF global camp network",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rs",
+       "text": " and ecological resources. Torchbearers gain priority for securing regional partner rights and co-organizing offline events.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ru",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rv",
+       "text": "Torchbearer Responsibilities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ry",
+       "text": "To fulfill their mission, Torchbearers are expected to actively engage in three key areas:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7s0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7s1",
+       "text": "Publicity and Promotion:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7s5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7s6",
+       "text": "Synchronously promote",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7s7",
+       "text": " official conference information via their own media channels to ensure consistency and authority.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7s9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sa",
+       "text": "Actively assist in the planning, organization, and execution of the conference’s official ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sb",
+       "text": "offline promotional activities",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sc",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7se",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sf",
+       "text": "Expand influence",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sg",
+       "text": " by promoting the conference in relevant industry activities and communication scenarios within their region.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7si",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sj",
+       "text": "Regional Event Support:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sk",
+       "text": " Participate in the planning and implementation of official ICC2026 offline promotions, offering essential local resource support such as ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sl",
+       "text": "venue matching, recruitment assistance,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sm",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sn",
+       "text": "volunteer services.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7sp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sq",
+       "text": "Local “Spark Plan” Initiative:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sr",
+       "text": " Promote the local ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ss",
+       "text": "“Spark Plan”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7st",
+       "text": " by recruiting more camp colleagues and organizations in their region to participate or support the Congress, gradually building a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7su",
+       "text": "torchbearer linkage network.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7sw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sx",
+       "text": "How to Join the Relay",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7sz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7t0",
+       "text": "Joining the ranks of the Torchbearers is a four-step process:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7t2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7t5",
+       "_type": "link",
+       "href": "https://jsj.top/f/Bt0lTF"
+      },
+      {
+       "_key": "kkk7t8",
+       "_type": "link",
+       "href": "mailto:rfeng@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7t3",
+       "text": "Online Application:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7t4",
+       "text": " Fill out the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7t6",
+       "text": "online application form",
+       "marks": [
+        "kkk7t5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7t7",
+       "text": ", providing basic information and a personal/organizational profile. Or ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7t9",
+       "text": "email ICC 2026 OC member Ruth Feng",
+       "marks": [
+        "kkk7t8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ta",
+       "text": " for more information.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7td",
+       "text": "Preliminary Screening:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7te",
+       "text": " The “Campfire Relay” special working group conducts an initial review.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7th",
+       "text": "Cooperation Discussion:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ti",
+       "text": " Both parties communicate to discuss cooperation models and promotion plans.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7tl",
+       "text": "Final Authorization:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7tm",
+       "text": " Upon passing the review, applicants receive their official ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7tn",
+       "text": "Torchbearer identity, authorization certificate,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7to",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7tp",
+       "text": "exclusive material package.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ts",
+       "text": "The ICC2026 Organizing Committee invites all dedicated camp professionals to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7tt",
+       "text": "“Join us and ignite 2026!”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ty",
+       "text": "“In the world of camp people, every fire comes from a sincere transmission. Let us act as Torchbearers. Together, we light the way to ICC 2026. We look forward to your joining us to witness the highlights of camp education!”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7u4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/Campfire-Connections.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2026-torchbearer-program/"
+}

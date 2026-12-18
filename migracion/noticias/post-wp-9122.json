@@ -1,0 +1,370 @@
+{
+ "_id": "post-wp-9122",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – April 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-april-2025"
+ },
+ "publishedAt": "2025-04-18T16:53:05Z",
+ "categories": [
+  "association-news",
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/presidents-remarks-APRIL-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, Summer is just around the corner, and we can already feel the excitement in the air. As camps across the globe prepare to open their gates, I want to send my warmest wishes to each of you and your teams. May this…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk835",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk836",
+       "text": "Dear ICF Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk838",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk839",
+       "text": "Summer is just around the corner, and we can already feel the excitement in the air. As camps across the globe prepare to open their gates, I want to send my warmest wishes to each of you and your teams. May this season be filled with discovery, joy, and unforgettable connections as we welcome a new generation of campers into our camp families.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk83b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Fahri-cover.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83e",
+       "text": "Behind the scenes, momentum continues to build for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83f",
+       "text": "ICC 2026 in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83g",
+       "text": ". Our Organising Committee is working with incredible dedication to make this congress the most inspiring and impactful yet. We are thrilled to announce that a brand-new website will be launching soon—stay tuned for updates and opportunities to get involved!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83j",
+       "text": "I’m also pleased to share that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83k",
+       "text": "ICF Academy has wrapped up another successful season",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83l",
+       "text": ". My heartfelt thanks go to the brilliant team that continues to deliver such meaningful learning and engagement across borders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83o",
+       "text": "In late March, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83p",
+       "text": "Chengdu, China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83q",
+       "text": ", hosted a groundbreaking ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83r",
+       "text": "International Camp Director Course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83s",
+       "text": " in partnership with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83t",
+       "text": "Chinese Mountaineering Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83u",
+       "text": ", offering a unique dual-certificate format. Congratulations to everyone involved, especially ICF Board Member ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83v",
+       "text": "Tenant Kiu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83w",
+       "text": ", whose leadership made the event a great success. It was a proud moment for us all.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83z",
+       "text": "Coming up next: the announcement of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk840",
+       "text": "2024 ICF Butterfly Award",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk841",
+       "text": " recipient—stay tuned! And remember, nominations for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk842",
+       "text": "2025 award",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk843",
+       "text": " are now open. Let’s continue to recognize the changemakers who are shaping the future of camp worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk845",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk847",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk846",
+       "text": "As always, I encourage you to renew or begin your ICF membership. By doing so, you stay connected to a vibrant global network that champions the power of camp and makes a real difference in young people’s lives. Our streamlined form is here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk848",
+       "text": "ICF Online Membership Application",
+       "marks": [
+        "kkk847"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk849",
+       "text": ". For questions, feel free to reach out to our Membership Chair, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk84a",
+       "text": "Pablo Casas",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk84b",
+       "text": ", at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk84c",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk84d",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84g",
+       "text": "Thank you for your dedication to the global camping movement. Let’s continue building bridges, sharing wisdom, and shaping extraordinary experiences—together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84j",
+       "text": "With camp spirit,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk84n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Fahris-signature-white.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84q",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84t",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-april-2025/"
+}

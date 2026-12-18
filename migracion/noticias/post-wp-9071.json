@@ -1,0 +1,131 @@
+{
+ "_id": "post-wp-9071",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mongolia Prioritizes Camp Development Following National Discussion"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mongolia-prioritizes-camp-development-following-national-discussion"
+ },
+ "publishedAt": "2025-04-22T08:37:34Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Mongolia-national-meeting-banner.pdf"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Ministry of Family, Labor and Social Protection of Mongolia, in collaboration with the National Camping Association of Mongolia, recently convened a national discussion focused on “Policy and Structural Reform for the Development of Camps in Mongolia.” The event drew significant participation, with representatives from…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk82n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82o",
+       "text": "The Ministry of Family, Labor and Social Protection of Mongolia, in collaboration with the National Camping Association of Mongolia, recently convened a national discussion focused on “Policy and Structural Reform for the Development of Camps in Mongolia.” The event drew significant participation, with representatives from 13 ministries, agencies, non-governmental organizations, and all operating camps attending both in person and online.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82r",
+       "text": "Participants engaged in crucial discussions regarding the challenges currently facing Mongolian camps. Key issues addressed included a shortage of qualified human resources, insufficient financial support, high land taxes impacting camps near the capital city, and the deterioration of camp infrastructure.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82u",
+       "text": "A significant outcome of the national discussion is the decision by the Government of Mongolia to prioritize the development of camps and initiate structural reforms aimed at improving the sector’s legal environment.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82x",
+       "text": "Building on this momentum, the National Training Workshop “Child and Nature” for camp educators is scheduled to take place from May 9 to 11, 2025, at the International Children’s Complex Nairamdal in Mongolia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk830",
+       "text": "The organizers expressed their gratitude to Valery Kostin, Masako Harigaya, Alexia Sideri, Alisher Mahmudov, and Carolina Fleix-Wright for their contributions, specifically for sharing insights on camp structure and operational mechanisms implemented in their respective countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk832",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/9d6c80a5-274a-4fd6-b2c2-ce23d967d505.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk833",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/7a247b6b-a3c1-44c1-9034-e77677a9254b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk834",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/80562790-15af-4a9b-b96d-db6e602bba5a.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mongolia-prioritizes-camp-development-following-national-discussion/"
+}

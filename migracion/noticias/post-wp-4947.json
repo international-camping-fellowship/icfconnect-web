@@ -1,0 +1,183 @@
+{
+ "_id": "post-wp-4947",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Seminar on Special Needs and Camps"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "international-seminar-on-special-needs-and-camps"
+ },
+ "publishedAt": "2021-05-11T15:53:08Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/ORLYONK-SEMINAR-WEBSITE-HEADER-3-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "On May 11, Russian Children’s Centre <<Orlyonok>> hosted a Roundtable of Russian and international presenters on the topic of “Inclusive recreation for children: international experience, challenges and perspectives”. The roundtable took place within the Orlyonok inclusive camp session for visually impaired children “Artistic Impulse”. It…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkixx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixy",
+       "text": "On May 11, Russian Children’s Centre <<Orlyonok>> hosted a Roundtable of Russian and international presenters on the topic of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkixz",
+       "text": "“",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiy0",
+       "text": "Inclusive recreation for children: international experience, challenges and perspectives",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiy1",
+       "text": "”.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiy2",
+       "text": " The roundtable took place within the Orlyonok inclusive camp session for visually impaired children “Artistic Impulse”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiy5",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/Screenshot-2021-05-11-080730.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiy7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiy8",
+       "text": "It was a joint collaboration of Russian Children’s Centre “Orlyonok”, the task force on the issues of involvement of people with disabilities in the cultural life of society (Presidential Commission of the Russian Federation on People with Disabilities Issues), charity fund of Diana Gurtskaya for blind and visually impaired children “Po Zovu Serdtsa”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiya",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiyb",
+       "text": "ICF supported the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiyc",
+       "text": "international participation",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiyd",
+       "text": " by camp professionals in Canada and the United States. April Young (Camp Maple Leaf, Canada), Tracey Gaslin (Association of Camp Nursing, United States) and Kate Goodfellow (Easter Seals Camps, Canada) each presented virtually some of their programs and perspectives alongside those of Russian presenters: Liudmila Spirina, (“Orlyonok” Deputy Director on Education, Personnel and Public Relations), Yegor Kazakov, (Presidential Commission of the Russian Federation on People with Disabilities Issues) and Igor Gribanov, (Head of the National Center “Abilympics”).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiyg",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/Screenshot-2021-05-11-075054.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiyi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiyj",
+       "text": "Throughout the presentations, there was emphasis on a camper-centred approach to developing camps and to providing the best camp solutions and experiences for all children. Presentations touched on universal access design to reflect all community needs, easy adaptations to facilities and flexible leadership/support in responding to specific and varying needs. Camps could and should become both inclusive and integrated where possible to provide a true reflection of society and to benefit everyone.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiym",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/Screenshot-2021-05-11-083300.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiyo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiyp",
+       "text": "Diana Gurtskaya, Chairman of the Commission for Accessibility and Inclusion Development (the Public Chamber of the Russian Federation) thanked everyone for their support and the realization of a dream for her personally and for all children with special needs – the opportunity to attend barrier – free and inclusive camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiyv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/Screenshot-2021-05-11-072407.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/international-seminar-on-special-needs-and-camps/"
+}

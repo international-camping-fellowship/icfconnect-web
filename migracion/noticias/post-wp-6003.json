@@ -1,0 +1,285 @@
+{
+ "_id": "post-wp-6003",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Meet Newest ICF Business Affiliate… Viristar"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-business-affiliate-viristar"
+ },
+ "publishedAt": "2022-02-07T09:15:08Z",
+ "categories": [
+  "icf-news",
+  "newsletter",
+  "partnerships"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-WEBSITE-BANNER-FINALLY-9_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Risk Management Training for Outdoor Programs *Special Discount to ICF Members February 7, 2022 – The International Camping Fellowship (ICF) announced a collaboration between ICF and Viristar to bring training courses on risk management to ICF’s community of summer camp and year-round camp professionals. Viristar…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfu5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfu6",
+       "text": "Risk Management Training for Outdoor Programs",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfu8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfu9",
+       "text": "*Special Discount to ICF Members",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfub",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfuc",
+       "text": "February 7, 2022 –",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfud",
+       "text": " The International Camping Fellowship (ICF) announced a collaboration between ICF and Viristar to bring training courses on risk management to ICF’s community of summer camp and year-round camp professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfuf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfug",
+       "text": "Viristar",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfuh",
+       "text": " provides consulting and training services to camp, travel, and experiential programs world-wide. Viristar has provided its acclaimed risk management trainings for camp and outdoor adventure professionals in 40 countries on six continents, and offers risk management reviews and program design services for outdoor and camp programs world-wide.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfuj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfuk",
+       "text": "Viristar is offering ICF members comprehensive, four-week trainings at a special discount rate. Every course also offers support to ICF as well as the ICF member.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfuo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfup",
+       "text": "Fahrettin Gozet, ICF Board President, stated, “We’re very pleased to be able to offer the Risk Management for Outdoor Programs trainings to ICF members at this special rate. Camp leaders around the world place a high value on safety, and these courses will help them provide high-quality camping experiences with excellence in risk management.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfut",
+       "text": "The trainings, facilitated by Viristar, will help ICF members successfully navigate safety challenges.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfuv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfuw",
+       "text": "The courses are four weeks in length. They combine online self-study with group work and seminar-style video-conference calls. Topics include safety culture, best practice standards, COVID-19, systems thinking, and more.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfv0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfv1",
+       "text": "Viristar Director Jeff Baierlein stated, “We are delighted to bring our comprehensive safety trainings to the ICF community. Camp directors and managers around the world, particularly those with trip-and-travel offerings, have improved the safety and quality of their camps through taking the Risk Management for Outdoor Programs course, and we know that ICF members will find great benefit in the trainings as well.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfv4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfv5",
+       "text": "How to access Viristar training discount",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfv7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfv9",
+       "_type": "link",
+       "href": "https://courses.viristar.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfv8",
+       "text": "ICF members wishing to take advantage of the opportunity to participate in an outdoor risk management training at a discount can learn more or enroll at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfva",
+       "text": "courses.viristar.com",
+       "marks": [
+        "kkkfv9"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfvb",
+       "text": " and enter the coupon code ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfvc",
+       "text": "ICF2022",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfvd",
+       "text": " to access a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfve",
+       "text": "10 percent discount",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfvf",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfvj",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfvl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfvm",
+       "text": "#viristar #partnership #training",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-business-affiliate-viristar/"
+}

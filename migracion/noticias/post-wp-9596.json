@@ -1,0 +1,344 @@
+{
+ "_id": "post-wp-9596",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "REMEMBERING RICHARD “DICK” CHAMBERLAIN"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "remembering-richard-chamberlain"
+ },
+ "publishedAt": "2025-12-01T15:56:50Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/richard-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "REMEMBERING RICHARD “DICK” CHAMBERLAIN In the span of just a few weeks, the international camping community lost two pillars of the global camping movement who were both instrumental in the establishment of the International Camping Fellowship (ICF). We mourn the loss of Dick and Armand,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk6cd",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ce",
+       "text": "REMEMBERING RICHARD “DICK” CHAMBERLAIN",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6cg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6ci",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/remembering-armand-ball/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ch",
+       "text": "In the span of just a few weeks, the international camping community lost two pillars of the global camping movement who were both instrumental in the establishment of the International Camping Fellowship (ICF). We mourn the loss of Dick and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6cj",
+       "text": "Armand",
+       "marks": [
+        "kkk6ci"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ck",
+       "text": ", while also celebrating and honouring their remarkable contributions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6co",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/richard-banner_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6cq",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6cr",
+       "text": "RICHARD “DICK” CHAMBERLAIN (1936 – 2025)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ct",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6cu",
+       "text": "Dick Chamberlain passed away on November 19, 2025, at 89 years of age.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6cw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6cx",
+       "text": "Dick was a cherished, deeply influential member of both the American and international camping communities. He joined the American Camp Association (ACA) in 1959 and was involved in consulting with camps affiliated with the United Church of Christ. He was an active member of ACA’s Faith-Based Camp Kindred. Dick served as President of the ACA Board of Directors from 1986–1988. He also served as an accreditation volunteer and was a member of ACA’s Acorn Society, the Pioneers of Camping Club, and the National Camp Executives Group.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6cz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6d0",
+       "text": "Dick was ICF’s founding president, serving from 1988–1997. His vision, dedication, and energy helped establish and guide the early years of ICF, giving definition to the worldwide camping community and making a profound impact on the lives of campers and professionals across the globe. Dick was the consummate professional. A diplomat at heart, he believed in the power of common ground and in people working together toward positive outcomes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6d2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6d3",
+       "text": "Dick’s life in camping was rich, varied, and spanned decades. In Dick’s own words:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6d5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6d6",
+       "text": "Thanks to camp, I remember… after failing my first swim test to the camp’s raft, I was helped to learn how to swim by the camp staff, and I have been a joyful swimmer ever since.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6d8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6d9",
+       "text": "Thanks to camp, I remember… outdoor cooking, and I have loved to cook and prepare meals throughout my life.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6db",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6dc",
+       "text": "Thanks to camp, I learned… the 21 merit badges needed to become an Eagle Scout, which helped me become comfortable, when necessary, taking care of myself.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6de",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6df",
+       "text": "Thanks to camp, I remember… the joyful spirit of the very first gathering in Washington, DC, USA, of those of us who created the International Camping Fellowship, and the desire that it not be an “organization” but a “FELLOWSHIP.”",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6dh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6di",
+       "text": "Thanks to camp, I remember… through ICF, the joy of living in the homes and communities of fellow ICF members in many countries around the world.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6dk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6dl",
+       "text": "Thanks to camp, I wish… that country and world communities could be like the BEST of camp communities.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6dn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6do",
+       "text": "My name is Dick Chamberlain, and this is just part of my ICF camp story.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6dq",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6dr",
+       "text": "Thank you, Dick, for a lifetime of service that reached far beyond borders. Your legacy will continue to inspire and connect the global camp community for generations to come.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6dy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/RICHARD-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6e2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/Richard-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6e6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/Richard-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6ea",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/RICHARD-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6ee",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/RICHARD-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ej",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6ek",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2025/12/Richard-Chamberlain-TTC.mp4?_=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6el",
+       "text": "▶ Video",
+       "marks": [
+        "kkk6ek"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/remembering-richard-chamberlain/"
+}

@@ -1,0 +1,259 @@
+{
+ "_id": "post-wp-9639",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Strategic Planning Survey"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "strategic-planning-survey"
+ },
+ "publishedAt": "2026-01-08T09:37:36Z",
+ "categories": [
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/Survey-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Help Shape the Future of the International Camping Fellowship As our global community continues to grow, we want to make sure the ICF provides the best support for your work and your passion for camping. We are currently developing our Strategic Plan for the next…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk654",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk655",
+       "text": "Help Shape the Future of the International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk657",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk658",
+       "text": "As our global community continues to grow, we want to make sure the ICF provides the best support for your work and your passion for camping. We are currently developing our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk659",
+       "text": "Strategic Plan for the next five years",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk65a",
+       "text": ", and we want your voice to be part of the process.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65d",
+       "text": "Your ideas are very important to help us choose our goals and improve our community. Whether you are a camp owner, a director, or a staff member, your unique perspective will help us understand the trends and challenges facing camps in your region.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65g",
+       "text": "The survey is quick and easy:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65j",
+       "text": "Time:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk65k",
+       "text": " Only 5–8 minutes to complete.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65n",
+       "text": "Impact:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk65o",
+       "text": " Your answers will directly influence ICF’s future programs and resources.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65r",
+       "text": "Language:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk65s",
+       "text": " We welcome feedback in simple English.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65v",
+       "text": "Please take a moment to share your vision and help us build a stronger future for the global camping movement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk65x",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk65y",
+       "_type": "link",
+       "href": "https://forms.gle/z9kKPLf5EDQbRs7i9"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk65z",
+       "text": "Take the Strategic Planning Survey",
+       "marks": [
+        "kkk65y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk666",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk667",
+       "text": "Thank you for your dedication to the camping community and for helping the ICF evolve.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk66e",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk66f",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLSc3_0ni15wqK_alpLIh6sZsKRCJQyOuWbO5JSNNWk00rmO8fg/viewform?embedded=true"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk66g",
+       "text": "▶ Video",
+       "marks": [
+        "kkk66f"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/strategic-planning-survey/"
+}

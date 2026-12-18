@@ -1,0 +1,16 @@
+# Notas para revisión de traducciones (2026)
+- post-wp-9537 es: nombre oficial de ANEACAMP y lema del congreso (puse traducción propia).
+- post-wp-14798 body|7: ")." suelto en el original, se conservó.
+- post-wp-14522: pies de foto tipo nombre de archivo ("ICDC TRAINER 10") sin traducir.
+- Nombres de personas: lote 1 los dejó en latín en ru/zh; lote 4 los pasó a cirílico en ru (Вивиан Чжоукан, Фахри Гёзет, etc.) y Xu Xiujuan → 徐秀娟（丁凡） en zh (caracteres adivinados). Unificar criterio.
+- Torchbearer = Portador de la Antorcha / факелоносец / 火炬手 (10911, 11794).
+- post-wp-10673: ACCAC como "Asociación de Casas de Colonias de Cataluña" (verificar nombre oficial).
+- post-wp-12831: títulos de charlas adaptados (S'mores → Malvaviscos; "Global Leadership Pipelines").
+- post-wp-12809 ru: nombres de campamentos rusos con su grafía original («Ребячья республика», «Олимпийская ребячка»).
+- post-wp-11414: Torchbearer Program traducido; Guangzhou → Cantón en es.
+- "Board" se dejó como "Board" en es (10685, 10379); ru Совет директоров, zh 理事会.
+- Thaiwoo en zh = 太舞滑雪小镇 (9937, 10471). Se corrigió "抖音" → "TikTok" en 9937 body|46.
+- Torchbearer: inconsistente entre lotes (es "Portador de la Antorcha" en 10911/11794/11414 vs "Relevo Torchbearer" en 11614/11672). Unificar.
+- post-wp-12928: "Campamento Seguro" sin glosa en es.
+- Nombres chinos (Guan Feifei, Future Camp) en latín en zh (11633): poner caracteres si se conocen.
+- post-wp-10029 body|6: errata del original ("The is") traducida como "Ella es"; S6E4 → T6E4 en es.

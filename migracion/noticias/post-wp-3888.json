@@ -1,0 +1,386 @@
+{
+ "_id": "post-wp-3888",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mexico’s 2020 Camp Director Retreat"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexico-2020-camp-director-retreat"
+ },
+ "publishedAt": "2020-12-21T19:00:11Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG-20201128-WA0007-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Since 2018 the Mexican Camping Association (AMC) has carried out a “Camp Director Retreat”. This event, exclusively for Owners and Camp Directors of member camps of the AMC, allows the participants to share and discuss current issues facing the camp industry. The directors enjoy some…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkm8l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm8m",
+       "text": "Since 2018 the Mexican Camping Association (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8n",
+       "text": "AMC",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8o",
+       "text": ") has carried out a “Camp Director Retreat”. This event, exclusively for Owners and Camp Directors of member camps of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8p",
+       "text": "AMC, ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8q",
+       "text": "allows the participants to share and discuss current issues facing the camp industry. The directors enjoy some fellowship, learn more about each other’s operations and seek to work as a community to drive continuous improvement and best practices for the camp industry in Mexico.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm8s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm8t",
+       "text": "The first retreat was hosted by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8u",
+       "text": "Campamento Santa Úrsula",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8v",
+       "text": ", located in the State of San Luis Potosí in 2018 and the second by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8w",
+       "text": "Campamento La Cañada",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8x",
+       "text": " in the State of Jalisco. In the crisis year of COVID there was some discussion about how to come together and who could host. In November, the need for a safe retreat was determined to be more important than ever and so ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8y",
+       "text": "Campamento Lago y Tierra",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm8z",
+       "text": " welcomed the participants into their beautiful camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm91",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm92",
+       "text": "There were 18 Camp Directors, all members of the AMC, who assembled to strengthen and nurture the ties of friendship and collaboration amongst the Mexican Camps. They arrived to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm93",
+       "text": "Lago y Tierra",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm94",
+       "text": " where they were received by Teddy Goldberg, Ezequiel Corkidi (aka Cheque), Alejandra Roldán and all their wonderful staff hosts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm96",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm97",
+       "text": "This year’s event focused on the summer of unprecedented challenges. The challenges included compliance with health protocols at the retreat as the group addressed the changes in the way of running camps while, at the same time, to achieve the key outcomes of camp operation: positive learning and growth in community and in the out of doors.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm99",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm9a",
+       "text": "As usual the retreat includes a thorough site tour to the origins of Lago y Tierra and how the directors and staff laid the foundations of the camp’s success. Over the course of the three days of the retreat, participants had the chance to experience many of the activities that Lago y Tierra commonly offers to their campers. As in any true camp experience, the directors were able to awaken their inner child through this active learning: by exploring the creeks for insects, studying zoology, baking bread, participating in adventure activities, and gathering round the campfire for an evening of songs, skits and talents.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm9c",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm9d",
+       "text": "Activities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm9f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm9g",
+       "text": "While the icebreakers and recreational activities were important, the work around the table was equally critical. They were all clear about the purpose of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9h",
+       "text": "AMC: ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9i",
+       "text": "To work ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9j",
+       "text": "TOGETHER",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9k",
+       "text": " so that camps develop and maintain ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9l",
+       "text": "BEST PRACTICES",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9m",
+       "text": " to offer meaningful and transformative experiences. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9n",
+       "text": "TOGETHER",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9o",
+       "text": ": Because now more than ever camps must support each other as a community, and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9p",
+       "text": "BEST PRACTICES",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9q",
+       "text": ": Because the way camps are operated has shifted radically due to COVID-19. There was no doubt in the minds of the participating camp directors that if they can achieve these two mandates, the rest will consolidate itself.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm9s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm9t",
+       "text": "Thanks to digital platforms, the retreat was hybrid to permit virtual sessions with the members who were not able to be physically present. The president of the Mexican Camping Association (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9u",
+       "text": "AMC), ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9v",
+       "text": "Pablo Casas Alatriste",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkm9w",
+       "text": " and the retreat participants reached several solid conclusions and agreements that will continue to be developed throughout the year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkm9y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkm9z",
+       "text": "Following the end of the retreat, participants have remained COVID-free.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkma3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/20201125_104710.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkma7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/20201125_135114.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmab",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/20201126_110501.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmai",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG-20201127-WA0020.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmam",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG-20201127-WA0021.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmaq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG-20201128-WA0007.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexico-2020-camp-director-retreat/"
+}

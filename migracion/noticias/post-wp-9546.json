@@ -1,0 +1,314 @@
+{
+ "_id": "post-wp-9546",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Registrations Open for the XIV Educational Camp Symposium!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "camp-symposium-brazil"
+ },
+ "publishedAt": "2025-11-27T15:27:55Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ABAE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "March 20-22, 2026 The Associação Brasileira de Acampamentos Educativos (ABAE) is excited to announce that registrations are officially open for the XIV Educational Camp Symposium! Event Details & Objectives The Symposium will take place from March 20 to 22, 2026, at the scenic NR Resorts…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk6is",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6it",
+       "text": "March 20-22, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6iv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6iw",
+       "text": "The Associação Brasileira de Acampamentos Educativos (ABAE) is excited to announce that registrations are officially open for the XIV Educational Camp Symposium!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6iy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6iz",
+       "text": "Event Details & Objectives",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6j1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6j2",
+       "text": "The Symposium will take place from March 20 to 22, 2026, at the scenic NR Resorts in Santo Antônio do Pinhal, south of Minas Gerais.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6j4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6j5",
+       "text": "This event is designed to be a crucial platform for professionals to share experiences from the most traditional ABAE-affiliated camps. The main goal is to debate, enhance, and expand the technical-operational and philosophical foundations of the Educational Camp sector in Brazil.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6j7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6j8",
+       "text": "Who Should Attend?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ja",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jb",
+       "text": "The symposium welcomes professionals and students from all over Brazil who are involved in the field of educational camps and related sectors. This includes:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6je",
+       "text": "Educators",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jh",
+       "text": "Coordinators",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jk",
+       "text": "Monitors",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jn",
+       "text": "Recreationists",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jq",
+       "text": "PE Professionals",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6js",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jt",
+       "text": "Professionals in Tourism, Lazer (Leisure), and Hotel Management",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jw",
+       "text": "A special discount is available for those who participated in the 2025 edition!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6jy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6jz",
+       "text": "Certificate and Sign-Up",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6k1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6k2",
+       "text": "All participants will receive a 30-hour certificate of participation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6k4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6k6",
+       "_type": "link",
+       "href": "https://abae.org.br/xiv-simposio-de-acampamentos-educativos/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6k5",
+       "text": "Don’t miss out! Sign up now via the official ABAE website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6k7",
+       "text": "https://abae.org.br/xiv-simposio-de-acampamentos-educativos/",
+       "marks": [
+        "kkk6k6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6kb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ABAE.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/camp-symposium-brazil/"
+}

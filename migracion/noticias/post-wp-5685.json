@@ -1,0 +1,255 @@
+{
+ "_id": "post-wp-5685",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Conference of the Russian Association of Program Camps"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "conference-association-program-camps-russia"
+ },
+ "publishedAt": "2022-01-02T16:48:25Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/ICF-WEBSITE-BANNER-FINALLY-1_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "INSPIRATION – KNOWLEDGE – NETWORKING – IDENTIFICATION 2022 Conference of the Russian Association of Program Camps Saint Petersburg, Russia   Program camps are a special category of the camps movement in Russia that are defined as camp businesses operating on leased, multiple or mobile sites…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgl9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgla",
+       "text": "INSPIRATION – KNOWLEDGE – NETWORKING – IDENTIFICATION",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkglc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgld",
+       "text": "2022 Conference of the Russian Association of Program Camps Saint Petersburg, Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgli",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkglj",
+       "text": "Program camps are a special category of the camps movement in Russia that are defined as camp businesses operating on leased, multiple or mobile sites. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkglk",
+       "text": "The RCPA invites all interested camps across Russia and across the camping world to join us in Saint Petersburg on February 24-26, 2022.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkglm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgln",
+       "text": "The program includes: unique speakers, original workshops, new discussions, business and marketing solutions, introduction to the Saint Petersburg camp opportunities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkglp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkglq",
+       "text": "It doesn’t matter where you are, whether you are big or small, experienced, or new – this is a must-see event for any camp director. The RCPA can break the chains of professional isolation and build connections for your network. There you will find like-minded camp professionals and new ways of thinking about your business!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgls",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkglt",
+       "text": "They are inviting camps and camp associations from across the world to participate in this new professional community. Russia is proud to lead the way with a distinct program camps’ association as they have legislative separations between the campsite camps and program camps. Their goal is to leave these separations behind and help integrate all camps’ resources for the good of our children.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkglx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgly",
+       "text": "INTERNATIONAL PROGRAM CAMP PROFESSIONALS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgm0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgm1",
+       "text": ": reach out and send them a brief greeting video to be shown in the opening ceremony. Introduce yourself, your country, and your program – in the language of your choice. (Specifications: horizontal aspect (landscape orientation); best quality, 1-2 minutes), with your contact information.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgm7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgm9",
+       "_type": "link",
+       "href": "mailto:programcamps@yandex.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgm8",
+       "text": "Email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgma",
+       "text": "programcamps@yandex.ru",
+       "marks": [
+        "kkkgm9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgmc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgme",
+       "_type": "link",
+       "href": "http://procamps.ru/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgmd",
+       "text": "Website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgmf",
+       "text": "procamps.ru",
+       "marks": [
+        "kkkgme"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgmh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgmi",
+       "text": "The orgianisers will stay in touch and provide a conference report to share with you. They hope that in the future we can meet and discuss our work in person!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgmk",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgml",
+       "text": "INSPIRATION – KNOWLEDGE – NETWORKING – IDENTIFICATION",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgmo",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/program-camps-photo.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/conference-association-program-camps-russia/"
+}

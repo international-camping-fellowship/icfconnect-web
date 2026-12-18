@@ -1,0 +1,954 @@
+{
+ "_id": "post-wp-7433",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S4 E1: Lessons Learned from ICC2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s4-e1-lessons-from-icc2023"
+ },
+ "publishedAt": "2023-11-24T13:18:38Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/S4-E1-website-banner-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "November 21, 2023 SESSION DESCRIPTION: Join us to celebrate the learning and fellowship of ICC 2023 in Spain! If you missed it, here is your chance to see Congress session highlights! If you were there, here is your chance to reflect on the educational content…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkcfn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfo",
+       "text": "November 21, 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcfq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfr",
+       "text": "SESSION DESCRIPTION:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcft",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfu",
+       "text": "Join us to celebrate the learning and fellowship of ICC 2023 in Spain!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcfw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfx",
+       "text": "If you missed it, here is your chance to see Congress session highlights! If you were there, here is your chance to reflect on the educational content as well as share your own insights and experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcfz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcg0",
+       "text": "This session shares the main elements from several sessions. Breakout rooms to discuss content application and networking!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcg2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcg3",
+       "text": "Spotlight: #ThanksToCamp",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcg6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcg7",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcg8",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcg7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcga",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcgc",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgb",
+       "text": "Subscribe to the ICF YouTube channel:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcgd",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkcgc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgg",
+       "text": "We are greateful for the ICC 2023 presenters who were able to join us and explain their selected slide from their presentation:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgj",
+       "text": "Amanda Pardue Barrot – Pedagogical Director, American Village Camps in France",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgm",
+       "text": "David Strickland – Executive Officer, Sport and Recreation Camps – Australia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgp",
+       "text": "Gwynn Powell – Clemson University – USA",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgs",
+       "text": "Jeff Bradshaw – Founding Director/CEO Camp Wenona – Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgv",
+       "text": "Jennifer (JJ) Jupp – Sr. Director of Experience – Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcgx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcgy",
+       "text": "Kiki Resky Amirullah – Camp Director of Green Camp Bali – Green School Bali – Indonesia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkch0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkch1",
+       "text": "Luis Rivero – Staff and Project Director La Llanada Internacional – Venezuela",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkch3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkch4",
+       "text": "Oscar Bücheler de Pavía – Director & Founder of Cetia Ti Campamentos – Mexico",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkch6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkch7",
+       "text": "Thomas Appleyard – Camp Consultant – Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkch9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcha",
+       "text": "Tom Rosenberg – President/CEO American Camp Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkchc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchd",
+       "text": "Vivian Zhao – Founder/CEO of Naturejoy – China",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkchi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchj",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkchl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchm",
+       "text": "Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcho",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchp",
+       "text": "Support ICF Academy, support the ICF Butterfly Fund",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkchr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcht",
+       "_type": "link",
+       "href": "https://ko-fi.com/icfacademy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchs",
+       "text": "At the ICF Academy, we strive to provide high-quality professional content to our partners and community. As a team of volunteers, we appreciate any support we can get to continue our work. If you enjoy our content and want to help us create even more, please consider leaving us a small tip using ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkchu",
+       "text": "https://ko-fi.com/icfacademy",
+       "marks": [
+        "strong",
+        "kkkcht"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkchv",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkchw",
+       "text": "! Your contribution will go a long way in helping us reach our goals and make a positive impact in the world. Thank you for your support!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkchy",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkchz",
+       "text": "Links mentioned in the video:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkci1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkci2",
+       "text": "INTERNATIONAL CAMPING CONGRESS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkci4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkci7",
+       "_type": "link",
+       "href": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkci5",
+       "text": "ICC 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkci6",
+       "text": " YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkci8",
+       "text": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S",
+       "marks": [
+        "kkkci7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcia",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcic",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-media/icf-photos/icf-congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcib",
+       "text": "ICC 2023 photos: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcid",
+       "text": "https://icfconnect.net/icf-media/icf-photos/icf-congresses/",
+       "marks": [
+        "kkkcic"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcif",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcig",
+       "_type": "link",
+       "href": "https://www.acacamps.org/research/special-projects/camp-school-partnership-demonstration-project"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcih",
+       "text": "https://www.acacamps.org/research/special-projects/camp-school-partnership-demonstration-project",
+       "marks": [
+        "kkkcig"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcij",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcik",
+       "text": "ICF LINKS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcim",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcio",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcin",
+       "text": "To become an ICF member or to renew your membership go to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcip",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkcio"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcir",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcit",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcis",
+       "text": "For ICF membership questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkciu",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkcit"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkciw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcix",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkciy",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcj0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcj1",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcj2",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcj4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcj5",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcj6",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcj8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcj9",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcja",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcjd",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcje",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcjh",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcjl",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcjk",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcjm",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkcjl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcjq",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcjp",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcjr",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkcjq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcjv",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcju",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcjw",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkcjv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcjy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkck0",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcjz",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkck1",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkck0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkck6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkck8",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkckb",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkcke",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkck7",
+       "text": "#icc2023spain #camppro #campprofessionals #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #icfnews #thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkck9",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkck8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcka",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkckc",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkckb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkckd",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkckf",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkcke"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkckg",
+       "text": " #campstandards #bestpractices #lifelonglearning",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s4-e1-lessons-from-icc2023/"
+}

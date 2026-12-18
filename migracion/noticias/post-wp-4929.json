@@ -1,0 +1,327 @@
+{
+ "_id": "post-wp-4929",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News Briefs – May 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-briefs-may-2021"
+ },
+ "publishedAt": "2021-05-11T13:54:19Z",
+ "categories": [
+  "association-news",
+  "news-briefs",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/NEWS-BRIEFS-MAY-2021-WEBSITE-HEADER-2.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "How To Adapt Activities for Physical-Distancing Rules, by our member, Mark Collard. https://www.playmeo.com/how-to-adapt-activities-for-physical-distancing-rules/ New video by the Australian Camps Association: Camps and Outdoor Experiences for Every Group. https://auscamps.asn.au/about/latest-news/new-video-camps-and-outdoor-experiences-every-group Condolences: Vale Karl Rohnke.Karl Rohnke has passed away after a long illness, complicated by the effects of…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkiyx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiyy",
+       "_type": "link",
+       "href": "https://www.playmeo.com/how-to-adapt-activities-for-physical-distancing-rules/"
+      },
+      {
+       "_key": "kkkiz1",
+       "_type": "link",
+       "href": "https://www.playmeo.com/how-to-adapt-activities-for-physical-distancing-rules/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiyz",
+       "text": "How To Adapt Activities for Physical-Distancing Rules",
+       "marks": [
+        "kkkiyy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiz0",
+       "text": ", by our member, Mark Collard. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiz2",
+       "text": "https://www.playmeo.com/how-to-adapt-activities-for-physical-distancing-rules/",
+       "marks": [
+        "kkkiz1"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiz6",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/Socila-Distance-Sign-on-footpath-682x650-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiz8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiza",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/about/latest-news/new-video-camps-and-outdoor-experiences-every-group"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiz9",
+       "text": "New video by the Australian Camps Association: Camps and Outdoor Experiences for Every Group. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkizb",
+       "text": "https://auscamps.asn.au/about/latest-news/new-video-camps-and-outdoor-experiences-every-group",
+       "marks": [
+        "kkkiza"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkize",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkizf",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkizg",
+       "text": "▶ Video",
+       "marks": [
+        "kkkizf"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkizi",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkizk",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/about/latest-news/vale-karl-rohnke"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkizj",
+       "text": "Condolences: Vale Karl Rohnke.Karl Rohnke has passed away after a long illness, complicated by the effects of Lewy Body disease. He was 83 and is survived by his wife Gloree and three children. Karl will be known to many as the best-selling author of dozens of innovative and popular publications such as Cowstails & Cobras, Silver Bullets, Quicksilver and FUNN ‘n Games. Read more about him here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkizl",
+       "text": "https://auscamps.asn.au/about/latest-news/vale-karl-rohnke",
+       "marks": [
+        "kkkizk"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkizo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkizp",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkizq",
+       "text": "▶ Video",
+       "marks": [
+        "kkkizp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkizs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkizt",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=WVLE75BJbAo"
+      },
+      {
+       "_key": "kkkizw",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=WVLE75BJbAo"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkizu",
+       "text": "How To Give Positive Feedback To A Colleague",
+       "marks": [
+        "kkkizt"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkizv",
+       "text": ". Thank you, Mark Collard, for bringing this to our attention! Do you often give feedback to your colleagues? This can really mean a lot to someone and can greatly affect the way they feel about their work. Find out how to give positive feedback to a colleague by watching this video! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkizx",
+       "text": "https://www.youtube.com/watch?v=WVLE75BJbAo",
+       "marks": [
+        "kkkizw"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj00",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj01",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj02",
+       "text": "▶ Video",
+       "marks": [
+        "kkkj01"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj04",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj05",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com/tac2021/"
+      },
+      {
+       "_key": "kkkj08",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com/tac2021/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj06",
+       "text": "Annual Camp Workshop (TAC)",
+       "marks": [
+        "kkkj05"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj07",
+       "text": " by the Mexican Camp Association. The TAC is the event of the year made by camps for camps, where staff, counselors, coordinators and directors from Mexico and other countries meet to share experiences and knowledge, with the aim of making their community stronger and together lead to the Organized Camps industry towards professionalization; it also creates an excellent environment to proudly wear your camp shirt. Due to the pandemic, TAC 2021 will be celebrated for the first time virtually, on May 15th. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj09",
+       "text": "https://www.campamentosdemexico.com/tac2021/",
+       "marks": [
+        "kkkj08"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj0b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj0c",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2021/05/TAC-video.mp4?_=1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj0d",
+       "text": "▶ Video",
+       "marks": [
+        "kkkj0c"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-briefs-may-2021/"
+}

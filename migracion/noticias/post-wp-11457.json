@@ -1,0 +1,735 @@
+{
+ "_id": "post-wp-11457",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "un Canadien errant (A wandering Canadian)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "wandering-canadian"
+ },
+ "publishedAt": "2026-05-09T20:00:55Z",
+ "categories": [
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/TORCHBEARER-ARTICLE-0.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "John Jorgenson in China, May 2026 – 1 Un Canadien errant During the month of May I have been un Canadien errant (A wandering Canadian). Un Canadien errant is a traditional Canadian folk song about a person far from home travelling in a foreign land…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3j9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ja",
+       "text": "John Jorgenson in China, May 2026 – 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jd",
+       "text": "Un Canadien errant",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jg",
+       "text": "During the month of May I have been ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jh",
+       "text": "un Canadien errant ",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ji",
+       "text": "(A wandering Canadian). ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jj",
+       "text": "Un Canadien errant",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jk",
+       "text": " is a traditional Canadian folk song about a person far from home travelling in a foreign land. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jl",
+       "text": "I spent most of May wandering to different parts of China.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3jn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105750_316.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jq",
+       "text": "It was not a hardship for me, as the song suggests it was for the character in the song, however. I was among old friends and met many new friends as well. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jr",
+       "text": " I was there to participate in the May launch of the Campfire Connections Torchbearer Relay on its way to the International Camping Congress in Chongli, Thaiwoo this November.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3js",
+       "text": " The path led to the east, south, north, west and south again across the great country of China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ju",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jv",
+       "text": "In most provinces of China certain camp professionals have been appointed as Congress Super Torchbearers. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jw",
+       "text": "During May, five of these camp professionals organized special events in their designated provinces and spread the Congress word to local officials, media, educators, camp leaders, parents and campers.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3jx",
+       "text": " I had the privilege of participating in each of these very different events. Each one was a unique insight into the progress of camps and camp education throughout China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k0",
+       "text": "Following an exciting visit to Mongolia in April where I participated in the celebration of 100 years of Children’s Camps Development there (a story for another time),",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3k1",
+       "text": " I began my 2026 China journey in Beijing. ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3k2",
+       "text": "After some meetings with eager volunteers to discuss plans for the Congress, I was guided to several scenic Beijing sites. This time I visited Wangfujing Pedestrian Street and historic Shichahai Scenic Area near the Forbidden Palace. There is nothing so enjoyable as sharing food, history and local sights in a foreign city with friends from that city.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3k4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k5",
+       "text": "From Beijing,",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3k6",
+       "text": " I joined the first leg of the Torchbearer Relay in Anhui Province. I went to ‘camp’ with children, staff, managers and parents",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3k7",
+       "text": ". We enjoyed a packed five day camp program over the Chinese May Holiday.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3k9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ka",
+       "text": "From Anhui, the Relay moved to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kb",
+       "text": "Guangdong",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kc",
+       "text": " where we ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kd",
+       "text": "met some professors at Sun Yatsen University who are researching the camp industry as tourism.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ke",
+       "text": " The next day we met various officials, artists, specialists and camp owners in a special, urban camp setting. Champion Camp is part of the post-Congress study tour plan and worth a visit.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kh",
+       "text": "In ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ki",
+       "text": "Shaanxi, Yulin",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kj",
+       "text": ", the Relay involved two days of activity with",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kk",
+       "text": " a camp study tour at Future Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kl",
+       "text": ". This amazing camp site is fully built over the site of an ancient village. There was also a special recognition ceremony with more collaborating academics from Yulin University.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ko",
+       "text": "From Shaanxi, we flew to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kp",
+       "text": "Chengdu, Sichuan",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kq",
+       "text": " where some unique camp programs are partnering with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kr",
+       "text": "COICC (Chengdu Opening up and International Cooperation Commission) ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ks",
+       "text": "and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kt",
+       "text": "the Sichuan Promotion Association for the Belt and Road Initiative",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ku",
+       "text": ". (And yes, we did go and visit the Giant Panda Research Base!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kx",
+       "text": "The fifth and final leg of this Relay in May was in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ky",
+       "text": "another Yulin but in the province of Guangxi",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kz",
+       "text": ". The Torchbearer ceremony, camp games, camp leadership all took place in an amazing camp that is embedded within an historic village known for its ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3l0",
+       "text": "herbal medicine history",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3l1",
+       "text": ". It was truly an innovative take on camp as many of us know it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3l3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3l4",
+       "text": "In the next few articles, I will share more details of each leg on my personal journey there and provide ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3l5",
+       "text": "some insights into what I think we can all learn from the China camp experience in the coming months.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3l7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3l8",
+       "text": "Like ‘",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3l9",
+       "text": "un",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3la",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3lb",
+       "text": "Canadien errant’",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3lc",
+       "text": ", I want to send a message back to my camping friends in Canada (and across the world) that I am thinking about them. Unlike that singer who is longing to return to their home, I want to tell you that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ld",
+       "text": "I am also longing to return to China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3le",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lh",
+       "text": "We will all benefit from exploring China’s new definitions of camp and camp education. The International Camping Congress and the Greater Bay Area Conference are perfect ways to wander",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3li",
+       "text": " (with friends) and learn about camps in China. It will be truly enriching, truly informative and truly enjoyable.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ll",
+       "text": "John Jorgenson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ln",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lo",
+       "text": "un directeur de camp errant",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ls",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-1-anhui/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lr",
+       "text": "Read the next chapter here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3lt",
+       "text": "https://www.icfconnect.net/torchbearer-relay-1-anhui/",
+       "marks": [
+        "kkk3ls"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3lv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105543_155.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3lw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105550_260.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3lx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105553_948.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ly",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105557_621.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3lz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105601_526.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105605_965.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105610_431.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105636_554.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105651_948.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105656_828.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105700_420.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105704_412.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105709_060.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105713_692.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3m9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105717_356.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ma",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105721_069.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105724_829.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105729_244.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3md",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105733_604.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3me",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105738_228.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105742_076.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105745_556.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105750_316.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105753_548.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105757_205.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3mk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/06/微信图片_2026-06-10_105800_524-1.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/wandering-canadian/"
+}

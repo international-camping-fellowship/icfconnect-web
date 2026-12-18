@@ -1,0 +1,618 @@
+{
+ "_id": "post-wp-9255",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Board Heads to China for Packed November Agenda"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-board-meeting-china-2025"
+ },
+ "publishedAt": "2025-10-03T11:48:34Z",
+ "categories": [
+  "events",
+  "icdc",
+  "icf-news",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/ICF-BOARD-MEETING-CHINA_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camping Fellowship (ICF) is preparing for a pivotal trip to China this November, where the Board of Directors will hold its annual in-person meeting. The agenda is full, combining crucial governance discussions with high-profile industry events, including a major forum and the International…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7jp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jq",
+       "text": "The International Camping Fellowship (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jr",
+       "text": "ICF",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7js",
+       "text": ") is preparing for a pivotal trip to China this November, where the Board of Directors will hold its annual in-person meeting. The agenda is full, combining crucial governance discussions with high-profile industry events, including a major forum and the International Camp Director Course (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jt",
+       "text": "ICDC",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ju",
+       "text": ").",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jx",
+       "text": "Leading the Dialogue at the Holistic Education Forum",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7k2",
+       "text": "The Board’s schedule kicks off with an invitation to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k3",
+       "text": "First Pan-Camp Holistic Education Forum",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k4",
+       "text": " and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k5",
+       "text": "ICC 2026 World Camp Conference Special Exchange Event",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k6",
+       "text": " at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k7",
+       "text": "G-Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k8",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7k1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ka",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kb",
+       "text": "A delegation from the ICF Board has been specially invited to lead discussions alongside members of the YAA Holistic Development Award Expert Database, elite partners, and valued ambassadors. This gathering aims to unite pioneering figures—including the ICC 2026 Torchbearers, Super Partners, and YAA Value Ambassadors—to deliberate on the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kc",
+       "text": "future of the global camp industry",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kd",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7kf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kg",
+       "text": "Key highlights of the forum include:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kj",
+       "text": "International Dialogue:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kk",
+       "text": " Over 20 industry leaders from China and abroad will share experiences, with a special focus on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kl",
+       "text": "ICC 2026 Special Events",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7km",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kp",
+       "text": "In-Depth Experience:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kq",
+       "text": " Attendees will explore how to deeply link Goertek’s research and technology resources to better ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kr",
+       "text": "integrate technology into camp development",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ks",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ku",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kv",
+       "text": "Awards Ceremony:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kw",
+       "text": " The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7kx",
+       "text": "Whole Person Development Award Ceremony",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ky",
+       "text": " will take place, recognizing and celebrating role models and the power of holistic education.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7l0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7l1",
+       "text": "ICDC: A Global Faculty Converges in China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7l3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7l6",
+       "text": "Immediately following the forum, the highly anticipated ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7l7",
+       "text": "ICDC International Camp Director Course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7l8",
+       "text": " will run from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7l9",
+       "text": "November 8th to 12th, 2025, in Guangzhou, China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7la",
+       "text": ", at the same location.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7l5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ld",
+       "text": "This event is a prime opportunity for camp professionals to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7le",
+       "text": "enhance their skills",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lf",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lg",
+       "text": "expand their global network",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lh",
+       "text": ". The course curriculum will be delivered in both English and Chinese, with professional translation provided.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lk",
+       "text": "The ICDC is led by a distinguished international faculty:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ln",
+       "text": "3 International Trainers:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lo",
+       "text": " Tennant Kiu (Singapore), Dr. Simon Sambrano (Venezuela), and Brendan Smith (Australia).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lr",
+       "text": "1 Local Trainer:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ls",
+       "text": " Ruth Feng (China), ensuring a rich blend of global methodology and local expertise.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lv",
+       "text": "In addition, international guests ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lw",
+       "text": "John Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lx",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ly",
+       "text": "Masako Harigaya",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lz",
+       "text": " have been invited to conduct immersive game workshops and present research on the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7m0",
+       "text": "value of camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7m1",
+       "text": ", inspiring new thinking through interaction.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7m3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7m4",
+       "text": "Board Meeting at the ICC 2026 Venue",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7m6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7m7",
+       "text": "After the events in Guangzhou, the ICF Board will travel to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7m8",
+       "text": "Thaiwoo Village",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7m9",
+       "text": ". The Board will hold its official in-person meeting at this location, which is set to be the main venue for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ma",
+       "text": "ICC 2026 International Camping Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7mb",
+       "text": ". This visit will allow the Board to finalize governance matters while experiencing the environment where the next major global camp gathering will take place.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7md",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/Thaiwoo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mg",
+       "text": "#campprofessionals #ICC2026 #ICDC #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #thankstocamp #training #lifelonglearning",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-board-meeting-china-2025/"
+}

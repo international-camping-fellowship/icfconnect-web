@@ -1,0 +1,242 @@
+{
+ "_id": "post-wp-5885",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Australian Camps Association Annual Report 2020-2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "aca-aus-annual-report-2020-2021"
+ },
+ "publishedAt": "2022-01-19T07:55:55Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/ICF-WEBSITE-BANNER-FINALLY-1_page-0001-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Australian Camps Association released their Annual Report at their Annual General Meeting in November 2021. Each year the Australian Camps Association produces an Annual Report outlining our milestones and impact throughout the financial year. You can view the 2020-2021 Annual Report here. #icf_camping_fellowship #internationalcampingfellowship #icfconnect…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkg3o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg3q",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/about/annual-report"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg3p",
+       "text": "The Australian Camps Association released their Annual Report at their Annual General Meeting in November 2021. Each year the Australian Camps Association produces an Annual Report outlining our milestones and impact throughout the financial year. You can view the 2020-2021 Annual Report ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3r",
+       "text": "here",
+       "marks": [
+        "kkkg3q"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3s",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg3w",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/2020-2021_Annual_Report_PRINT_1-compressed_pages-to-jpg-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg3y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg3z",
+       "text": "#icf_camping_fellowship #internationalcampingfellowship #icfconnect #australiancamps",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg41",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg43",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg46",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg49",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg42",
+       "text": "#thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg44",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkg43"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg45",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg47",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkg46"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg48",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4a",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkg49"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg4c",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg4d",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdooractivityproviders?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg4g",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/professionals?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg4j",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campmanagers?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg4m",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorsector?__eep__=6&__cft__%5b0%5d=AZWHMYg4DP-QxE3GieTRkJ20Sod8ucon1X0Umr9eZipWfcrCk8X33i-sFiIxtciRCZ9UqGz6D0mEjFUPqx-a1sObZJGQ9P9TDBuI0jw_cjFAN2Z86gbCbAAECLo5bvO9xeqXmBIyQUmUQ8wamQc_9Mhi&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg4e",
+       "text": "#outdooractivityproviders",
+       "marks": [
+        "kkkg4d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4h",
+       "text": "#campprofessionals",
+       "marks": [
+        "kkkg4g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4k",
+       "text": "#campmanagers",
+       "marks": [
+        "kkkg4j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4l",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg4n",
+       "text": "#outdoorsector",
+       "marks": [
+        "kkkg4m"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/aca-aus-annual-report-2020-2021/"
+}

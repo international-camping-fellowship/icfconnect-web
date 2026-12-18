@@ -1,0 +1,1143 @@
+{
+ "_id": "post-wp-11794",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Torchbearer Relay Stop #5: Yulin, Guangxi Province"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "torchbearer-relay-5-yulin-guangxi"
+ },
+ "publishedAt": "2026-05-14T18:20:03Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/TORCHBEARER-ARTICLE-5_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2zc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zd",
+       "text": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across China to experience the ICC2026 Torchbearer Program firsthand. This special series of articles follows his journey from province to province, offering an insider’s look at how Chinese camp professionals are blending rich cultural heritage, diverse landscapes, and innovative educational models to shape the future of camp education. Join us as we trace the steps of the Torchbearer Relay, celebrating the local leadership and unique youth experiences paving the way to the Congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zg",
+       "text": "A Young Philosopher’s Wisdom",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zj",
+       "text": "During the Anhui Camp of Intangible Cultural Heritage, I was befriended by a remarkably precocious young camper. He spoke passable English, and once we fine-tuned our phone translation apps, we became virtually inseparable. We spent our days swapping string stories and facts about Canada for small gifts and tales of China. He would save me a seat on the bus every morning, and we would chat away like the old friends we had quickly become.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zm",
+       "text": "In a particularly philosophical moment for a ten-year-old, he proclaimed:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zr",
+       "text": "“There is a saying in China: ‘Travel 100 kilometers in China, find a new culture.’”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zv",
+       "text": "The final leg of my Chinese Torchbearer Relay took me far beyond 100 kilometers. From Chengdu, I flew south to Nanning, Guangxi, before traveling to another Yulin—this one in Guangxi Province, located just west of Guangdong. As my young philosopher friend predicted, Guangxi boasts its own rich, vibrant culture, famous for distinct customs and local cuisine, particularly centered around traditional Chinese herbal medicine.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zy",
+       "text": "Pengdong Ancient Village & ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2zz",
+       "text": "max.pioneer",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk300",
+       "text": ": Where Culture Meets Camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk302",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk303",
+       "text": "Moving to the outskirts of historic Yulin, we arrived at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk304",
+       "text": "Pengdong Ancient Village",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk305",
+       "text": ", a small community renowned for its herbal medicine traditions. Here lies ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk306",
+       "text": "max.pioneer",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk307",
+       "text": ", a campsite that forms part of a broader cultural tourism strategy aimed at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk308",
+       "text": "“combining nostalgia and innovation.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30b",
+       "text": "In truth, it is so much more than just a camp. Embedded directly within the community, it is woven so seamlessly into the village layout that it was often hard to distinguish campsite grounds from community streets:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30e",
+       "text": "Architecture:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30f",
+       "text": " Camper dorms stand alongside resort-style riverfront bungalows built in the classic Lingnan architectural style.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30i",
+       "text": "Facilities:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30j",
+       "text": " Activity rooms, dining halls, and open spaces are scattered throughout the village.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30m",
+       "text": "Hands-on Learning:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30n",
+       "text": " Nearby waterways and fields serve as natural classrooms where children study and gather native plants, later bringing them to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30o",
+       "text": "Wangxiang Kitchen",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30p",
+       "text": "—a large production facility where campers learn to prepare traditional medicinal remedies.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30s",
+       "text": "Interactive Sustainability:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30t",
+       "text": " Signs across the village educate campers on water purification, habitat improvement, insect shelters, and bird conservation. They explicitly encourage active, sensory exploration: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30u",
+       "text": "“Don’t be shy! Touch, inhale, listen, observe…”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30x",
+       "text": "Guests can try their hand at crafting herbal sachets, lacquer fans, traditional calligraphy, and printing blocks, immersing themselves fully in living history.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30z",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk310",
+       "text": "A Model Mini-Camp in Action",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk312",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk313",
+       "text": "Super Torchbearer ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk314",
+       "text": "Vivian Zhoukang",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk315",
+       "text": " outdid herself. While the main ceremony brought together local officials, academics, camp staff, parents, and children, the entire day was structured as a masterclass in experiential camp programming:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk317",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk318",
+       "text": "Parent Engagement:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk319",
+       "text": " Vivian led a game session with young children while parents observed, helping families understand the core principle that camp is ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31a",
+       "text": "“more than just fun.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31d",
+       "text": "Hands-on Crafts:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31e",
+       "text": " Children experimented with natural plant dyes sourced right from the property.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31h",
+       "text": "Professional Growth:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31i",
+       "text": " The schedule featured staff training seminars, a sharing salon for camp professionals, and informal meetings with school leadership.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31l",
+       "text": "Community Spirit:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31m",
+       "text": " As night fell, we strolled through the village to join an evening campfire with university students and staff staying overnight.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31p",
+       "text": "Cultural Gems & Local Flavors",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31s",
+       "text": "If you ever find yourself in Yulin, the local culture and culinary scene are not to be missed:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31v",
+       "text": "Sensory Delights on Pedestrian Street:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31w",
+       "text": " Take a walk through Yulin’s bustling pedestrian street, where modern shopping meets traditional heritage. Be sure to try ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31x",
+       "text": "winter melon tea",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31y",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31z",
+       "text": "Luosifen",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk320",
+       "text": " (River Snail Rice Noodles), and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk321",
+       "text": "Lipu Taro Looped Meat",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk322",
+       "text": " (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk323",
+       "text": "Kourou",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk324",
+       "text": ")—they are truly delicious!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk326",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk327",
+       "text": "Wanhualuo & Wanhua Tower:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk328",
+       "text": " Visit Wanhualuo, where you might catch a spontaneous performance by a local martial arts and lion dance troupe. Nearby, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk329",
+       "text": "Wanhua Tower",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32a",
+       "text": "—a three-story, 20-meter octagonal tower in the traditional Lingnan style—features intricate gray plaster moldings, vibrant glazed tiles, and murals illustrating local folklore ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32b",
+       "text": "(pro tip: read up on the legends of Yang Guifei before you go!)",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32c",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32f",
+       "text": "Reflections on the Journey: Sharing Wisdom, Sparking Futures",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32i",
+       "text": "Reflecting on the Torchbearer Relay stops across China, I am deeply moved by the sincerity, dedication, and passion of the camp professionals I have met. Though settings and operational approaches vary, my young philosopher friend was right: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32j",
+       "text": "every journey brings new perspectives.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32m",
+       "text": "I am reminded of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32n",
+       "text": "The Song of the Butterfly",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32o",
+       "text": ", written in Australia for ICC 2003:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32t",
+       "text": "“Celebrate how we differ. Celebrate what we share.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32x",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32y",
+       "text": "13th International Camping Congress (ICC2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32z",
+       "text": " in Thaiwoo will add another vibrant chapter to the nearly 40-year history of the International Camping Fellowship. It will bring together century-old camp traditions alongside emerging camp cultures from every corner of the globe. As always, there will be professional development, shared knowledge, and new friendships forged. We always gain far more than we give—because the true magic of camp lies in sharing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk331",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk332",
+       "text": "The intangible cultural heritage of camp education is taking deep root in China. Together, at our global campfire, we will be ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk333",
+       "text": "“Sharing Wisdom, Sparking Futures.”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk334",
+       "text": " There is room for us all.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk336",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk339",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk337",
+       "text": "Next stop:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk338",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33a",
+       "text": "ICC2026 — Chongli, Thaiwoo!",
+       "marks": [
+        "kkk339"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33b",
+       "text": " 🏔️✨",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33e",
+       "text": "Previous stops:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk33i",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wandering-canadian/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33h",
+       "text": "Un Canadien errant (A wandering Canadian): ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33j",
+       "text": "https://www.icfconnect.net/wandering-canadian/",
+       "marks": [
+        "kkk33i"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33l",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk33n",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-1-anhui/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33m",
+       "text": "Torchbearer Relay Stop #1: Anhui Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33o",
+       "text": "https://www.icfconnect.net/torchbearer-relay-1-anhui/",
+       "marks": [
+        "kkk33n"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33q",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk33s",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33r",
+       "text": "Torchbearer Relay Stop #2: Guangdong Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33t",
+       "text": "https://www.icfconnect.net/torchbearer-relay-2-guangdong/",
+       "marks": [
+        "kkk33s"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk33x",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-3-yulin/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33w",
+       "text": "Torchbearer Relay Stop #3: Yulin, Shaanxi Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33y",
+       "text": "https://www.icfconnect.net/torchbearer-relay-3-yulin/",
+       "marks": [
+        "kkk33x"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk340",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk342",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-4-chengdu/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk341",
+       "text": "Torchbearer Relay Stop #4: Chengdu, Sichuan Province: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk343",
+       "text": "https://www.icfconnect.net/torchbearer-relay-4-chengdu/",
+       "marks": [
+        "kkk342"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk346",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk347",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk348",
+       "text": "▶ Video",
+       "marks": [
+        "kkk347"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220104_330.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220122_126.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220141_442.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220052_218.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220055_186.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220058_006.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220101_865.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220110_113.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220119_402.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220124_865.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220127_443.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220130_449.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220133_284.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220135_796.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220147_041.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220150_113.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220155_675.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220158_690.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220201_426.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk34w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_220204_089.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/torchbearer-relay-5-yulin-guangxi/"
+}

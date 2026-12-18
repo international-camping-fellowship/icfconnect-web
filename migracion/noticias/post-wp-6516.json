@@ -1,0 +1,357 @@
+{
+ "_id": "post-wp-6516",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – December 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-december-2022"
+ },
+ "publishedAt": "2022-12-12T20:06:08Z",
+ "categories": [
+  "icf-news",
+  "president"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/Presidents-remarks-dec-2022.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, As 2022 draws to a close, and we are getting ready to greet 2023: We cannot let tough memories of the last 3 years pull us down anymore. It is time to turn our faces to the future and focus on new opportunities ahead of…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkev9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeva",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkevc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkevd",
+       "text": "As 2022 draws to a close, and we are getting ready to greet 2023:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkevf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkevg",
+       "text": "We cannot let tough memories of the last 3 years pull us down anymore. It is time to turn our faces to the future and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevh",
+       "text": "focus on new opportunities",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevi",
+       "text": " ahead of us. 2023 will be the first page of a new chapter for all of us and this chapter will be a good one.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkevl",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/Fahri-Dec-2022.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkevn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkevo",
+       "text": "One of the best things we can do is to get out of our zone and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevp",
+       "text": "connect with people and colleagues",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevq",
+       "text": " from different regions of the World.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkevs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkevt",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevu",
+       "text": "International Camping Congress 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevv",
+       "text": " in Spain is designed exactly for this.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkevx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkevy",
+       "text": "Between 4 to 8 of October 2023, people from camps, schools, agencies, universities, families, governments will gather together in person, for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkevz",
+       "text": "first ICC congress in a European Union country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkew0",
+       "text": ", wonderful Spain.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkew2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkew3",
+       "text": "After visiting Spain multiple times in preparation for the Congress, I can say that Europe is a region we thought we knew about, but ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkew4",
+       "text": "the camp industry is way bigger than we ever assumed",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkew5",
+       "text": ". Besides thousands of camps and millions of kids going to camps, there are operators and agents – each placing tens of thousands of European children to camps all around Europe and in other countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkew7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkew8",
+       "text": "The experience and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkew9",
+       "text": "the potential of the European camp industry is unbelievable",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewa",
+       "text": ". I guarantee that everyone attending to ICC 2023 Spain will go back home with lots of inspiration, great ideas and many contacts, very possibly leading to further collaborations or partnerships.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkewc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkewe",
+       "_type": "link",
+       "href": "http://www.icc2023Spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkewd",
+       "text": "The Congress web site is ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewf",
+       "text": "www.icc2023Spain.org",
+       "marks": [
+        "kkkewe"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewg",
+       "text": " .",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkewi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkewj",
+       "text": "Please do not forget that we have a SUPER EARLY BIRD campaign until ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewk",
+       "text": "31st December 2022",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewl",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkewn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkewo",
+       "text": "HAPPY NEW YEAR",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkewp",
+       "text": " to all of you who work for a better and peaceful future!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkewr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkews",
+       "text": "Fahrettin Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkewu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkewv",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-december-2022/"
+}

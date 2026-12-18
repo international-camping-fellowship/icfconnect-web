@@ -1,0 +1,451 @@
+{
+ "_id": "post-wp-12491",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Letter from the ICF President – September 12, 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "letter-from-the-icf-president-september-12-2026"
+ },
+ "publishedAt": "2026-09-12T07:00:19Z",
+ "categories": [
+  "president"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/2-Letter-from-the-ICF-President-banner.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, I hope all our camp friends in the Northern Hemisphere are now slowly getting themselves together after a long and exciting summer, taking a little time to rest, reflect, and make plans for the future. For all of us in the camp…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk288",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk289",
+       "text": "Dear ICF Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28c",
+       "text": "I hope all our camp friends in the Northern Hemisphere are now slowly getting themselves together after a long and exciting summer, taking a little time to rest, reflect, and make plans for the future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28h",
+       "text": "For all of us in the camp community, one of the greatest sources of inspiration is each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28l",
+       "text": "We learn from each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28o",
+       "text": "We share our experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28r",
+       "text": "We discover new ideas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28u",
+       "text": "And sometimes, one simple conversation with a camp friend from another part of the world can change the way we see our work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk28x",
+       "text": "That is why I sincerely hope you will not miss ICC 2026 in China. This Congress will bring together camp professionals and friends from China and from all around the world. Please take a look at the Congress website and discover our wonderful keynote speakers and parallel session speakers. I truly believe you will leave China with new ideas, new inspiration, and new friends and connections that will stay with you long after the Congress is over.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk28z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk291",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      },
+      {
+       "_key": "kkk294",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk290",
+       "text": "And ICC 2026 offers two more opportunities that I believe we should not miss: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk292",
+       "text": "The ICDC Courses",
+       "marks": [
+        "kkk291"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk293",
+       "text": " before the Congress and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk295",
+       "text": "the Post-Congress Greater Bay Area Tour",
+       "marks": [
+        "kkk294"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk296",
+       "text": ". My team and colleagues from other camps in Türkiye have already registered for both the pre-Congress ICDC and the Greater Bay Area program. We are very excited to learn together, explore together, and of course, enjoy some unforgettable camp moments together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk298",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk299",
+       "text": "For me, ICC 2026 will have a very special meaning. It will be my last ICF Congress as President after 6 years as a Board Member, 6 years as Vice President, and 6 years as President. Eighteen years of serving ICF is a very important part of my life. When I look back, I do not first remember the meetings, the documents, or the challenges.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29c",
+       "text": "I remember the people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29f",
+       "text": "I remember the campfires.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29i",
+       "text": "I remember the smiles.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29l",
+       "text": "I remember the friendships.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29o",
+       "text": "I remember the moments when we worked together to make camp possible for more children and young people around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29r",
+       "text": "And I remember how lucky I have been to travel this journey with all of you.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29u",
+       "text": "To serve ICF has been one of the greatest privileges of my life. I am deeply grateful for your friendship, your support, and, most importantly, your trust in me throughout these years. But before we talk about goodbyes, we still have one more great campfire together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk29x",
+       "text": "And that campfire will be in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk29z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2a0",
+       "text": "I cannot wait to see each one of you, to shake your hands, and — most importantly — to hug you!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2a2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2a3",
+       "text": "Let us make ICC 2026 a Congress we will remember for many years.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2a5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2a6",
+       "text": "Let us come together, learn from each other, celebrate our friendships, and dream about the future of camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2a8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2a9",
+       "text": "See you very soon in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ab",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ac",
+       "text": "With all my friendship and warmest camp hugs,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ae",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2af",
+       "text": "Fahri Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ai",
+       "text": "President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ak",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2al",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ap",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/2-Letter-from-the-ICF-President.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/letter-from-the-icf-president-september-12-2026/"
+}

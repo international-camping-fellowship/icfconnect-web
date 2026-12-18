@@ -1,0 +1,613 @@
+{
+ "_id": "post-wp-10777",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Elevating Camp Leadership: A Recap of the ICDC Uruguay 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-uruguay-2026"
+ },
+ "publishedAt": "2026-04-28T15:21:18Z",
+ "categories": [
+  "icdc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/ICDC-URUGUAY.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Elevating Camp Leadership: A Recap of the ICDC Uruguay 2026 From April 24th to 27th, 2026, the global camping community’s focus shifted to the scenic shores of Salinas, Uruguay. For the first time in the country’s history, the International Camp Director Course (ICDC) was held…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk42u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42v",
+       "text": "Elevating Camp Leadership: A Recap of the ICDC Uruguay 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk42z",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk430",
+       "text": "▶ Video",
+       "marks": [
+        "kkk42z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk432",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk433",
+       "text": "From April 24th to 27th, 2026, the global camping community’s focus shifted to the scenic shores of Salinas, Uruguay. For the first time in the country’s history, the International Camp Director Course (ICDC) was held at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk434",
+       "text": "Buscabichos – Petrel",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk435",
+       "text": " headquarters. This landmark event, organized by Buscabichos in collaboration with the International Camping Fellowship (ICF), marked a significant step forward for professional camping in South America.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk437",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk438",
+       "text": "A Diverse Gathering of Professionals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43b",
+       "text": "The four-day intensive program brought together 20 dedicated professionals hailing from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk43c",
+       "text": "Uruguay, Venezuela, and Peru",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk43d",
+       "text": ". These directors and coordinators arrived with a shared goal: to develop new ideas and create opportunities within the camping industry. The gathering served not just as a training ground, but as a hub for cross-border collaboration and the building of a regional community of camp leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43g",
+       "text": "World-Class Training and Mentorship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43j",
+       "text": "The course was facilitated by two renowned figures in the international camping and educational fields:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43m",
+       "text": "Dr. Simón Sambrano: A specialist in Organizational Leadership and Adult Education with a background as a Physician-Surgeon, Dr. Sambrano brought years of experience in guiding educational projects globally.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43p",
+       "text": "Psc. Luis Rivero: A psychologist and ICDC-accredited professional with over 22 years of experience, Rivero is an expert in staff development and the design of experiential education programs.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43s",
+       "text": "A Deep Dive into Camp Management",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43v",
+       "text": "The ICDC curriculum provided a comprehensive 45-hour framework designed to professionalize every facet of camp leadership. Participants engaged in modules covering critical areas such as:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk43x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk43y",
+       "text": "Strategic Leadership:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk43z",
+       "text": " Defining mission, vision, and organizational purpose.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk441",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk442",
+       "text": "Operational Excellence:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk443",
+       "text": " Managing finances, risk, health, and wellness.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk445",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk446",
+       "text": "Program Design:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk447",
+       "text": " Developing impactful activities and participant experiences.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk449",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44a",
+       "text": "Human Talent:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44b",
+       "text": " Mastering recruitment, training, and supervision.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44e",
+       "text": "Methodology: Learning by Doing",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44h",
+       "text": "True to the spirit of camping, the course utilized an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44i",
+       "text": "active and experiential methodology",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44j",
+       "text": ". Participants didn’t just study theory; they lived it through group dynamics, simulations, and real-world exercises. The program culminated in a “Model Camp” presentation, where participants applied their newly acquired tools to design and present a comprehensive camp project.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44m",
+       "text": "Looking Toward the Future",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44p",
+       "text": "As the participants received their international certifications, the impact of ICDC Uruguay 2026 was clear. By bridging international standards with local and regional needs, the course has empowered a new generation of leaders to manage with security, professionalism, and a deeply human focus.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44s",
+       "text": "The success of this first edition at Buscabichos – Petrel sets a strong foundation for the future of camp leadership in Uruguay and beyond, ensuring that organizations are prepared for the changing landscape of professional skills as we head toward 2030.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-6.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-8.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-10.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-1-e1777389672977.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk44z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-7.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk450",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-11.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk451",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-12.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk452",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-13.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk453",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-14.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk454",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-15.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk455",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-16.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk456",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-17.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk457",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-18.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk458",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-19.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk459",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-20.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-21.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-22.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45c",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-23.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-24.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-25.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-26.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-27.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-28.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-29.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-30.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-31.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-33.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-34.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-35.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk45p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-URUGUAY-39.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-uruguay-2026/"
+}

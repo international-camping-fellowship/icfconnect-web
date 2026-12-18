@@ -1,0 +1,421 @@
+{
+ "_id": "post-wp-10471",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC2026 China ICF Research Forum"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc2026-china-icf-research-forum"
+ },
+ "publishedAt": "2026-04-07T08:03:31Z",
+ "categories": [
+  "icf-news",
+  "icc",
+  "research"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/research-forum-banner-for-website_page-0001-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICC2026 China ICF Research Forum Overview The 13th International Camping Congress 2026 Taiwoo, China November 6-10, 2026 Research Forum Monday, November 9, 2026 We are delighted to invite you to submit your research for consideration for a presentation at the ICC2026 ICF Research Forum which…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4qh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qi",
+       "text": "ICC2026 China ICF Research Forum Overview",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ql",
+       "text": "The 13th International Camping Congress 2026 Taiwoo, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qo",
+       "text": "November 6-10, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qr",
+       "text": "Research Forum Monday, November 9, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qu",
+       "text": "We are delighted to invite you to submit your research for consideration for a presentation at the ICC2026 ICF Research Forum which will be embedded into the overall Congress of the International Camping Fellowship!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qx",
+       "text": "The focus of the ICF Research Forum is to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qy",
+       "text": "communicate the practical applications of systematic research based on quality data to professionals in the fields of camp/outdoor education/adventure therapy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qz",
+       "text": ". A peer-review process will examine the research design and methodology, and the presentations should be free of academic jargon so that it may be easily shared with the overall camp industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4r1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4r2",
+       "text": "The forum (Monday, November 9th) will include a kick-off introduction to the research forum, followed by several plenary sessions that will include 2-3 speakers (grouped per topically related sessions who will deliver 12-15 minutes presentations followed by Q&A with the audience. The forum will conclude with a round-table discussion to discuss potential research collaborations and future directions for research within the global camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4r4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4r6",
+       "_type": "link",
+       "href": "https://forms.gle/m5B9yjzt32pDM5JD8"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4r5",
+       "text": "The invitation to submit your work for peer-review can be found here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4r7",
+       "text": "https://forms.gle/m5B9yjzt32pDM5JD8",
+       "marks": [
+        "kkk4r6",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4r9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ra",
+       "text": "To prepare for submission of a word document in English, please have ready a 300 word abstract and two-page summary of the research with the following sections: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4rb",
+       "text": "Research Title, Keywords, All Authors (with affiliations and emails), Introduction, Methodology, Results, Practical Applications for Camp Professionals. ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4rc",
+       "text": "We also ask you to provide a catchy question that will be answered by your presentation that we can use for social media along with a photo.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4re",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rf",
+       "text": "Presentation Format",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ri",
+       "text": "These sessions are held in English.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rl",
+       "text": "Oral presentations will be 12-15 minutes, followed by 5 minutes for questions and answers with the audience.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ro",
+       "text": "Submission Guidelines",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4rs",
+       "_type": "link",
+       "href": "https://forms.gle/m5B9yjzt32pDM5JD8"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rr",
+       "text": "Complete the application form via google forms ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4rt",
+       "text": "https://forms.gle/m5B9yjzt32pDM5JD8",
+       "marks": [
+        "kkk4rs"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rw",
+       "text": "Review of submissions begins on May 1, 2026 with quick turnaround of peer review.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ry",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rz",
+       "text": "Those selected will be able to receive the benefit of the May 10th early bird registration rate if registered by July 1st.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4s1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4s2",
+       "text": "Presentation is limited to recent original research that is relevant to camp professionals and related industry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4s4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4s5",
+       "text": "Individuals may submit only one presentation as the first author. However, it is possible for individuals to submit more than one as a team member for another first author.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4s7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4s8",
+       "text": "Presenters are expected to register as full delegates for the 13th International Camping Congress and pay a registration fee (If there are extenuating circumstances and/or you are local to the venue, please request a daily registration during the application process.)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4sc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4se",
+       "_type": "link",
+       "href": "mailto:internationalcampingfellowship@gmail.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4sd",
+       "text": "Please direct questions to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4sf",
+       "text": "internationalcampingfellowship@gmail.com",
+       "marks": [
+        "kkk4se"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4sj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICC2026-China-Research-Forum-post-2.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc2026-china-icf-research-forum/"
+}

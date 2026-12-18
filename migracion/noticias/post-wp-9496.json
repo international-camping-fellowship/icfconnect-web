@@ -1,0 +1,1013 @@
+{
+ "_id": "post-wp-9496",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Mexico 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-mexico-2025"
+ },
+ "publishedAt": "2025-02-08T15:17:36Z",
+ "categories": [
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-Mexico-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Director Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8z3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8z4",
+       "text": "The International Camp Director Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8z6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8z7",
+       "text": "International Camp Director Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8z8",
+       "text": ": February 3 – 7, 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8za",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8zb",
+       "text": "Location",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8zc",
+       "text": ": Rancho San Juan, Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ze",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8zf",
+       "text": "ICDC Faculty",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8zg",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8zi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8zj",
+       "text": "Nicolás Peña (COL)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8zl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8zm",
+       "text": "Juan Mario Gutiérrez (COL)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8zq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_65.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8zs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8zt",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk900",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk902",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk903",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk90a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk90c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk90d",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk90k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_45.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk90m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk90n",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk90u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk90w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk90x",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk914",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk916",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk917",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk91e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_28.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk91g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk91h",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk91o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_30.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk91q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk91r",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk91y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_33.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk920",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk921",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk928",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_36.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk92a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk92b",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk92i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/ICDC_25_dia5_39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk92k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk92l",
+       "text": "ICDC MEXICO 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk92t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk92u",
+       "text": "ICDC Attendees:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk92z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk930",
+       "text": "No.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk931",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk932",
+       "text": "Name",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk933",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk934",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk936",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk937",
+       "text": "1 · Luis Felipe Aguilar Villaseñor · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk93d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk93e",
+       "text": "2 · Oscar Eduardo Bücheler de Pavia · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk93k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk93l",
+       "text": "3 · Francisco Javier Cárdenas Herrera · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk93r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk93s",
+       "text": "4 · Daniel Casillas · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk93y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk93z",
+       "text": "5 · María José Cobo · COL",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk945",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk946",
+       "text": "6 · Ayari Dorado · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk94c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk94d",
+       "text": "7 · Emmanuel Gallegos Santillán · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk94j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk94k",
+       "text": "8 · Gina Lizeth de León García · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk94q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk94r",
+       "text": "9 · Uriel García Mendiola · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk94x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk94y",
+       "text": "10 · Ricardo García Rojas · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk954",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk955",
+       "text": "11 · Fernanda García Rojas Valle · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk95b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk95c",
+       "text": "12 · Marco Antonio Garfias Miranda · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk95i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk95j",
+       "text": "13 · Ursula Garfías Martínez · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk95p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk95q",
+       "text": "14 · Aranxa Garibay · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk95w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk95x",
+       "text": "15 · Oscar Eduardo González Bernal · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk963",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk964",
+       "text": "16 · Santiago Gómez Mora · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk96a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk96b",
+       "text": "17 · Luis Angel Guzmán Jaimes · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk96h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk96i",
+       "text": "18 · Juan Francisco Heredia Ramirez · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk96o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk96p",
+       "text": "19 · Erika Alejandra Herrera Bernachi · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk96v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk96w",
+       "text": "20 · Alan Misael Ibarra Cruz · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk972",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk973",
+       "text": "21 · Jessica Lajud Moreno · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk979",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk97a",
+       "text": "22 · Fernando Kevin Lozano Barrera · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk97g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk97h",
+       "text": "23 · Beatriz Martínez Carranco · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk97n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk97o",
+       "text": "24 · Ursula Martínez Lavin · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk97u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk97v",
+       "text": "25 · Angel Gibrán Mayorga Soto · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk981",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk982",
+       "text": "26 · Jorge Meizner Rozen · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk988",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk989",
+       "text": "27 · Toxcatl Ricardo Mejía Estrada · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk98f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk98g",
+       "text": "28 · Enrique Mendiola · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk98m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk98n",
+       "text": "29 · Martha Liz Miranda · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk98t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk98u",
+       "text": "30 · Valeria Miranda Morales · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk990",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk991",
+       "text": "31 · Gerardo Adrián Navarro Robles · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk997",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk998",
+       "text": "32 · Pedro Pablo Pernia Ojeda · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk99e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk99f",
+       "text": "33 · Diego Ponce Arellano · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk99l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk99m",
+       "text": "34 · Norma Alejandra Quezada López · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk99s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk99t",
+       "text": "35 · Gabriela Alejandra Roldán Osnaya · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk99z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9a0",
+       "text": "36 · Vicente Sala Puertos · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9a6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9a7",
+       "text": "37 · Rafael Sarmiento Aguirre · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ad",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9ae",
+       "text": "38 · Juan Pablo Torres Arzoz · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ak",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9al",
+       "text": "39 · Fernando Trejo Rodriguez · MEX",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ar",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9as",
+       "text": "40 · Laura María Vélez Román · COL",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9ay",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9az",
+       "text": "41 · María Luisa Villaseñor López · MEX",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-mexico-2025/"
+}

@@ -1,0 +1,828 @@
+{
+ "_id": "post-wp-10029",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S6E4: Staff Training Solutions from the Mexican Camp Association"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s6e4-staff-training-solutions-from-amc"
+ },
+ "publishedAt": "2026-02-25T17:32:25Z",
+ "categories": [
+  "academy"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/ICF-ACADEMY-S6E4-WEBSITE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "S6E4: Staff Training Solutions from the Mexican Camp Association  February 24, 2026 @8am ET “The first 48 hours of staff training define the next 8 weeks of summer.” How do you set the tone? Daniel Casillas, Lulu Fragas, and Ana Paula Perez share the “Mexican…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5g2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5g3",
+       "text": "S6E4: Staff Training Solutions from the Mexican Camp Association",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5g5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5g6",
+       "text": "February 24, 2026 @8am ET",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gc",
+       "text": "“The first 48 hours of staff training define the next 8 weeks of summer.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gg",
+       "text": "How do you set the tone? Daniel Casillas, Lulu Fragas, and Ana Paula Perez share the “Mexican Way”— using passion and intentionality to create a culture that lasts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5gk",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gl",
+       "text": "▶ Video",
+       "marks": [
+        "kkk5gk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5go",
+       "text": "Facilitator",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gr",
+       "text": "Kate Taylor",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5gs",
+       "text": " is a camp consultant with 20 years in the business. The is a community builder and has been integral in the development of ICF Academy, #ThanksToCamp, & Women in Camp Summit.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gv",
+       "text": "Featured Panelists",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5gx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5gy",
+       "text": "Daniel Casillas",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5gz",
+       "text": " is a Mexico City–based business leader and nonprofit advocate serving as Director of Aleya Campamento. He earned his Contador Público degree in Accounting and Business Management from Universidad Panamericana and also studied financial strategy at Instituto Tecnológico Autónomo de México. Daniel has held leadership roles including CEO of Wayakin and has worked with Grupo Financiero Banorte and Soñar Despierto Monterrey. He brings financial expertise and a passion for youth development, creating programs that foster leadership, values, and personal growth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5h1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5h2",
+       "text": "Lulú Fraga",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5h3",
+       "text": " is the Founder and camp Director of IKAL campamento de verano, an organization with 30 years of experience designing camp programs focused on leadership and personal development. She creates transformative experiences that strengthen character, resilience, and teamwork in children, youth, and adults. She studied Accounting and Finance at the Tecnológico de Monterrey and has been a yoga teacher for over 13 years. She is a 500 E-RYT and Tier 3 certified teacher through the Baptiste Institute, integrating yoga as a complementary tool for wellbeing and conscious leadership.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5h5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5h6",
+       "text": "Ana Paula Pérez",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5h7",
+       "text": " is a Mexican educator and experiential learning advocate, best known as the founder and lead educator of Camp Los Huizaches. The camp originated from her university thesis and has grown into a dynamic educational and recreational project focused on hands-on learning and personal development. Ana Paula manages and directs the initiative, emphasizing values, teamwork, and nature-based experiences. She also represents the organizing company, Laja Aventuras y Campamentos, S. de R.L. de C.V., in participation agreements, ensuring the camp’s mission and operations align with its educational vision.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5h9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ha",
+       "text": "Video recording to be posted here very soon!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5hc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5hd",
+       "text": "A special “Thank you!” to Lucy and Mave for all their help with translations of the slides and the live interpretations in Spanish!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5hf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5hg",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5hi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5hj",
+       "text": "55 participants joined for the live episode, from 12 countries (Belgium, Canada, France, Greece, Ireland, Japan, Mexico, Nigeria, Peru, Spain, United States, Venezuela).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5hl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5hm",
+       "text": "Mean participation time was 52 mins out of 64 mins.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ho",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-DANIEL-QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-ANA-PAULA-QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-LULU-QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-DANIEL-QUOTE-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-ANA-PAULA-QUOTE-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5ht",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-LULU-QUOTE-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-DANIEL-QUOTE-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-ANA-PAULA-QUOTE-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-LULU-QUOTE-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-ANA-PAULA-QUOTE-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5hy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/S6E4-Jessica-QUOTE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5i5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5i6",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5i8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5i9",
+       "text": "Mexican Camp Association: https://campamentosdemexico.com/",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ib",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ic",
+       "text": "Congress website: icc2026china.org",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ie",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5ig",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5if",
+       "text": "Find ICDC and Trainer ICDC information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ih",
+       "text": "https://icc2026china.org/programs/training",
+       "marks": [
+        "kkk5ig"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ij",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5il",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ik",
+       "text": "Info on the Congress tours here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5im",
+       "text": "https://icc2026china.org/programs/congressTours",
+       "marks": [
+        "kkk5il"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5io",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5iq",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/business-affiliates/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ip",
+       "text": "ICF Business Affiliates: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ir",
+       "text": "https://www.icfconnect.net/membership/business-affiliates/",
+       "marks": [
+        "kkk5iq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5it",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5iv",
+       "_type": "link",
+       "href": "https://shorturl.at/TuMa3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5iu",
+       "text": "Sign up to the ICF newsletter to receive the recording of this session, as well as the next ICF Newsletter! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5iw",
+       "text": "https://shorturl.at/TuMa3",
+       "marks": [
+        "kkk5iv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5iy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5j0",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5iz",
+       "text": "Support ICF by becoming a member! Start or renew your membership here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5j1",
+       "text": "https://www.icfconnect.net/membership/icf-online-membership-application-form/",
+       "marks": [
+        "kkk5j0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5j3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5j5",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5j4",
+       "text": "Questions? Email Pablo at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5j6",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk5j5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5j8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5ja",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/internationalcampingcongress"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5j9",
+       "text": "International Camping Congress Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jb",
+       "text": "https://www.facebook.com/groups/internationalcampingcongress",
+       "marks": [
+        "kkk5ja"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5jd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5jf",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5je",
+       "text": "Subscribe to the ICF YouTube channel to be notified when new videos are uploaded:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jg",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkk5jf"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ji",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5jj",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jk",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5jm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5jn",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jo",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5jq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5js",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkk5jv",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkk5jy",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkk5k1",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkk5k4",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkk5k7",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkk5ka",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5jr",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jt",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkk5js"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ju",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jw",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkk5jv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jx",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5jz",
+       "text": "#icfconnect",
+       "marks": [
+        "kkk5jy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k0",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k2",
+       "text": "#icfacademy",
+       "marks": [
+        "kkk5k1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k5",
+       "text": "#icfnews",
+       "marks": [
+        "kkk5k4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k6",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k8",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkk5k7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5k9",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5kb",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkk5ka"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s6e4-staff-training-solutions-from-amc/"
+}

@@ -1,0 +1,244 @@
+{
+ "_id": "post-wp-7731",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF at the ACA US National Conference – 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-at-the-aca-nat-conf-2024"
+ },
+ "publishedAt": "2024-03-04T15:48:45Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ICF-AT-ACA-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "An exchange of learning took place at the American Camp Association National Conference in New Orleans! We exchanged ideas at several information meetings, met National Board members and CEO Tom Rosenberg at a reception, hosted an International songs and games workshop, reviewed the highlights of…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbj7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbj8",
+       "text": "An exchange of learning took place at the American Camp Association National Conference in New Orleans!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbja",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbjb",
+       "text": "We exchanged ideas at several information meetings, met National Board members and CEO Tom Rosenberg at a reception, hosted an International songs and games workshop, reviewed the highlights of the ICC Spain, gained new ideas in the Exhibition Hall and shared much laughter over meals!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbjd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbje",
+       "text": "Plan to join us in Dallas, Texas! February 18-21, 2025 Watch for details as we plan to revive the ICF Pre-Conference tour Feb 16-17th!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbjg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbjh",
+       "text": "International Song & Games Workshop",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbjk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbjl",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbjm",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbjl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbjo",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbjp",
+       "text": "Photos from the ACA National Conference in New Orleans – February 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbju",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbjz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbk8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ACA-US-2024.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-at-the-aca-nat-conf-2024/"
+}

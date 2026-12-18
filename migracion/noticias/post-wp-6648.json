@@ -1,0 +1,285 @@
+{
+ "_id": "post-wp-6648",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC 2023 Early Bird Registrations"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2023-early-bird-registrations"
+ },
+ "publishedAt": "2022-12-19T17:09:43Z",
+ "categories": [
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/EARLY-BIRD-WEBSITE-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "International Camping Congress Early Bird Registration until April 30, 2023   Now is the time to take advantage of the early bird registration rate. Deadline is April 30, 2023!     Register for the ICC 2023 in Spain here and join over 300 camp professionals from over…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkketg",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/ICC-AD-FOR-ACA-1000-×-1000-px-Facebook-Cover.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkketi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkketj",
+       "text": "International Camping Congress",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkketl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkketm",
+       "text": "Early Bird Registration until April 30, 2023",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkketr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkets",
+       "text": "Now is the time to take advantage of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkett",
+       "text": "early bird registration rate",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkketu",
+       "text": ". Deadline is April 30, 2023!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeu0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/CONGRESS-FEES-WITHOUT-SUPER-EARLY-BIRD-ENGLISH.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeu5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeu8",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/registration/#registration"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeu6",
+       "text": "Register ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeu7",
+       "text": "for the ICC 2023 in Spain ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeu9",
+       "text": "here ",
+       "marks": [
+        "kkkeu8",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeua",
+       "text": "and join over 300 camp professionals from over 25 countries around the world!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeue",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/Subscribe-to-the-newsletter-QR-code-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeuj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeum",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/#newsletter"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeuk",
+       "text": "Subscribe to the ICC 2023 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeul",
+       "text": "newsletter ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeun",
+       "text": "here",
+       "marks": [
+        "kkkeum",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeuo",
+       "text": " and get the latest information first!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeuv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeux",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeuy",
+       "text": "ICC 2023 Spain: Call for Presenters",
+       "marks": [
+        "strong",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkev0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkev2",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/program/#presenters"
+      },
+      {
+       "_key": "kkkev5",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/contact-us/#presenter"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkev1",
+       "text": "Come Together to Rise Higher as a Congress Presenter! The Congress Organizing Committee welcomes your proposal to contribute to the educational portion of the program. Find out more about this ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkev3",
+       "text": "here",
+       "marks": [
+        "kkkev2",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkev4",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkev6",
+       "text": "here",
+       "marks": [
+        "kkkev5",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkev7",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2023-early-bird-registrations/"
+}

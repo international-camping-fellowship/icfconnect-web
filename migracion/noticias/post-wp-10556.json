@@ -1,0 +1,472 @@
+{
+ "_id": "post-wp-10556",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Canada 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-canada-2026"
+ },
+ "publishedAt": "2026-04-15T08:44:55Z",
+ "categories": [
+  "association-news",
+  "icdc",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICDC-BANNER-2_page-0001-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Elevate Your Leadership: The International Camp Directors Course (ICDC) is Coming to Manitoba! Are you ready to take your camp management skills to a global level? The Manitoba Camping Association (MCA) is thrilled to host the International Camp Directors Course (ICDC)—an intensive, world-class professional development…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4n8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4n9",
+       "text": "Elevate Your Leadership: The International Camp Directors Course (ICDC) is Coming to Manitoba!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4nb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4nc",
+       "text": "Are you ready to take your camp management skills to a global level?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ne",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4nf",
+       "text": "The Manitoba Camping Association (MCA) is thrilled to host the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ng",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4nh",
+       "text": "—an intensive, world-class professional development program designed specifically for camp directors, managers, and seasoned outdoor professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4nj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4nk",
+       "text": "Developed by the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4nl",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4nm",
+       "text": ", this course isn’t just a seminar; it’s a four-day immersive “camp-style” experience where you’ll live, learn, and network with peers from across the industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4no",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4np",
+       "text": "Why Attend?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4nr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ns",
+       "text": "Whether you are a veteran director or stepping into a new leadership role, the ICDC provides a deep dive into the 17 core areas of the organized camping “Body of Knowledge.” You’ll walk away with:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4nx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ny",
+       "text": "Operational Excellence:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4o0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4o1",
+       "text": "Modern strategies for risk management, site & asset sustainability, and HR best practices.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4o8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4o9",
+       "text": "Global Perspectives:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ob",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4oc",
+       "text": "Learn how international standards can be applied to your local Manitoba camp to improve safety and camper experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4oj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ok",
+       "text": "A Lifelong Network:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4om",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4on",
+       "text": "Build lasting connections with a community of professionals who share your passion for the outdoors.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4or",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4os",
+       "text": "What’s Included?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ou",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ov",
+       "text": "The curriculum is designed to be highly interactive, covering everything from vision and business sustainability to ground management and catering standards.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4p0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4p1",
+       "text": "When:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4p3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4p4",
+       "text": "Sept 28 to Oct 2, 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pc",
+       "text": "Where:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pf",
+       "text": "Roseau River Bible Camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pn",
+       "text": "Who:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pq",
+       "text": "Camp Directors, Assistant Directors, Program Managers, and Board Members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pv",
+       "text": "Registration Details",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4px",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4py",
+       "text": "Invest in yourself and the future of your camp. Spaces for this intensive course are limited to ensure a high-quality, collaborative environment.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4q0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4q3",
+       "_type": "link",
+       "href": "https://www.mbcamping.ca/icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4q1",
+       "text": "How to Register:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4q2",
+       "text": " Visit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4q4",
+       "text": "mbcamping.ca/icdc",
+       "marks": [
+        "kkk4q3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4q5",
+       "text": " for full details on pricing, accommodation, and the course schedule.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4q7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4q8",
+       "text": "MCA Member camps may be eligible for special pricing! Check the website for more information.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qb",
+       "text": "Don’t miss this chance to bridge the gap between local camping and the international stage. We’ll see you at camp!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4qf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/Instructors.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-canada-2026/"
+}

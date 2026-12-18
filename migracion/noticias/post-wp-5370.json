@@ -1,0 +1,281 @@
+{
+ "_id": "post-wp-5370",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Camp Without Borders Award 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "camp-without-borders-award-2021"
+ },
+ "publishedAt": "2021-10-29T10:57:13Z",
+ "categories": [
+  "association-news",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICF-WEBSITE-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Board of the Russian Camp Association MOO-SDO, has awarded the 2021 “Camp Without Borders” award to John (Jorgi) Jorgenson. “Camp Without Borders” is the organization’s highest award. The “Camp Without Borders” Award was founded in 2019. Once a year, Russian camp professionals recognize an outstanding non-Russian…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgz7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgz8",
+       "text": "The Board of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgz9",
+       "text": "Russian Camp Association MOO-SDO",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgza",
+       "text": ", has awarded the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgzb",
+       "text": "2021 “Camp Without Borders”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgzc",
+       "text": " award to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgzd",
+       "text": "John (Jorgi) Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgze",
+       "text": ". “Camp Without Borders” is the organization’s highest award.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzh",
+       "text": "The “Camp Without Borders” Award was founded in 2019. Once a year, Russian camp professionals recognize an outstanding non-Russian individual for the contribution to strengthening international ties between Russia and other countries. Previous recipients are Fahrettin Gozet (2019) and Gwynn Powell (2020)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzk",
+       "text": "John (Jorgi) Jorgenson accepted the award, stating:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzp",
+       "text": "“I am surprised and grateful for the information that the decision of the Board of the",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzs",
+       "text": "СОДЕЙСТВИЕ",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzv",
+       "text": "ДЕТСКОМУ",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgzx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgzy",
+       "text": "ОТДЫХУ",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh00",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh01",
+       "text": "(Russian Camp Association MOO-SDO) has presented the 2021 “",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh03",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh04",
+       "text": "Camp Without Borders",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh06",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh07",
+       "text": "” Award to me. I am surprised by this decision for I know the high quality of the previous recipients. I am grateful to be included with these fine leaders. I am humbled that you would think of me in the same category.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh0b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh0c",
+       "text": "It has been pure joy for me to be part of the awakening of the world to the great camping that goes on in Russia and to help Russian camps tell their story. The ICF is much better as a result of the leadership from Russia and it continues to depend upon Russia for leadership in the future.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh0f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh0g",
+       "text": "The award will be presented formally at future in-person conference events in Russia and Canada.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh0k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/Camp-Without-Borders-Award-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh0o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/Jorgi.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh0s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/RCA_Russia-removebg-preview.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/camp-without-borders-award-2021/"
+}

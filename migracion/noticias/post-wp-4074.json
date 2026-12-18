@@ -1,0 +1,1167 @@
+{
+ "_id": "post-wp-4074",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "24th Research Forum in Japan"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "24th-research-forum-in-japan"
+ },
+ "publishedAt": "2021-01-08T10:54:03Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/cover-pIy8DEv8QlzA2C9wWzJUNu4iST1gYvP5-4.jpeg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "24th Meeting of Japanese Camps. A Series of 4 Online Meetings Theme: “Why don’t you camp from now on?” The 24th Meeting of Japanese Camps, held in 2020, took the form of four online meetings, where research papers were presented. Specifically, at the 4th meeting, that…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkldr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklds",
+       "text": "24th Meeting of Japanese Camps. A Series of 4 Online Meetings",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkldu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkldv",
+       "text": "Theme: “Why don’t you camp from now on?”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkldx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkldy",
+       "text": "The 24th Meeting of Japanese Camps, held in 2020, took the form of four online meetings, where research papers were presented. Specifically, at the 4th meeting, that took place on November 14th 2020, special speeches were delivered by:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkle2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkle3",
+       "text": "John Jorgenson (Past ICF President)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkle5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkle6",
+       "text": "Jeff Bradshaw (Past CCA President / ICF Vice President)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkle8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkle9",
+       "text": "Ruth Feng (CEO of Jingle International Education / ICF Board Member)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkleb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklec",
+       "text": "Tom Rosenberg (current chairman and CEO of the American Camp Association)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklee",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklef",
+       "text": "Masako Harigaya, ICF Board Member from Japan and former NCAJ President, invited the above-mentioned speakers to participate at this online event, to create some interaction with people from overseas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkleh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklei",
+       "text": "Some participants said that the speeches were so moving that they were brought to tears.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklek",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkklem",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklel",
+       "text": "Our Japanese speaking ICF members can access some of these research papers presented, and a collection of abstracts in the Resource Library of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklen",
+       "text": "ICF Connect",
+       "marks": [
+        "kkklem"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkleo",
+       "text": " (research papers soon to be uploaded).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklet",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkleu",
+       "text": "The 24th Camp Meeting Japan Online",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklew",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklex",
+       "text": "Special Speeches by International Guest speakers",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklez",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklf0",
+       "text": "-Ideas and Encouragement from International Camp Friends-",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklf2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklf3",
+       "text": "Speakers",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklf5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklf6",
+       "text": "John Jorgenson (Past President of ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklf8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklf9",
+       "text": "Jeff Bradshaw (Vice President of ICF / Past President of Canadian Camping Association)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklfb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklfc",
+       "text": "Tom Rosenberg (President and CEO of the American Camp Association)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklfe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklff",
+       "text": "Ruth Feng (CEO of Jingle International Education / Board Member of ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklfh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklfi",
+       "text": "Feedback from the participants",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklfk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklfl",
+       "text": "About 80% were either [Very satisfied] or [Satisfied].",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklfn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklfo",
+       "text": "Some of their comments included:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklft",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklfu",
+       "text": "Each speaker’s story was thought-provoking and wonderfully inspiring to people who are involved in camps. I realized that we need to work together hand in hand with camp friends around the world and we need to convey the value of camping to everyone.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklg1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklg2",
+       "text": "“Each child is important”, “listen to the inner voice and the little voice”, and “things that children need”, etc. These words impressed me the most. It was very empowering and gave me the opportunity to learn about the initiatives and ideas abroad. Because I usually work with children, this also gave me an opportunity to learn about the view of children abroad.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklg9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklga",
+       "text": "I was able to learn about global thinking and insights about different initiatives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklgh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklgi",
+       "text": "It was very good to see not only the situation in each country, and speakers used polite and warm words to convey their message about where the camping world should head towards the future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklgp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklgq",
+       "text": "I could clearly understand the connection between NCAJ and ICF",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklgr",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklgx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklgy",
+       "text": "The 24th Camp Meeting in Japan",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklh0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklh1",
+       "text": "National Camping Association of Japan (NCAJ)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklh3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklh4",
+       "text": "The 24th Camp Meeting in Japan, the annual research forum of NCAJ, was held in a series of four sessions from June to December 2020. It was entirely an online event because of COVID-19.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklh6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklh7",
+       "text": "This year, due to the effects of COVID, we were unable to hold camps across the board, so we decided on a theme for each session and discussed our opinions on the future of camps after COVID.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklh9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklha",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklhb",
+       "text": "theme",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklhc",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklhd",
+       "text": "contents",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklhf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklhg",
+       "text": "June 6th",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklhh",
+       "text": " · How can we make camps work? · Introduction of various initiatives in Japan and abroad",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklhm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklhn",
+       "text": "July 4th",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklho",
+       "text": " · How are you going to camp this summer? · Discussions to solve not only COVID but also social issues and challenges surrounding camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklht",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklhu",
+       "text": "September 30th",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklhv",
+       "text": " · How did you run your camp this summer? · Reports on camps that some NCAJ members or organizations have done this summer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkli0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkli1",
+       "text": "November 14th",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkli2",
+       "text": " · How do you think we should go about running camps from now on? · Special keynote speeches by international guests",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkli9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklia",
+       "text": "Research presentations and workshops",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklid",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklie",
+       "text": "Session 1",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklig",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklih",
+       "text": "The first session was on the theme of “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklii",
+       "text": "How can we make camps work?",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklij",
+       "text": "” Several speakers introduced various initiatives in Japan and abroad. In Japan, the Girl Scouts, Boy Scouts, YWCA, YMCA, and NCAJ jointly issued a statement. The objectives of this statement were to resume activities in nature for youth under the current circumstances and to curb aversion, discrimination, and prejudice caused by anxiety and fear of COVID. Several nature schools, such as the Japan Outdoor Network, cooperated and requested the government to provide financial support and to disseminate the guidelines. Outlining the efforts of ACA, AORE, and AEE were introduced as cases from overseas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklil",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklim",
+       "text": "Session 2",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklio",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklip",
+       "text": "In the second session, participants discussed how to tackle not only the COVID problem but also social issues and challenges surrounding camps. Here are some of the comments from the participants:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklir",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklis",
+       "text": "I think it would be better to take the situation of not being able to camp due to COVID-19 as an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklit",
+       "text": "opportunity",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkliu",
+       "text": " and do what we had not been able to do before.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkliw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklix",
+       "text": "I would like to take on new challenges as a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkliy",
+       "text": "recharging period",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkliz",
+       "text": ", while adapting to COVID-19 rather than fighting against it.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklj1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklj2",
+       "text": "Session 3",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklj4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklj5",
+       "text": "In the third session, under the theme of “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklj6",
+       "text": "How did you run your camp this summer?",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklj7",
+       "text": "”, NCAJ members and organizations reported on the camps that they had done.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklj9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklja",
+       "text": "Session 4",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkljc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkljd",
+       "text": "And in the fourth session, we had some workshops, research presentations, reports of practices, symposiums, and special keynote speeches by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklje",
+       "text": "international guests",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljf",
+       "text": ". Guest speakers were invited from ICF and ACA. There were four of them: John Jorgenson, past President of ICF; Jeff Bradshaw, current Vice President of ICF; Ruth Feng, ICF Board Member; and Tom Rosenberg, President, and CEO of ACA.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkljh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklji",
+       "text": "John Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljj",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkljl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkljm",
+       "text": "Jorgi strongly reminded us that camp education fosters the ability to address and solve not only the Corona crisis but also many other serious social and environmental problems. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljn",
+       "text": "Camps give children the motivation to develop themselves into the person they want to be and the ability to change for the better",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljo",
+       "text": ". I was able to reaffirm once again that our activities to provide camps are wonderful. This speech was the culmination of what he has embodied at ICF, and it is very valuable as a guide for many camp leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkljq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkljr",
+       "text": "Jeff Bradshaw",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljs",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklju",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkljv",
+       "text": "We could hear from Jeff how COVID was gradually hitting the Canadian camps and that there were many ideas and measures to deal with it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkljx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkljy",
+       "text": "Camps, Government, and the participants worked together on this issue, but above all, I believe that the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkljz",
+       "text": "culture of “Canadian children grow up in camps”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklk0",
+       "text": " helped them to overcome this crisis. Camps will be a stronghold for everyone for a long time to come.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklk2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklk3",
+       "text": "Ruth Feng",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklk4",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklk6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklk7",
+       "text": "She was asked to give a speech in Chinese. The organizers wanted her to speak her mind in her own language.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklk9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklka",
+       "text": "It was interesting to note that some organizations took stronger measures to conduct camps under COVID and put their ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkb",
+       "text": "programs online",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkc",
+       "text": ", while others worked on strengthening their own ability to provide ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkd",
+       "text": "better activities after the pandemic",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklke",
+       "text": ". It was also interesting that school-based activities were promoted during this situation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklkg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklkh",
+       "text": "The fact that online training activities or PR activities have different effects and advantages than face-to-face activities has been a hot topic in Japan as well, but China seems to be ahead of the curve in this area.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklkj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklkk",
+       "text": "Tom Rosenberg",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkl",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklkn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklko",
+       "text": "NCAJ has referred to the translated manual on COVID countermeasures presented by ACA and made it available to our members. Tom gave the participants a lot of information at that time, and he is going to send a summary of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkp",
+       "text": "ACA’s good practices",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklkq",
+       "text": " in the US in the future as well. This speech was delivered to the participants in advance of that. Tom reported that by partnering with an environmental health specialist, they were able to implement safe camps. The organizers thought that it was wonderful that the value of the outdoors, nature, was reaffirmed in the process.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkklku",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/cover-pIy8DEv8QlzA2C9wWzJUNu4iST1gYvP5.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklky",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/Jeff.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkll5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/JEFFS-PRESENTATION.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkll9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/JORGIS-PRESENTATION.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkllg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/RUTHS-PRESENTATION.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkllk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/Ruth.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkllr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/Tom.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/24th-research-forum-in-japan/"
+}

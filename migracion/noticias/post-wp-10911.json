@@ -1,0 +1,1270 @@
+{
+ "_id": "post-wp-10911",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Lighting the Path to 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "lighting-the-path-to-2026"
+ },
+ "publishedAt": "2026-05-07T09:26:10Z",
+ "categories": [
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCH-RELAY-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Lighting the Path to 2026: ICF’s Torchbearer Journey Through China As the global camping community looks toward the 13th International Camping Congress (ICC 2026) in China, two prominent figures in the movement, John (Jorgi) Jorgenson (Past ICF President) and Ruth Feng (ICF Board member &…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3ml",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3mm",
+       "text": "Lighting the Path to 2026: ICF’s Torchbearer Journey Through China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3mo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3mp",
+       "text": "As the global camping community looks toward the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mq",
+       "text": "13th International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mr",
+       "text": " in China, two prominent figures in the movement, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ms",
+       "text": "John (Jorgi) Jorgenson (Past ICF President) and Ruth Feng (ICF Board member & ICF Area Representative in China)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mt",
+       "text": ", are currently on the ground, traversing the country to ignite a “Campfire Spirit” for camping in China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3mv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3mw",
+       "text": "The mission of the Torchbearer Movement is to amplify the visibility of the upcoming congress across many different sectors of Chinese society from government officials and educators to parents and campers. In doing so, it is also building a robust network of camp professionals to participate in the International Camping Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3mz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3n0",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3n1",
+       "text": "▶ Video",
+       "marks": [
+        "kkk3n0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3n3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3n4",
+       "text": "What is the Torchbearer Movement?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3n6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3n7",
+       "text": "Born out of the “Campfire Connections” initiative, Torchbearers are special ambassadors and co-creators of ICC 2026. These individuals are chosen in various regions of the country and entrusted with spreading the values of camp education while energizing the industry ecosystem.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3n9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3na",
+       "text": "As Jorgi explains, the program operates at three distinct levels:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nd",
+       "text": "General Torchbearers",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ne",
+       "text": ": Volunteers who are ready and willing to promote and participate in the Congress.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ng",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nh",
+       "text": "Super Torchbearers:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ni",
+       "text": " This group of 20 or so “super partners” in various provinces and cities across China have invested in the success of ICC 2026 and undertaken to create and facilitate regional events. These events open the eyes of the media, policy makers, educators and families to what is happening in China with a fresh perspective on non-formal and camp education.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nl",
+       "text": "Global Torchbearers",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nm",
+       "text": ": International leaders in various countries (Valeriy Dolgikh in Russia, Chultem Byambasuren in Mongolia and others) are mobilizing delegations from their respective countries to arrive together in November and represent their country’s camping scene.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3no",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3np",
+       "text": "On the Road: From Pottery Kilns to Mountain Peaks",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ns",
+       "text": "During the five day May Day holidays in China, Jorgi and Ruth were part of a holiday camp in Anhui province (west of Shanghai). The camp was organized by an experienced super Torchbearer, Xu Xiujuan (Ding Fan), with a whirlwind of historical experiences, cultural learning and physical activity. The group consisted of a group 40 or so children and their parents for a hybrid “study tour” and camping experience. They settled at a campground “Back to the Land” and moved into tents for several days. From there they visited the nearby city for an opening ceremony with local officials, a cultural scavenger hunt in teams and interacted with some costumed figures famous in Anhui history.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nv",
+       "text": "The itinerary was a masterclass in experiential education, featuring:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ny",
+       "text": "Traditional Arts",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nz",
+       "text": ": Visiting ancient pottery kilns after visiting a massive study tour class where they experienced working with clay in the center’s ceramics workshop.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3o1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3o2",
+       "text": "Cultural Performances",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3o3",
+       "text": ": Witnessing local marionette shows and opera performances that related local history and customs.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3o5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3o6",
+       "text": "Community Connection",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3o7",
+       "text": ": Visiting a small village to interact with local farmers to learn about local gardening, history and rural life. Several of the customs that the children explored in the village were introduced in the cultural performances the previous night. The children constructed lanterns and illuminated fish to accompany a massive dragon on a parade through the village to a Ming dynasty family home amidst fireworks and drum performances",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3o9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oa",
+       "text": "Physical Challenge",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ob",
+       "text": ": On their final day, the camper group scaled Tianzhu Shan, a UNESCO Global Geopark with glass walkways, towering peaks and Zen Buddhist culture. Jorgi was the last to arrive at the top but this culminating experience was an incredible conclusion to a wonderful few days together.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3od",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oe",
+       "text": "Spreading the Word",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3og",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oh",
+       "text": "The May Torchbearer campaign includes five legs in all from Guangzhou in the south to Xian, Chengdu, and more – the mission remains the same: To Connect and Point the Way to ICC 2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ol",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3om",
+       "text": "“Everywhere we go, we meet officials, parents, and children, who are learning about this movement and every where we go, we hold the Torchbearer Torch high”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3op",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oq",
+       "text": "This torch is presented to local officials and representatives in each region and serves as a physical reminder of the flame that will eventually ignite the “Global Campfire” at the ICC 2026 Opening Ceremony.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ov",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-8.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3oy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oz",
+       "text": "TORCHBEARER 8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3p8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-22.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3pb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3pc",
+       "text": "TORCHBEARER 22",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3pl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-17.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3po",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3pp",
+       "text": "TORCHBEARER 17",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3py",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-10.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3q1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3q2",
+       "text": "TORCHBEARER 10",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3qb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3qe",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3qf",
+       "text": "TORCHBEARER 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3qo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3qr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3qs",
+       "text": "TORCHBEARER 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3r1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3r4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3r5",
+       "text": "TORCHBEARER 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3re",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3rh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ri",
+       "text": "TORCHBEARER 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3rr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-5.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ru",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3rv",
+       "text": "TORCHBEARER 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3s4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-6.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3s7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3s8",
+       "text": "TORCHBEARER 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3sh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-7.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3sk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3sl",
+       "text": "TORCHBEARER 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3su",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-9.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3sx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3sy",
+       "text": "TORCHBEARER 9",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3t7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-11.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ta",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3tb",
+       "text": "TORCHBEARER 11",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3tk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-12.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3tn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3to",
+       "text": "TORCHBEARER 12",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3tx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-13.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3u0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3u1",
+       "text": "TORCHBEARER 13",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ua",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-14.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ud",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ue",
+       "text": "TORCHBEARER 14",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3un",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-15.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3uq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ur",
+       "text": "TORCHBEARER 15",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3v0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-16.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3v3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3v4",
+       "text": "TORCHBEARER 16",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3vd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-18.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3vg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3vh",
+       "text": "TORCHBEARER 18",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3vq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-19.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3vt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3vu",
+       "text": "TORCHBEARER 19",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3w3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-21.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3w6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3w7",
+       "text": "TORCHBEARER 21",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3wg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-23.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3wj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3wk",
+       "text": "TORCHBEARER 23",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3wt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-24.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ww",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3wx",
+       "text": "TORCHBEARER 24",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3x6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-25.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3x9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3xa",
+       "text": "TORCHBEARER 25",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3xj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-26.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3xm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3xn",
+       "text": "TORCHBEARER 26",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3xw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-27.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3xz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3y0",
+       "text": "TORCHBEARER 27",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3y9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-28.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3yc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3yd",
+       "text": "TORCHBEARER 28",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ym",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-29.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3yp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3yq",
+       "text": "TORCHBEARER 29",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3yz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-30.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3z2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3z3",
+       "text": "TORCHBEARER 30",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3zc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-31.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3zf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3zg",
+       "text": "TORCHBEARER 31",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3zp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3zs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3zt",
+       "text": "TORCHBEARER 32",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk402",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-33.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk405",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk406",
+       "text": "TORCHBEARER 33",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk40f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-34.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk40i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk40j",
+       "text": "TORCHBEARER 34",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk40s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-35.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk40v",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk40w",
+       "text": "TORCHBEARER 35",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk415",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-36.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk418",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk419",
+       "text": "TORCHBEARER 36",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk41i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-37.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk41l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk41m",
+       "text": "TORCHBEARER 37",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk41v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-38.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk41y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk41z",
+       "text": "TORCHBEARER 38",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk428",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/05/TORCHBEARER-39.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42b",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42c",
+       "text": "TORCHBEARER 39",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42j",
+       "text": "Why It Matters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42m",
+       "text": "Jorgi puts it this way: “In truth, this isn’t just about promoting a conference. First and foremost, it is about shining a light on camp education, showing the warmth and passion of the camp experience and pointing the way to encourage everyone to bring camp to life. By engaging local practitioners in various provinces and igniting that passion with camp education supporters, we are ensuring that when international delegates arrive in China in 2026, the campfire will already be burning bright to welcome the world.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk42q",
+       "_type": "link",
+       "href": "https://icc2026china.org/campfire"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42p",
+       "text": "For those interested in joining the Torchbearer movement or learning more about the upcoming Congress, visit the official ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk42r",
+       "text": "ICC 2026 Campfire page",
+       "marks": [
+        "em",
+        "kkk42q"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk42s",
+       "text": ".",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/lighting-the-path-to-2026/"
+}

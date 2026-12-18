@@ -1,0 +1,205 @@
+{
+ "_id": "post-wp-4786",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Outdoor Council of Australia Summit 2021 – 25th & 26th May – Australia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "outdoor-council-of-australia-summit-2021"
+ },
+ "publishedAt": "2021-04-23T10:32:04Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/OCOA-WEBSITE-HEADER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Outdoor Council of Australia (OCA) has announced a summit to discuss the priorities and a path to a possible transformation of the outdoors industry and its sectors across Australia. It is the perfect time to come together to further unite and strengthen the various…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkjaf",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/OCOA-WEBSITE-HEADER-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjai",
+       "text": "The Outdoor Council of Australia (OCA) has announced a summit to discuss the priorities and a path to a possible transformation of the outdoors industry and its sectors across Australia. It is the perfect time to come together to further unite and strengthen the various streams of the outdoor sector and the universal challenges faced by individuals, businesses and organisations that work within it.\n The OCA Board, which is made up of CEO’s and Presidents of many of the State and National outdoor sector peaks, has committed to inviting 100 sector representatives to gather together via Zoom, over two sessions in May:\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjan",
+       "text": "● Tuesday 25 May, 2021 (afternoon)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjao",
+       "text": "\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjaq",
+       "text": "● Wednesday 26 May, 2021 (morning)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjas",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjat",
+       "text": "We would like to take this opportunity to highlight the OCA summit is committed:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjav",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjaw",
+       "text": "● to include Aboriginal and Torres Strait Islander peoples, as well as other people of diverse gender, age and cultural backgrounds.\n ● to facilitate all working groups to listen and be respectful to all marginalised groups, working towards best practices within the outdoors community.\n ● to direct all working groups to consider the impact of climate change and how the outdoor sector might be leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjb2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjb3",
+       "text": "Draft Agenda:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjb5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjb6",
+       "text": "● The event will be facilitated and attendees will be involved in a discussion about a proposed positive cycle for the outdoors sectors.\n Topics will include but not limited to:\n ○ Effective communication on outdoor sector careers\n ○ Training pathways\n ○ Accreditation and safety\n ○ Superior service offer\n ○ Galvanised marketing of the sectors\n ○ Pay and conditions\n ○ Retention of professionals across the sectors\n ● Attendees will collectively clarify an agreed list of priority items to focus on.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjbq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjbr",
+       "text": "Proposed Outcomes:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjbt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjbu",
+       "text": "• Enhanced understanding of the issues and opportunities for the outdoors sectors\n • Inform future direction for initiatives to be undertaken by the OCA and other organisations\n • Working groups maybe formed to further explore opportunities for transformation, with a discussion on terms of reference including feedback loop on progress to the outdoors community",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjc0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjc1",
+       "text": "To ensure all members of the outdoors community feel included, opportunities to connect with a number of OCA Board members will be made available to all throughout the process.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjc3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkjc4",
+       "_type": "link",
+       "href": "http://www.outdoorcouncil.asn.au/news/oca-summit-2021-25th-26th-may/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjc5",
+       "text": "http://www.outdoorcouncil.asn.au/news/oca-summit-2021-25th-26th-may/",
+       "marks": [
+        "kkkjc4"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/outdoor-council-of-australia-summit-2021/"
+}

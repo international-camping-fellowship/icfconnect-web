@@ -1,0 +1,168 @@
+{
+ "_id": "post-wp-2993",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Visa Relief"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "visa-relief"
+ },
+ "publishedAt": "2020-02-07T14:18:12Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "On February 5, 2020, a representation headed by Alexander Dzheus, Director of Orlyonok Children’s Centre met with the Ministry of Foreign Affairs of the Russian Federation to discuss the important issue of visa costs for inbound children to Russian camps. During the meeting various…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkn82",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn83",
+       "text": "On February 5, 2020, a representation headed by Alexander Dzheus, Director of Orlyonok Children’s Centre met with the Ministry of Foreign Affairs of the Russian Federation to discuss the important issue of visa costs for inbound children to Russian camps. During the meeting various issues were discussed with some clear successes as well as some promises of further future benefits.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn84",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/02/Visa-Relief-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn87",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn88",
+       "text": "Orlyonok Children’s Centre:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn89",
+       "text": " Invitation letters and visa procedures to enter Russia and attend programs at Orlyonok have been simplified as much as possible. Orlyonok’s international education programs are classified ‘humanitarian’ and visa fees can be lifted upon an Ambassador or Consul General decision.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn8b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8c",
+       "text": "Russian Federal Centres: In order for all 4 federal centres to arrange the same classification and visa relief, a new Order of the President/Government of Russia must be issued. This collective order can confirm the process for all 4 of the federal centres and exempt each centre from making a separate appeal. Further discussions are necessary to confirm the timing and implementation of this order",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn8e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8f",
+       "text": "Other Russian camps:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn8g",
+       "text": " Because of the large number and wide diversity of camps in Russia, a similar arrangement for all becomes somewhat complicated. In order to wave Russia visa fees for international campers coming to any Russian camps (private, agency, etc.) then it requires a reciprocal agreement with the home country to permit similar arrangements for Russian children to participate in camp programs in those countries. This is a normal practice between countries and requires a good deal more negotiations.\n This effort to broaden visa relief in a reciprocal way involves developing a strategy to reach our goal (visa relief for all camps) by means of additional work with ICF and National Camp Association of Russia. More consultations with the Ministry of Foreign Affairs are necessary because this is a new initiative involving both ICF and National Camp Association of Russia – neither of which are official governmental bodies.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn8k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8l",
+       "text": "During these discussions, the officials in the Ministry of Foreign Affairs indicated that they are ready for more dialogue. Ministry representatives also acknowledged the important role of the support letter written by ICF to seek resolution of these issues and appreciated knowing that this matter is of interest to both sides – Russian and international camp leaders. There appears to be a strong desire to address this issue.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn8n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8o",
+       "text": "Clearly more discussions and encouragement are necessary but the future of international camp education in Russia is a little brighter.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn8t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn8u",
+       "_type": "link",
+       "href": "https://icfconnect.net/news/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8v",
+       "text": "Back to ICF News",
+       "marks": [
+        "strong",
+        "kkkn8u"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/visa-relief/"
+}

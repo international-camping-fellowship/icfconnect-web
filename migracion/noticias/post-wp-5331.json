@@ -1,0 +1,321 @@
+{
+ "_id": "post-wp-5331",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Beverly Ball (1928 – 2021)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "beverly-balls-passing"
+ },
+ "publishedAt": "2021-10-23T09:09:53Z",
+ "categories": [
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICF-WEBSITE-BANNER-FINALLY-3.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "We wanted all the ICF friends to know that Beverly Ball died on September 22, 2021. She was 93 years old and the wife of Armand Ball. When Armand was the Executive Director of the American Camping Association, Bev was the director of book publishing…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkhl5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhl6",
+       "text": "We wanted all the ICF friends to know that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhl7",
+       "text": "Beverly Ball",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhl8",
+       "text": " died on September 22, 2021. She was 93 years old and the wife of Armand Ball. When Armand was the Executive Director of the American Camping Association, Bev was the director of book publishing and bookstore operations for ACA. After retiring they moved to Sanibel Island in Florida. Together they wrote nine editions of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhl9",
+       "text": "Basic Camp Management",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhla",
+       "text": ", the textbook for colleges and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhlb",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhlc",
+       "text": ". Bev, along with her devoted husband and companion, Armand was very involved in the international camp community and instrumental in the development of ICF. Bev was a Trainer for early camp director courses in a number of countries. Over the years, she was active in many environmental organizations, the YMCA and Girl Scouts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhle",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhlf",
+       "text": "She will be missed by ICF, ACA and many US and international friends.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhlh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhlj",
+       "_type": "link",
+       "href": "https://www.dignitymemorial.com/obituaries/fort-myers-fl/beverly-ball-10369867"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhli",
+       "text": "Her obituary is attached ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhlk",
+       "text": "https://www.dignitymemorial.com/obituaries/fort-myers-fl/beverly-ball-10369867",
+       "marks": [
+        "kkkhlj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhlo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/beverly-ball.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhlq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhlr",
+       "text": "Beverly Ball",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhlv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhlx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhly",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhm2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhm4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhm5",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhmc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhme",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhmf",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhmj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-6.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhml",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhmm",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhmq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhms",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhmt",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhn0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhn2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhn3",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhn7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICDC-Russia-2010-5.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhn9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhna",
+       "text": "ICDC Russia 2010",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhne",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/513CTXG231L._SX345_BO1204203200_.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhng",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhnh",
+       "text": "Basic Camp Management",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/beverly-balls-passing/"
+}

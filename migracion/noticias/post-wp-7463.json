@@ -1,0 +1,975 @@
+{
+ "_id": "post-wp-7463",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC in Spain – 2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-spain-2023"
+ },
+ "publishedAt": "2023-12-04T10:06:21Z",
+ "categories": [
+  "events",
+  "icdc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/12/ICDC-SPAIN-website-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkc8r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc8s",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc8u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc8v",
+       "text": "The International Camp Directors Course was held prior to ICC 2023 in English and Spanish translation was provided where needed. An ICDC train-the-trainer course was offered as well (in English).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc8y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkc8z",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc90",
+       "text": "▶ Video",
+       "marks": [
+        "kkkc8z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc92",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc93",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc94",
+       "text": ": 30 September – 4 October 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc96",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc97",
+       "text": "ICDC Train the Trainer Course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc98",
+       "text": ": 28 September – 4 October 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9b",
+       "text": "Location",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc9c",
+       "text": ": Finca Tamarit (Camí Castell de Tamarit, 43008 Tamarit, Tarragona, Spain)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9f",
+       "text": "ICDC Faculty",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkc9g",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9j",
+       "text": "Connie Coutellier (USA)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9m",
+       "text": "Juan Mario Gutierrez (COL)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9p",
+       "text": "Tennant Kiu (SGP)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9s",
+       "text": "Train the Trainer Trainees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkc9u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkc9v",
+       "text": "Kim Scherger · Canada · Lead Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkca1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkca2",
+       "text": "Meng Zhao · China · Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkca8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkca9",
+       "text": "Maria Fernanda Diaz · Colombia · Lead Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcaf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcag",
+       "text": "Noor Nisrinah Binte Kamaruddin · Malaysia · Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcam",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcan",
+       "text": "Nicolas Peña · Colombia · Lead Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcat",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcau",
+       "text": "Luis Rivero · Venezuela · Lead Trainer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcb0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcb1",
+       "text": "ICDC Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcb3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcb4",
+       "text": "Aluna Gutierrez · Colombia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcb8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcb9",
+       "text": "Angie Notario Fleix · Spain",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcbd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcbe",
+       "text": "Barry Gerard Comerford · Ireland",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcbi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcbj",
+       "text": "Claire Helen Leinweber · Germany",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcbn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcbo",
+       "text": "Daniela Ortiz Tirado · Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcbs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcbt",
+       "text": "Denisse Calderón · Peru",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcbx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcby",
+       "text": "Eduard Rodríguez · Spain",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcc2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcc3",
+       "text": "Gavin Keachie · Canada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcc7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcc8",
+       "text": "Helkerlys Ariadna Silva · Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkccc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkccd",
+       "text": "Henry Vizuete · Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcch",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcci",
+       "text": "Iliana Tolidou · Greece",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkccm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkccn",
+       "text": "Jesse Murphy · Canada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkccr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkccs",
+       "text": "Jhon Mosquera · Colombia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkccw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkccx",
+       "text": "Kiky Reski Amirullah · Indonesia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcd1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcd2",
+       "text": "Laura Velez Orozco · Colombia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcd6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcd7",
+       "text": "Montse Pinel · Spain",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcdb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcdc",
+       "text": "Przemysław Alchimowicz · Poland",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcdg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcdh",
+       "text": "Qin Zhang · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcdl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcdm",
+       "text": "Shay Kleinberg · Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcdq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcdr",
+       "text": "Tedy Goldberg · Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcdv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcdw",
+       "text": "ICDC Spain Photos:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcdy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcdz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Train-the-Trainer-ICDC-Spain-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-SPAIN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-41.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkce9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-40.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcea",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-38.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcec",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-35.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkced",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-37.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcee",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-36.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcef",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-34.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-33.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-32.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcei",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-31.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcej",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-30.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcek",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-29.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcel",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-28.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcem",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-27.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcen",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-26.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-25.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcep",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-24.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-23.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcer",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-22.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkces",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-21.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcet",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkceu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-19.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcev",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-18.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcew",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcex",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcey",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcez",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcf9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcfa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcfb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICDC-Spain-2023-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcfc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfd",
+       "text": "ICC 2023 Bite Size: ICDC",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcfg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcfh",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcfi",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcfh"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-spain-2023/"
+}

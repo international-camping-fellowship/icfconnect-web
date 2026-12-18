@@ -1,0 +1,770 @@
+{
+ "_id": "post-wp-4793",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Okean: A Leading Edge of Camp Education"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "okean-a-leading-edge-of-camp-education"
+ },
+ "publishedAt": "2021-04-23T17:26:10Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/1-ЭИ_1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Russian Children’s Center “Okean” is located near Vladivostok on Russia’s Pacific Coast. It is one of four federal children’s centers operated under the supervision of the federal ministry responsible for education. As such, a large staff of educators and youth leaders work year round…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkj53",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj54",
+       "text": "The Russian Children’s Center “Okean” is located near Vladivostok on Russia’s Pacific Coast. It is one of four federal children’s centers operated under the supervision of the federal ministry responsible for education. As such, a large staff of educators and youth leaders work year round to innovate and create the latest teaching and learning models for implementation there and across Russia. These projects reflect topics and learning opportunities for us all.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj56",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj57",
+       "text": "—————————–",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj59",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5a",
+       "text": "Development of the Socio-Emotional skills ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5b",
+       "text": "– ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5c",
+       "text": "Marina Karpushenko,“Okean”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj5f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5g",
+       "text": "RCC “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5h",
+       "text": "Okean",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5i",
+       "text": "” is an ideal place for the socio-emotional development of both children and adults. Specific programs are aimed at creating an emotional-intellectual environment where each participant can grow and develop in an atmosphere of emotional engagement to learn respect, care and cooperation. Over recent years themes and topics have been explored.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj5k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5l",
+       "text": "Staff Training: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5m",
+       "text": "Development of emotional intellect among children and adult",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj5o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5p",
+       "text": "Teacher Training: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5q",
+       "text": "Development of emotional intellect in schools",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj5s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5t",
+       "text": "Camper Programs: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5u",
+       "text": "Emotions and intellect",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj5w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj5x",
+       "text": "Staff in Training: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj5y",
+       "text": "Development of emotional intellect in Camp",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj60",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj61",
+       "text": "Education Festival ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj62",
+       "text": "E emotional Intellect",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj63",
+       "text": " – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj64",
+       "text": "practices, problems, prospects",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj68",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj69",
+       "text": "Educational Modules for the Nation – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj6a",
+       "text": "Yulia Kosolapova",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6d",
+       "text": "Okean provides a unique educational platform that offers more than basic education. Teenagers from all over the country (some chosen, some applied) participate in thematic programs while also continuing their academic pursuits. This novel format of school within a non-traditional educational environment is fundamentally significant.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6g",
+       "text": "One particular project focused on educational modules. The purpose of the project was the creation of a multi-disciplinary educational experience for teenagers taking into account three factors:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6j",
+       "text": "Integration of basic and enriched education opportunities;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6m",
+       "text": "Integrating students of various age groups, backgrounds and interests;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6p",
+       "text": "Organization of the space for full immersion into real project activities.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6s",
+       "text": "This multi-disciplinary educational approach is aimed at widening and deepening children’s knowledge and competences in order to accomplish a broader education in an environment that is not a regular school. It offers strong potential for transferring these acquired skills to create applications in general education and in life skills.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6v",
+       "text": "Territory of Creativity – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj6w",
+       "text": "Svetlana Morozova,",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj6y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj6z",
+       "text": "This unit is designed to promote the development of key competencies and 21st century skills to high school students through immersion in a rich creative environment. The organizers of the program based on the concept of “4K” – the theory of the four main competencies of the future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj73",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj74",
+       "text": "The program is divided into parts according to 4 competences with each part built upon a simple algorithm",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj76",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj77",
+       "text": "immersion in the project theme through the setting session",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj79",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7a",
+       "text": "events of the shift to increase competence",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj7c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7d",
+       "text": "reflection and understanding of the experience lived",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj7f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7g",
+       "text": "In each part, activities were thought out that contributed to the understanding of competence not only through meanings, but also practical activities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj7i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7j",
+       "text": "«",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7k",
+       "text": "Cooperation",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7l",
+       "text": "»: ‘It’s all about the team!’ squad competitions, teambuilding, extreme games, teambuilding activities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj7n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7o",
+       "text": "«",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7p",
+       "text": "Critical Thinking",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7q",
+       "text": "» ‘Why do you need to think critically?’, Lecture, Smart Games, Okean’s convention, An Hour of Russian Science, adventure game «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7r",
+       "text": "Find your Einstein",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7s",
+       "text": "», thematic day «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7t",
+       "text": "Education without borders",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7u",
+       "text": "» other training modules",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj7w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj7x",
+       "text": "«",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7y",
+       "text": "Communication",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj7z",
+       "text": "»: Lessons on the art of communication, Debate Club, master classes in oratory art, panel discussion",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj81",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj82",
+       "text": "«",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj83",
+       "text": "Creativity",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj84",
+       "text": "»: lessons «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj85",
+       "text": "Long live creativity!",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj86",
+       "text": "», workshop «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj87",
+       "text": "Territory of creativity",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj88",
+       "text": "», solving open problems, creative combat.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj8a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj8b",
+       "text": "During the session time is provided for internal reflection through time alone, journaling and group dialogue. Key events were attached to Time Ribbon, through discussions and debriefing at the end of each day.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj8d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj8e",
+       "text": "Understanding the key competencies of success in the 21st century and the role of creativity in a changing world allow program participants to consider and become the best possible version of their current and future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj8k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/1-ЭИ_3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj8o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/2-УМы-для-страны_1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj8s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/2-УМы-для-страны_2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj8w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/2-УМы-для-страны_3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj93",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj97",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj9y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkja5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/1-ЭИ_1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkja9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/2-Умы_4.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/okean-a-leading-edge-of-camp-education/"
+}

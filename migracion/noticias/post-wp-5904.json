@@ -1,0 +1,271 @@
+{
+ "_id": "post-wp-5904",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Effectiveness and Possibilities of Online International Interaction for Camp Leaders"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "effectiveness-and-possibilities-of-online-international-interaction-for-camp-leaders"
+ },
+ "publishedAt": "2022-01-19T08:54:47Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/ICF-WEBSITE-BANNER-FINALLY-10_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Find here the presentation that ICF Board Member Masako Harigaya made, at the 24th research conference of the Japan Outdoor Education Society (JOES), that was held online on November 6-7, 2021. Our Japanese speaking members may find the program and abstracts here: https://www.dropbox.com/s/ddkgm80co4t1q3i/24th%20JOES%20abstract%20.pdf?dl=0   #icf_camping_fellowship…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkg2g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg2i",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2022/01/Online-International-events_MasakoHarigaya.pdf"
+      },
+      {
+       "_key": "kkkg2l",
+       "_type": "link",
+       "href": "http://joes.gr.jp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg2h",
+       "text": "Find ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg2j",
+       "text": "here",
+       "marks": [
+        "kkkg2i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg2k",
+       "text": " the presentation that ICF Board Member Masako Harigaya made, at the 24th research conference of the Japan Outdoor Education Society (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg2m",
+       "text": "JOES",
+       "marks": [
+        "kkkg2l"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg2n",
+       "text": "), that was held online on November 6-7, 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg2r",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/Masako-post.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg2t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg2v",
+       "_type": "link",
+       "href": "https://www.dropbox.com/s/ddkgm80co4t1q3i/24th%20JOES%20abstract%20.pdf?dl=0"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg2u",
+       "text": "Our Japanese speaking members may find the program and abstracts here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg2w",
+       "text": "https://www.dropbox.com/s/ddkgm80co4t1q3i/24th%20JOES%20abstract%20.pdf?dl=0",
+       "marks": [
+        "kkkg2v"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg31",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg33",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg36",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg39",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg3b",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdooractivityproviders?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg3e",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/professionals?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg3h",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campmanagers?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkg3k",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorsector?__eep__=6&__cft__%5b0%5d=AZWHMYg4DP-QxE3GieTRkJ20Sod8ucon1X0Umr9eZipWfcrCk8X33i-sFiIxtciRCZ9UqGz6D0mEjFUPqx-a1sObZJGQ9P9TDBuI0jw_cjFAN2Z86gbCbAAECLo5bvO9xeqXmBIyQUmUQ8wamQc_9Mhi&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg32",
+       "text": "#icf_camping_fellowship #internationalcampingfellowship #icfacademy #thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg34",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkg33"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg35",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg37",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkg36"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg38",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3a",
+       "text": "#MorePeopleOutdoorsMoreOften ",
+       "marks": [
+        "kkkg39"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3c",
+       "text": "#outdooractivityproviders",
+       "marks": [
+        "kkkg3b"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3d",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3f",
+       "text": "#campprofessionals",
+       "marks": [
+        "kkkg3e"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3g",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3i",
+       "text": "#campmanagers",
+       "marks": [
+        "kkkg3h"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3j",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3l",
+       "text": "#outdoorsector",
+       "marks": [
+        "kkkg3k"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg3m",
+       "text": " #Japan #JOES",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/effectiveness-and-possibilities-of-online-international-interaction-for-camp-leaders/"
+}

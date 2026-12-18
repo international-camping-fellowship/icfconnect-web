@@ -1,0 +1,296 @@
+{
+ "_id": "post-wp-4595",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – March 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-march-2021"
+ },
+ "publishedAt": "2021-03-11T13:05:07Z",
+ "categories": [
+  "icf-news",
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/PRESIDENTS-REMARKS-WEBSITE-HEADER-5.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, Time flies and summer is just around the corner. By that time, with vaccination and precautions, it appears that we will soon be able to see the light out of the tunnel in which we have been for over a year. We…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk5r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5s",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5v",
+       "text": "Time flies and summer is just around the corner.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5y",
+       "text": "By that time, with vaccination and precautions, it appears that we will soon be able to see the light out of the tunnel in which we have been for over a year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk60",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk61",
+       "text": "We are happily receiving some good news from some countries about camps that will operate this summer, while in some countries the situation is a little bit blury. Fingers crossed and we all are looking forward to hearing that all our colleagues got the ‘’GO’’ for the summer of 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk63",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk64",
+       "text": "We are the true examples of adaptation and resilience. Once we get the permissions from our governments, there is no question that we will create the best and safest camps possible. In the upcoming weeks, I hope to share more good news from various countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk66",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk67",
+       "text": "As you all know ICF has three main roles in the camping World:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk69",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6a",
+       "text": "ICF CARES",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6d",
+       "text": "ICF CONNECTS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6g",
+       "text": "ICF HELPS TO DEVELOP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6j",
+       "text": "I couldn’t be more proud of being a part of such an amazing team which rises to the occasion in such hard times. ICF is doing its best to keep all members informed about the news around the World, including Town Hall meetings. We use all available communication channels to reach out to our members. We connect them in various ways, including our new media Clubhouse. We help our colleagues get the support they need with our new initiative: ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6m",
+       "text": "Those who missed the first 2 sessions of ICF Academy, can easily sign in ICF Connect and watch the recordings. And I highly recommend not to miss our upcoming ICF Academy sessions with Michelle Cummings (March 16th) and Dr. Gwynn Powell (March 30th).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6p",
+       "text": "The #ThanksToCamp campaign in April will give camps a voice and at the same time warm our hearths with memories from past camp experiences and lessons.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6s",
+       "text": "I believe personal connections help us all feel better and stronger. My second trip to Russia will be between 15-29 March. On the 18th to 20th of March I will gather together with hundreds of Russian camp directors and camp leaders of the regional associations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6v",
+       "text": "You can stay updated about ICF Academy, the camping industry and my upcoming trip to Russia in all ICF social media channels.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk70",
+       "text": "Brighter days are ahead. Let’s hold strong.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk73",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk74",
+       "text": "Yours in camping,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk76",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk77",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk79",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7a",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-march-2021/"
+}

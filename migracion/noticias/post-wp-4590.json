@@ -1,0 +1,480 @@
+{
+ "_id": "post-wp-4590",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News Briefs – March 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-briefs-march-2021"
+ },
+ "publishedAt": "2021-03-11T12:47:04Z",
+ "categories": [
+  "association-news",
+  "news-briefs",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/news-briefs-header.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "7 Do’s & Don’ts When Playing Group Games Online, by our member, Mark Collard.   Congratulations to these organizations! The World Organization of the Scout Movement (WOSM), together with the World Association of Girl Guides and Girl Scouts (WAGGGS), have been nominated for the 2021…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk7c",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk7d",
+       "_type": "link",
+       "href": "https://www.playmeo.com/7-dos-donts-of-playing-group-games-online/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7e",
+       "text": "7 Do’s & Don’ts When Playing Group Games Online",
+       "marks": [
+        "kkkk7d",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk7f",
+       "text": ", by our member, Mark Collard.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk7k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Playmeo-10-interactive-games.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7n",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7o",
+       "text": "Playmeo 10 interactive games",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk7x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Mark-Collard-headshot-2014-215x300-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk80",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk81",
+       "text": "Mark-Collard",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk83",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk84",
+       "text": "Mark Collard",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk8d",
+       "_type": "link",
+       "href": "https://www.scout.org/scouts-nobel-peace-prize-2021-nomination?__FB_PRIVATE_TRACKING__=%7B%22loggedout_browser_id%22%3A%22626e0d23aa313741a00a06266c30c60813ecb9ee%22%7D&fbclid=IwAR3uqgUnOwtH_9PiyVja6T7f6DOvL4YD3bZkFWml1EbO86S5KSzqF6P-Q5g"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8c",
+       "text": "Congratulations to these organizations! The World Organization of the Scout Movement (WOSM), together with the World Association of Girl Guides and Girl Scouts (WAGGGS), have been nominated for the 2021 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk8e",
+       "text": "Nobel Peace Prize",
+       "marks": [
+        "kkkk8d",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk8f",
+       "text": ", recognizing the outstanding contributions of Scouting and Guiding that have empowered hundreds of millions of young people to create a lasting culture of peace in their communities for more than a century.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk8i",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/news-briefs-nobel-prize.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8o",
+       "text": "American Camps Association (ACA) hosted a town hall session with their research team and health professionals.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8r",
+       "text": "Below you can find the links to their recommendations and the ACA Field Guide for camps. These resources can help your country Camp Industry plan for the near future and take measures that could help in the upcoming months.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8u",
+       "text": "The best advice from the research team:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8z",
+       "text": "“Use of masks combined with distance in the outdoors lowers potential risk”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk92",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk93",
+       "text": "Try to maximize distance between campers and staff (min 6 ft or 1,8 meters)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk95",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk96",
+       "text": "Use of mask for everyone. Specially this with multiple layers of fabric.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk98",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk99",
+       "text": "Stay outdoors as much as your program/weather permits.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9c",
+       "text": "Resources:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9f",
+       "text": "ACA Research about Covid-19 in Camps during Summer 2020",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9h",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk9i",
+       "_type": "link",
+       "href": "https://www.acacamps.org/resource-library/research/campcounts-2020-report"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9j",
+       "text": "https://www.acacamps.org/resource-library/research/campcounts-2020-report",
+       "marks": [
+        "kkkk9i"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9m",
+       "text": "Same research PDF",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk9p",
+       "_type": "link",
+       "href": "https://www.acacamps.org/sites/default/files/resource_library/research/CampCounts-2020-Report.pdf?rev"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9q",
+       "text": "https://www.acacamps.org/sites/default/files/resource_library/research/CampCounts-2020-Report.pdf?rev",
+       "marks": [
+        "kkkk9p"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9t",
+       "text": "ACA Field Guide",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk9w",
+       "_type": "link",
+       "href": "https://www.acacamps.org/resource-library/coronavirus/camp-business/field-guide-camps?fbclid=IwAR1ODRKeTm2KTG1pXntXuA8AFxRiX3sH3fUii7w7LYiP4n9rgnUuXgKBh-4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9x",
+       "text": "https://www.acacamps.org/resource-library/coronavirus/camp-business/field-guide-camps?fbclid=IwAR1ODRKeTm2KTG1pXntXuA8AFxRiX3sH3fUii7w7LYiP4n9rgnUuXgKBh-4",
+       "marks": [
+        "kkkk9w"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka0",
+       "text": "Info regarding Vaccinations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkka2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkka3",
+       "_type": "link",
+       "href": "https://www.acacamps.org/sites/default/files/resource_library/research/CampCounts-2020-Report.pdf?rev"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka4",
+       "text": "https://www.acacamps.org/sites/default/files/resource_library/research/CampCounts-2020-Report.pdf?rev",
+       "marks": [
+        "kkkka3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkka6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkka8",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com/estandares-de-calidad/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka7",
+       "text": "The Mexican Camp Association will be launching their ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkka9",
+       "text": "Advanced Camp Standards",
+       "marks": [
+        "kkkka8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkaa",
+       "text": ". A 170-page document that will guide Mexican Camps to accreditation!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkad",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/news-briefs-mexico.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-briefs-march-2021/"
+}

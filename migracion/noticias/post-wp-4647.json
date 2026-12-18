@@ -1,0 +1,1007 @@
+{
+ "_id": "post-wp-4647",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S1 E4 – Build a Resilient Staff Team"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s1-e4-build-a-resilient-staff-team"
+ },
+ "publishedAt": "2021-04-04T08:15:38Z",
+ "categories": [
+  "events",
+  "academy"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-LI-COVER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S1 E4: Build a Resilient Staff Team with Dr. Gwynn Powell – USA March 30th, 2021   ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These workshops take place under the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjjx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjy",
+       "text": "ICF Academy S1 E4: Build a Resilient Staff Team with Dr. Gwynn Powell – USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjk0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjk1",
+       "text": "March 30th, 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjk6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjk7",
+       "text": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These workshops take place under the umbrella of ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjkb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkc",
+       "text": "The more we learn from each other the better we can support one another!",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjkf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkg",
+       "text": "We have several types of learning opportunities planned!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkj",
+       "text": "Webinars with facilitation by presenters.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjkl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkm",
+       "text": "Workshops.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkp",
+       "text": "Roundtable discussions (using a town hall meeting format).",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjkr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjks",
+       "text": "Camp virtual tours.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjku",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjkv",
+       "text": "The fourth event of ICF Academy took place on March 30th, 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjkz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjl0",
+       "text": "Title",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjl1",
+       "text": ": S1 E4: Build a Resilient Staff Team",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjl3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjl4",
+       "text": "Presenter",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjl5",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjl7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjl8",
+       "text": "Dr. Gwynn Powell (USA)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjla",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlb",
+       "text": "Joining Dr Gwynn Powell",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjlc",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjle",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlf",
+       "text": "Masako Harigaya – Japan",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjlh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjli",
+       "text": "Kabelo Malefane – South Africa",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjlk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjll",
+       "text": "Diana Bobykina – Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjln",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlo",
+       "text": "Grace Caroline Bell – USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjlq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlr",
+       "text": "Rafael Alejandro Pastor Suárez Anzola “Cachi” – Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjlt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlu",
+       "text": "ICF Academy team:",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjlw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjlx",
+       "text": "Gabrielle Raill – Canada, Gwynn Powell – USA, Simon Sambrano – Venezuela, Alexia Sideri – Greece, Pablo Casas – Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjm2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjm3",
+       "text": "Fun facts",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjm4",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjm6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjm7",
+       "text": "72 participants.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjm9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjma",
+       "text": "22 countries (even Belgium where it was 1am!).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmd",
+       "text": "People stayed for an average time of 84 mins (out of a total of 100 min).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmg",
+       "text": "97% of the participants say that they will be able to use what they learned in S1 E4.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmj",
+       "text": "87,9% of the participants said that S1 E4 was excellent and “the best”!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjml",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmm",
+       "text": "93,9% of the participants said that they are looking forwards to the #ThanksToCamp campaign.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmp",
+       "text": "During the zoom crash course, Simon is wearing 6 or 7 or 8 different shirts – we lost counting!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjms",
+       "text": "Dr. Gwynn Powell has the most impressive filing system we have ever seen!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjmx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjmy",
+       "text": "Favorite quotes of the event",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjmz",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjn3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjn4",
+       "text": "Camp is that place that helps you become what you have dreamt of becoming, but never thought you would become.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjn8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjn9",
+       "text": "– Kabelo Malefane (South Africa)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjnd",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/Cachi-website-article-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjnh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjni",
+       "text": "The golden rule of camp: You can only have fun if you learn something. If you don’t learn anything, you didn’t really have fun and if you didn’t have fun, you didn’t learn anything. – Rafael Alejandro Pastor Suárez Anzola “Cachi” (Venezuela)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjnm",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/Cachi-website-article-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjno",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjnp",
+       "text": "– From the “camp bible of Venezuela”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjnt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjnu",
+       "text": "What camp directors do: We raise children, but we also raise our staff. We are also teaching them the life skills, the need to come forward and the need to problem solve.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjny",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjnz",
+       "text": "– Gabrielle Raill, reflecting on the presentation of Kabelo Malefane from South Africa",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjo4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkjo6",
+       "_type": "link",
+       "href": "https://youtu.be/qbP7fn8DXCU"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjo5",
+       "text": "Video recording of S1 E4 Build a Resilient Staff Team: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjo7",
+       "text": "https://youtu.be/qbP7fn8DXCU",
+       "marks": [
+        "kkkjo6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjo9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjoa",
+       "text": "The video recording of S1 E4, as well as any translations and the links that were mentioned during the event, are available in the Resource Library of ICF Connect. You may log in to access them. If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjof",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjoi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjoj",
+       "text": "S1 E4 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjol",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjom",
+       "text": "Dr Gwynn & Team",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjot",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-Masako.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjow",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjox",
+       "text": "S1 E4 Masako",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjoz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjp0",
+       "text": "Dr Gwynn & Masako",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjp7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-Kabelo.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjpa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjpb",
+       "text": "S1 E4 Kabelo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjpd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjpe",
+       "text": "Dr Gwynn & Kabelo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjpl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-Diana.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjpo",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjpp",
+       "text": "S1 E4 Diana",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjpr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjps",
+       "text": "Dr Gwynn & Diana",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjpz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-Grace.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjq2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjq3",
+       "text": "S1 E4 Grace",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjq5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjq6",
+       "text": "Dr Gwynn & Grace Caroline",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjqd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-Rafael.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjqg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjqh",
+       "text": "S1 E4 Rafael",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjqj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjqk",
+       "text": "Dr Gwynn & Cachi",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjqr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-QUOTE-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjqu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjqv",
+       "text": "S1 E4 QUOTE 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjqx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjqy",
+       "text": "Kabelo Malefane",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjr5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-QUOTE-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjr8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjr9",
+       "text": "S1 E4 QUOTE 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjrb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjrc",
+       "text": "Quote by Cachi",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjrj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-QUOTE-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjrm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjrn",
+       "text": "S1 E4 QUOTE 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjrp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjrq",
+       "text": "Gabrielle Raill",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjrx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/S1-E4-QUOTE-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjs0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjs1",
+       "text": "S1 E4 QUOTE 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjs3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjs4",
+       "text": "John Jorgenson",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s1-e4-build-a-resilient-staff-team/"
+}

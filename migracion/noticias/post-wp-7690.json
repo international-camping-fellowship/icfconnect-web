@@ -1,0 +1,252 @@
+{
+ "_id": "post-wp-7690",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "China Schools Awards 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "china-schools-awards-2024"
+ },
+ "publishedAt": "2024-02-29T09:16:09Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/china-schools-awards-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "China Schools Awards 2024 29 February 2024 Over 100 organizations were in attendance at this year’s China Schools Awards Gala Dinner, that was held in Guangzhou, China. Joined by renowned schools offering international K-12 schooling, as well as education suppliers ranging from outdoor activities, to STEM…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbn8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbn9",
+       "text": "China Schools Awards 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbnb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbnc",
+       "text": "29 February 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbne",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbnf",
+       "text": "Over 100 organizations were in attendance at this year’s China Schools Awards Gala Dinner, that was held in Guangzhou, China. Joined by renowned schools offering international K-12 schooling, as well as education suppliers ranging from outdoor activities, to STEM and more, this year’s event celebrated the very best in internationally-oriented K-12 education in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbnh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbni",
+       "text": "After a record number of applications were whittled down to thirty finalists, last night saw our eleven winners officially announced.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbnk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbnl",
+       "text": "First place winner",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbnn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbno",
+       "text": "YMCE, the company headed by ICF’s Treasurer, Marco Reyes, was the winner of the Heads’ Choice Award!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbnq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbnr",
+       "text": "A huge congratulations to all of the thirty finalists for this year’s awards! With a record year for applications, this year’s China Schools Awards brought new heights for quality, passion, and dedication from schools and educational providers. The sponsors who made the evening happen were ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbns",
+       "text": "the",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbnt",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbnu",
+       "text": "Department for Business and Trade, the Duke of Edinburgh’s International Award China, NCUK, WildBound, Peking Studio, and the University of Nottingham Ningbo China!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbnw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbnx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbny",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbnz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbo0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbo1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-SCHOOLS-AWARDS-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbo2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbo4",
+       "_type": "link",
+       "href": "https://mp.weixin.qq.com/s/M6GxyRMCijUskaoXnJ5luA"
+      },
+      {
+       "_key": "kkkbo7",
+       "_type": "link",
+       "href": "https://live.photoplus.cn/live/84684835?nw=live"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbo3",
+       "text": "Click here for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbo5",
+       "text": "full article",
+       "marks": [
+        "kkkbo4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbo6",
+       "text": " and here for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbo8",
+       "text": "all the photos",
+       "marks": [
+        "kkkbo7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbo9",
+       "text": " from the event.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/china-schools-awards-2024/"
+}

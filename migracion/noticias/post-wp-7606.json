@@ -1,0 +1,674 @@
+{
+ "_id": "post-wp-7606",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Beidaihe China 2015"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-beidaihe-china-2015"
+ },
+ "publishedAt": "2015-04-10T14:33:58Z",
+ "categories": [
+  "icdc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkknty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkntz",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkknu1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkknu2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkknu3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkknu4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkknu5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/ICDC-Beidaihe-China-2015-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkknu6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknu7",
+       "text": "Date: 6 – 9 April 2015",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknu9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknua",
+       "text": "Venue: Camp IDEAS campsite located at Bei Daihea, Qin Huangdao, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknuc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknud",
+       "text": "Language of Instruction: English",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknuf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknug",
+       "text": "Lead Trainer:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknui",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknuj",
+       "text": "Andrew McGuckian · Lead Trainer · Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknup",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknuq",
+       "text": "Trainers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknut",
+       "text": "Connie Coutellier · Lead Trainer · USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknuz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknv0",
+       "text": "Brendan Smith · Lead Trainer · Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknv6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknv7",
+       "text": "Tennant Kiu · Lead Trainer · Singapore",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknvd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknve",
+       "text": "Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknvg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknvh",
+       "text": "CHEN Jianhua 陈建华 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknvl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknvm",
+       "text": "CHEN Jie 陈杰 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknvq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknvr",
+       "text": "CHEN Yedong 陈也东 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknvv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknvw",
+       "text": "HU Xuelin 胡雪林 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknw0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknw1",
+       "text": "JIANG Lili姜莉丽 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknw5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknw6",
+       "text": "LI Ning李宁 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknwb",
+       "text": "LIU Jicheng 刘继承 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknwg",
+       "text": "LIU Jue 刘珏 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknwl",
+       "text": "LIU Ting 刘婷 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknwq",
+       "text": "LIU Zhihua 刘志华 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknwv",
+       "text": "OUYANG Yi 欧阳毅 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknwz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknx0",
+       "text": "Sha’izad Bin Mohamed Jaffar · Singapore",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknx4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknx5",
+       "text": "TANG Jialin 唐嘉磷 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknx9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxa",
+       "text": "TANG Lingyan 唐凌燕 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknxe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxf",
+       "text": "TANG Zhao 汤兆 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknxj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxk",
+       "text": "Tian Weihua 田维华 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknxo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxp",
+       "text": "WANG Jinglei 王惊雷 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknxt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxu",
+       "text": "WANG Kaihao 王凯昊 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknxy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknxz",
+       "text": "WANG Lu 王璐 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkny3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkny4",
+       "text": "WANG Qibo 王启波 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkny8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkny9",
+       "text": "WANG Wenlong 王文龙 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknyd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknye",
+       "text": "WU Haiming 吴海明 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknyi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknyj",
+       "text": "ZHAO Wen 赵汶 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknyn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknyo",
+       "text": "ZHAO Wenmei 赵文梅 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknys",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknyt",
+       "text": "ZHENG Yuanbin 郑远滨 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknyx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknyy",
+       "text": "ZHOU Yu 周钰 · China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknz2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkknz4",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-media/icf-photos/icdc-courses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknz3",
+       "text": "View photos from ICDC’s ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknz5",
+       "text": "here",
+       "marks": [
+        "kkknz4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknz7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkknz9",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/international-camp-director-course/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknz8",
+       "text": "Learn more about the ICDC ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknza",
+       "text": "here",
+       "marks": [
+        "kkknz9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknzc",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkknze",
+       "_type": "link",
+       "href": "mailto:icf@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknzd",
+       "text": "To host an ICDC please contact us via ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknzf",
+       "text": "icf@icfconnect.net",
+       "marks": [
+        "kkknze"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-beidaihe-china-2015/"
+}

@@ -1,0 +1,114 @@
+{
+ "_id": "post-wp-3342",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News from Pete Griffiths – CEO-Australia Camps Association"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-from-pete-griffiths-ceo-australia-camps-association"
+ },
+ "publishedAt": "2020-05-11T14:38:01Z",
+ "categories": [
+  "association-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "With the COVID-19 pandemic beginning to show signs of abating, the time has come to plan for a possible resumption of camps, hopefully later this year (see hashtag below!). Camps really do offer the most effective way to re-integrate students back into schools and normality,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmso",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmsp",
+       "text": "With the COVID-19 pandemic beginning to show signs of abating, the time has come to plan for a possible resumption of camps, hopefully later this year (see hashtag below!).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmsr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmss",
+       "text": "Camps really do offer the most effective way to re-integrate students back into schools and normality, and we know that the camp experience can reduce anxiety, increase efficacy and improve connection to peers and school. Let’s ensure that everyone gets a safe and enjoyable camp experience asap – what better way to spend much anticipated time with friends, family or classmates?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmsu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmsw",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/05/COVID-19-Guidance-Document-for-Camps-1588674824.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmsv",
+       "text": "This ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsx",
+       "text": "COVID-19 Guidance Document",
+       "marks": [
+        "kkkmsw"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmsy",
+       "text": " for Camps has been put together by the Australian Camps Association to help camp managers, staff and camp users think about what will need to be done to ensure the safety of staff and guests alike. It is by no means exhaustive but we hope it helps get the ball rolling.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmt0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmt1",
+       "text": "#optimistic #camps #beprepared #goodtimes.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-from-pete-griffiths-ceo-australia-camps-association/"
+}

@@ -1,0 +1,219 @@
+{
+ "_id": "post-wp-6338",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – September 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-september-2022"
+ },
+ "publishedAt": "2022-09-25T09:30:54Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/Presidents-remarks-September-2022.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear Colleagues around the world, I hope this message finds you safe and in good health. I can imagine that most of our northern colleagues have just closed or are trying to close the camps and to complete the post-camp official paper work etc. We…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfc2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfc3",
+       "text": "Dear Colleagues around the world,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfc5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfc6",
+       "text": "I hope this message finds you safe and in good health.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfc9",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-25-at-14.48.14.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfcc",
+       "text": "I can imagine that most of our northern colleagues have just closed or are trying to close the camps and to complete the post-camp official paper work etc. We all deserved a good rest. Then we will be ready to continue our jobs with more passion and enthusiasm.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfce",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfcf",
+       "text": "What we have been experiencing since March 2020 has been really tough. It also seems clear that easy times are not immediately ahead. Our industry is dealing with inflation, lack of human resources and other post-covid economic difficulties as well as the regional and global political issues that are affecting our lives. All these challenges affirm that our planet needs more camps and leaders grown at camps. We must adapt ourselves to changing conditions without giving up our values.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfck",
+       "text": "ICF has played and will keep playing an important role as a bridge between countries and camp professionals.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfco",
+       "text": "I can’t thank the ICF Board Members and several key volunteers enough for their dedication during the last 2 years since the start of my term as ICF president. It was my privilege to be a part of such a great team that are determined to keep bringing together the world of outdoor experience – even when faced with obstacles that keep us apart..",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfcr",
+       "text": "Of course, we still have lots of ideas to bring to life. For that reason, the ICF Board will meet in Tarragona, Spain between 3-8 October. I am so very much excited to see my dearest friends in person and hug them closely. Our communication team will keep you posted about our meetings and time in Spain.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfct",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfcu",
+       "text": "As you all know, our next International Camping Congress will be held in Spain on 4-8 October, 2023. It is only 12 months ahead. Our Congress’ Organising Committee is dedicated to run the best ICC congress in the history of ICF. I personally believe 2023 will be a highlight and milestone for camp congresses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfcx",
+       "text": "Our congress web site is available in 4 languages. New updates are coming all the time. Don’t miss the early bird registration. Don’t miss our chance to “Come Together to Rise Higher!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfcz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfd0",
+       "text": "Let’s stay in touch!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfd2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfd3",
+       "text": "Fahrettin Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfd5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfd6",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-september-2022/"
+}

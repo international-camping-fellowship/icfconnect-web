@@ -1,0 +1,487 @@
+{
+ "_id": "post-wp-4969",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "National Camping Association of Japan “Delivering Camps to Every Corner of Society”"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "national-camping-association-of-japan-delivering-camps-to-every-corner-of-society"
+ },
+ "publishedAt": "2021-05-11T17:25:47Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/05/NCAJ-WEBSITE-HEADER-5.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Twenty years after hosting ICC 2000 with the theme “Towards a New Camping Culture”, NCAJ continues to express their vision by “Delivering Camps to Every Corner of Society“. It has been working to promote camps as a means to address and solve social issues facing…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkive",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkivf",
+       "text": "Twenty years after hosting ICC 2000 with the theme “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivg",
+       "text": "Towards a New Camping Culture",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivh",
+       "text": "”, NCAJ continues to express their vision by",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivi",
+       "text": " “",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivj",
+       "text": "Delivering Camps to Every Corner of Society",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivk",
+       "text": "“",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivl",
+       "text": ". It has been working to promote camps as a means to address and solve social issues facing society across Japan. It continues activities to enhance the value of camps as a concrete and effective tool to achieve our primary goals (e.g. Sustainable Delivery).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkivn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkivo",
+       "text": "Since the spring of 2020, Covid-19 has been spreading worldwide, drastically changing our lives and our sense of values by postponing, downsizing, or canceling various events (including the Tokyo Olympics and Paralympics); restricting people’s movement; and reducing economic activity. It is still having a serious impact on us camps, campers and camp leaders. From now on, we must create a “new form of camping” that incorporates camp into a new way of life.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkivr",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/DSCN5358.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkivt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkivu",
+       "text": "The good news is that camping is gaining attention as a positive leisure activity that avoids the three C’s (Crowded places, Close-contact, and Confined spaces). Various styles of camping and nature activity have become increasingly popular and “new forms of camping” such as home camping, glamping, ‘workcation’, in-office camping, etc. have been born.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkivw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkivx",
+       "text": "As a result of all this NCAJ has scheduled an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivy",
+       "text": "event in",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkivz",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiw0",
+       "text": "September 2021",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiw1",
+       "text": " to confirm and affirm the positive benefits and value of camping and its role to provide a “new type of camping” for all.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiw4",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/IMG_6069.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiw6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiw7",
+       "text": "NCAJ 55th Anniversary Convention",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiw9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwa",
+       "text": "Date: September 18-20, 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwd",
+       "text": "Venue: Asagiri Field Activity Center (Fujinomiya City, Shizuoka Prefecture)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwg",
+       "text": "5 Main Programs:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwj",
+       "text": "1. 55th Anniversary Ceremony",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwm",
+       "text": "Ceremony to celebrate the NCAJ 55th anniversary",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwp",
+       "text": "Presentation of Camping Awards, Memorial speech, Commemorative Symposium",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiws",
+       "text": "Announcement of NCAJ Next Vision, etc.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwv",
+       "text": "2. Gathering of Prefectural Camp Associations",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiwx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiwy",
+       "text": "Training, exchange, and get-togethers of prefectural camp associations",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkix0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkix1",
+       "text": "Tours to nearby camp facilities and sightseeing spots to experience the nature around Mt. Fuji",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkix3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkix4",
+       "text": "3. “Camping Forest in Asagiri Highland”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkix6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkix7",
+       "text": "Opportunities for families in the neighborhood to experience the fun and skills of camping.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkix9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixa",
+       "text": "Outdoor programs such as crafts using natural materials, cooking outdoors, and experience of outdoor living skills, etc.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkixc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixd",
+       "text": "4. The 25th Japan Camp Meeting",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkixf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixg",
+       "text": "Camp leaders and researchers from Japan and abroad present the results of their daily practice and research, and exchange information.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkixi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixj",
+       "text": "5. White Paper on Camping",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkixl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixm",
+       "text": "Presentation of the “Camping White Paper 2021” which collects the latest information related to camping in Japan. (Some of the contents will be translated to English)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkixo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkixp",
+       "text": "Surveys of members conducted by the NCAJ in the future, trends in the Japanese camp industry (data from various surveys), safety management (data from the Youth Organization’s injury and illness surveys), Covid-19 surveys (JEEF and NCAJ), and data from overseas.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkixs",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/05/NCAJ-WEBSITE-HEADER-5.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/national-camping-association-of-japan-delivering-camps-to-every-corner-of-society/"
+}

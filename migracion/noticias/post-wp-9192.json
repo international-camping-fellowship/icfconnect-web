@@ -1,0 +1,91 @@
+{
+ "_id": "post-wp-9192",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Australian Camps Association 2025 National Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "australian-camps-association-2025"
+ },
+ "publishedAt": "2025-09-12T12:16:45Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/ACA-AUS-NATIONAL-CONFERENCE_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "GEELONG, VICTORIA – September 12, 2025 – The Australian Camps Association (ACA) is proud to announce the successful conclusion of its 2025 National Conference, held from September 9th to 11th at Rydges Geelong. The event brought together leaders and professionals from across Australia’s camp and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7z7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7z8",
+       "text": "GEELONG, VICTORIA – September 12, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7z9",
+       "text": " – The Australian Camps Association (ACA) is proud to announce the successful conclusion of its 2025 National Conference, held from September 9th to 11th at Rydges Geelong. The event brought together leaders and professionals from across Australia’s camp and outdoor education sector for three days of networking, collaboration, and professional development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7zb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7zc",
+       "text": "The conference served as a vital forum for industry leaders to discuss emerging trends, share best practices, and work together to shape the future of outdoor experiences for young Australians. The program featured a diverse range of speakers and workshops focused on innovation, sustainability, and enhancing the quality of camp programs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7zg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/presenters.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7zk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/545815562_1610859656987161_3983273898518636664_n.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/australian-camps-association-2025/"
+}

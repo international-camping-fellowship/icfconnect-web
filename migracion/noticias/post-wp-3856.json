@@ -1,0 +1,518 @@
+{
+ "_id": "post-wp-3856",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Meet our Members: Okean – Russia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "meet-our-members-okean-russia"
+ },
+ "publishedAt": "2020-12-21T17:35:17Z",
+ "categories": [
+  "members"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/okean-3-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Russian Children’s Centre “Okean” is one of four federal Children’s Centers and is located at the extreme South East of Russia near Vladivostok. It was founded in 1983 and its name suggests has a strong maritime focus. Every year it delivers more than 50…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmbn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmbo",
+       "text": "The Russian Children’s Centre “Okean” is one of four federal Children’s Centers and is located at the extreme South East of Russia near Vladivostok.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmbq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmbr",
+       "text": "It was founded in 1983 and its name suggests has a strong maritime focus. Every year it delivers more than 50 thematic programs for 16000 children between the ages of 6 to 17 years of age. Okean has more than 1000 staff members during the year, with that number rising to 1500 staff members during the summer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmbt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmbu",
+       "text": "During the summer, the campers stay in dormitory buildings such as “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmbv",
+       "text": "Brigantine",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmbw",
+       "text": "“, “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmbx",
+       "text": "Parus",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmby",
+       "text": "” (The Sail), “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmbz",
+       "text": "Kityonok",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmc0",
+       "text": "” (Baby Whale), “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmc1",
+       "text": "Tigryonok",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmc2",
+       "text": "” (Baby Tiger) and “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmc3",
+       "text": "Okeanskaya Eskadra",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmc4",
+       "text": "” (“Ocean Squadron”).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmc6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmc7",
+       "text": "Children of the World",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmc9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmca",
+       "text": "During the summer “Okean” hosts an international program themed as “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcb",
+       "text": "Children of the World",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcc",
+       "text": "“, in which campers from various countries (Russia, Japan, both Koreas, China, Denmark, Germany, Netherlands, Spain, Mongolia, Serbia, France, Belarus, Greece, Algeria, Switzerland, Bulgaria, Laos, Vietnam, Myanmar, Kazakhstan, Armenia, Bangladesh) share experiences and become acquainted with each other’s different cultures. “Okean” prides itself in this uniting of children from around the world and sharing an atmosphere of kindness and friendship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmce",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmcf",
+       "text": "Psychological and Pedagogical Support Department",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmch",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmci",
+       "text": "Like the other federal centers in Russia, Okean recognizes the educational value of the camp experience and supports this aspect of youth development with a staff of professionals working in its ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcj",
+       "text": "Psychological and Pedagogical Support Department",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmck",
+       "text": ". Teacher-psychologists of that department offer special classes to the campers, in order to help them achieve psychological comfort and productive development. Through games and activities, Okean staff teach campers techniques for conflict resolution, positive interaction skills, creativity and cooperative team building. Camper can reach out to trained psychologist and counsellors for advice, personal development and career guidance. The psychologists act as assistants to the development of the unique personality of every camper.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmcm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmcn",
+       "text": "Okeanskaya Eskadra” (“Ocean Squadron”)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmcp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmcq",
+       "text": "In 2017, a new ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcr",
+       "text": "naval education program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcs",
+       "text": " was established and runs from every April to October, each year. “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmct",
+       "text": "Okeanskaya Eskadra",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcu",
+       "text": "” (“",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcv",
+       "text": "Ocean Squadron",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcw",
+       "text": "“) teaches the campers the skills of seafaring and focuses on various careers at sea. The main method of training is centered upon the principle of “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcx",
+       "text": "Quest to Learn",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcy",
+       "text": "“, in which various games and challenges are used to allow the campers to acquire training and to develop and test their abilities through different learning modules. These modules such as “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmcz",
+       "text": "Sea and Cooperation",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd0",
+       "text": "” (productive cooperation); “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd1",
+       "text": "Sea and Profession",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd2",
+       "text": "” (motivates and orientates students to a maritime career; “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd3",
+       "text": "Sea and Skills",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd4",
+       "text": ",” (athletic challenges); and “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd5",
+       "text": "Sea and Me",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd6",
+       "text": "” (self-directed module towards becoming a “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd7",
+       "text": "Naval Explorer",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmd8",
+       "text": "“.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmda",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmdc",
+       "_type": "link",
+       "href": "https://okean.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmdb",
+       "text": "For more information on Okean, please visit here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmdd",
+       "text": "okean.org",
+       "marks": [
+        "kkkmdc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmdh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/o4Vd6hmyqxO81yMti5iRM60n9hhw7OPQQl8mYZGu.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmdl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/kil.photog-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmdp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/kil.photog-3-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmdt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/kil.photog-111.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmdx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_6590.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkme4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_6574.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkme8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_1659.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmec",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_0903.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmeg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_0315_1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmek",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/IMG_0166.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmer",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/GK-9720.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmev",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/GK-0958.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmez",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/GK-0459.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmf3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/GK-0431.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmf7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/GK-2-2.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/meet-our-members-okean-russia/"
+}

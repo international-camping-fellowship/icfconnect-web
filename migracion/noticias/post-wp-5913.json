@@ -1,0 +1,710 @@
+{
+ "_id": "post-wp-5913",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S2 E2: Innovation at Camp Report"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s2-e2-innovation-at-camp-report"
+ },
+ "publishedAt": "2022-01-25T08:45:08Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/ICF-Academy-report-S2-E2-WEBSITE-BANNER-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "January 18, 2022   Session Description: Imagine…if we focus on the purpose of camp, what could/should camp be? Let’s question the ways the old “normals” are meeting (or not) the new needs. Camp in the USA has deeply impacted people for more than 100 years. It…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfya",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfyb",
+       "text": "January 18, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfyi",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/S2-E2-Twitter-header-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfyk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfyl",
+       "text": "Session Description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfyn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfyo",
+       "text": "Imagine…if we focus on the purpose of camp, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfyp",
+       "text": "what could/should camp be?",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfyr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfys",
+       "text": "Let’s question the ways the old “normals” are meeting (or not) the new needs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfyu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfyv",
+       "text": "Camp in the USA has deeply impacted people for more than 100 years. It has inspired leaders and life-long relationships and it has been a light to look forward to for many. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfyw",
+       "text": "Still",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfyx",
+       "text": ", if you look at the basics of many camps, things have not changed very much even though the communities that we serve have changed.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfyz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfz0",
+       "text": "How do we identify what our society needs and chart a course to establish new norms? What is the ultimate potential of camp? What are the right questions we can ask and explore?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfz2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfz5",
+       "_type": "link",
+       "href": "http://www.camp-reimagined.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfz3",
+       "text": "Join us",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfz4",
+       "text": " to hear how a creative team approached convening a discussion that prioritized process over outcome with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfz6",
+       "text": "re-imagining camp",
+       "marks": [
+        "kkkfz5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfz7",
+       "text": ". What are their takeaways? What reactions do camp professionals around the world have to these ideas? How can we re-shape the work we do by changing who is part of conversations and how we facilitate the discussion about innovation?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfz9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfza",
+       "text": "Speaker:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzd",
+       "text": "John Rice",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzg",
+       "text": "John is the Director of Impact at Great Work Inc. where he endeavors to create progressive change in the youth development industry. As a ‘pollinator of ideas’, John passionately works to create environments that foster relationship building, creativity, transformational moments in ways that empower youth with assets for life-long success. In his spare time, John can be found exploring the outdoors with his dog Loki, trying out a new hobby, or supporting events at local businesses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzj",
+       "text": "Camp Professional Respondents:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzm",
+       "text": "Lisa Tkachenko",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfzq",
+       "_type": "link",
+       "href": "https://dec.camp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzp",
+       "text": "Lisa has been active in camps for 9 years, 2 of them as a camper, 3 as a counselor, then she became program director assistant, and now she is a program director. She creates and conducts Emotional Intelligence and non-violent communication trainings for teens, and teaches future counselors at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfzr",
+       "text": "DEC Camp",
+       "marks": [
+        "kkkfzq"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfzs",
+       "text": " Online Counselors Academy. She dreams about spending a whole year abroad, changing location every two months. She has always wanted to have a superpower – reading minds! But for now, she is limited to keeping the first place at the staring contest, longer than anyone in the camp team.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzv",
+       "text": "Kris Fiore",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfzx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfzz",
+       "_type": "link",
+       "href": "http://www.unirondack.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfzy",
+       "text": "Kris has been a summer camp professional for 14 years, operating a summer camp in the mountains of New York for the past 10 years. They have been in the world of LGBTQ+ education and activism for nearly 20 years. Their summer camp, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg00",
+       "text": "Unirondack",
+       "marks": [
+        "kkkfzz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg01",
+       "text": ", specializes in highlighting camper voice and youth leadership, creating an endlessly curious community that seeks to question the norms and rules of what summer camp looks like and who it can serve. Kris is an also a youth rock climbing instructor and climbing guide, and believe strongly in the values of consciously welcoming traditionally underrepresented and excluded populations into the world of outdoor education and recreation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg03",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg04",
+       "text": "Kiky Reski Amirullah",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg06",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg08",
+       "_type": "link",
+       "href": "http://www.greencampbali.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg07",
+       "text": "Kiky started her journey to Education as an ESL teacher almost two decades ago, and was truly inspired working with children. She had the opportunity to lead an ESL Adventure type of camp in Vancouver, Canada for a while before she moved back to Indonesia. Fell in love with education and nature at the same time. Sulawesian bred, known as the sailor tribe from Bugis found her way to the island of Gods, Bali. Passionate in adventures, and education in Sustainability made her found her way to Green Camp at Green School in Bali as home for providing experiential learnings for change-makers. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg09",
+       "text": "Green camp Bali",
+       "marks": [
+        "kkkg08"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg0a",
+       "text": " is a part of the global community of learners making the world sustainable. She is a big believer that we all have the privilege and the opportunity to reshape the way we facilitate education to our children. By allowing them to be and feel connected to each other and to nature and the outdoors, we can create a compassionate, kind and resilient community of humans and planet.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0g",
+       "text": "Host:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0j",
+       "text": "Gabrielle Raille",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0m",
+       "text": "ICF Academy Support Team:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0p",
+       "text": "Dr. Gwynn Powell, Dr. Simon Sambrano, Alexia Sideri, Pablo Casas",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0v",
+       "text": "Fun Facts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg0x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg0z",
+       "text": "4 breakout rooms in 3 languages: EN, RUS, ESP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg0y",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/2-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg11",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg12",
+       "text": "Participants: 70",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg14",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg15",
+       "text": "Countries: 18",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg17",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg18",
+       "text": "Total time: 127 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg1a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg1b",
+       "text": "Mean participation time: 95 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg1g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg1h",
+       "text": "Favorite quotes of the event:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Gabz-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Gabz-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/John-1a.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/3-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Jorgi-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Jorgi-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Kiky-1-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Kris-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Lisa-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg1s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Lisa-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg1w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg1y",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg1x",
+       "text": "The video recording of the S2 E2 session, as well as any translations and the links that were mentioned during the event, are available in the Resource Library of ICF Connect. You may log in to access them in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg1z",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkg1y"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg20",
+       "text": ". If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg22",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg23",
+       "text": "Link to the video recording of S2 E2:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg26",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkg27",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg28",
+       "text": "▶ Video",
+       "marks": [
+        "kkkg27"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg2d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg2e",
+       "text": "#ICFAcademy #CampReImagined #Innovation #S2E2",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s2-e2-innovation-at-camp-report/"
+}

@@ -1,0 +1,305 @@
+{
+ "_id": "post-wp-10420",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Elections – 2026 Results"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-elections-2026-results"
+ },
+ "publishedAt": "2026-04-02T08:10:28Z",
+ "categories": [
+  "icf-news",
+  "newsletter"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "🌍 The Results Are In: Meet Your 2026 – 2029 ICF Executive Board! We are thrilled to announce the newly elected leaders who will guide the International Camping Fellowship into our next chapter. Following the certification of our membership vote, the following leaders have been…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4xs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xt",
+       "text": "🌍 The Results Are In: Meet Your 2026 – 2029 ICF Executive Board!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xx",
+       "text": "We are thrilled to announce the newly elected leaders who will guide the International Camping Fellowship into our next chapter. Following the certification of our membership vote, the following leaders have been selected to steer our global community:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4y0",
+       "text": "President:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4y1",
+       "text": " Pablo Casas Alatriste",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4y3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4y4",
+       "text": "Secretary:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4y5",
+       "text": " Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4y7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4y8",
+       "text": "Treasurer:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4y9",
+       "text": " Eoin Wood",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yc",
+       "text": "A Stronger ICF Together",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yd",
+       "text": " 🤝 Our Executive Board is only one part of the leadership that moves the ICF forward. We are immensely grateful to all the candidates who stood for election—their willingness to serve is what keeps our democratic process vital and strong.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yg",
+       "text": "Want to Shape the Future?",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yh",
+       "text": " If you are passionate about global camping initiatives, we want you! We are currently looking for members and affiliates to contribute their expertise to our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yi",
+       "text": "Advisory Board",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yj",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4yp",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/about-icf/volunteers/form-for-appointed-positions-on-icf-board/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ym",
+       "text": "🔗 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yn",
+       "text": "Apply for Appointed Positions here:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yo",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yq",
+       "text": "https://www.icfconnect.net/about-icf/volunteers/form-for-appointed-positions-on-icf-board/",
+       "marks": [
+        "kkk4yp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ys",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yt",
+       "text": "Looking Ahead:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yu",
+       "text": " The new leadership team will officially take office immediately following the conclusion of the 13th International Camping Congress (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yv",
+       "text": "#ICC2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yw",
+       "text": ") in China this November.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yz",
+       "text": "Please join us in congratulating our incoming Board members! 🥂⛺",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4z3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ELECTIONS-SOCIAL-MEDIA-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4z5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4z6",
+       "text": "#InternationalCampingFellowship #ICFConnect #CampProfessional #Leadership #ICC2026 #ThanksToCamp",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-elections-2026-results/"
+}

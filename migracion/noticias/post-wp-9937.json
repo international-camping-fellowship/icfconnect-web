@@ -1,0 +1,1172 @@
+{
+ "_id": "post-wp-9937",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC2026 Supporting Activities | ICC Talk Vol. 1"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc2026-supporting-activities-1"
+ },
+ "publishedAt": "2026-02-05T10:28:44Z",
+ "categories": [
+  "events",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/ICC2026-SUPPORTING-ACTIVITIES-BANNER-3.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICC2026 Supporting Activities | ICC Talk Vol. 1 Camp and Diversified Development – Exploring the Global World of Skiing Get ready to experience one of the most influential global gatherings in camp education and youth development. The 13th International Camping Congress (ICC2026) will take place…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk5mv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5mw",
+       "text": "ICC2026 Supporting Activities | ICC Talk Vol. 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5my",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5mz",
+       "text": "Camp and Diversified Development – Exploring the Global World of Skiing",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5n1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5n2",
+       "text": "Get ready to experience one of the most influential global gatherings in camp education and youth development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5n4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5n5",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5n6",
+       "text": "13th International Camping Congress (ICC2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5n7",
+       "text": " will take place from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5n8",
+       "text": "November 6–10, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5n9",
+       "text": ", at the spectacular ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5na",
+       "text": "Thaiwoo Ski Resort Town",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nb",
+       "text": ", a world-class venue that hosted events during the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nc",
+       "text": "Beijing 2022 Winter Olympics",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nd",
+       "text": ". Set against the breathtaking backdrop of China’s premier winter sports destination, ICC2026 promises to inspire, connect, and shape the future of camp education worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5nf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ng",
+       "text": "Organized by the China Camp Education Alliance (CCEA) and endorsed by the International Camping Fellowship (ICF)—a globally respected network representing nearly ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nh",
+       "text": "5,000 members across more than 90 countries and regions",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ni",
+       "text": "—ICC2026 stands as one of the most important platforms in the international camping and youth education industry. Often described as the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nj",
+       "text": "“Olympics of Camp Education,”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nk",
+       "text": " the congress brings together visionaries, educators, operators, and innovators who share a passion for empowering young people through outdoor learning.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5nm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5nn",
+       "text": "During a pre-conference visit in November 2025, ICF President ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5no",
+       "text": "Mr. Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5np",
+       "text": " highlighted the significance of the event:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5nt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5nu",
+       "text": "“ICF connects people who believe in the transformative power of camp education. ICC2026 in China marks a historic milestone for our global camp community.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5nx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ny",
+       "text": "Under the inspiring theme ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5nz",
+       "text": "“Global Campfire: Sharing Wisdom, Sparking Futures,”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o0",
+       "text": " ICC2026 will welcome leading organizations from over ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o1",
+       "text": "30 countries",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o2",
+       "text": " and gather more than ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o3",
+       "text": "2,000 global industry leaders",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o4",
+       "text": ", driving new international collaboration and accelerating innovation within China’s rapidly expanding ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o5",
+       "text": "RMB 400 billion camp education market",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5o6",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5o8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5o9",
+       "text": "Where Innovation Meets Global Camp Excellence",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ob",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5oc",
+       "text": "Since its founding in Canada in 1983, the International Camping Congress has traveled across 11 countries, becoming the world’s premier platform for advancing camp education, industry development, and international cooperation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5oe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5of",
+       "text": "ICC2026 will spotlight the future of camp education through six dynamic themes, including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5oh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5oi",
+       "text": "Camps and Technology",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ok",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ol",
+       "text": "Camps and Industrial Economy",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5on",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5oo",
+       "text": "Camps and Diversified Development",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5oq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5or",
+       "text": "Participants will experience a rich and immersive program featuring keynote speeches, interactive forums, industry exhibitions, and exclusive site visits designed to spark ideas and create meaningful partnerships.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ot",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ou",
+       "text": "In addition, ICC2026 supporting activities—such as the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ov",
+       "text": "Torchbearer Program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ow",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5ox",
+       "text": "Thematic Seminars",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5oy",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5oz",
+       "text": "Camp Visits",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5p0",
+       "text": "—will provide valuable opportunities for professional development, knowledge sharing, and cross-cultural exchange. Through both online and in-person workshops, participants will gain global insights into youth education trends, camp operations, management strategies, and future market opportunities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5p2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5p3",
+       "text": "Unlocking Youth Potential Through Winter Camp Experiences",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5p5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5p6",
+       "text": "Winter camps are rapidly becoming one of the most exciting and impactful youth education trends worldwide. Ice and snow sports offer far more than recreation—they foster resilience, independence, teamwork, and a deep connection with nature.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5p8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5p9",
+       "text": "In recent years, China has actively promoted winter youth programs, with regions such as ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5pa",
+       "text": "Jilin, Xinjiang, and Inner Mongolia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5pb",
+       "text": " launching innovative ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5pc",
+       "text": "“Ice and Snow Holiday”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5pd",
+       "text": " initiatives. These programs encourage students to step beyond traditional classroom learning and embrace outdoor experiences, while also fueling strong growth in family winter tourism.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5pf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5pg",
+       "text": "As global demand for winter camp programs continues to rise, ICC Talk Vol. 1 will explore the key opportunities and challenges facing organizations entering this exciting sector.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5pi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5pj",
+       "text": "Explore New Opportunities in Global Ski Camp Development",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5pl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5pm",
+       "text": "This exclusive exchange forum will bring together internationally renowned experts and industry pioneers to address critical questions shaping the future of winter camp development, including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5po",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5pp",
+       "text": "How can organizations design world-class ice and snow study tours?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5pr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5ps",
+       "text": "What defines a high-quality professional ski training partnership?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5pu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5pv",
+       "text": "How can domestic ski camps successfully expand into international markets?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5px",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5py",
+       "text": "How can ski resort operators diversify programs and build sustainable, year-round business models?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5q0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5q1",
+       "text": "Participants will also have the opportunity to join the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5q2",
+       "text": "Torchbearer Program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5q3",
+       "text": ", strengthening industry connections and helping promote camp education development across China and beyond.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5q5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5q6",
+       "text": "Event Details",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5q8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5q9",
+       "text": "📅 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qa",
+       "text": "Date:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qb",
+       "text": " February 6, 2026\n 🕐 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qe",
+       "text": "Time:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qf",
+       "text": " 13:30 – 17:30\n 📍 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qi",
+       "text": "Location:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5qj",
+       "text": " Thaiwoo Ski Resort (ICC2026 Official Venue)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ql",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5qm",
+       "text": "Featured International Participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5qo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5qp",
+       "text": "WSSV Vienna Ski & Snowboard Association (Austria)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5qr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5qs",
+       "text": "STYLE ELITE New Zealand Ski Academy",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5qu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5qv",
+       "text": "CSIA/CASI – Canadian Ski and Snowboard Instructors Alliance",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5qx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5qy",
+       "text": "Leading winter camp organizations and outdoor clubs",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5r0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5r1",
+       "text": "Featured Forum Highlights",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5r3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5r4",
+       "text": "ICC2026 Camp and Diversified Development Exchange Forum",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5r6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5r7",
+       "text": "Enlightening the World – Shaping the Future of Camping",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5rb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/Bernhard-Ratschiller-EN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5rd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5re",
+       "text": "🎤 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5rf",
+       "text": "Bernhard Ratschiller",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5rg",
+       "text": "\n Director & Asian Region Head Coach, WSSV Vienna Ski & Snowboard Academy\n Discover Austria’s world-leading skiing heritage and successful strategies for localizing youth ski training programs in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5rn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/Li-Xiaofei-EN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5rp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5rq",
+       "text": "🎤 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5rr",
+       "text": "Li Xiaofei",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5rs",
+       "text": "\n Founder & Head Coach, STYLE ELITE New Zealand Ski Academy\n Explore New Zealand’s internationally recognized youth ski education system and innovative outdoor camp management approaches.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5rz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/Fu-Xinlong-EN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5s1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5s2",
+       "text": "🎤 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5s3",
+       "text": "Fu Xinlong",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5s4",
+       "text": "\n ICP Operations Partner, CSIA/CASI China Region\n Gain valuable insights into Canada’s skiing industry development and the remarkable growth of youth snowboarding in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5s9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5sa",
+       "text": "🎤 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5sb",
+       "text": "Alex Wang",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5sc",
+       "text": "\n Thaiwoo Camp Sustainable Development Expert\n Learn how winter camps drive family tourism and transform Thaiwoo into a thriving year-round destination resort.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5sh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5si",
+       "text": "Join the Conversation — Live and Online",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5sk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5sl",
+       "text": "The event will be broadcast live across multiple platforms, allowing global audiences to participate and engage:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5sn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5so",
+       "text": "TikTok: Thaiwoo Ski Resort",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5sq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5sr",
+       "text": "WeChat Video Channel: ICC 2026 & CCEA",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5st",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5su",
+       "text": "Global Media Reach",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5sw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5sx",
+       "text": "ICC2026 promotion will reach more than ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5sy",
+       "text": "100 domestic and international media channels",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5sz",
+       "text": ", showcasing the future of youth development through professional ice and snow sports training.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5t1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5t2",
+       "text": "Be Part of the Future of Camp Education",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5t4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5t5",
+       "text": "ICC2026 is more than a conference—it is a global movement connecting passionate educators, industry leaders, and innovators dedicated to shaping the next generation through camp experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5t7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5t8",
+       "text": "Join us at Thaiwoo Ski Resort and help ignite the global campfire that will inspire the future of youth development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk5ta",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk5tc",
+       "_type": "link",
+       "href": "https://jsj.top/f/Z6R9UW"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk5tb",
+       "text": "Registration Form for Pre-Conference Activities of ICC2026: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk5td",
+       "text": "https://jsj.top/f/Z6R9UW",
+       "marks": [
+        "kkk5tc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk5th",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/02/SUPPORTING-ACTIVITIES-QR.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc2026-supporting-activities-1/"
+}

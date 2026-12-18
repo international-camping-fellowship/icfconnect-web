@@ -1,0 +1,203 @@
+{
+ "_id": "post-wp-7425",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – November 2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "presidents-remarks-nov-2023"
+ },
+ "publishedAt": "2023-11-13T12:31:29Z",
+ "categories": [
+  "icf-news",
+  "president"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/presidents-remarks-NOV_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear Members of the International Camping Fellowship, I hope this newsletter finds you well as we reflect on the recent events and achievements within our community. It is with a heavy heart that I share the news of the passing of a true pioneer and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkcki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkckj",
+       "text": "Dear Members of the International Camping Fellowship,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkckn",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/11/Fahri-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkckp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkckq",
+       "text": "I hope this newsletter finds you well as we reflect on the recent events and achievements within our community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcks",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkckt",
+       "text": "It is with a heavy heart that I share the news of the passing of a true pioneer and legendary supporter of the international camping movement, Chuck Ackenbom. His contributions have left an indelible mark on our organization, and his legacy will be remembered with great admiration.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkckv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkckw",
+       "text": "Despite the somber note of this announcement, I am pleased to report that our recent congress in Spain was a tremendous success. The spirit of camaraderie, shared knowledge, and passion for camping that permeated the event was a fitting tribute to Chuck’s memory. We will continue to honor his legacy by carrying forward the torch he so passionately lit.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcky",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkckz",
+       "text": "Looking ahead, we are excited about the prospect of the International Camping Congress (ICC) in 2026. The ICC Selection Team is hard at work, evaluating potential hosting countries. We encourage interested parties to read the congress bid details in this newsletter and consider submitting their bids by December 15th, 2023. The committee will diligently review all submissions and announce the next hosting country by mid-January 2024.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcl1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcl2",
+       "text": "In the spirit of continuous learning, the ICF Academy is gearing up for a new episode that will delve into the valuable lessons learned from ICC 2023. Stay tuned for insightful discussions and perspectives that will further enrich our understanding of best practices in the camping world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcl4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcl5",
+       "text": "As we navigate these times of change and remembrance, let us stay united and committed to the principles that Chuck Ackenbom so fervently championed. Together, we can ensure that the international camping movement thrives and evolves, leaving a lasting impact on future generations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcl7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcl8",
+       "text": "Thank you for your dedication and passion for the International Camping Fellowship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcld",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcle",
+       "text": "Warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkclg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkclh",
+       "text": "Fahrettin (Fahri) Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkclj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkclk",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/presidents-remarks-nov-2023/"
+}

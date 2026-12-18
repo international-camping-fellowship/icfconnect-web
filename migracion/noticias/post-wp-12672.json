@@ -1,0 +1,650 @@
+{
+ "_id": "post-wp-12672",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC China – November 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-china-nov-2026"
+ },
+ "publishedAt": "2026-09-18T16:49:11Z",
+ "categories": [
+  "icdc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ICDC-CHINA-2026-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "“You Run a Great Camp. Now Master World-Class Camp Leadership.” Transform your operational standards, manage risk with global precision, and connect with an international network of camp leaders. What is the ICDC? Developed and certified by the International Camping Fellowship (ICF), the International Camp Directors…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk23r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk23s",
+       "text": "“You Run a Great Camp. Now Master World-Class Camp Leadership.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk23u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk23v",
+       "text": "Transform your operational standards, manage risk with global precision, and connect with an international network of camp leaders.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk23x",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk23y",
+       "text": "What is the ICDC?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk240",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk241",
+       "text": "Developed and certified by the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk242",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk243",
+       "text": ", the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk244",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk245",
+       "text": " is the gold standard for camp managers, directors, and outdoor youth program leaders. Hosted across more than 10 countries with over 1,000 alumni, this intensive 5-day course bridges real-world operational challenges with international best practices.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk247",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk248",
+       "text": "Why Should You Attend in Thaiwoo, China?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24b",
+       "text": "Whether you run a day camp, an outdoor adventure center, or a seasonal residential camp, ICDC provides the ultimate operational playbook:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24e",
+       "text": "🎓 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24f",
+       "text": "17 Core Operational Modules:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24g",
+       "text": " Dive deep into site safety, risk assessments, HR and staffing models, aquatic and high-ropes standards, asset management, catering regulations, and long-term business sustainability.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24j",
+       "text": "🌐 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24k",
+       "text": "5 Global Perspectives, 1 Unmatched Faculty:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24l",
+       "text": " Learn side-by-side with an elite team of international industry leaders:",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24o",
+       "text": "Andrew McGuckian",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24p",
+       "text": " (Australia)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24s",
+       "text": "Dr. Simon Sambrano",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24t",
+       "text": " (Venezuela)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk24w",
+       "text": "Juan Mario Gutierrez",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk24x",
+       "text": " (Colombia)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk24z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk250",
+       "text": "Ruth Feng",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk251",
+       "text": " (China)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk253",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk254",
+       "text": "Tennant Kiu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk255",
+       "text": " (Singapore)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk257",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk258",
+       "text": "🗣️ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk259",
+       "text": "Fully Bilingual Experience:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25a",
+       "text": " Delivered concurrently in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25b",
+       "text": "English and Chinese",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25c",
+       "text": " to foster deep cross-cultural collaboration and learning.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk25e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk25f",
+       "text": "🏕️ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25g",
+       "text": "Immersive Camp Atmosphere:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25h",
+       "text": " Experience hands-on simulations, interactive case studies, and collaborative peer learning in a true “camp-like” setting at Thaiwoo Town.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk25j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk25k",
+       "text": "🤝 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25l",
+       "text": "Global Alumni Community:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25m",
+       "text": " Earn an official ICF-certified credential and join a global network of camp professionals sharing resources, partnerships, and insights for life.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk25o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk25p",
+       "text": "Key Program Details:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk25r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk25s",
+       "text": "📅 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25t",
+       "text": "Dates:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25u",
+       "text": " November 2–6, 2026",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk25w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk25x",
+       "text": "📍 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25y",
+       "text": "Location:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk25z",
+       "text": " Thaiwoo Town, China ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk260",
+       "text": "(Held as a pre-congress event for the 13th International Camping Congress)",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk262",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk263",
+       "text": "🌍 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk264",
+       "text": "Languages:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk265",
+       "text": " English & Chinese",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk267",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk268",
+       "text": "🏆 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk269",
+       "text": "Certification:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk26a",
+       "text": " Official ICF International Camp Director Certificate",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk26c",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26d",
+       "text": "Ready to elevate your camp’s standards and join a global leadership network?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk26f",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk26j",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26g",
+       "text": "🔗 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk26h",
+       "text": "Learn more & Apply:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk26i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk26k",
+       "text": "https://icc2026china.org/programs/training",
+       "marks": [
+        "kkk26j"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk26m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk26n",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/09/ICC2026-SOCIAL-MEDIA-POSTS.mp4?_=1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk26o",
+       "text": "▶ Video",
+       "marks": [
+        "kkk26n"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-china-nov-2026/"
+}

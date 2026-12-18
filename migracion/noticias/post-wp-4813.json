@@ -1,0 +1,224 @@
+{
+ "_id": "post-wp-4813",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Australian Camps Association National Conference April 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "australian-camps-association-national-conference-2021"
+ },
+ "publishedAt": "2021-04-26T19:10:50Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/FINAL-WEBSITE-HEADER-6.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Australian Camps Association recently ran its first face to face Conference since pre-COVID times and it was a resounding success. It brought together camp managers and their staff for two days of PD and socializing, focusing on the theme of ‘Recharge’. We aimed to…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkj3u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/ACA2021_Day1_AM-1718.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkj3y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/ACA2021_Day1_PM-3826.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj43",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj44",
+       "text": "The Australian Camps Association recently ran its first face to face Conference since pre-COVID times and it was a resounding success. It brought together camp managers and their staff for two days of PD and socializing, focusing on the theme of ‘Recharge’. We aimed to push some positive energy back to our members, who, like many of you, suffered financially, physically and emotionally during 2020.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj46",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj47",
+       "text": "Australian camps are now back up and running across the country, with very high demand from schools and all types of community groups – all of whom see camps as the best way to reconnect with their friends, class mates and schools. The downside is that Australian camps remain understaffed and have had little time to recruit, train and induct staff teams going into the current busy period – just a different form of stress, but at least we are back at work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj49",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4a",
+       "text": "Our Conference presenters spoke on topics related to looking after yourself and your staff teams, being optimistic, improving accessibility for people living with a disability and for older people, accreditation and strategic planning. We were also delighted to hook up with Tom Rosenberg from the American Camps Association via Zoom, and to hear from ICF President Fahrettin Gozet via video message.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4d",
+       "text": "With best wishes to our friends and colleagues in the camp sector around the world,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4g",
+       "text": "submitted by Pete Griffiths",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj4k",
+       "_type": "link",
+       "href": "https://www.facebook.com/australiancampsassociation/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4j",
+       "text": "CEO, the ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj4l",
+       "text": "Australian Camps Association",
+       "marks": [
+        "em",
+        "kkkj4k"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4n",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj4p",
+       "_type": "link",
+       "href": "https://www.facebook.com/NatalieFinneyPhotography/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4o",
+       "text": "All photographs are from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkj4q",
+       "text": "Natalie Finney Photography",
+       "marks": [
+        "kkkj4p"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4t",
+       "text": "ACA 2021 National Conference Highlights Reel:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkj4w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkj4x",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkj4y",
+       "text": "▶ Video",
+       "marks": [
+        "kkkj4x"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/australian-camps-association-national-conference-2021/"
+}

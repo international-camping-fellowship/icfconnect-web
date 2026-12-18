@@ -1,0 +1,1119 @@
+{
+ "_id": "post-wp-7624",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S4 E3: Camp Staff Training Ideas"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s4-e3-staff-training"
+ },
+ "publishedAt": "2024-01-24T12:27:54Z",
+ "categories": [
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/S4-E3-website-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S4 E3: Camp Staff Training Ideas December 12, 2023 Session description: Join ICF Academy for a live episode where we will be discussing various ideas for camp staff training. Our panelists will share their expertise and insights on effective training methods, creating engaging…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbsp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbsq",
+       "text": "ICF Academy S4 E3: Camp Staff Training Ideas",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbss",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbst",
+       "text": "December 12, 2023",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbsv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbsw",
+       "text": "Session description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbsy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbsz",
+       "text": "Join ICF Academy for a live episode where we will be discussing various ideas for camp staff training. Our panelists will share their expertise and insights on effective training methods, creating engaging training sessions, and building a strong team culture. Whether you’re a seasoned camp director or a new staff member, you won’t want to miss this informative and interactive discussion. Tune in and get ready to take your camp staff training to the next level!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbt1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbt2",
+       "text": "Speakers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbt4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbt5",
+       "text": "Simón Sambrano P-G, Iguanas Outdoor Education, Venezuela",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbt7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbt8",
+       "text": "Topic:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbt9",
+       "text": " Gen Z and power transition. Evolving structures to effectively work with a new generation of leaders",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbtb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtc",
+       "text": "Tomás López V., Campamento Esperanza, México",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbte",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtf",
+       "text": "Topic:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbtg",
+       "text": " I hear u, I see u, I’m here: Socioemotional management for staff at camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbti",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtj",
+       "text": "Alexandra Borja & Cristian Díaz Gifra, La Granja Ability Training Center, Spain",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbtl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtm",
+       "text": "Topic:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbtn",
+       "text": " Emotional Autonomy. La Granja Method and the 5 emotional competencies",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbtp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtq",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbts",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbtt",
+       "text": "Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbtw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbtx",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbty",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbtx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbu0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbu1",
+       "text": "Did you like this episode? Support ICF and ICF Academy with an amount of your choice here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbu5",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/01/KO-FI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbu7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbu8",
+       "_type": "link",
+       "href": "https://ko-fi.com/icfacademy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbu9",
+       "text": "https://ko-fi.com/icfacademy",
+       "marks": [
+        "kkkbu8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbub",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbuc",
+       "text": "Contributions are placed in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbud",
+       "text": "ICF Butterfly Fund",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbue",
+       "text": " and are used for ongoing ICF initiatives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbuj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbuk",
+       "text": "Some statistics:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbum",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbun",
+       "text": "80 participants joined for the live episode, from 15 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbup",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbuq",
+       "text": "Belgium, Canada, China, Greece, Japan, Malaysia, Mexico, Nigeria, Russia, Spain, Switzerland, Turkey, United States, Venezuela, Vietnam.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbut",
+       "text": "The mean participation time was 80 minutes out of a total of 120 minutes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbuv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbuw",
+       "text": "Highlights from the chat",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbuy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbuz",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2024/01/S4-E3-CHAT-HIGHLIGHTS.mp4?_=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbv0",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbuz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbv1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbv2",
+       "text": "Links mentioned in the video:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbv4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbv5",
+       "_type": "link",
+       "href": "https://youtu.be/rHt-5-RyrJk?si=aAq_ioX9-Luzlrhg"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbv6",
+       "text": "https://youtu.be/rHt-5-RyrJk?si=aAq_ioX9-Luzlrhg",
+       "marks": [
+        "kkkbv5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbv8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbva",
+       "_type": "link",
+       "href": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq&img_index=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbv9",
+       "text": "Washington post Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbvb",
+       "text": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq&img_index=2",
+       "marks": [
+        "kkkbva"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbvd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbve",
+       "_type": "link",
+       "href": "https://youtu.be/RtvqZtojfzo?si=cqW9FPNcMbgat1wG"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbvf",
+       "text": "https://youtu.be/RtvqZtojfzo?si=cqW9FPNcMbgat1wG",
+       "marks": [
+        "kkkbve"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbvh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbvi",
+       "_type": "link",
+       "href": "https://revistas.um.es/rie/article/view/405721/285351"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbvj",
+       "text": "https://revistas.um.es/rie/article/view/405721/285351",
+       "marks": [
+        "kkkbvi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbvl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbvm",
+       "_type": "link",
+       "href": "https://www.globallearningpartners.com/wp-content/uploads/2021/05/Dialogue-Education-a-Learning-Centered-Pedagogy.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbvn",
+       "text": "https://www.globallearningpartners.com/wp-content/uploads/2021/05/Dialogue-Education-a-Learning-Centered-Pedagogy.pdf",
+       "marks": [
+        "kkkbvm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbvp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbvq",
+       "_type": "link",
+       "href": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbvr",
+       "text": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq",
+       "marks": [
+        "kkkbvq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbvt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbvu",
+       "_type": "link",
+       "href": "https://www.lse.ac.uk/study-at-lse/online-learning/insights/how-to-become-a-transformational-leader"
+      },
+      {
+       "_key": "kkkbvx",
+       "_type": "link",
+       "href": "https://www.lse.ac.uk/study-at-lse/online-learning/insights/how-to-become-a-transformational-leader"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbvv",
+       "text": "How to Become a Transformational Leader | LSE Online",
+       "marks": [
+        "kkkbvu"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbvw",
+       "text": " : ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbvy",
+       "text": "https://www.lse.ac.uk/study-at-lse/online-learning/insights/how-to-become-a-transformational-leader",
+       "marks": [
+        "kkkbvx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbw0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbw1",
+       "_type": "link",
+       "href": "https://hbr.org/2021/05/4-actions-transformational-leaders-take"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbw2",
+       "text": "4 Actions Transformational Leaders Take",
+       "marks": [
+        "kkkbw1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbw3",
+       "text": "; https://hbr.org/2021/05/4-actions-transformational-leaders-take",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbw5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbw6",
+       "_type": "link",
+       "href": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-the-gen-z-equation"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbw7",
+       "text": "Five Fifty: Solving for Gen Z in the workplace | McKinsey",
+       "marks": [
+        "kkkbw6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbw8",
+       "text": ": https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-the-gen-z-equation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwa",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbwb",
+       "_type": "link",
+       "href": "https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-gen-z"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbwc",
+       "text": "What is Gen Z? | McKinsey",
+       "marks": [
+        "kkkbwb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbwd",
+       "text": ": https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-gen-z",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbwg",
+       "_type": "link",
+       "href": "https://youtu.be/rHt-5-RyrJk?si=aAq_ioX9-Luzlrhg"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbwh",
+       "text": "https://youtu.be/rHt-5-RyrJk?si=aAq_ioX9-Luzlrhg",
+       "marks": [
+        "kkkbwg"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbwk",
+       "_type": "link",
+       "href": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq&img_index=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbwl",
+       "text": "https://www.instagram.com/p/C2a-6f7O92e/?igsh=cm9ncnkwZnltdWlq&img_index=2",
+       "marks": [
+        "kkkbwk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbwo",
+       "text": "ICF LINKS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbws",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbwr",
+       "text": "To become an ICF member or to renew your membership go to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbwt",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkbws"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbwv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbwx",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbww",
+       "text": "For ICF membership questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbwy",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkbwx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbx0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbx1",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbx2",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbx4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbx5",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbx6",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbx8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbx9",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbxa",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxd",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbxe",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxh",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbxi",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxl",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbxp",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxo",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbxq",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkbxp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbxu",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxt",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbxv",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkbxu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbxx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbxz",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbxy",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkby0",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkbxz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkby2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkby4",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkby3",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkby5",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkby4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbya",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbyc",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkbyf",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbyb",
+       "text": "#campprofessionals #lifelongtrainig #genz #campstaff #stafftrainig #protips #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #thankstocamp #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbyd",
+       "text": "#womenincamping",
+       "marks": [
+        "kkkbyc"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbye",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbyg",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkkbyf"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s4-e3-staff-training/"
+}

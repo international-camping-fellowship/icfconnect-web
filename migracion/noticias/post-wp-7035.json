@@ -1,0 +1,118 @@
+{
+ "_id": "post-wp-7035",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Northern Artek"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "northern-artek"
+ },
+ "publishedAt": "2023-04-21T16:51:36Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/artek_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The public examination of the activities of the Northern Artek Central Educational Center’s children’s recreation organizations was recognized as the best of the 34 participating regions. They are a regional center working to create a system of children’s recreation in the Arkhangelsk region. They carry…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkdto",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdtp",
+       "text": "The public examination of the activities of the Northern Artek Central Educational Center’s children’s recreation organizations was recognized as the best of the 34 participating regions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdtt",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/04/artek-post.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdtv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdtw",
+       "text": "They are a regional center working to create a system of children’s recreation in the Arkhangelsk region. They carry out several activities, including a day camp for children, stationary activities, and tent camping. The Center’s staff actively interacts with the best representatives of children’s recreation and health organizations, learning and sharing their experience, – Natalia Tsyvareva, director of the Severny Artek Children’s Recreation Center, announced in a report commemorating the organization’s tenth anniversary.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdtz",
+       "text": "According to the director, plans for future development have already been laid out: the infrastructure of the children’s country camp “Severny Artek” is being modernized, allowing for the organization of summer vacations for 500 children per shift and 350 year-round. Conditions for recreation and health improvement of children with disabilities and children with disabilities are being created. The variety of recreation programs offered by the institution is growing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdu1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdu2",
+       "text": "The founder and partners came to congratulate the staff of the “Northern Artek” Children’s Recreation Center, who wished the organization well and success in its work. Igor Skubenko, the Arkhangelsk region’s Minister of Labor, Employment, and Social Development, emphasized that the institution has serious prospects for further development, and that it is necessary not to stop there, but to jointly implement the goals set. The Ministry of Education honored the staff of the Children’s Recreation Center “Severny Artek” for their accomplishments.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdu4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdu5",
+       "text": "The vocal studios “Milara” and “Territory of Stars” performed beautiful songs for the event’s guests. Natalia Tsyvareva, Director of the Children’s Recreation Center “Northern Artek,” thanked the organization’s partners and staff for their fruitful collaboration.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/northern-artek/"
+}

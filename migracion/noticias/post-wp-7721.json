@@ -1,0 +1,315 @@
+{
+ "_id": "post-wp-7721",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – March 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-march-2024"
+ },
+ "publishedAt": "2024-03-04T09:03:35Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/President-remarks-march-24-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear Colleagues, As we welcome the blossoming beauty of spring in the northern hemisphere, I extend warm greetings to all members of the International Camping Fellowship. May this season of renewal bring inspiration and energy as we gear up for the exciting summer ahead. We…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbk9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbka",
+       "text": "Dear Colleagues,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbkc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkd",
+       "text": "As we welcome the blossoming beauty of spring in the northern hemisphere, I extend warm greetings to all members of the International Camping Fellowship. May this season of renewal bring inspiration and energy as we gear up for the exciting summer ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbkh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/03/President-remarks-march-24.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbkj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkk",
+       "text": "We have many great news to share with you:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbkm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkn",
+       "text": "Awards Nominations Open: Celebrate Excellence in Camping",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbkp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkq",
+       "text": "We are thrilled to announce that nominations for the prestigious ICF Awards are now open. Visit our website to learn more about the categories and submit your deserving nominees. Let’s shine a spotlight on the outstanding individuals and organizations that contribute to the growth and development of camping worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbks",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkt",
+       "text": "ICF Academy S4 E4: Camp Staff Recruitment and Retention",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbkv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkw",
+       "text": "In the latest episode of the ICF Academy, we delve into the crucial aspects of camp staff recruitment and retention. Tune in to gain valuable insights and enhance your camp’s workforce strategies. Your camp’s success starts with a dedicated and motivated team.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbky",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbkz",
+       "text": "Global Presence: ICF at International Events",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbl1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbl2",
+       "text": "We are proud to announce our active participation in international events. The ICF was present at the ACA National Conference in the USA, OCA in Canada, and CCEA and ICE Conferences in China. The 2nd China Russia Forum is also underway, fostering collaboration and exchange between two vibrant camping communities. We believe in the power of global connections and shared experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbl4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbl5",
+       "text": "Welcome “Learning Experience” – ICF’s New Business Affiliate",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbl7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbl8",
+       "text": "We are delighted to introduce our new business affiliate, Learning Experience. Their commitment to supporting the camping community aligns with our mission, and we look forward to a fruitful collaboration. Explore the possibilities that this partnership brings and stay tuned for exciting opportunities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbla",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblb",
+       "text": "Congratulations to the Mexican Camp Association and Canadian Camps Association",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbld",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkble",
+       "text": "A heartfelt congratulations to both of them on the success of their annual congress. We applaud their dedication to advancing camping initiatives and creating a positive impact on the camping landscape in their countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkblg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblh",
+       "text": "ICF Training Workshop in Mongolia: Sharing Knowledge and Building Connections",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkblj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblk",
+       "text": "We are excited to announce an upcoming training workshop in Mongolia. Join us as we share valuable knowledge and build connections with fellow camp enthusiasts. Stay tuned for more details on this enriching opportunity.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkblm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbln",
+       "text": "As we embrace the changing seasons and navigate the challenges and triumphs of camping, let us remember the shared passion that unites us all. Wishing you a productive and joyful spring as we prepare for a summer filled with memorable camp experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkblp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblq",
+       "text": "Warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbls",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblt",
+       "text": "Fahri Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkblv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkblw",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-march-2024/"
+}

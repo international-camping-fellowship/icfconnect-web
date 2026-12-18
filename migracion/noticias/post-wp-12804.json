@@ -1,0 +1,364 @@
+{
+ "_id": "post-wp-12804",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "CMIT Summer 2026: Connecting Camp Leaders Across the Globe"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "cmit-summer-2026"
+ },
+ "publishedAt": "2026-08-31T16:35:35Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/CMIT.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As Summer 2026 comes to a close, Robin Hood Camp is reflecting on a milestone season defined by global connection and cultural exchange. Celebrating their 20th anniversary this year, they marked two decades of leadership in international youth programming by expanding their flagship initiative: the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2d9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2da",
+       "text": "As Summer 2026 comes to a close, Robin Hood Camp is reflecting on a milestone season defined by global connection and cultural exchange. Celebrating their 20th anniversary this year, they marked two decades of leadership in international youth programming by expanding their flagship initiative: the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2db",
+       "text": "Camp Management Internship Training Program (CMIT)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2dc",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2de",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2df",
+       "text": "Now in its second successful year, CMIT reflects Robin Hood Camp’s core mission to build a global network of outstanding camp leaders. Fully sponsored by Robin Hood Camp—covering international flights, medical insurance, local transfers, educational modules, accommodation, daily meals, and a Moscow sightseeing tour—the program brings international directors and camp leaders to live and work alongside us for full two-week sessions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2dh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2di",
+       "text": "Each morning begins with professional seminars where the program directors and international interns explore key topics in camp management, operational strategy, and youth leadership. Throughout the day, interns dive straight into camp operations: shadowing daily routines, introducing popular games from their home countries, leading cultural workshops, and joining evening events, hikes, and campfires. They don’t just visit—they become an integral part of the Robin Hood team.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2dk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2dl",
+       "text": "This summer, CMIT’s cross-cultural spirit culminated in their 20th-anniversary celebration. Inspired by camp lore, they welcomed carnival ambassadors from Brazil, Uruguay, Colombia, and Mexico to collect the “artifacts of the natural elements” and unlock the missing fifth element: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2dm",
+       "text": "Friendship",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2dn",
+       "text": "—between campers, between camps, and across nations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2dr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ds",
+       "text": "“The carnival was a truly joyful experience. From leading a Mexican cooking class to performing throughout the event, the atmosphere was filled with energy. The organization at Robin Hood Camp was outstanding, and we are sincerely grateful for the opportunity to share our Mexican culture.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2dw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2dx",
+       "text": "—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2dz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2e0",
+       "text": "Luis Angel Guzman Jaimes",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2e2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2e3",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2e5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2e6",
+       "text": "Cetia Ti Campamentos, Mexico (CMIT Participant)",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ea",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2eb",
+       "text": "“This summer I took part in two carnivals. When our friends from Uruguay visited, I carried one of the program flags and danced in a flash mob! I also attended the session alongside trainees from Mexico. I’m so happy my favorite camp runs such a cool international program!”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ef",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2eg",
+       "text": "—",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ej",
+       "text": "Dima Skvortsov (16)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2el",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2em",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2eo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ep",
+       "text": "Robin Hood Camper",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2es",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2et",
+       "text": "In an unpredictable world, Robin Hood Camp remains dedicated to expanding these international bridges. Looking ahead to Summer 2027, they are already preparing to host CMIT participants from China, Mongolia, and Venezuela, and are actively seeking new partner camps and organizations to connect with.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ev",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ew",
+       "text": "To continue these global conversations, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ex",
+       "text": "11 members of the Robin Hood Camp team will be attending the International Camping Congress (ICC) in China this November.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ey",
+       "text": " They look forward to meeting fellow international leaders and building future partnerships!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2f0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2f1",
+       "text": "Prepared by Xenia Bejenar",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2f3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2f4",
+       "text": "International Programs Director for ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2f5",
+       "text": "Robin Hood Camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2f9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/CMIT.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/cmit-summer-2026/"
+}

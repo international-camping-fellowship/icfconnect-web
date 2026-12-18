@@ -1,0 +1,292 @@
+{
+ "_id": "post-wp-8220",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Tetsuo Sakai"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "tetsuo-sakai"
+ },
+ "publishedAt": "2024-08-10T12:03:56Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/SAKAI-banner_page-0002.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "03/09/1925 – 04/08/2024 On August 4, 2024, Professor Tetsuo Sakai passed away just short of his 99th birthday, ending a life of service to others and, particularly, to youth of Japan. In 1950, he began a long and distinguished career with the YMCA of Japan…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkaf3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaf4",
+       "text": "03/09/1925 – 04/08/2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaf6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaf7",
+       "text": "On August 4, 2024, Professor Tetsuo Sakai passed away just short of his 99th birthday, ending a life of service to others and, particularly, to youth of Japan. In 1950, he began a long and distinguished career with the YMCA of Japan. He directed YMCA Camp Anan in its earliest years and went on to Chair both the Osaka Camp Association and the National Camping Association of Japan.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkafb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkafc",
+       "text": "In associated work, Tetsuo Sakai was a professor at the National Institute of Fitness and Sports in Kanoya, Osaka University of Health and Science and Shoei Junior College in Kobe. He inspired many young leaders to pursue a similar life of service to youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkafe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaff",
+       "text": "The ICF Community remembers Professor Sakai’s leadership, professionalism and warmth as the Honorary Chair of the Fifth International Camping Congress held in Tokyo, Japan in 2000. In addition, he was presented the ICF Abbott Fenn Druzhba Award in 2008.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkafh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkafi",
+       "text": "A life well-lived leaves a legacy as it inspires and ripples through the lives of others.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkafq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkafv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkafw",
+       "text": "Bill Bowker and Tetsuo Sakai share a few gifts and jokes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkag3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkag8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkag9",
+       "text": "ICF Board meetings were held in Japan in the year prior to the Congress",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkagg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkagl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkagm",
+       "text": "Professor Sakai led a delegation to the American Camp Association Conference to promote ICC 2000",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkagt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkagy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkagz",
+       "text": "ICC 2000",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkah6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkahb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkahc",
+       "text": "ICC 2000 Steering Committee and ICF Board members met in 1999 to prepare.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkahj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaho",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkahp",
+       "text": "Professor Sakai addresses the ICF Board in preparation for ICC 2000",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkahw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkai1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkai2",
+       "text": "ICC 2000 Chair Tetsuo Sakai and ICF Chair Jack Pearse",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkai9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/15-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaie",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaif",
+       "text": "ICC 2000 committee and ICF Board in Congress jackets",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaim",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/08/9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkair",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkais",
+       "text": "ACA 2000 Conference gathering to promote ICC 2000. Amongst others pictured here are now former ICF Board members John Jorgenson, Chuck Ackenbom, Dick Chamberlain, Jane McCutcheon, Linda Pulliam, Armand Ball, Jack Pearse, Valery Kostin, Tetsuo Sakai, Sachiko Tanaka and Fumio Morooka",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/tetsuo-sakai/"
+}

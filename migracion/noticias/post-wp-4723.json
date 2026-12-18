@@ -1,0 +1,172 @@
+{
+ "_id": "post-wp-4723",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Interview on the TV channel “Tyumensky Vremya”"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "interview-march-2021"
+ },
+ "publishedAt": "2021-04-13T16:25:00Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/INTERVIEW-MARCH-2021-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "On March 22nd, 2021, ICF President Fahrettin Gozet and ICF Past President Valery Kostin took part in the filming of the TV show “Interview” on the TV channel “Tyumensky Vremya”. In a conversation with Olga Solonitsyna, they talked about the activities of the International Camping…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjhx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjhy",
+       "text": "On March 22nd, 2021, ICF President Fahrettin Gozet and ICF Past President Valery Kostin took part in the filming of the TV show “Interview” on the TV channel “Tyumensky Vremya”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkji2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkji3",
+       "text": "In a conversation with Olga Solonitsyna, they talked about the activities of the International Camping Fellowship, about the situation in camps around the world after a year of the pandemic, about the history of cooperation between Russian camps in the camp movement, about the system of organizing children’s recreation in the Tyumen region and much more.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkji5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkji7",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=1ObexFbi5xA"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkji6",
+       "text": "Part 1: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkji8",
+       "text": "https://www.youtube.com/watch?v=1ObexFbi5xA",
+       "marks": [
+        "kkkji7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjib",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkjic",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjid",
+       "text": "▶ Video",
+       "marks": [
+        "kkkjic"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjii",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkjik",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=JXZtgrSWmMM"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjij",
+       "text": "Part 2: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjil",
+       "text": "https://www.youtube.com/watch?v=JXZtgrSWmMM",
+       "marks": [
+        "kkkjik"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjio",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkjip",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjiq",
+       "text": "▶ Video",
+       "marks": [
+        "kkkjip"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/interview-march-2021/"
+}

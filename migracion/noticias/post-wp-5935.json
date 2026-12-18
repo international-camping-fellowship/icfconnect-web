@@ -1,0 +1,360 @@
+{
+ "_id": "post-wp-5935",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Taller Anual de Campamentos 2022 – TAC 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "taller-anual-de-campamentos-2022-tac-2022"
+ },
+ "publishedAt": "2022-01-25T16:20:38Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/TAC-WEBSITE-BANNER-4.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Date: Saturday, 19th February, 2022 Time: 7:30 am to 8:00 pm Venue: Camp Los Huizaches, San Miguel de Allende, Guanajuato. Registration and info: https://www.campamentosdemexico.com/tac2022/ TAC 2022 is designed by camps for camps. Staff, counselors, coordinators and directors from across Mexico meet to share experiences and knowledge,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfvo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfvp",
+       "text": "Date: Saturday, 19th February, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfvr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfvs",
+       "text": "Time: 7:30 am to 8:00 pm",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfvu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfvv",
+       "text": "Venue: Camp Los Huizaches, San Miguel de Allende, Guanajuato.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfvx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfvz",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com/tac2022/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfvy",
+       "text": "Registration and info: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfw0",
+       "text": "https://www.campamentosdemexico.com/tac2022/",
+       "marks": [
+        "kkkfvz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfw4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/TAC-POST-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfw8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/TAC-prices.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwe",
+       "text": "TAC 2022 is designed by camps for camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwh",
+       "text": "Staff, counselors, coordinators and directors from across Mexico meet to share experiences and knowledge, with the aim of strengthening our community and together to guide the industry of Organized Camps towards professionalism.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwk",
+       "text": "It is a training, networking and fellowship day to reconnect with the purpose of returning to the face-to-face camps stronger and more united in our commitment – a day to learn, play, have fun and share. Wear your camp shirt proudly and celebrate camp!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwn",
+       "text": "The event is open to the public, professionals, directors, coordinators and staff of organized camps and outdoor education across Mexico. International delegates and participation are welcomed. Please join us.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwq",
+       "text": "We can return to our camps convinced of the benefits of enjoying freedom and safe activity outdoors. We can take the time together to ask ourselves:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfww",
+       "text": "What footprint do I want to leave?",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfwy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfwz",
+       "text": "Why am I a camp counselor and involved in camp?",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfx1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfx2",
+       "text": "What do I wish to give to others",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfx4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfx5",
+       "text": "What will I gain myself?",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfx7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfx8",
+       "text": "How can I improve my ability to serve others and myself",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfxe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/LOGO-TAC-22-01.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfxi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/TAC-POST-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfxm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Logo-AMC.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfxu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfxw",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2022/01/TAC-2022-Talleres.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfxv",
+       "text": "More information here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfxx",
+       "text": "https://icfconnect.net/wp-content/uploads/2022/01/TAC-2022-Talleres.pdf",
+       "marks": [
+        "kkkfxw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfxz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfy1",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2022/01/TAC-Protocolo-COVID.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfy0",
+       "text": "Covid safety rules apply: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfy2",
+       "text": "https://icfconnect.net/wp-content/uploads/2022/01/TAC-Protocolo-COVID.pdf",
+       "marks": [
+        "kkkfy1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/taller-anual-de-campamentos-2022-tac-2022/"
+}

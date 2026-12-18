@@ -1,0 +1,290 @@
+{
+ "_id": "post-wp-7678",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mexican National Camp Congress 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexican-national-camp-congress-2024"
+ },
+ "publishedAt": "2024-02-28T18:18:58Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-WEBSITE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The National Camp Congress (CONCAMPS) hosted by the Mexican Camp Association: A Groundbreaking Event by Paola Camacho On February 10th 2024, the Mexican Camp Association made history by opening its doors to the general public for the first time during the National Camps Congress (CONCAMPS)…."
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbob",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkboc",
+       "text": "The National Camp Congress (CONCAMPS) hosted by the Mexican Camp Association: A Groundbreaking Event",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkboe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbof",
+       "text": "by Paola Camacho",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkboh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkboi",
+       "text": "On February 10th 2024, the Mexican Camp Association made history by opening its doors to the general public for the first time during the National Camps Congress (CONCAMPS). This groundbreaking event welcomed nearly 280 attendees and saw the participation of around 20 companies, all gathered with the common goal of enhancing their skills in organized camping through workshops, lectures, and hands-on activities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbok",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbol",
+       "text": "Congress as a hub",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbon",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkboo",
+       "text": "The congress was not just a meeting place but a vibrant learning hub where the latest in camping was on full display. Participants had the opportunity to delve into a wide range of topics designed to elevate the camping experience for both staff and attendees. Among the highlights were sessions on “The 5 Paths to Staff Happiness,” “Positive Leadership through Effective Communication,” and “Creating a Sense of Belonging, Permanence, and Closure within Organizations.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkboq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbor",
+       "text": "Themes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbot",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbou",
+       "text": "Leadership and personal growth were central themes, with talks on “Vision and Inspiration: The Superpowers of an Intentional Leader” and “The Nature as an Element of Wonder,” emphasizing the transformative power of well-led outdoor experiences. Furthermore, the congress tackled the importance of navigating neurodiversity in children within recreational settings, a testament to the evolving understanding of inclusive environments.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbow",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbox",
+       "text": "Innovation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkboz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbp0",
+       "text": "Innovation and creativity took center stage, offering new strategies for assertive communication and meeting needs effectively. “Camps as a Space for Personal Growth” and “Indicators for Measuring Staff Performance and Growth” provided attendees with practical tools for enhancing their programs.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbp2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbp3",
+       "text": "Emotional Intelligence",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbp5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbp6",
+       "text": "Moreover, the congress addressed emotional intelligence and leadership, the role of nature and adventure in life, and the art of giving and receiving positive feedback. It also explored the boundaries of emotional support, the impact of recreation on positive change, and effective communication techniques.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbp8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbp9",
+       "text": "One of the most inspiring aspects of CONCAMPS was its focus on conscious competition, recognizing one’s purpose and impact through camping. This theme resonated with many, highlighting the congress’s role in shaping the future of camping in Mexico.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbpb",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbpc",
+       "text": "A successful congress",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbpe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbpf",
+       "text": "As the first event of its kind to welcome the public, CONCAMPS has set a new standard for professional development in the camping industry. It has not only provided a platform for learning and growth but also fostered a community of leaders committed to enhancing the camping experience for everyone involved. The success of CONCAMPS underscores the Mexican Camp Association’s commitment to excellence and innovation in the field of organized camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbpj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-5-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbpn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-1-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbpr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-4-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbpy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-3-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbq2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-2-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbq6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/AMC-6-POST.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbqb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbqc",
+       "text": "#amc #graciasalcamp #thankstocamp",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexican-national-camp-congress-2024/"
+}

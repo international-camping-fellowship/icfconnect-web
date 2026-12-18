@@ -1,0 +1,583 @@
+{
+ "_id": "post-wp-9580",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "The Launch of the Congressional Camp Caucus"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "aca-camp-caucus"
+ },
+ "publishedAt": "2025-12-18T10:20:37Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/camp-caucus-banner.pdf"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "From Invisible to Essential: The Launch of the Congressional Camp Caucus   Twenty-six million kids. Twenty-one thousand camps. One million staff members. In the United States, the camp industry is a powerhouse of youth development, workforce training, and economic impact. Yet, for decades, this massive…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk66i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk66j",
+       "text": "From Invisible to Essential: The Launch of the Congressional Camp Caucus",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk66o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk66p",
+       "text": "Twenty-six million kids.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk66r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk66s",
+       "text": "Twenty-one thousand camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk66u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk66v",
+       "text": "One million staff members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk66z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/campcaucus.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk671",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk672",
+       "text": "In the United States, the camp industry is a powerhouse of youth development, workforce training, and economic impact. Yet, for decades, this massive field has lacked a formal, year-round seat at the table in Washington, D.C. While other industries have long-standing coalitions fighting for their interests, camp professionals have often found themselves on the outside looking in.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk674",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk675",
+       "text": "That is finally changing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk677",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk678",
+       "text": "The Missing Piece in Advocacy",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67b",
+       "text": "For years, advocacy for the camp industry has been largely reactive. We show up during a crisis, we hire lobbyists to play defense against threatening regulations, and we ask for help long after the need has peaked.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67e",
+       "text": "The cost of this invisibility is tangible. When the U.S. Congress allocates billions for childcare, mental health, or workforce development, camps are often an afterthought—despite the fact that half of all school-aged children spend their summers at camp. We are the “missing piece” in the policy conversations that shape the future of our youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67h",
+       "text": "“Camps are the Hack”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67k",
+       "text": "What many policymakers have yet to realize is that camps are the ultimate solution to modern challenges. While traditional education systems struggle to build character and resilience, camps achieve these outcomes in just a few weeks.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67n",
+       "text": "In a world increasingly shaped by AI, the “human” skills taught at camp—",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk67o",
+       "text": "leadership, empathy, independence, and creative problem-solving",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk67p",
+       "text": "—are more valuable than ever. We are incredibly efficient at producing the developmental outcomes that governments and foundations claim to prioritize. We just haven’t connected those dots for them—until now.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67s",
+       "text": "The Path Forward: A Formal Voice",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk67v",
+       "text": "This fall marks a historic shift. Efforts are currently underway to build the first formal ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk67w",
+       "text": "Congressional Camp Caucus",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk67x",
+       "text": " on Capitol Hill. The strategy is straightforward but transformative:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk67z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk680",
+       "text": "Identify Champions:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk681",
+       "text": " Finding members of Congress who understand the value of camp to serve as official advocates.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk683",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk684",
+       "text": "Educational Briefings:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk685",
+       "text": " Creating regular opportunities to educate lawmakers on the collective impact of the industry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk687",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk688",
+       "text": "Proactive Coalition:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk689",
+       "text": " Ensuring that when legislation regarding youth development or mental health emerges, camps are included from day one.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68c",
+       "text": "This isn’t just about defending against bad rules; it’s about claiming our place as an essential developmental experience and accessing the funding and support the field deserves.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68f",
+       "text": "A Global Movement Toward Unity",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68i",
+       "text": "While this movement is centered in the United States, its implications are global. It represents a shift from seeing camp as a “summer luxury” to recognizing it as a critical pillar of society.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68l",
+       "text": "The strength of this advocacy depends on a unified front. When 21,000 camps speak with one voice, they become impossible to ignore. For too long, we hoped people would notice the great work we do; now, we have a vehicle to make sure they do.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68q",
+       "text": "“The days of camps being invisible are over. But this only works if we do it together.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68t",
+       "text": "Scott Brody",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk68v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk68w",
+       "text": ", Co-Chair, ACA Government Relations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk691",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/scott-steve-dc.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk693",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk694",
+       "text": "Scott Brody, ACA’a Government Affairs co-chair, leads their efforts in DC.",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk696",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk697",
+       "text": "He was the ACA National Board Chair during the Covid crisis and led professionals and volunteers to help camps across America to re-open safely while securing an unprecedented level of financial support from Congress to help camps survive during this challenging time.",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk699",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69a",
+       "text": "He has been a camp director for 30 years, and is the Director Emeritus of Camps Kenwood & Evergreen, and owner of Everwood Day Camp and Camp Sewataro.",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk69c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69d",
+       "text": "Scott has dedicated his life to the power of camp, helping children grow into confident, capable, and connected adults while championing the cause of camp on a national stage.",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk69f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69g",
+       "text": "Want to see what ACA is sharing on the Hill?",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk69i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk69j",
+       "_type": "link",
+       "href": "https://aca.informz.net/aca/data/images/Congressional%20Camp%20Caucus%20Overview.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69k",
+       "text": "Download the Congressional Camp Caucus one-pager here.",
+       "marks": [
+        "kkk69j"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk69m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk69n",
+       "_type": "link",
+       "href": "https://www.acacamps.org/about/public-policy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69o",
+       "text": "https://www.acacamps.org/about/public-policy",
+       "marks": [
+        "kkk69n"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/aca-camp-caucus/"
+}

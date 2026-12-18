@@ -1,0 +1,804 @@
+{
+ "_id": "post-wp-9481",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC Shandong, China 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-shandong-china-2025"
+ },
+ "publishedAt": "2025-11-13T11:20:36Z",
+ "categories": [
+  "icdc",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-China-NOV-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Director Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk6tr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ts",
+       "text": "The International Camp Director Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6tu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6tv",
+       "text": "International Camp Director Course (ICDC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6tw",
+       "text": ": November 8 – 12, 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6tz",
+       "text": "Location",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6u0",
+       "text": ": G Camp, Weifang, Shandong, China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6u2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6u3",
+       "text": "ICDC Faculty",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6u4",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6u6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6u7",
+       "text": "Tennant Kiu (SGP)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6u9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ua",
+       "text": "Brendan Smith (AUS)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6uc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ud",
+       "text": "Simon Sambrano (VEN)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6uf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ug",
+       "text": "Feng Xinru (Ruth) 封歆茹 (CHN)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6uk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6um",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6un",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6uu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6uw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ux",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6v4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6v6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6v7",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6ve",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6vg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6vh",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6vo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6vq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6vr",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6vy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6w0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6w1",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6w8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6wa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6wb",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6wi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6wk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6wl",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6ws",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6wu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6wv",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6x2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6x4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6x5",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6xc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6xe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6xf",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6xm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6xo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6xp",
+       "text": "ICDC China Nov 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6xw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/11/ICDC-CHINA-NOV-25-13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6y1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6y2",
+       "text": "ICDC Attendees:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6y4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6y5",
+       "text": "No.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6y6",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6y7",
+       "text": "Name",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6y8",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6y9",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ya",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6yb",
+       "text": "Certificate Number",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6yd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ye",
+       "text": "1 · 夏静XIA Jing · CHN · No. CN20250320",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ym",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6yn",
+       "text": "2 · 周杨洋ZHOU Yangyang · CHN · No. CN20250321",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6yv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6yw",
+       "text": "3 · 刘洋LIU Yang · CHN · No. CN20250322",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6z4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6z5",
+       "text": "4 · 屈露露QU Lulu · CHN · No. CN20250323",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6zd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ze",
+       "text": "5 · 余青河YU Qinghe · CHN · No. CN20250324",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6zm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6zn",
+       "text": "6 · 李伟青LI Weiqing · CHN · No. CN20250325",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6zv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6zw",
+       "text": "7 · 任高敏REN Gaomin · CHN · No. CN20250326",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk704",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk705",
+       "text": "8 · 陈圆圆CHEN Yuanyuan · CHN · No. CN20250327",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk70d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk70e",
+       "text": "9 · 王永明WANG Yongming · CHN · No. CN20250328",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk70m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk70n",
+       "text": "10 · 袁嘉恒YUAN Jiaheng · CHN · No. CN20250329",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk70v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk70w",
+       "text": "11 · 周子轩ZHOU Zixuan · CHN · No. CN20250330",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk714",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk715",
+       "text": "12 · 张池ZHANG Chi · CHN · No. CN20250331",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk71d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk71e",
+       "text": "13 · 温常琦WEN Changqi · CHN · No. CN20250332",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk71m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk71n",
+       "text": "14 · 王晓莉WANG Xiaoli · CHN · No. CN20250333",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk71v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk71w",
+       "text": "15 · 陈杰飞CHEN Jiefei · CHN · No. CN20250334",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk724",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk725",
+       "text": "16 · 关飞飞GUAN Feifei · CHN · No. CN20250335",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72e",
+       "text": "17 · 曾禹慈TSENG Yu Tsu · TWN · No. CN20250336",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72n",
+       "text": "18 · 李超LI Chao · CHN · No. CN20250337",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72w",
+       "text": "19 · 朱龙军ZHU Longjun · CHN · No. CN20250338",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk734",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk735",
+       "text": "20 · 朱雅琪ZHU Yaqi · CHN · No. CN20250339",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73e",
+       "text": "21 · 郭思琦GUO Siqi · CHN · No. CN20250340",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-shandong-china-2025/"
+}

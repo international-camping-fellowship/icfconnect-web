@@ -1,0 +1,166 @@
+{
+ "_id": "post-wp-7089",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Sadness at Grammatico: Manolis Athitakis has passed away"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "manolis-athitakis"
+ },
+ "publishedAt": "2023-05-27T13:21:56Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/05/Athitakis-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Manolis Athitakis, whose name was associated with the well-known Sports Village Athitaki camps, located in Grammatiko, Attika, Greece, has passed away.   He has served as Vice President of the Greek Private Camp Association (PELK) for many years. Following is a statement issued by Sports…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkdis",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdit",
+       "text": "Manolis Athitakis, whose name was associated with the well-known Sports Village Athitaki camps, located in Grammatiko, Attika, Greece, has passed away.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdix",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/05/ATHITAKIS-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdiz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdj0",
+       "text": "Manolis Athitakis (third from right) had linked his name to the Ethnikos Heraklion soccer team.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdj5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdj6",
+       "text": "He has served as Vice President of the Greek Private Camp Association (PELK) for many years.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdj8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdj9",
+       "text": "Following is a statement issued by Sports Village Athitaki:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdjd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdje",
+       "text": "“The initiator and founder of the camp, Manolis Athitakis, is no longer with us. All these years, his burning desire and his only thought was the safety of children through the high quality of service provision. Your wife, your children and all your partners, we promise you that we will be worthy successors of your work. You will be with us forever.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdji",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdjj",
+       "text": "The family of Sports Village Athitaki",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdjm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdjn",
+       "text": "Relatives and friends said their last goodbyes on Wednesday, May 3 at 2:00 p.m. at Papagos Cemetery in Attika, Greece.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdjr",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/05/ATHITAKIS-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdjt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdju",
+       "text": "Sports Village Athitaki camps",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/manolis-athitakis/"
+}

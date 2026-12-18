@@ -1,0 +1,1193 @@
+{
+ "_id": "post-wp-9296",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S6E1 – Key Takeaways from the Australian Camps Association Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s6e1-key-takeaways-from-the-australian-camps-association-conference"
+ },
+ "publishedAt": "2025-10-14T10:41:10Z",
+ "categories": [
+  "association-news",
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/ICF-ACADEMY-S6E1-WEBSITE-BANNER_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Global Learnings: Key Takeaways from the Australian Camps Association Conference October 21/22, 2025 Episode Description We’re kicking things off with a deep dive into the Australian camp scene. This session is a must-attend for anyone interested in global camp trends, operational best practices, and lessons applicable…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7dh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7di",
+       "text": "Global Learnings: Key Takeaways from the Australian Camps Association Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dl",
+       "text": "October 21/22, 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7do",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7dp",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dq",
+       "text": "▶ Video",
+       "marks": [
+        "kkk7dp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ds",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dt",
+       "text": "Episode Description",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dw",
+       "text": "We’re kicking things off with a deep dive into the Australian camp scene. This session is a must-attend for anyone interested in global camp trends, operational best practices, and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7dx",
+       "text": "lessons applicable to camps around the world",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7dy",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7e0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7e1",
+       "text": "What You’ll Learn:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7e3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7e4",
+       "text": "Leading Forward: ACA’s Progress, Advocacy, and Vision for Camps in Australia",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7e5",
+       "text": ": Peter McDougall",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7e6",
+       "text": " (ACA CEO) will provide a comprehensive look at the latest updates from the Australian camp sector and share ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7e7",
+       "text": "key global takeaways",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7e8",
+       "text": " from their recent national conference. Peter will cover topics such as Government Relations & Advocacy, National Insurance Program, Census, Accreditation, Stakeholder Engagement, ACA Strategic Plan, Resource Support plus other related topics.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ea",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7eb",
+       "text": "Strengthening Standards: Accreditation, Bunks, Ropes & Operational Updates Across the Camps Sector",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ec",
+       "text": ": Dwight Hulme",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ed",
+       "text": " (ACA Membership and Partnerships Manager) will provide an update on a number of matters around sector standards and projects.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ef",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7eg",
+       "text": "The Gift of Feedback: How Leaders Build Culture Through Honest Conversations",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7eh",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ei",
+       "text": "Lizzy Pugh",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ej",
+       "text": " (Senior Manager Educational Delivery, The Outdoor Education Group)",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ek",
+       "text": ": ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7el",
+       "text": "Feedback can be scary! Its connotation is overwhelmingly negative. In her presentation, Lizzy asks us to “turn that around – how can we create a space that encourages positive and constructive feedback to be delivered in a non-contrived way”.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7en",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7eo",
+       "text": "Simultaneous translation in Spanish & Mandarin provided!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7es",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/2-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7eu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ev",
+       "text": "Facilitator: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ew",
+       "text": "Kate Taylor",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ey",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ez",
+       "text": "Kate Taylor",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7f0",
+       "text": " – Canada – Camp Consultant",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f3",
+       "text": "Along with two decades of experience in both private and non-profit camps, Kate also brings over a decade working in graphic design, and will bring creativity and trustworthy experience to your projects. Her heart lies in creating inclusive and welcoming camp communities where staff and campers thrive. She advocates for the recognition and acceptance of neurodiversity, and has made it her mission to break down the barriers that often hinder true community building within camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f6",
+       "text": "Kate believes in the power of continuous education and being an active member of the global camp community. She has been a speaker at the Women in Camp Summit (WICS), the YMCA Canada Camps Kindred Conference, and the International Camp Congress, she is a member of the WICS leadership team and she volunteers with the International Camping Fellowship (ICF) with the #ThanksToCamp movement and ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7fa",
+       "_type": "link",
+       "href": "mailto:kate@stephanerichard.ca"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f9",
+       "text": "Contact her at: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7fb",
+       "text": "kate@stephanerichard.ca",
+       "marks": [
+        "kkk7fa"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fh",
+       "text": "Speakers: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7fi",
+       "text": "Peter McDougall – CEO, Australian Camps Association, Dwight Hulme – Membership and Partnerships Manager, Australian Camps Association, Lizzy Pugh – Senior Manager Educational Delivery, The Outdoor Education Group",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7fm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/3-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fp",
+       "text": "Peter McDougall – CEO, Australian Camps Association",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fs",
+       "text": "Leading Forward: ACA’s Progress, Advocacy, and Vision for Camps in Australia",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fv",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7fw",
+       "text": " With almost three years as CEO of the Australian Camps Association (ACA), Peter’s presentation will highlight the key take outs from the recently completed ACA Conference, and an update on the challenges and opportunities that Australian Camps face and how ACA has been working to advocate, support and assist all ACA Members and all camps within Australia. Peter will cover topics such as Government Relations & Advocacy, National Insurance Program, Census, Accreditation, Stakeholder Engagement, ACA Strategic Plan, Resource Support plus other related topics.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fz",
+       "text": "BIO: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7g0",
+       "text": "Peter is a strategic and people-focused leader dedicated to ensuring camps continue to thrive across Australia. Since joining the Australian Camps Association (ACA) as Chief Executive Officer in early 2023, he has led national efforts to strengthen the sector through advocacy, government engagement, accreditation, insurance, and research initiatives such as the ACA Census.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7g2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7g3",
+       "text": "With more than two decades of leadership in community and organizational development, Peter has previously held CEO and senior management roles with AFL Victoria and the Northern Football Netball League. In these positions, he worked closely with boards, government agencies, and stakeholders to enhance governance, strengthen operations, and build resilient organizations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7g5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7g6",
+       "text": "Guided by a values-driven approach, Peter continues to advance the ACA Strategic Plan and promote transparency, teamwork, and continuous improvement across the outdoor sector.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7gb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ge",
+       "text": "Dwight Hulme – Membership and Partnerships Manager, Australian Camps Association",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gh",
+       "text": "Strengthening Standards: Accreditation, Bunks, Ropes & Operational Updates Across the Camps Sector",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gk",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7gl",
+       "text": "Dwight’s presentation will provide an update on a number of matters around sector standards and projects.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7go",
+       "text": "BIO: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7gp",
+       "text": "Dwight Hulme is the Manager of Memberships and Preferred Suppliers at the Australian Camps Association, where he works closely with members and industry partners to help strengthen and support the camps and outdoor sector across Australia. Before stepping into this role, Dwight gained hands-on experience as Camp Manager at Stringybark Lodge, and earlier as Centre Manager and senior coach at Skylark Sports Gymnastics Centre. He also spent several years at Gymnastics Victoria, coordinating participation programs and managing events, volunteers, and stakeholder engagement. Drawing on a background in outdoor education, business and event management, Dwight enjoys practical problem-solving and collaborating with people who share a belief in the value of camps as places for connection, learning and growth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7gu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/5-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gx",
+       "text": "Lizzy Pugh – Senior Manager Educational Delivery, The Outdoor Education Group",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7h0",
+       "text": "The Gift of Feedback: How Leaders Build Culture Through Honest Conversations",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7h2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7h3",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7h4",
+       "text": "Feedback can be scary! Its connotation is overwhelmingly negative. In her presentation, Lizzy asks us to “turn that around – how can we create a space that encourages positive and constructive feedback to be delivered in a non-contrived way”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7h6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7h7",
+       "text": "BIO: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7h8",
+       "text": "Lizzy is an educator and facilitator. With 17 years of experience in Outdoor Education, Lizzy brings both depth and heart to every program she leads. She began her journey in the U.S. camp world, where she discovered that every activity – no matter how small – can be a powerful conduit for learning and growth. Lizzy is a dedicated people leader known for her energy, insight, and uncanny ability to run a game at the drop of a hat. When she’s not facilitating team development or shaping the next generation of outdoor educators, she’s busy wrangling two energetic toddlers – adding “chief negotiator” to her impressive skill set.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hc",
+       "text": "A special “Thank you!” to Lucy and Robert for all their help with translations of the slides and the live interpretations in Spanish and Mandarin!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7he",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hf",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hi",
+       "text": "47 participants joined for the live episode, from 15 countries (Australia, Belgium, Canada, China, Ecuador, Greece, Japan, Mexico, Mongolia, Peru, Portugal, Türkiye, Uruguay, USA, Venezuela).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/1-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/2-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/2-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/3-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7ho",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/3-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/5-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/5-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7ht",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/6-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/7-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/1-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hy",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7i0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7i2",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7i1",
+       "text": "Australian Camps Association: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7i3",
+       "text": "https://auscamps.asn.au/",
+       "marks": [
+        "kkk7i2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7i5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7i7",
+       "_type": "link",
+       "href": "https://shorturl.at/TuMa3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7i6",
+       "text": "Sign up to the ICF newsletter to receive the recording of this session, as well as the next ICF Newsletter! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7i8",
+       "text": "https://shorturl.at/TuMa3",
+       "marks": [
+        "kkk7i7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ia",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7ic",
+       "_type": "link",
+       "href": "https://shorturl.at/Fg00m"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ib",
+       "text": "Find the September 2025 ICF newsletter here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7id",
+       "text": "https://shorturl.at/Fg00m",
+       "marks": [
+        "kkk7ic"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7if",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7ih",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ig",
+       "text": "Support ICF by becoming a member! Start or renew your membership here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ii",
+       "text": "https://www.icfconnect.net/membership/icf-online-membership-application-form/",
+       "marks": [
+        "kkk7ih"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ik",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7im",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/internationalcampingcongress"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7il",
+       "text": "International Camping Congress Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7in",
+       "text": "https://www.facebook.com/groups/internationalcampingcongress",
+       "marks": [
+        "kkk7im"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ip",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7ir",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7iq",
+       "text": "Subscribe to the ICF YouTube channel to be notified when new videos are uploaded:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7is",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkk7ir"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7iu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7iv",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7iw",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7iy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7iz",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j0",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7j2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7j4",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkk7j7",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkk7ja",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkk7jd",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkk7jg",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkk7jj",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkk7jm",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7j3",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j5",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkk7j4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j6",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j8",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkk7j7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j9",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jb",
+       "text": "#icfconnect",
+       "marks": [
+        "kkk7ja"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jc",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7je",
+       "text": "#icfacademy",
+       "marks": [
+        "kkk7jd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jf",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jh",
+       "text": "#icfnews",
+       "marks": [
+        "kkk7jg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ji",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jk",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkk7jj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jl",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jn",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkk7jm"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s6e1-key-takeaways-from-the-australian-camps-association-conference/"
+}

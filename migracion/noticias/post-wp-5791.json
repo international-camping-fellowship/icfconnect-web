@@ -1,0 +1,276 @@
+{
+ "_id": "post-wp-5791",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – January 2022"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-january-2022"
+ },
+ "publishedAt": "2022-01-06T15:50:03Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/Presidents-remarks-banner-Jan-2022.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Hello 2022, Our hearts are full of good hope for a healthy and peaceful year. We are all ready for a great summer with full capacity and we will succeed in the summer of 2022. In December we had two successful ICF Academy meetings with…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgas",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgat",
+       "text": "Hello 2022,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgav",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgaw",
+       "text": "Our hearts are full of good hope for a healthy and peaceful year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgay",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgaz",
+       "text": "We are all ready for a great summer with full capacity and we will succeed in the summer of 2022.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgb2",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/Fahri.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgb4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgb6",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w/videos"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgb5",
+       "text": "In December we had two successful ICF Academy meetings with participation from 25 countries. In the first meeting experts, academic professors spoke about how to understand Gen Z. Second one was a surprise session and only the members from several countries of Gen Z spoke. They expressed themselves amazing and gave us lots of good messages. I highly recommend to everyone to watch the video in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgb7",
+       "text": "ICF youtube channel",
+       "marks": [
+        "kkkgb6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgb8",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgba",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbb",
+       "text": "On Jan 18th ICF Academy will focus on Innovation At Camp and on Feb 22nd we will discuss Marketing The Camp with speakers from other industries than camp. Don’t miss either of them!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgbd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbe",
+       "text": "I would like to use this message as an opportunity to thank the volunteer team of ICF Academy. Dr. Gwynn Powell, Gabriel Raill, Alexia Sideri, Dr. Simon Sambrano and many more of camp people carried the ICF Academy to a higher place than we expected.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgbg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbh",
+       "text": "The Australian Camps Association has a new CEO and the Mexican Camps Association has a new President. ICF wishes good success to Rod Thomson and Jessica Lajud Moreno on their new roles. I believe that these new friends will help improve the relationships between our associations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgbj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbk",
+       "text": "Camp conferences continue and directors keep working hard. Russian camp leaders will gather in Tyumen in January and the American Camp Association is having their national conference in Portland in February. We are excited to hear about these conferences and look forward to sharing the outcomes in our next ICF newsletter.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgbm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgbo",
+       "_type": "link",
+       "href": "https://www.instagram.com/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkkgbr",
+       "_type": "link",
+       "href": "https://www.facebook.com/InternationalCampingFellowship"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbn",
+       "text": "Friends in camps, please share your news with us and we share them with the rest of the World. Being global is our strenght. And of course, don’t forget to follow us on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgbp",
+       "text": "instagram",
+       "marks": [
+        "kkkgbo"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgbq",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgbs",
+       "text": "facebook",
+       "marks": [
+        "kkkgbr"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgbt",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgbv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbw",
+       "text": "Best,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgby",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgbz",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgc1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgc2",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-january-2022/"
+}

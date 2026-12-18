@@ -1,0 +1,973 @@
+{
+ "_id": "post-wp-12778",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Amplifying Deaf Voices in Outdoor Education: Insights from IOERC11"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "amplifying-deaf-voices-in-outdoor-education-insights-from-ioerc11"
+ },
+ "publishedAt": "2026-06-27T13:22:24Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IOERC11-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The 11th International Outdoor Education Research Conference (IOERC11) took place at the Norwegian School of Sport Sciences in Oslo from June 22–26, 2026. Bringing together 350 researchers and practitioners from countries across the globe—including Norway, Japan, Canada, the UK, the US, Sweden, Finland, Iceland, Germany,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2t1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2t4",
+       "_type": "link",
+       "href": "https://www.nih.no/english/about/news-events/events/2026/ioerc/index.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2t2",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t3",
+       "text": "11th International Outdoor Education Research Conference (",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t5",
+       "text": "IOERC11",
+       "marks": [
+        "strong",
+        "kkk2t4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t6",
+       "text": ")",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t7",
+       "text": " took place at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t8",
+       "text": "Norwegian School of Sport Sciences",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t9",
+       "text": " in Oslo from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ta",
+       "text": "June 22–26, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2tb",
+       "text": ". Bringing together 350 researchers and practitioners from countries across the globe—including Norway, Japan, Canada, the UK, the US, Sweden, Finland, Iceland, Germany, Singapore, and Hong Kong—the conference hosted roughly 250 presentations over four dynamic days.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2td",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2te",
+       "text": "IOERC provides a dedicated platform to share research findings, build global networks, and forge actionable pathways toward a more environmentally sustainable and socially just society through outdoor teaching and learning. The event emphasized nature-based education and community action. Demand was so high that local accommodations and university dormitories quickly filled to capacity, leading organizers to set up a vibrant tent village on-site.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2tg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2th",
+       "text": "Among the key contributors was ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ti",
+       "text": "ICF Board Member Masako Harigaya",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2tj",
+       "text": " (Deaf Adventure Fellowship / university physical education instructor in Tokyo), who presented her research on page 108 of the conference proceedings:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2tn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2to",
+       "text": "“The fascination of outdoor activities for deaf and hard-of-hearing junior high students who experienced winter outdoor activities: an analysis of interviews conducted in sign language”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2tt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Fascination-for-Deaf-Children_IOERC2026-COVER_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2tv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2tw",
+       "text": "Background & Study Design",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2tz",
+       "text": "Opportunities for children with disabilities to participate in nature-based programs remain limited, and academic research in this area is sparse. Addressing this gap, Masako Harigaya organized winter outdoor camps in Japan to examine how deaf and hard-of-hearing youth experience, perceive, and describe nature.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2u1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2u2",
+       "text": "Understanding Hearing Impairments & Terminology",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2u4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2u5",
+       "text": "Deaf:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2u6",
+       "text": " Refers to individuals who identify as members of the Deaf community—a culture defined by its unique identity and reliance on sign language as a primary mode of communication.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2u8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2u9",
+       "text": "Hard-of-Hearing:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ua",
+       "text": " Refers to individuals who primarily use communication methods other than sign language, such as spoken language, lip-reading, and assistive devices like hearing aids or cochlear implants (often used in conjunction with sign language).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2uc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ud",
+       "text": "Interview Methodology",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2uf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ug",
+       "text": "To overcome the limitations of written Japanese questionnaires—which may not fully capture the nuanced expressions of native signers—the study employed ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2uh",
+       "text": "deaf staff members to conduct face-to-face interviews directly in sign language",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ui",
+       "text": " immediately following winter forest hikes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2uk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ul",
+       "text": "Over two consecutive winter camps, 15 junior high school participants shared their thoughts on snow activities (sledding, building snow structures) and snowshoe/telemark ski hikes through forested mountain environments.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2un",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2uo",
+       "text": "Key Findings & Student Insights",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2uq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ur",
+       "text": "The Fascination of the Outdoors",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ut",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2uu",
+       "text": "Participants expressed deep enthusiasm for novel experiences outside urban environments:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2uw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ux",
+       "text": "First-Time Challenges & Growth:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2uy",
+       "text": " Interviewee A noted, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2uz",
+       "text": "“It was so much fun to try something I’d never done before… I was tired at first, but it got more and more enjoyable, and I was really happy that I could reach the finish line.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2v1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2v2",
+       "text": "Creative Problem-Solving:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2v3",
+       "text": " Interviewee B highlighted building a snow dome (mounding snow and digging out the center over two hours): ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2v4",
+       "text": "“I was really moved… I’m glad I could also put some thought into making it.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2v6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2v7",
+       "text": "Escaping City Limits:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2v8",
+       "text": " Interviewee D reflected, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2v9",
+       "text": "“Kids don’t get many chances to touch nature nowadays. Opportunities like this, where deaf children can experience nature, are especially valuable.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vc",
+       "text": "High Sensory Perception & Detail Orientation",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ve",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vf",
+       "text": "Deaf and hard-of-hearing youth demonstrated remarkable visual attention and detail-oriented observation:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vi",
+       "text": "Vivid Scenery Descriptions:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vj",
+       "text": " Students noted subtle environmental shifts, such as how snow accumulation along riverbanks made streams look narrower, or how the absence of summer leaves exposed wide views of the sky.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vm",
+       "text": "Wildlife & Animal Tracks:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vn",
+       "text": " Interviewees picked up on fine nuances—distinguishing whether tracks belonged to a fox, rabbit, or squirrel based on footprint size and spacing (e.g., recognizing the gait of a rabbit kicking its hind legs).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vq",
+       "text": "Expressive Sensory Vocabulary:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vr",
+       "text": " Interviewees used vivid sign expressions translated as ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vs",
+       "text": "“glistening”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vt",
+       "text": " (sunlight reflecting off a frozen pond), ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vu",
+       "text": "“fluttering”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vv",
+       "text": " (snow falling from branches), and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vw",
+       "text": "“sticky”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vx",
+       "text": " (tree resin protecting bark in winter).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2w0",
+       "text": "Summary of Research Conclusions",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2w2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2w3",
+       "text": "Conclusion Area",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2w4",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2w5",
+       "text": "Core Insights",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2w7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2w8",
+       "text": "Personal Growth & Novelty",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2w9",
+       "text": " · Outdoor activities broaden children’s horizons, build confidence through first-time achievements, and offer unique urban-escape experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wd",
+       "text": "Absence of Social Mentions",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2we",
+       "text": " · Interestingly, none of the participants cited “working with friends” as a main attraction. This aligns with Harigaya’s summer camp research, where individual connection to nature and personal challenge took center stage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wi",
+       "text": "Emotional Connection",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2wj",
+       "text": " · Winter forests serve as a peaceful, “cozy” space that evokes deep wonder and offers relief from urban stress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wn",
+       "text": "Visual Dominance",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2wo",
+       "text": " · Deaf and hard-of-hearing youth perceive nature with heightened visual awareness, storing detailed sensory impressions and describing environmental features with precision.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ws",
+       "text": "Looking Ahead: Building Bridges from China to Montreal",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wv",
+       "text": "Masako Harigaya’s research demonstrates that deaf and hard-of-hearing children absorb and learn from nature-based experiences even more deeply than educators initially anticipated. Moving forward, the Deaf Adventure Fellowship plans to continue exploring tailored teaching methodologies grounded in the cognitive characteristics and visual processing strengths of deaf learners.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wy",
+       "text": "Before the outdoor research community gathers in Canada, delegates will have the unique opportunity to hear directly from Masako and engage with groundbreaking global research in person. Masako Harigaya will be presenting her work at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2wz",
+       "text": "13th International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x0",
+       "text": " in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x1",
+       "text": "Thaiwoo, China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x2",
+       "text": ", taking place ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x3",
+       "text": "November 6–10, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x4",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2x6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2x8",
+       "_type": "link",
+       "href": "https://icc2026china.org/?utm_source=gemini"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2x7",
+       "text": "ICC 2026 brings together outdoor educators, camp directors, and researchers from around the world to share innovative practices, foster inclusive outdoor environments, and build international partnerships. To learn more about the program, register, and join Masako in shaping the future of inclusive camp education, visit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x9",
+       "text": "icc2026china.org",
+       "marks": [
+        "kkk2x8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2xa",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xd",
+       "text": "Following China, the global outdoor education community looks forward to continuing these crucial conversations at the next biennial gathering: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2xe",
+       "text": "IOERC 2028 in Montreal, Canada",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2xf",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2xj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/flyfoto_norges_idrettshogskole_september_2008_foto_terje_lochen.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2xn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IMG_8580.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2xr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IMG_8609.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2xy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IMG_8781.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2y2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IMG_9724.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2y6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Opening-Party.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2yd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Oslo-City-Hall.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2yh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Oslo-Fjord-Tour.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2yl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Oslo-Fjord-Tour2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ys",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Simon-the-Executive-Committee-Chair.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2yw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Susanna-from-Singapore.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2z0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Takakos-group_presentation.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2z7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Tent-Village.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/amplifying-deaf-voices-in-outdoor-education-insights-from-ioerc11/"
+}

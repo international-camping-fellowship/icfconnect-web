@@ -1,0 +1,1136 @@
+{
+ "_id": "post-wp-3788",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Conference Season in Russia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "camp-conference-season-in-russia"
+ },
+ "publishedAt": "2020-12-21T14:38:16Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Conference-in-Kazan-day-1-2-v2.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Russian Camp Professionals organized a series of annual and special conferences during the month of November and early December. Some were in-person events while others were virtual in nature. ICF President, Fahrettin Gözet, presented and participated in these events and as well as in some…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmfc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmfd",
+       "text": "Russian Camp Professionals organized a series of annual and special conferences during the month of November and early December. Some were in-person events while others were virtual in nature. ICF President, Fahrettin Gözet, presented and participated in these events and as well as in some of the associated meetings.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmff",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmfg",
+       "text": "Dates: November 26-27, 2020",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmfi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmfj",
+       "text": "Russian National Conference «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmfk",
+       "text": "Children’s Recreation of 2020-2021. New Forms and Practices",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmfl",
+       "text": "»",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmfn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmfp",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=Tc7mfphZuZ0"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmfo",
+       "text": "The conference summarized the general results of the COVID/health campaign in Russia and outlined the direction for the next year. Approximately 1200 people participate in this online event. Link to the live: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmfq",
+       "text": "https://www.youtube.com/watch?v=Tc7mfphZuZ0",
+       "marks": [
+        "kkkmfp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmfs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmft",
+       "text": "Dates: November 30 – December 3, 2020",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmfv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmfw",
+       "_type": "link",
+       "href": "https://icfconnect.net/events/2020-2/#1606253484141-c4c98c80-a98d"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmfx",
+       "text": "Inter-regional Conference of Children and Youth Recreation Organizers",
+       "marks": [
+        "kkkmfw"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmfy",
+       "text": " “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmfz",
+       "text": "Children’s Recreation: Results of 2020 and Prospects for 2021",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmg0",
+       "text": "“.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmg2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmg3",
+       "text": "Held at the recreational and educational complex “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmg4",
+       "text": "BAITIK",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmg5",
+       "text": "”, Kazan City, Republic of Tatarstan, Russia, the goal of the conference was to summarize the regional camp work in 2020 and determine the prospects for the future development of the system of recreational and therapeutic opportunities for children and young people. The conference was organized by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmg6",
+       "text": "Ministry of Youth Policy of the Republic of Tatarstan, Republican Center for Health Improvement, Recreation and Employment of Children and Youth “Summer” and “Center for Information Technologies in Education”",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmg8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmg9",
+       "text": "Special Guests and Key Presenters at the Conference included ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmga",
+       "text": "Marat Bariev",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmgb",
+       "text": " – Deputy of the State Duma of the Russian Federation, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmgc",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmgd",
+       "text": " – President of ICF, and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmge",
+       "text": "Leonid Protsenko",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmgf",
+       "text": " – Associate Director of Federal Center for Children and Youth Tourism and Local Studies. Key topics addressed were:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgi",
+       "text": "Award Presentations to Tatarstan Republic Camps",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgl",
+       "text": "Infrastructure and Experiential Review of Children’s Camps",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgo",
+       "text": "Comparison of camp stories in Russia and abroad",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgr",
+       "text": "Overview of ICF Camp Community;",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgu",
+       "text": "Specifics of Camp Work addressing the Crisis of COVID-19.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmgx",
+       "text": "Economic Issues of Camp Organization",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmgz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmh0",
+       "text": "Legal work in Camp",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmh2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmh3",
+       "text": "Psychological Support of Programs",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmh5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmh6",
+       "text": "Staff – Sources, Recruiting and Training",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmh8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmh9",
+       "text": "SMM Support of Camp Work",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhc",
+       "text": "Camp Software.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhe",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhf",
+       "text": "Dates: December 3-4, 2020",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhi",
+       "text": "IV International Conference in Russia: «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmhj",
+       "text": "Sociocultural, Psychological, Pedagogical, Organizational and Managerial Challenges in a Changing World",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmhk",
+       "text": "»",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhn",
+       "text": "This event was a free online conference offered by the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmho",
+       "text": "Federal Center for Children and Youth Tourism and Local Studies and Children’s Camp Development Fund in Russia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmhp",
+       "text": ". The goal of the conference was to summarize research and popularize best practices in the field of children’s recreation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhs",
+       "text": "ICF visits Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmhv",
+       "text": "ICF President Fahrettin Gözet presented a summary of COVID-19 conditions and regulations related to camps from various countries. He also participated in a panel discussion at the Interregional Conference of Children and Youth Recreation Organizers “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmhw",
+       "text": "Children’s Recreation: Results of 2020 and Prospects for 2021",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmhx",
+       "text": "” in Kazan,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmhz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmi0",
+       "text": "While in Russia, Fahrettin Gözet and ICF past-President, Valery Kostin participated in additional various meetings with Russian ICF Board members, camp organizers, camp association presidents and board members, as well as government officials. The trip also included study tours and visits to camps in the Samara and Tatarstan Regions. During the conference in Kazan they had great and friendly meetings with representatives of the Tyumen Camp Association (Larisa Shilova) and Oryol Camp Association (Marina Goryaynova).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmi3",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/image-1-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmi5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmi6",
+       "text": "Some highlights of this important couple of weeks were meetings with the following Russian Camp Leaders and Ministry Officials:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmi8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmi9",
+       "text": "MOSCOW",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmib",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmic",
+       "text": "DENIS GRIBOV – Deputy Minister of Education of Russian Federation",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmie",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmif",
+       "text": "NATALIA NAUMOVA – Director of the Department of the State Policy for Additional Education and Children Rest",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmih",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmii",
+       "text": "YANINA GOLUBEVA – Deputy Director of the Department of the State Policy for Additional Education and Children Rest",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmik",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmil",
+       "text": "SVETLANA FEOKTISTOVA – Deputy Director of the International Department",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmin",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmio",
+       "text": "NATALIA KOCHETKOVA – Head of the Division for Additional Education",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmiq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmir",
+       "text": "LEONID PROTSENKO – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmis",
+       "text": "Head of Federal Center for Children’s and Youth Tourism",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmiu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmiv",
+       "text": "GALINA SUKHOVEYKO – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmiw",
+       "text": "Executive Director of MOO-SDO (Interregional Public Association “Assistance to the Children’s Rest” with Board members ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmix",
+       "text": "Dmitry Eremeytsev, Taras Kononets, Ivan Ryabinin",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmiz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmj0",
+       "text": "ALEXANDER DZHEUS – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmj1",
+       "text": "Director of Russian Children’s Center Orlyonok, President of the National Camp Association",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmj3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmj4",
+       "text": "DMITRY SHPARO and VALERIY DOLGIKH – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmj5",
+       "text": "ICF Board Members",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmj7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmj8",
+       "text": "KAZAN",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmja",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjb",
+       "text": "DAMIR FATTAKHOV – Minister of Youth Affairs of Tatarstan Republic",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmje",
+       "text": "RINAT SADYKOV – Deputy Minister of Youth Affairs of Tatarstan Republic",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjh",
+       "text": "SVETLANA ZAKHAROVA – Tatarstan Republic Congress Woman",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjk",
+       "text": "IRINA VOLYNETS – Children’s Rights Representative in Tatarstan Republic",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjp",
+       "text": "VLADIMIR KUZMIN – Trade Union representative of Tatarstan Republic",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjs",
+       "text": "LARISA BIKMULLINA – Director of Camp Baitik.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmju",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjv",
+       "text": "RAIL MURATSHIN – Director of Republican Center for the Organization of Health, Recreation and Employment of Children and Adolescents “Summer»",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmjx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmjy",
+       "text": "KIRILL BORISOV – Director of Kazan City Center for the Organization of Health, Recreation and Employment of Children and Adolescents “YAL”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmk0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmk1",
+       "text": "RAMIL MINGULOV – Director of Youth Center “VOLGA”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmk3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmk4",
+       "text": "EVGENY VETROV – Director of “CHERNOMORETS” Center",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmk6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmk7",
+       "text": "DENIS DMITRIEV – Director of “KOSTYOR” Center",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmk9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmka",
+       "text": "SAMARA",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmkc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmkd",
+       "text": "MARAT ALYUSHEV – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmke",
+       "text": "President of Regional Camp Association “Samarskie Kanikuly”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmkg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmkh",
+       "text": "NATALIA SHAKHOVA – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmki",
+       "text": "Executive Director of Regional Camp Association “Samarskie Kanikuly”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmkm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Conference-in-Kazan-day-1-2-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmkq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-1-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmku",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-2-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmky",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-3-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkml5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-4-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkml9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-5.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmld",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-6.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmlh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-7.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmlo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-8.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmls",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-9.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmlw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-10.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmm0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-11.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmm7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-12.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmmb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-1-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmmf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/image-13.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/camp-conference-season-in-russia/"
+}

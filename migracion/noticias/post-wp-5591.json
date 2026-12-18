@@ -1,0 +1,435 @@
+{
+ "_id": "post-wp-5591",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Inside Down Under – Meet Rod Thomson, CEO of ACA AUS"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "inside-down-under"
+ },
+ "publishedAt": "2021-12-03T09:55:41Z",
+ "categories": [
+  "association-news",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/12/ICF-WEBSITE-BANNER-FINALLY_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Interview by Joel Thompson, Director at Edutourism Melbourne Pty Ltd, and ICF Board Member   Australian Camps Association CEO, Rod Thomson When did you take on the position as CEO and why the Australian Camping Sector? I started the role at the end of June…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgmq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgmr",
+       "text": "Interview by Joel Thompson, Director at Edutourism Melbourne Pty Ltd, and ICF Board Member",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgmw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgmx",
+       "text": "Australian Camps Association CEO, Rod Thomson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgn0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/12/Rod-Nov-2021.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgn2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgn3",
+       "text": "When did you take on the position as CEO and why the Australian Camping Sector?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgn5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgn7",
+       "_type": "link",
+       "href": "http://www.auscamps.asn.au/"
+      },
+      {
+       "_key": "kkkgnb",
+       "_type": "link",
+       "href": "http://www.peopleoutdoors.org.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgn6",
+       "text": "I started the role at the end of June 2021 after a number of years at Swinburne University. The ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgn8",
+       "text": "Australian Camps Association (ACA)",
+       "marks": [
+        "em",
+        "kkkgn7",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgn9",
+       "text": " ",
+       "marks": [
+        "em",
+        "kkkgn7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgna",
+       "text": "has a program called ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgnc",
+       "text": "People Outdoors",
+       "marks": [
+        "em",
+        "kkkgnb",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgnd",
+       "text": ". At People Outdoors, we provide camps and outdoor experiences for people living with disability. I have previous experience in the disability sector and the ACA’s vision of more people outdoors more often really spoke to me.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgnf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgng",
+       "text": "Describe the year of camping from your perspective?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgni",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgnj",
+       "text": "Tough! It’s been more like two years for the industry and less than six months for myself however, I’ve already seen how our camping industry is incredibly resilient. Here in Australia, we’ve had bushfires that created devastation to property and impacted some of the national park sites in which our members operate, this then caused air quality issues in other parts of the country all that impacted our members operations. COVID-19 has continued to play havoc across the country with lockdowns and varying government policy between states and territories causing business disruption, not to mention the huge financial impact for those members affected. Lockdowns meant that thousands of Australian Students have missed out on the opportunity to experience the benefits of camp. As I write (3/12/21) schools in New South Wales cannot attend camp due to COVID restrictions however, children in the same state could participate in scouts on the weekend and return to school. This is such a discrepancy with the rest of the country being able to school camps. We are speaking with Government on Members’ behalf to get this situation rectified.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgnl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgnm",
+       "text": "What are the challenges we face?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgno",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgnp",
+       "text": "Insurance",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgnq",
+       "text": " – a worldwide issue. Coupled with business disruption from COVID-19, access to insurance and significant price increases are really putting pressure on businesses here in Australia and I have no doubt it’ll be affecting camps across the",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgns",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgnt",
+       "text": "Staffing",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgnu",
+       "text": " – the camps and led outdoor activity workforce in Australia is largely casual With lockdowns in a number of states many staff had to look for work outside the industry. International staffing options are currently roadblocked with international border restrictions in force. Camps, those in Victoria and New South Wales in particular, are now faced with trying to recruit new staff along with many other industries in Australia.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgnw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgnx",
+       "text": "Availability",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgny",
+       "text": " – lockdowns have caused a backlog of bookings to be shifted which is limiting availability for new bookings across the 2022 will be a busy time for camps in Australia.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgo0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgo1",
+       "text": "What are 3 major focus areas of the ACA for the next 12-18 months?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgo3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgo4",
+       "text": "Supporting members as they get ‘back to business’ post COVID lockdowns and restrictions.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgo6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgo7",
+       "text": "Continue to advocate to government and strengthen relationships within government.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgo9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgoa",
+       "text": "Deliver opportunities for our members and the broader sector to engage and connect.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgoc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgod",
+       "text": "Some members of the ACA are also ICF members, how do you see the collaboration between the ACA and ICF growing?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgof",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgog",
+       "text": "The ACA will continue its relationship with the International Camping Fellowship, informing our members of any upcoming ICF events or news. I welcome the ICF Committee to contact me in situations where they deem a collaborative approach to be appropriate.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgoi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgoj",
+       "text": "After the longest lockdown in the world in VIC, and other states being affected by COVID, how are user groups (e.g., Schools, community groups, etc.) returning to camp and what is some general positive feedback circling?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgol",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgom",
+       "text": "Wonderfully! Schools and the general public want to go to camp and they want to participate in led outdoor activities. Our booking enquiry service has seen hundreds of enquiries from groups wanting to find venues. It’s really positive to see and we know our members will provide each group with great experiences and a wonderful opportunity for Australians to connect after periods (some extensive) of social isolation.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgoq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/12/ACA-indigenous_H_PEOPLE-OUTDOORS.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgos",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgot",
+       "_type": "link",
+       "href": "auscamps.asn.au"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgou",
+       "text": "Click here for the website of the ACA AUS",
+       "marks": [
+        "kkkgot"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/inside-down-under/"
+}

@@ -1,0 +1,430 @@
+{
+ "_id": "post-wp-9605",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "REMEMBERING ARMAND BALL"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "remembering-armand-ball"
+ },
+ "publishedAt": "2025-12-01T16:02:07Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/armand-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "REMEMBERING ARMAND BALL In the span of just a few weeks, the international camping community lost two pillars of the global camping movement who were both instrumental in the establishment of the International Camping Fellowship (ICF). We mourn the loss of Dick and Armand, while…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk69q",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69r",
+       "text": "REMEMBERING ARMAND BALL",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk69t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk69v",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/remembering-richard-chamberlain/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk69u",
+       "text": "In the span of just a few weeks, the international camping community lost two pillars of the global camping movement who were both instrumental in the establishment of the International Camping Fellowship (ICF). We mourn the loss of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk69w",
+       "text": "Dick",
+       "marks": [
+        "kkk69v"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk69x",
+       "text": " and Armand, while also celebrating and honouring their remarkable contributions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6a1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/armand-banner_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6a3",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6a4",
+       "text": "ARMAND BALL (1930 – 2025)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6a6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6a7",
+       "text": "Armand Ball passed away on November 15, 2025, at 95 years of age.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6a9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6aa",
+       "text": "An American original, Armand earned a Bachelor of Arts from Louisiana College in 1951, a Master of Religious Education from Southwestern Baptist Theological Seminary in 1953, and a Master of Science from George Williams College of Aurora University in 1960. Armand served as Royal Ambassador Director for the Indiana Women’s (Baptist) Missionary Union, directing their boys’ camps from 1953–1957; Program Director for the Woodlawn Boys’ Club in Chicago, Illinois, from 1957–1958; and Camp Director for the YMCA of Nashville, Tennessee, from 1958–1962. He later served as Director of the Camp Widjiwagan Branch of the St. Paul YMCA (Minnesota) from 1962–1974, and as Executive Vice President, then Chief Executive Officer, of the American Camping Association from 1974–1988, until his retirement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ac",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ad",
+       "text": "In 1988, Armand became a co-founder of ICF. Together, Armand and his wife, Beverly, wrote nine editions of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ae",
+       "text": "Basic Camp Management",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6af",
+       "text": ", a book translated into multiple languages. Recognized experts in the field, Armand and Beverly taught courses for camp directors in countries around the world for more than 40 years. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ag",
+       "text": "Basic Camp Management",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk6ah",
+       "text": " became the curriculum for the International Camp Directors Course (ICDC).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6aj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ak",
+       "text": "ICF Board Member Tennant Kiu remembers Armand:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ao",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6ap",
+       "text": "Armand’s wisdom, generosity, and lifelong dedication to the camp community have shaped the way thousands of camp leaders are trained around the world. As ICDC graduates, we are all part of his legacy. Every course delivered and every young person impacted through camp is a continuation of the work he believed in so deeply. We honor his life, his contributions, and the lasting impact he leaves on our global camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6as",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6at",
+       "text": "Armand spent a lifetime nurturing camp experiences and mentoring others. In Armand’s words:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6av",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6aw",
+       "text": "Thanks to camp, my first camping trip at age 14 sparked my love for the outdoors.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ay",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6az",
+       "text": "Thanks to camp, I gained confidence and leadership skills as a counselor and program director, eventually working professionally as a camp director for boys’ camps in three states and later at the American Camp Association.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6b1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6b2",
+       "text": "Thanks to camp, I gained an appreciation for the value of outdoor group experiences and the responsibility we have as stewards of nature.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6b4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6b5",
+       "text": "Thanks to camp, my work at the American Camp Association allowed me to collaborate with camp leaders across the United States.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6b7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6b8",
+       "text": "Thanks to camp, I was able to meet many people outside my own country. I realized we needed a way for camp directors to share ideas across borders, so I worked with colleagues to found the International Camping Conference in Washington, DC, in 1987. This gathering sparked the idea for an international course for camp directors, leading to the subsequent ICF Congress in Mexico City and a training-of-trainers program later organized in Quebec City.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ba",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6bb",
+       "text": "Thanks to camp, I dream of the day when future camp directors in all 100 ICF countries will have the training they need to support youth education.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6bd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6be",
+       "text": "My name is Armand Ball, and this is just part of my ICF camping story.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6bg",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6bh",
+       "text": "Thank you, Armand. That dream has become a reality. The world of camping has been enriched by your work and the ripples of your life. We are now, and will be forever, grateful to you.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6bo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/Armand-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6bq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6br",
+       "text": "Armand ICF Award",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6bv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/ARMAND-ICDC.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6bx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6by",
+       "text": "Armand ICDC",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk6c2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/12/BCDC-MEXICO-2005.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6c4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6c5",
+       "text": "Armand ICDC Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk6ca",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk6cb",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2025/12/Armand-Ball-TTC.mp4?_=1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk6cc",
+       "text": "▶ Video",
+       "marks": [
+        "kkk6cb"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/remembering-armand-ball/"
+}

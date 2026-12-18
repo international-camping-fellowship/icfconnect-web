@@ -1,0 +1,307 @@
+{
+ "_id": "post-wp-15096",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "From an Email to a Community: My First International Camping Congress"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "my-first-international-camping-congress"
+ },
+ "publishedAt": "2026-11-16T21:08:47Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/FIRST-CONGRESS_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "From an Email to a Community: My First International Camping Congress By Elena Khitova, Indigo Camps, Bulgaria It started with an email. Well, almost. First, some ad just popped up on my Facebook or Instagram: an International Camping Congress in China, held only once every…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk7c",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7d",
+       "text": "From an Email to a Community: My First International Camping Congress",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7g",
+       "text": "By Elena Khitova, Indigo Camps, Bulgaria",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7j",
+       "text": "It started with an email.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7m",
+       "text": "Well, almost. First, some ad just popped up on my Facebook or Instagram: an International Camping Congress in China, held only once every three years – and this was the year! There was very little information, so I just made a mental note. Then a more detailed ICF promotional email landed in our Indigo Camps inbox – and that’s what hooked me. I started digging into the program, the participants, the speakers and the International Camping Fellowship itself. Somewhere deep in the back of my mental storeroom I knew such an association existed, but I had never connected our own work with its ideas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7p",
+       "text": "The decision was, let’s say, spontaneous – almost last minute. About a month before ICC2026 – the 13th International Camping Congress, held in Chongli, China, from November 6 to 10, 2026 – I thought: Bulgaria has to be there, and we’re the ones to do it! I registered, bought my tickets – and started getting ready.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7r",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7s",
+       "text": "A community that feels like a family",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7v",
+       "text": "In Chongli I joined more than 900 camp professionals, researchers and youth delegates from over 30 countries and regions – the first time in the Congress’s 39-year history that it was held in mainland China. What can I say? It was a very, very useful trip. And what I loved most was the atmosphere. You could feel that this fellowship has been growing for decades. People are so friendly with each other – they support each other, they tease each other, with real heart, you could say. And at the same time they work hard to make every meeting useful for every participant. The practical sessions, talks and discussions were excellent, and it was clear the organizers had put great care into creating an atmosphere where people learn from each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7x",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7y",
+       "text": "What I took home",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk80",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk81",
+       "text": "As a camp organizer in Bulgaria and in Europe, I came home with three main lessons.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk83",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk84",
+       "text": "First, confirmation. We are moving in the right direction – in how we manage our camps and in the traditions and ideas we build for children’s development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk86",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk87",
+       "text": "Second, perspective. The European camp is still different from the American, Canadian or Latin American model. Our formats are diverse, and the word “camp” should be broad enough to include them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk89",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8a",
+       "text": "Third, new connections. Many Chinese companies attended the congress. For the past five years, our travel company has been working to bring children and young people from China to Europe to share experiences with their peers. That made these conversations especially valuable to me. We hope our visit to this event will be the first step toward working more closely with our Chinese partners.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8d",
+       "text": "I was also fortunate to meet some wonderful people from Türkiye. We had the chance to talk at length, and I hope those conversations will lead to successful collaboration. My colleagues and I recently returned from Izmir, and we’re planning to add Space Camp to our catalog. It will give young people a chance to explore space in a camp setting.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8f",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8g",
+       "text": "Why Europe needs to connect",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8j",
+       "text": "The congress also got me thinking about what we’re missing in Europe. – We don’t have one organization that brings us together and gives us a place to talk about the issues we’re all facing. Our industry is changing so quickly, and sharing what we’re trying and what we’re learning can help us keep up. I think it would be really useful to have a place for those conversations, and perhaps ICF could help us take that first step. After all, we’re stronger together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk8n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/Elena-e.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk8r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/Elena-d.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk8v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/Elena-c.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk92",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/Elena-b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk96",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/Elena-a.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9b",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkk9c",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-media/icf-photos/icf-congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9d",
+       "text": "More photos from the Congress here",
+       "marks": [
+        "kkkk9c"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/my-first-international-camping-congress/"
+}

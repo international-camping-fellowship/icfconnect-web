@@ -1,0 +1,740 @@
+{
+ "_id": "post-wp-6931",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF at the ACA US Conference – 2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-at-the-aca-conference-2023"
+ },
+ "publishedAt": "2023-04-19T17:59:27Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/ICF-at-ACA-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF was present at the ACA Conference! With: The International Song and Games workshop, the Information Session about International Camp Congress in Spain October 2023, the presentation of an ICC 2023 promo mini video at a general session, a booth at the exhibition center, where…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkdv2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdv3",
+       "text": "ICF was present at the ACA Conference!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdv5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdv6",
+       "text": "With:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdv8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdv9",
+       "text": "The International Song and Games workshop,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdvb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvc",
+       "text": "the Information Session about International Camp Congress in Spain October 2023,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdve",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvf",
+       "text": "the presentation of an ICC 2023 promo mini video at a general session,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdvh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvi",
+       "text": "a booth at the exhibition center, where ICF volunteers were there to answer any questions about ICF and the ICC in Spain.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdvm",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/04/331787745_591881112846223_4881517285670763478_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdvo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvp",
+       "text": "Also:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdvr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkdvt",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/42182136814/user/4945848/?__cft__%5b0%5d=AZXiyEs7xKjzoTzNKuP3ReBUxjP_RpEtviHg3gDasFAbMqwLX7X0sjcd_Di_jtIxhGQppWrDESV8YBI04qVg4P_xHXPRAqp8tt8MBc_UFROxTKqHHGF5elZiDZUHAsMKkEKA03OJYjgvCP5jYehamTXBU16NPZI1iYNkXF_q6wNsU8NWJLvC9akIE9XiV2IUF0s&__tn__=-%5dK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvs",
+       "text": "ICF volunteer ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdvu",
+       "text": "Gwynn Powell",
+       "marks": [
+        "kkkdvt"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdvv",
+       "text": " has been inducted by ACA into the Pioneers of Camping Club in recognition of 30+ years of service to the camp profession!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdvx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdvy",
+       "text": "Congratulations",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkdvz",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdw4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdw5",
+       "text": "ICF member Grace Upshaw was posthumously inducted into the American Camp Association Pioneers of Camping Club in recognition of 30+ years of service to the camp profession! Director Judy Gregoire was honored to accept the award on her behalf to return it to her family and Seacamp. Irene Hooper and Seacamp Association, Inc. are already inducted Pioneers. The day was made even more special as Seacamp alum Elena Istomina was honored as well and several of Grace’s lifelong ACA friends received the award.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdw7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdw8",
+       "text": "Learn more at:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdwa",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkdwb",
+       "_type": "link",
+       "href": "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.acacamps.org%2Fabout%2Fpioneers-of-camping%3Ffbclid%3DIwAR1d4BxTJnHJ6VIvrowuPCT7-NR-ySh1pEYqwCoUDMUuIy3VPiotvZtLMuQ&h=AT27enIhOmm8TCpOwXVzP-VkjoiGhkl7Ua4IgnGUfW724draWP95JKpNH3zX1kxNa67BCvCVkIslM1fGUjNIryQnKdAXAtfgL0y46LoQ94lmeVhSVhKTH-O_2VcqYewPRQ&__tn__=-UK-y-R&c%5b0%5d=AT06gG9fgd9elmwQ97fpRtm6EdJeTNId3Cl-j4XxeeCvJxLghhftHeWDea9mNm8xZR22OwTqrJuf-r20Ybd1EUlUYScgpZIph2n_ness9q-VtV39bey7TL0V-xX9Z8qb5o59kvkB9TzPuMmn2uRESrAPZKbQFp-IfQx4MotFXSyVUHSNlccBUymKqRl31vhHT_NBmFOhHDb7swdKTIR7cKtXT5u0YaXO4Ucr7Cbiw9XGL6pc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdwc",
+       "text": "https://www.acacamps.org/about/pioneers-of-camping",
+       "marks": [
+        "kkkdwb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333093888_576286071206852_6762219429219881112_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-24-at-11.39.58-AM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-24-at-6.50.36-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-24-at-5.13.46-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-24-at-5.08.40-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-24-at-5.07.10-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-23-at-12.15.00-AM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-22-at-4.36.05-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333229697_225479846551341_1378150914102605279_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-15-at-8.15.57-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-22-at-4.36.05-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-22-at-4.36.05-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/WhatsApp-Image-2023-02-22-at-4.36.05-PM-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333207093_1633601360405889_883002772337254710_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdws",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333084286_587732396594959_4003494894317141293_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333063783_904342407504325_7859731551661878833_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333051854_706096111006754_8618544461313326540_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333039514_932223704581479_8085041460643661986_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdww",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333034855_1009464583362356_6102870440135986635_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333032467_752610586084418_5342578161653246864_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/333007538_939662903701018_702471907551129498_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdwz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332994448_169987472022651_9221436523179626963_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332980436_656818419549979_1220570930074418080_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332976896_585879146772493_3807519999045241556_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332967514_1156981948334077_3900696551736829037_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332960643_1900557450283271_6257146379777741603_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332950468_1314250182759247_6799555560324506308_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332943390_745773113785881_4121251186190154407_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332937324_929556584710719_1332845662571456979_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332932922_8773934426013955_4168502768588657272_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332929183_1301444833920134_307514501946974603_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdx9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332921859_1513590992462897_7478728911361636006_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332906352_1343004826274137_3191996878766641808_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332895676_868637910909578_8494833962996920601_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332894496_567093875347962_2484734069946534814_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332890904_1293868321248873_7512341029160751094_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332885090_6342447922434379_4020329459950538221_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332768859_571367508298789_3233396739512567533_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332726012_723453019158218_1644115338389911201_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332677293_5811948748924674_3374837517429568632_n-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332567094_588605179514229_1118652830155399717_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332557914_632122532012172_6230092308009636394_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332544476_947251366281912_8177260049420071745_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332522512_1239374557002696_1294220701228099423_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332511987_577331257749202_8093176559553747499_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332498254_144823871783288_7826489651055223607_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332493435_1808255716241631_6864503289171016713_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332490669_1269404390633601_3677536810245914533_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332480945_890798542154045_1383679830007974457_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332480429_1308765976712379_282823730912755938_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332478264_933201494479117_1907476422079992507_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332469626_583754803665218_8891109442637601780_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332467639_1409639253173827_4426050417032121925_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332466020_956007415768324_8292425087281932399_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332390252_742247217425180_1108608497460657537_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332387894_535421395383168_8634245585802942613_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332382638_555881309839165_4625558259852172994_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdxz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332380616_1122757908393756_7507777491812750662_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332380202_1238868410383821_1277304384787136814_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332370384_882874649462086_7946207047787624399_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332367720_564596785618014_5764253437007010547_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332365635_942418993592916_6253389873733682570_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332364959_920365595669795_1970813511731910469_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332364952_917782126233727_7359290428568464075_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332357900_2437583106391528_2171233926549213046_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332349279_560657369342958_4698514187323211626_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332342251_611728787451943_6500959123510057492_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdy9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332332045_1249887105605435_2105700035834972638_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdya",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332324240_169256082103193_490830660632088438_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332300055_1348832499229734_9207518921186870629_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332288353_735902818112413_4758975275263867451_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332251380_609198111020996_8835659505369593148_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdye",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332197094_1404546233414422_3702218906997547898_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332192874_500683352262753_281021849457223469_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332187838_889225602282642_1957084233735930195_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332163384_1029446761525231_6240800926969265324_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/332021720_577710320934230_4127539974990657948_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/331487275_567111178770741_8619399816329572497_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdyk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/331379995_1307659953427783_2029305877798782441_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdyo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdyp",
+       "text": "#acacamps #acaawards #icf_camping_fellowship #internationalcampingfellowship #icfconnect #thankstocamp",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-at-the-aca-conference-2023/"
+}

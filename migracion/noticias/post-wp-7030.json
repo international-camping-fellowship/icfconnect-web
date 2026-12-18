@@ -1,0 +1,175 @@
+{
+ "_id": "post-wp-7030",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "SEE – forum on media, marketing and creativity in camps"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "see-forum-on-media-marketing"
+ },
+ "publishedAt": "2023-04-21T16:40:11Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/04/SEE_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The first forum of children’s recreation specialists in media, marketing, and creativity was held in Kazan (Republic of Tatarstan, Russia) on April 18-19, 2023. The forum drew 92 people from all over Russia, representing 24 different regions.  Thirteen lectures and workshops were held by 18…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkdu7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdu8",
+       "text": "The first forum of children’s recreation specialists in media, marketing, and creativity was held in Kazan (Republic of Tatarstan, Russia) on April 18-19, 2023.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkduc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/04/SEE-POST.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkduf",
+       "text": "The forum drew 92 people from all over Russia, representing 24 different regions. Thirteen lectures and workshops were held by 18 cool speakers. Among the forum attendees, a video contest about children’s camps was organized. The winner was chosen from 142 entries and received a substantial cash prize of 100,000 rubles for the development of his camp media studio’s material base. The team from the children’s camp “Childhood Island” (Tyumen) won the prize. (Tyumen).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkduh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdui",
+       "text": "Two days of hard work. It is impossible to quantify the value of experience and new ideas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkduk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdul",
+       "text": "It’s inspiring to see colleagues who work hard to improve their camps and make them cooler and more interesting!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdun",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkduo",
+       "text": "This forum was organized by:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkduq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdur",
+       "text": "The Studio of children’s programs “Green Holidays” – https://vk.com/gholidays Republican Center “Summer” – https://vk.com/gholidays",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkdut",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkduu",
+       "text": "MC “Volga” – https://vk.com/yc_volga",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkduw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdux",
+       "text": "Health and educational complex Baitik – https://vk.com/baytik_kazan",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkduz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkdv0",
+       "text": "Extreme Park “Uram” – https://vk.com/urampark",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/see-forum-on-media-marketing/"
+}

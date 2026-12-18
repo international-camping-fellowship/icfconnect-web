@@ -1,0 +1,215 @@
+{
+ "_id": "post-wp-6437",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "New council formed to revamp Singapore’s outdoor adventure education sector"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-from-singapore"
+ },
+ "publishedAt": "2022-10-11T14:25:07Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/ICF-WEBSITE-BANNER-FINALLY_page-0001-1.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "A National Outdoor Adventure Education Council was formed in Singapore. The Council overarching goal is to help ensure a high level of safety and quality in outdoor adventure activities across the country. Tony Tan was appointed as part of the council and Mike Lim (ICF)…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkf9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9b",
+       "text": "A National Outdoor Adventure Education Council was formed in Singapore. The Council overarching goal is to help ensure a high level of safety and quality in outdoor adventure activities across the country.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf9d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9e",
+       "text": "Tony Tan was appointed as part of the council and Mike Lim (ICF) Ambassador in Singapore shared the news.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf9g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9h",
+       "text": "The council has been formed to spearhead the development of Singapore’s outdoor adventure education sector by setting national standards for operations and safety, among other tasks.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf9j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9k",
+       "text": "An estimated 218,000 students per year take part in OAE programs run by the Education Ministry and Outward-Bound Singapore and private operators.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf9m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9n",
+       "text": "There are about 40 commercial OAE providers who run programs for schools and also cater to thousands of others who take part in adventure activities like hiking, rock climbing, kayaking and ropes courses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf9p",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf9r",
+       "_type": "link",
+       "href": "https://www.channelnewsasia.com/singapore/council-outdoor-adventure-education-safety-infrastructure-2955191?fbclid=IwAR3XwO7GVX1OPjiTX9NOKxuVSewjySsN_TPkaL7bouLg2veZCkJ5rnpIlBI"
+      },
+      {
+       "_key": "kkkf9u",
+       "_type": "link",
+       "href": "https://youthopia.sg/read/new-national-outdoor-adventure-education-council-formed-to-advise-and-guide-quality-of-outdoor-education-activities/"
+      },
+      {
+       "_key": "kkkf9x",
+       "_type": "link",
+       "href": "https://www.nyc.gov.sg/en/initiatives/programmes/outdoor-adventure-education-council"
+      },
+      {
+       "_key": "kkkfa0",
+       "_type": "link",
+       "href": "https://www.8world.com/singapore/outdoor-adventure-education-council-1924936"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf9q",
+       "text": "Find out more ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9s",
+       "text": "here",
+       "marks": [
+        "kkkf9r"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9t",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9v",
+       "text": "here",
+       "marks": [
+        "kkkf9u"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9w",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9y",
+       "text": "here",
+       "marks": [
+        "kkkf9x"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf9z",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfa1",
+       "text": "here",
+       "marks": [
+        "kkkfa0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfa2",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfa6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/SINGAPORE-4-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfaa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/SINGAPORE-6.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-from-singapore/"
+}

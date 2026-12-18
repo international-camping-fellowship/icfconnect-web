@@ -1,0 +1,848 @@
+{
+ "_id": "post-wp-10379",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Report on the Current Situation of School Camps in Catalonia, Spain"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "school-camps-in-catalonia-spain"
+ },
+ "publishedAt": "2026-03-29T09:08:40Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/SCHOOL-CAMPS-IN-SPAIN.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Prepared by: Carolina Fleix Wright, ICF Regional Representative for Spain & Board Member Date: March 2026 1. Introduction I would like to provide an update on the current situation affecting school camps—known locally as colonias escolares—in Catalonia. The sector is undergoing one of the most…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4z8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4z9",
+       "text": "Prepared by:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4za",
+       "text": " Carolina Fleix Wright, ICF Regional Representative for Spain & Board Member",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zb",
+       "text": "\n Date: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zd",
+       "text": "March 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zg",
+       "text": "1. Introduction",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zj",
+       "text": "I would like to provide an update on the current situation affecting school camps—known locally as ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zk",
+       "text": "colonias escolares",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zl",
+       "text": "—in Catalonia. The sector is undergoing one of the most challenging periods in recent years due to the convergence of labor reforms, rising operational costs, and increasing instability within the public education system.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zo",
+       "text": "2. Regulatory and Labor Context",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zr",
+       "text": "The implementation of the new collective labor agreement for the sector has introduced several significant changes, including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zu",
+       "text": "Substantial salary increases",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zx",
+       "text": "Stricter working‑hour controls",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk500",
+       "text": "Additional compensation for night shifts",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk502",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk503",
+       "text": "Increased administrative obligations for camp operators",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk505",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk506",
+       "text": "While these measures aim to improve labor conditions—a goal we fully support—they also considerably increase the costs and operational load for organizations running school camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk508",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk509",
+       "text": "3. Escalating Tension in the Public Education System",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50c",
+       "text": "In parallel with these regulatory changes, the education sector in Catalonia is experiencing widespread unrest. Teachers’ unions have raised concerns regarding:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50f",
+       "text": "Insufficient salaries",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50i",
+       "text": "Excessive workload and bureaucracy",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50l",
+       "text": "Lack of adequate staffing",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50o",
+       "text": "Safety and responsibility concerns during overnight school trips",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50q",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk51a",
+       "_type": "link",
+       "href": "https://www.elperiodico.com/es/sociedad/20260318/300-escuelas-colonias-medida-presion-protesta-docente-huelgas-128121715"
+      },
+      {
+       "_key": "kkk51d",
+       "_type": "link",
+       "href": "https://www.lavanguardia.com/vida/20260324/11498257/mas-400-centros-escolares-catalunya-adhieren-manifiesto-dejar-colonias-salidas-proximo-curso.html"
+      },
+      {
+       "_key": "kkk51g",
+       "_type": "link",
+       "href": "https://elpais.com/espana/catalunya/2026-03-25/mas-de-400-escuelas-catalanas-dispuestas-a-suspender-excursiones-si-no-hay-mejoras-laborales.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50r",
+       "text": "Recent public reports indicate that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50s",
+       "text": "between 300 and over 400 schools",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50t",
+       "text": " across Catalonia have now adhered to manifestos announcing that they ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50u",
+       "text": "will suspend school camps and extracurricular trips",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50v",
+       "text": " as a form of protest if their working conditions are not improved.\n These suspensions are being used as a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50y",
+       "text": "pressure mechanism",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50z",
+       "text": " directed at the regional Department of Education.\n Sources reporting this growing movement include ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk512",
+       "text": "El Periódico",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk513",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk514",
+       "text": "La Vanguardia",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk515",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk516",
+       "text": "El País",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk517",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk518",
+       "text": "COPE",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk519",
+       "text": ", all of which confirm the rapid expansion of school participation in these protest measures. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51b",
+       "text": "[elperiodico.com]",
+       "marks": [
+        "kkk51a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51c",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51e",
+       "text": "[lavanguardia.com]",
+       "marks": [
+        "kkk51d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51f",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51h",
+       "text": "[elpais.com]",
+       "marks": [
+        "kkk51g"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk51j",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk51k",
+       "text": "4. Impact on Camps and Service Providers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk51m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk51n",
+       "text": "For camp operators, this situation presents a dual challenge:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk51p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk51q",
+       "text": "Operational strain",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51r",
+       "text": " due to the new labor agreement.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk51t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk51u",
+       "text": "Significant uncertainties",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk51v",
+       "text": " arising from potential cancellations by schools.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk51x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk51y",
+       "text": "The Association of School Camps and Hostels of Catalonia (ACCAC), among others, has publicly expressed concern over the risk posed to the continuity of school camps. These organizations have requested:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk520",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk521",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk522",
+       "text": "formal integration of school camps into the educational system",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk524",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk525",
+       "text": "Fair and adequate compensation for teachers participating in overnight trips",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk527",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk528",
+       "text": "A balanced approach that protects both teachers’ rights and the pedagogical value of school camps",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk52c",
+       "_type": "link",
+       "href": "https://www.elperiodico.com/es/sociedad/20260318/300-escuelas-colonias-medida-presion-protesta-docente-huelgas-128121715"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk52b",
+       "text": "These appeals highlight the urgent need for a structured, sustainable framework for school camps within the broader educational ecosystem. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52d",
+       "text": "[elperiodico.com]",
+       "marks": [
+        "kkk52c"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk52g",
+       "text": "5. Consequences for Children and Families",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk52j",
+       "text": "Families are expressing mixed feelings:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk52m",
+       "text": "Many ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52n",
+       "text": "support teachers’ demands",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52o",
+       "text": ", acknowledging the structural issues they face.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52q",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk52w",
+       "_type": "link",
+       "href": "https://www.eldebate.com/espana/cataluna/barcelona/20260309/160-escuelas-catalanas-amenazan-dejar-ninos-colonias-presionar-generalitat_393695.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk52r",
+       "text": "However, they are also ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52s",
+       "text": "deeply concerned",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52t",
+       "text": " that their children may lose access to an essential educational experience that fosters autonomy, community learning, and personal development.\n This tension underscores the need for a negotiated solution that avoids penalizing students. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk52x",
+       "text": "[eldebate.com]",
+       "marks": [
+        "kkk52w"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk52z",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk530",
+       "text": "6. Conclusion and Call to Action",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk532",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk533",
+       "text": "The current situation represents a critical moment for the future of school camps in Catalonia. Collaborative action between the Department of Education, teachers’ unions, camp associations, and service providers is urgently needed to:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk535",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk536",
+       "text": "Protect the quality and continuity of school camps",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk538",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk539",
+       "text": "Ensure fair working conditions for educators",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk53b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk53c",
+       "text": "Preserve the pedagogical value of experiential learning outside the classroom",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk53e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk53f",
+       "text": "I will continue monitoring the situation and engaging with sector representatives to advocate for sustainable solutions that protect both educational quality and the viability of camp organizations.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/school-camps-in-catalonia-spain/"
+}

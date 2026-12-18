@@ -1,0 +1,151 @@
+{
+ "_id": "post-wp-8588",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "28th Annual Japan Camp meeting"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "28th-annual-japan-camp-meeting"
+ },
+ "publishedAt": "2024-11-27T16:33:54Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Japan-meeting-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "National Camping Association of Japan (NCAJ) November 9, 2024 The 28th Camp Meeting in Japan (CMJ) took place in Tokyo on November 9, 2024. Since its inception in 1997, this annual conference has aimed to share achievements in camp practice and research among professionals across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk9l1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9l2",
+       "text": "National Camping Association of Japan (NCAJ)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9l4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9l5",
+       "text": "November 9, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9l7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9l8",
+       "text": "The 28th Camp Meeting in Japan (CMJ) took place in Tokyo on November 9, 2024. Since its inception in 1997, this annual conference has aimed to share achievements in camp practice and research among professionals across Japan, fostering mutual learning and network-building.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9la",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9lb",
+       "text": "This year’s theme, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9lc",
+       "text": "“Connections,”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk9ld",
+       "text": " focused on strengthening relationships and collaboration. The event featured 10 workshops, poster sessions showcasing research, practices, and organizations, as well as a lunch session for informal networking. Approximately 140 participants and staff enjoyed the opportunity to exchange ideas and insights.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk9lf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk9lg",
+       "text": "Workshop topics included a wide range of interests, such as plant ecology and culture, law and risk management, Project Adventure techniques, leveraging unique expertise, community-based activities, children’s education, careers in camping, practitioner-researcher networking, and reflections on “growth” from directors of OBJ (Outward Bound Japan) and PAJ (Project Adventure Japan).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9li",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Meeting-in-Japan-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9lj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Meeting-in-Japan-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9lk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Meeting-in-Japan.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk9ll",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/NCAJ-logo.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/28th-annual-japan-camp-meeting/"
+}

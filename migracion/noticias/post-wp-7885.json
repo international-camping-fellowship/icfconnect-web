@@ -1,0 +1,740 @@
+{
+ "_id": "post-wp-7885",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S4 E4: 12 Strategies for Camp Staff Recruitment & Retention"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-strategies-for-recruitment-retention"
+ },
+ "publishedAt": "2024-03-19T20:50:49Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4-E4-speakers-website-banner-1_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy S4 E4: 12 Strategies for Camp Staff Recruitment & Retention March 19, 2024 Session description: This event will provide valuable insights and practical tips for camps looking to enhance their recruitment and retention processes. Our speakers will share their knowledge and experiences, offering…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbe2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbe3",
+       "text": "ICF Academy S4 E4: 12 Strategies for Camp Staff Recruitment & Retention",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbe5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbe6",
+       "text": "March 19, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbe8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbe9",
+       "text": "Session description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbeb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbec",
+       "text": "This event will provide valuable insights and practical tips for camps looking to enhance their recruitment and retention processes. Our speakers will share their knowledge and experiences, offering strategies that are proven to attract and retain top talent in today’s competitive market. Join us for an engaging and informative session that will help you build a strong and motivated team. Mark your calendars and reserve your spot today for this must-attend seminar.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbee",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbef",
+       "text": "SPOTLIGHT: ICF Awards",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbeh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbei",
+       "text": "Speakers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbek",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbel",
+       "text": "Staff Recruitment: Pinar O’Connor & Luciana (Lucy) Contreras",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkben",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbeo",
+       "text": "Engage Returning Staff: Andrea Veloz & Maria Fernanda (Mafe) Diaz Rincon",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbeq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkber",
+       "text": "Sign Up and Stick: Build Buy in With New Staff: Jay Royce Mabwe & Nika Ackenbom",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbet",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbeu",
+       "text": "Spotlight on ICF Awards: ICF Vice President, Jeff Bradshaw",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbew",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbex",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbez",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbf0",
+       "text": "Dr. Gwynn Powell, Gabrielle Raill, Dr. Simon Sambrano, Kate Taylor, Luciana Contreras, Alexia Sideri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbf3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbf4",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbf5",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbf4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbf7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbf8",
+       "text": "Handouts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbfc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4E4-Staff-Recruit_Retain_draft-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbff",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4E4-Staff-Recruit_Retain_draft-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbfi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4E4-Staff-Recruit_Retain_draft-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbfl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4E4-Staff-Recruit_Retain_draft-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbfn",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkbfo",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-strategies-for-recruitment-retention/abbott-fenn-druzhba-awards/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbfp",
+       "text": "Abbott Fenn Druzhba Awards Handout",
+       "marks": [
+        "kkkbfo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbfs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbft",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbfu",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbft"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbfw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbfx",
+       "text": "Some statistics:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbfz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbg0",
+       "text": "58 participants joined for the live episode, from 15 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbg2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbg3",
+       "text": "Canada, Colombia, France, Greece, Hong Kong China, Mexico, Mongolia, Nigeria, Peru, Singapore, Türkiye, USA, Venezuela, Vietnam, Zambia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbg5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbg6",
+       "text": "The mean participation time was 80 minutes out of a total of 130 minutes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbg8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbg9",
+       "text": "Highlights from the chat",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbgc",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2024/03/S4E4-Highlights-from-the-chat-2.mp4?_=1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgd",
+       "text": "▶ Video",
+       "marks": [
+        "kkkbgc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgi",
+       "text": "ICF LINKS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbgm",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgl",
+       "text": "To become an ICF member or to renew your membership please email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbgn",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkbgm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgq",
+       "text": "ICF Facebook page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbgr",
+       "text": "https://www.facebook.com/InternationalCampingFellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgu",
+       "text": "ICF Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbgv",
+       "text": "https://www.facebook.com/groups/42182136814",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbgx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbgy",
+       "text": "ICF Twitter: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbgz",
+       "text": "https://twitter.com/ICFButterfly",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbh1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbh2",
+       "text": "ICF Instagram: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbh3",
+       "text": "https://www.instagram.com/icf_camping_fellowship",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbh5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbh6",
+       "text": "ICF LinkedIn: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbh7",
+       "text": "https://www.linkedin.com/company/235446",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbh9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbha",
+       "text": "#ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbhc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbhe",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbhd",
+       "text": "#ThanksToCamp:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbhf",
+       "text": " https://www.thankstocamp.org/",
+       "marks": [
+        "kkkbhe"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbhh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbhj",
+       "_type": "link",
+       "href": "http://www.facebook.com/thankstograceaucamp"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbhi",
+       "text": "#ThanksToCamp Facebook page:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbhk",
+       "text": " www.facebook.com/thankstograceaucamp",
+       "marks": [
+        "kkkbhj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbhm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbho",
+       "_type": "link",
+       "href": "http://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbhn",
+       "text": "#ThanksToCamp Instagram:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbhp",
+       "text": " www.instagram.com/thankstocamp/",
+       "marks": [
+        "kkkbho"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbhr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbht",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbhs",
+       "text": "#ThanksToCamp song:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbhu",
+       "text": " https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkkbht"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbhz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbi1",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkbi4",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbi0",
+       "text": "#campprofessionals #lifelongtrainig #genz #campstaff #stafftrainig #protips #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #thankstocamp #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbi2",
+       "text": "#womenincamping",
+       "marks": [
+        "kkkbi1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbi3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbi5",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkkbi4"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-strategies-for-recruitment-retention/"
+}

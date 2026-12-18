@@ -1,0 +1,260 @@
+{
+ "_id": "post-wp-4705",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Rodion Zhyznevskyy is with John Jorgenson at Українське радіо (Ukrainian Radio)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "rodion-zhyznevskyy-is-with-john-jorgenson-at-%d1%83%d0%ba%d1%80%d0%b0%d1%97%d0%bd%d1%81%d1%8c%d0%ba%d0%b5-%d1%80%d0%b0%d0%b4%d1%96%d0%be-ukrainian-radio"
+ },
+ "publishedAt": "2021-04-04T15:25:34Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "podcasts"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/3-e1617550170304.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Rodion Zhyznevskyy is with John Jorgenson at Українське радіо (Ukrainian Radio) What: Evening podcast #11 “Doing business” with Rodion Zhyznievskyi on RUI Topic: Online education, kids, offline and online camping during pandemic, the ICF, China, student camps. When: It was broadcast live on RUI on…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjis",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjit",
+       "text": "Rodion Zhyznevskyy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjiu",
+       "text": "is with",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjiv",
+       "text": " John Jorgenson ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjiw",
+       "text": "at",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjix",
+       "text": " Українське радіо (Ukrainian Radio)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjiz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjj0",
+       "text": "What",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjj1",
+       "text": ": Evening podcast #11 “Doing business” with Rodion Zhyznievskyi on RUI",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjj3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjj4",
+       "text": "Topic",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjj5",
+       "text": ": Online education, kids, offline and online camping during pandemic, the ICF, China, student camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjj7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjj8",
+       "text": "When",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjj9",
+       "text": ": It was broadcast live on RUI on Wednesday at 11:19 PM (Kyiv time, GMT +2)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjjb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjc",
+       "text": "Special guest",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjjd",
+       "text": ": John Jorgenson from Canada, the 5th president of the International Camping Fellowship (ICF).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjjf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjg",
+       "text": "Description",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjjh",
+       "text": ": The pandemic has had a tremendous global impact on the young generation. All around the world, quarantine restrictions disrupted children’s health campaigns last year. As a result, during the holiday season the number of accidents with children increased worldwide and a huge number of summer camps had to leave the market. Due to the pandemic, summer camps faced severe socioeconomic consequences and were on the verge of survival. Hundreds of thousands of schoolchildren had nowhere to spend their summer vacations and looked for other ways and places – not always safe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjjj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjk",
+       "text": "The pandemic delivered a hard blow on the system of educational camps and forced their managements to reconsider other options, including online education. However, we should admit that this area is one of the few that have successfully switched to online mode. Here is the point of view of the International Camping Fellowship (ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjjm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjn",
+       "text": "Link to the podcast",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjjo",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjjq",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkjjr",
+       "_type": "link",
+       "href": "http://nrcu.gov.ua/schedule/play-archive.html?periodItemID=2772243"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjjs",
+       "text": "http://nrcu.gov.ua/schedule/play-archive.html?periodItemID=2772243",
+       "marks": [
+        "kkkjjr"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjjv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/Podcast-interview-1.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/rodion-zhyznevskyy-is-with-john-jorgenson-at-%d1%83%d0%ba%d1%80%d0%b0%d1%97%d0%bd%d1%81%d1%8c%d0%ba%d0%b5-%d1%80%d0%b0%d0%b4%d1%96%d0%be-ukrainian-radio/"
+}

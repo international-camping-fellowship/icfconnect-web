@@ -1,0 +1,259 @@
+{
+ "_id": "post-wp-9158",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – July 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-july-2025"
+ },
+ "publishedAt": "2025-07-14T16:05:13Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/07/presidents-remarks-JULY-2025_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, As we step into the heart of summer across many parts of the world, I’m filled with gratitude for the vibrant work of our community—building safe, meaningful, and joyful experiences for young people through the power of camp. Our global calendar continues…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk80n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk80o",
+       "text": "Dear ICF Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk80q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk80r",
+       "text": "As we step into the heart of summer across many parts of the world, I’m filled with gratitude for the vibrant work of our community—building safe, meaningful, and joyful experiences for young people through the power of camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk80t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk80u",
+       "text": "Our global calendar continues to expand with momentum. Preparations for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80v",
+       "text": "ICC2026 in Beijing",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80w",
+       "text": " are taking shape with great care. We are thrilled to soon share more about registration, speaker opportunities, and the inspiring vision that will guide us in China. Meanwhile, bidding has officially opened for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80x",
+       "text": "ICC2029",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80y",
+       "text": "—a call for a new host to shape the next chapter of our shared journey. We look forward to receiving inspiring proposals from around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk812",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/07/ANNA-14.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk814",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk815",
+       "text": "In May, I had the privilege of visiting Venezuela to participate in their ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk816",
+       "text": "2025 National Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk817",
+       "text": ". The spirit, creativity, and commitment I witnessed among over 700 professionals reaffirmed that camping in Latin America is thriving and rich with promise. Special thanks to the MG Camps team for hosting me in their leadership training program—it was a reminder that our greatest investment is in the people who lead with heart.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk819",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81a",
+       "text": "I also want to take this opportunity to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81b",
+       "text": "celebrate Prof. Şükrü Hatun",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81c",
+       "text": ", recipient of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81d",
+       "text": "ICF Butterfly Award 2024",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81e",
+       "text": ". His extraordinary commitment to improving the lives of children with diabetes through education, advocacy, and international cooperation has set a remarkable example for all of us. Through his “My Friend Diabetes” initiative, Prof. Hatun has created bridges of knowledge, compassion, and empowerment that reflect the highest values of our Fellowship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81h",
+       "text": "As nominations open for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81i",
+       "text": "2025 ICF Awards",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81j",
+       "text": ", I invite each of you to reflect on individuals and organizations whose work deserves global recognition. Let us continue to honor those whose efforts quietly, yet powerfully, shape the lives of young people around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81m",
+       "text": "Wishing you all a season filled with purpose, connection, and inspiration.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81p",
+       "text": "Warm regards,\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81s",
+       "text": "Fahri Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81t",
+       "text": "\n President, International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-july-2025/"
+}

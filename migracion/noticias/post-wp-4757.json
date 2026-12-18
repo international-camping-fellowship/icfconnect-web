@@ -1,0 +1,288 @@
+{
+ "_id": "post-wp-4757",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Russia and #ThanksToCamp"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "russia-and-thankstocamp"
+ },
+ "publishedAt": "2021-04-21T09:26:07Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/RUSSIA-AND-TTC-WEBSITE-HEADER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Russian Children’s Centre “Orlyonok” hosted a #ThanksToCamp international online meeting, in order to support the ICF global campaign #ThanksToCamp. Participants The participants of the meeting were the campers and staff members of: national children’s centres “Zubryonok» (Belarus), “Baldauren” (Kazakhstan), “Kamchia” (Bulgaria), federal children’s centres “Orluonok”, “Ocean” and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjea",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjeb",
+       "text": "Russian Children’s Centre “Orlyonok” hosted a #ThanksToCamp international online meeting, in order to support the ICF global campaign #ThanksToCamp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjed",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjee",
+       "text": "Participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjeg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjeh",
+       "text": "The participants of the meeting were the campers and staff members of:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjej",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjek",
+       "text": "national children’s centres “Zubryonok» (Belarus), “Baldauren” (Kazakhstan), “Kamchia” (Bulgaria), federal children’s centres “Orluonok”, “Ocean” and “Smena” (Russia), and two camps of regional camp associations: “Children`s Republic” (Tyumen) and “New Generation” (Perm).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjem",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjen",
+       "text": "Presenters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjep",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjeq",
+       "text": "ICF Ambassador to Russia Oksana Petrovskaya presented the ICF #ThanksToCamp campaign and Valery Dolgikh, ICF Board member, shared ICF programs for camps to take part.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjes",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjet",
+       "text": "Stories",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjev",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjew",
+       "text": "One can say so much about camp. Through their stories, the participants tried to cover all the spheres influenced by camp. The conversation started with the stories about the magic of camp – the power that helps to turn the most mundane and familiar things into emotions and memories. By telling their stories about transformations that happened in their lives, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjex",
+       "text": "campers",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjey",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjez",
+       "text": "educators",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjf0",
+       "text": " managed to bring a bit of this magic to their meeting. And those who hadn’t wanted to part with this magical atmosphere shared the stories on how camp helped them choose their professional path, which enabled them to come back to camp – but now as educators and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjf1",
+       "text": "camp counsellors",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjf2",
+       "text": ". ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjf3",
+       "text": "Camp directors",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjf4",
+       "text": " also had so much to share: the stories about the road they had taken, from a camper to a camp counsellor, from a camp counsellor to a camp director surely will serve as a source of inspiration for the camp professional who just start their journey.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjf6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjf7",
+       "text": "At the end of the meeting the participants shared their thoughts on a wide range of topics: they asked each other about differences in their camp experience, ways to overcome challenges and even discussed their favourite camp food. In lieu of saying good bye, the participants took a photo with the #ThanksToCamp signs together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjf9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjfa",
+       "text": "Let us hope that each of us will be able to make a contribution to this important cause, that with each story the voice of camp will get louder.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjfe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Ребячья-республика-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjfi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Ребячья-республика-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjfm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Балдаурен.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjfq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Новое-поколение.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjfx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Балдаурен-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjg1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Балдаурен-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjg5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Ребячья-республика.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjg9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-15-at-15.55.22.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/russia-and-thankstocamp/"
+}

@@ -1,0 +1,613 @@
+{
+ "_id": "post-wp-6857",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Taller Anuele de Campamentos – TAC 2023"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "tac-2023"
+ },
+ "publishedAt": "2023-03-03T12:48:37Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-2023.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Taller Anuele de Campamentos – TAC 2023 The 2023 Taller Anuele de Campamentos in Mexico was held at Camp Santa Ursula in San Luis Potosi on February 18. Directors and senior staff from the 40 member camps in the association assembled well over 250 personnel…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkke43",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkke44",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke45",
+       "text": "▶ Video",
+       "marks": [
+        "kkke44"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke47",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke48",
+       "text": "Taller Anuele de Campamentos – TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4b",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4c",
+       "text": "2023 Taller Anuele de Campamentos in Mexico",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4d",
+       "text": " was held at Camp Santa Ursula in San Luis Potosi on February 18. Directors and senior staff from the 40 member camps in the association assembled well over 250 personnel from their camps for an early arrival to a great day of sharing and learning. The theme of ‘",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4e",
+       "text": "Engranando Mentes",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4f",
+       "text": "’ (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4g",
+       "text": "Meshing or Engaging Minds",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkke4h",
+       "text": ") built upon the idea of the well-oiled machine in which every element of a great camp machine fits together perfectly and performs its part smoothly.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4j",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4k",
+       "text": "Activities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4n",
+       "text": "Over the course of the day the camp groups were hosted and guided by the hard-working Santa Ursula staff. The camp groups were greeted and given a quick warm-up tour of the huge complex that is Camp Santa Ursula. They were then split into separate groups that included staff from other camps. The theme of ‘engranando’ ran throughout the day with discussions, lectures and workshops as well as camp activities that included cycling, canopy walks and go karts. During activities the groups earned blank wooden gears that they later filled with their names, feelings, hopes and wishes for the summer ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4p",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4q",
+       "text": "ICF was there!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4t",
+       "text": "ICF Past Presidents Valery Kostin and John Jorgenson brought ICF greetings to the enthusiastic collection of camp staff. At the closing, all of the gears were assembled onto the theme wall and the camp directors provided the final charge to activate the entire mechanism. It all worked very smoothly and provided a powerful message. TAC 2023 engaged minds, hearts and hands to demonstrate the power of working together and the importance of knowing each part to create great camp experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke4w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkke4x",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke4y",
+       "text": "▶ Video",
+       "marks": [
+        "kkke4x"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke56",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-1.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke59",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke5a",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke5j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-13.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke5m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke5n",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke5w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-2.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke5z",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke60",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke69",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-3.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke6c",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke6d",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke6m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-49.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke6p",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke6q",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke6z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-7.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke72",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke73",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke7c",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-588.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke7f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke7g",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke7p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-593.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke7s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke7t",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke82",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-17.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke85",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke86",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkke8f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/03/TAC-600.jpg",
+     "alt": "2023 Taller Anuele de Campamentos in Mexico"
+    },
+    {
+     "_type": "block",
+     "_key": "kkke8i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke8j",
+       "text": "TAC 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke8r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke8s",
+       "text": "What a wonderful moment to share, create, and enjoy together, all with one same goal: change our campers live in every smile, bringing happiness and colorful life!!!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke8w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke8x",
+       "text": "Oscar Bücheler De Pavía",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke92",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke93",
+       "text": "Add Mexican spirit to the spirit of camping and just imagine the power and energy!!! Changing the future for children in Mexico!!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke97",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke98",
+       "text": "International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke9d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke9e",
+       "text": "¡Amamos cada segundo en el TAC 2023! ¡Gracias",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke9g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkke9h",
+       "_type": "link",
+       "href": "https://www.facebook.com/campsantaursula?__cft__%5b0%5d=AZUyTA6vgRApilHgki83wHrj9Bw6u5kGt_6W4H9yt2fWSDqTjbZFtSdKz4fZXByuy_xuyJEM2oEd2VKG5dt__AEGpOowiWdgiCA5aTZspW6KTXPcGdpcdV9ZvyTTJ5FSWm5PQN_EsjlUMBNYuk3wx5_A-6x3BQGgVZGg3tt9fKtIev0gil3aInPLtS3hzM1rowE&__tn__=-%5dK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke9i",
+       "text": "Camp Santa Ursula",
+       "marks": [
+        "kkke9h"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke9k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke9l",
+       "text": "por tan increible experiencia! ¿Cómo se la pasaron?¿Qué les gustó más?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke9p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke9q",
+       "text": "Asociación Mexicana de Campamentos",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkke9w",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkke9x",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/tac2023?__eep__=6&__cft__%5b0%5d=AZUyTA6vgRApilHgki83wHrj9Bw6u5kGt_6W4H9yt2fWSDqTjbZFtSdKz4fZXByuy_xuyJEM2oEd2VKG5dt__AEGpOowiWdgiCA5aTZspW6KTXPcGdpcdV9ZvyTTJ5FSWm5PQN_EsjlUMBNYuk3wx5_A-6x3BQGgVZGg3tt9fKtIev0gil3aInPLtS3hzM1rowE&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkea0",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campamentosdem%C3%A9xico?__eep__=6&__cft__%5b0%5d=AZUyTA6vgRApilHgki83wHrj9Bw6u5kGt_6W4H9yt2fWSDqTjbZFtSdKz4fZXByuy_xuyJEM2oEd2VKG5dt__AEGpOowiWdgiCA5aTZspW6KTXPcGdpcdV9ZvyTTJ5FSWm5PQN_EsjlUMBNYuk3wx5_A-6x3BQGgVZGg3tt9fKtIev0gil3aInPLtS3hzM1rowE&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkea3",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campamentosenmexico?__eep__=6&__cft__%5b0%5d=AZUyTA6vgRApilHgki83wHrj9Bw6u5kGt_6W4H9yt2fWSDqTjbZFtSdKz4fZXByuy_xuyJEM2oEd2VKG5dt__AEGpOowiWdgiCA5aTZspW6KTXPcGdpcdV9ZvyTTJ5FSWm5PQN_EsjlUMBNYuk3wx5_A-6x3BQGgVZGg3tt9fKtIev0gil3aInPLtS3hzM1rowE&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkea6",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vamosdecampamento?__eep__=6&__cft__%5b0%5d=AZUyTA6vgRApilHgki83wHrj9Bw6u5kGt_6W4H9yt2fWSDqTjbZFtSdKz4fZXByuy_xuyJEM2oEd2VKG5dt__AEGpOowiWdgiCA5aTZspW6KTXPcGdpcdV9ZvyTTJ5FSWm5PQN_EsjlUMBNYuk3wx5_A-6x3BQGgVZGg3tt9fKtIev0gil3aInPLtS3hzM1rowE&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkke9y",
+       "text": "#TAC2023",
+       "marks": [
+        "kkke9x"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkke9z",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkea1",
+       "text": "#campamentosdeméxico",
+       "marks": [
+        "kkkea0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkea2",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkea4",
+       "text": "#campamentosenmexico",
+       "marks": [
+        "kkkea3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkea5",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkea7",
+       "text": "#VamosDeCampamento",
+       "marks": [
+        "kkkea6"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/tac-2023/"
+}

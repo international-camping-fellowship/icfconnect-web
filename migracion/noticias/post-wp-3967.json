@@ -1,0 +1,647 @@
+{
+ "_id": "post-wp-3967",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News Briefs – January 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-briefs-january-2021"
+ },
+ "publishedAt": "2020-12-28T16:58:19Z",
+ "categories": [
+  "events",
+  "news-briefs",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/news-briefs-January-2021-banner-1-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Richard Chamberlain, ICF’s founding President, has been recognized in his native New England with ACA New England’s George Marcus Award for ACA Accreditation Education Service. Dick’s service to the camping community has continued through work as a Standards Volunteer exemplifying his role as the face…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkklpb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklpc",
+       "text": "Richard Chamberlain",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpd",
+       "text": ", ICF’s founding President, has been recognized in his native New England with ACA New England’s ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpe",
+       "text": "George Marcus Award for ACA Accreditation Education Service",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpf",
+       "text": ". Dick’s service to the camping community has continued through work as a Standards Volunteer exemplifying his role as the face of ACA, New England, and the ACA Accreditation process. Congratulations Dick!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklpj",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/ACA-NE-DCH.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklpl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklpv",
+       "_type": "link",
+       "href": "https://www.acacamps.org/resource-library/camping-magazine/more-words-telling-thanks-camp-story"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklpm",
+       "text": "ICF Past President ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpn",
+       "text": "John (Jorgi) Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpo",
+       "text": " and ICF Ambassador ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpp",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpq",
+       "text": " are featured authors in ACA’s ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpr",
+       "text": "Camping Magazine",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklps",
+       "text": " of an article about the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpt",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpu",
+       "text": " You may find it here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklpw",
+       "text": "https://www.acacamps.org/resource-library/camping-magazine/more-words-telling-thanks-camp-story",
+       "marks": [
+        "kkklpv"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklq0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/thanks-to-camp.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklq2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklq6",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=KAyya70r02M"
+      },
+      {
+       "_key": "kkklq9",
+       "_type": "link",
+       "href": "https://calgaryherald.com/entertainment/local-arts/toronto-based-singer-songwriter-peter-katz-kicks-off-campaign-to-raise-1-million-for-alberta-based-faces-program"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklq3",
+       "text": "Singer-songwriter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklq4",
+       "text": "Peter Katz",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklq5",
+       "text": " (you might know him from “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklq7",
+       "text": "the Camp Song",
+       "marks": [
+        "kkklq6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklq8",
+       "text": "”) kicks off campaign to raise $1-million for Alberta-based FACES program. Read more about it here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqa",
+       "text": "https://calgaryherald.com/entertainment/local-arts/toronto-based-singer-songwriter-peter-katz-kicks-off-campaign-to-raise-1-million-for-alberta-based-faces-program",
+       "marks": [
+        "kkklq9"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklqe",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/Songwriter-Peter-Katz.-Courtesy-Matt-Barnes.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklqg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklqh",
+       "text": "Songwriter Peter Katz",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklqj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklqm",
+       "_type": "link",
+       "href": "https://valleytrails.com/"
+      },
+      {
+       "_key": "kkklqp",
+       "_type": "link",
+       "href": "https://goldarrowcamp.com/"
+      },
+      {
+       "_key": "kkklqs",
+       "_type": "link",
+       "href": "http://www.waic.org/"
+      },
+      {
+       "_key": "kkklqv",
+       "_type": "link",
+       "href": "http://ccfy.online/"
+      },
+      {
+       "_key": "kkklr0",
+       "_type": "link",
+       "href": "https://www.savenextsummer.com/"
+      },
+      {
+       "_key": "kkklr3",
+       "_type": "link",
+       "href": "https://www.savenextsummer.com/"
+      },
+      {
+       "_key": "kkklr6",
+       "_type": "link",
+       "href": "mailto:staff@goldarrowcamp.com%20%3cstaff@goldarrowcamp.com%3e;"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklqk",
+       "text": "Save next summer",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklql",
+       "text": " campaign: Save Next Summer is the brainchild of two California camp directors, Mike “Otter” Stillson of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqn",
+       "text": "Valley Trails Summer Camp",
+       "marks": [
+        "kkklqm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqo",
+       "text": "and Andy “Soy” Moeschberger of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqq",
+       "text": "Gold Arrow Camp",
+       "marks": [
+        "kkklqp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqr",
+       "text": ". They work together on camp advocacy through the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqt",
+       "text": "Western Association of Independent Camps",
+       "marks": [
+        "kkklqs"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqu",
+       "text": " (WAIC) and the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqw",
+       "text": "California Collaboration For Youth",
+       "marks": [
+        "kkklqv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqx",
+       "text": ". Through that work, they realized that camps needed a tool to help their camp communities ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqy",
+       "text": "advocate on behalf of camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklqz",
+       "text": ". They saw that camp professionals had exhausted their avenues to ask for help. Camps needed to turn to their camp communities. Thus, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr1",
+       "text": "Save Next Summer",
+       "marks": [
+        "kkklr0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr2",
+       "text": " was born. Enter the save next summer ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr4",
+       "text": "website",
+       "marks": [
+        "kkklr3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr5",
+       "text": " in order to find out how you can better advocate for camps. Note: this site is for US and Canadian (Ontario) camps. Feel free to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr7",
+       "text": "contact",
+       "marks": [
+        "kkklr6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr8",
+       "text": " the organizers to add your state or province. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklr9",
+       "text": "#SaveCanadianCamps #SaveNextSummer",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklrd",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/save-next-summer_page-0002.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklrg",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/save-canadian-camps_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklri",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklro",
+       "_type": "link",
+       "href": "https://www.ontariocampsassociation.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklrj",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrk",
+       "text": "Ontario Camps Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrl",
+       "text": " will be combining several of their usual conferences (Staff Summit, OCA Connects Annual Conference and Health Care Conference) into a series of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrm",
+       "text": "virtual events this spring",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrn",
+       "text": ". “Spring into Summer: An OCA Educational Series” will have events spread out over a number of weeks in March and April, focusing on content from the OCA Committees, COVID Taskforce, and other key streams. We are hoping to have one in-person event featuring our preferred vendors, likely outside, depending on restrictions. Stay tuned for more information at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrp",
+       "text": "https://www.ontariocampsassociation.ca/",
+       "marks": [
+        "kkklro"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklrt",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/oca-logo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklrv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklry",
+       "_type": "link",
+       "href": "https://tass.ru/press/12127"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklrw",
+       "text": "TASS.ru ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrx",
+       "text": "will host an online press conference dedicated to the peculiarities and trends in the development of children’s active tourism in the regions of Russia. The traveler and ICF Board Member Matvey Shparo, Deputy Governor of the Kemerovo Region Elena Pakhomova, Minister of Education of the Oryol Region Tatyana Krymova, Acting Director of the Federal Center for Children and Youth Tourism and Local History Leonid Protsenko will talk about tourism in modern realities, popular destinations and the need to study nature, geography and history of their homeland and Director of the State Budgetary Educational Institution of Moscow “School No. 1852”, Chairman of the Association of Educational Organizations “Development of Active Tourism” Dmitry Isaev. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklrz",
+       "text": "https://tass.ru/press/12127",
+       "marks": [
+        "kkklry"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkls9",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/NEWS-BRIEFS.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklsb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklsc",
+       "text": "Polar explorer Matvei Shparo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklse",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklsg",
+       "_type": "link",
+       "href": "https://www.playmeo.com/top-ten-free-interactive-games-for-online-meetings-conferences/?mc_cid=f4be750b0a&mc_eid=4c274451f0"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklsf",
+       "text": "Top Ten ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklsh",
+       "text": "Free Interactive Games for Online Meetings & Conferences",
+       "marks": [
+        "kkklsg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklsi",
+       "text": " by ICF member ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklsj",
+       "text": "Mark Collard",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkklsn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Playmeo-10-interactive-games.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklsr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Mark-Collard-headshot-2014-215x300-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklst",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklsu",
+       "text": "Mark Collard",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-briefs-january-2021/"
+}

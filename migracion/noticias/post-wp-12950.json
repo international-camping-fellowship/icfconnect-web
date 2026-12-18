@@ -1,0 +1,226 @@
+{
+ "_id": "post-wp-12950",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Empowering Youth Through Sport"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "empowering-youth-through-sport"
+ },
+ "publishedAt": "2026-07-30T08:11:59Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-banner.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Empowering Youth Through Sport: Highlights from the 11th Spartakiad of Summer Camps July 2026 True growth extends beyond traditional learning environments—it happens on the field, in team huddles, and through overcoming challenges together. A compelling example of youth development and teamwork recently unfolded in the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2s1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2s2",
+       "text": "Empowering Youth Through Sport: Highlights from the 11th Spartakiad of Summer Camps",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2s4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2s5",
+       "text": "July 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2s7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2s8",
+       "text": "True growth extends beyond traditional learning environments—it happens on the field, in team huddles, and through overcoming challenges together. A compelling example of youth development and teamwork recently unfolded in the Perm Region, where more than 600 young people aged 12 to 16 gathered for the regional 11th Spartakiad of Summer Camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sb",
+       "text": "Across 10 participating summer camps, young athletes demonstrated resilience, strategic thinking, and active collaboration as they competed across six distinct disciplines: track and field relay, mini‑football, basketball double‑event, tug‑of‑war, cheer sport, and table tennis.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2se",
+       "text": "While every participant gained valuable experiences in leadership and sportsmanship, top honors went to:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sh",
+       "text": "1st Place (Overall Champions): “New Generation” Camp",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sk",
+       "text": "2nd Place: “Yunost” Camp",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sn",
+       "text": "3rd Place: “Gagarin” Camp",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sq",
+       "text": "This impactful event was organized by the Perm regional branch of the Russian Camp Association “MOO-SDO,” with support from the Government of the Perm Region. The event was further enriched through community collaboration with key partners, including local Boxing Federations, PLAYMAKER basketball and volleyball schools, and the “Amkar Perm” Football Club.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ss",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2st",
+       "text": "Underscoring the importance of community support in youth leadership development, ICF Board member Valeriy Dolgikh was in attendance to witness these young athletes in action and celebrate their remarkable achievements.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2sv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2sw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-6.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2sx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-5.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2sy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2sz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2t0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/spartakiad-3.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/empowering-youth-through-sport/"
+}

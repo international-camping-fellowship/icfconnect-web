@@ -1,0 +1,819 @@
+{
+ "_id": "post-wp-5717",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S2 E1: Collaborating with Gen Z report"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s2-e1-collaborating-with-gen-z-report"
+ },
+ "publishedAt": "2022-01-04T14:47:55Z",
+ "categories": [
+  "events",
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/ICF-ACADEMY-S2-E1-REPORT-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "December 14, 2021     Session Description: Every generation has expressed concerns about the one coming behind it, yet here they come! Generational theory is a helpful tool to understand how people behave, what motivates them, and how to work with them. Join us for this lively discussion that…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgfh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgfi",
+       "text": "December 14, 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgfo",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/S2E1_GenerationZ_Slides_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgft",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgfu",
+       "text": "Session Description:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgfw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgfx",
+       "text": "Every generation has expressed concerns about the one coming behind it, yet here they come! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgfy",
+       "text": "Generational theory",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgfz",
+       "text": " is a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgg0",
+       "text": "helpful tool",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgg1",
+       "text": " to understand how people behave, what motivates them, and how to work with them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgg3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgg4",
+       "text": "Join us for this lively discussion that will frame the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgg5",
+       "text": "statistical trends and commonalities of Generation Z",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgg6",
+       "text": " from an academic perspective, then explore the entrepreneurial world through the eyes of a young CEO, followed by a targeted look at Generation Z in the youth camp setting. We will then host broader discussions of how to take these lessons and apply them to our own organizational operations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgg8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgg9",
+       "text": "Generation Z has different ideas about work, work ethic and quality of life. They are our target market for seasonal staff so ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgga",
+       "text": "the more we understand and determine what we are willing to adapt, the faster we can find, train, supervise and develop",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkggb",
+       "text": " them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkggd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgge",
+       "text": "They are here! Are you ready? Let’s help each other!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkggj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkggk",
+       "text": "Presenters:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkggm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkggn",
+       "text": "Dr. Lauren Duffy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkggo",
+       "text": ", Associate Professor and Undergraduate Coordinator for Clemson University Department of Parks, Recreation and Tourism Management, will curate various sources of information about Generation Z and help guide our understanding of the trends and how they will affect our organizations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkggq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkggr",
+       "_type": "link",
+       "href": "https://www.clemson.edu/cbshs/about/profiles/index.html?userid=lduffy"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkggs",
+       "text": "https://www.clemson.edu/cbshs/about/profiles/index.html?userid=lduffy",
+       "marks": [
+        "kkkggr"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkggu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkggx",
+       "_type": "link",
+       "href": "http://www.e-ville.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkggv",
+       "text": "Ville Majanen",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkggw",
+       "text": ", CEO of e-ville, based in Finland, will share workplace observations of what works and what does not work with generation Z employees. Ville is an entrepreneur with 15 years’ experience in ecommerce and sourcing in China. He founded a multimillion-euro company e-ville.com in Hong Kong when he was 23 years old. The company now has almost 50 employees in 4 different countries. Ville is also an active board member in 2 Chambers of Commerce and an IT recruitment start-up in Finland. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkggy",
+       "text": "www.e-ville.com",
+       "marks": [
+        "kkkggx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgh0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgh3",
+       "_type": "link",
+       "href": "https://research-journal.org/en/pedagogy-en/vozhatye-pokoleniya-z/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgh1",
+       "text": "Dr. Marina Kulachenko",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgh2",
+       "text": " is an Associate Professor of the Department of Psychology and Pedagogy at Oryol State University, Russia. She has developed training programs for camp counselors in camp programs for many years and most recently has written articles about Generation Z in the camp setting. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgh4",
+       "text": "https://research-journal.org/en/pedagogy-en/vozhatye-pokoleniya-z/",
+       "marks": [
+        "kkkgh3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgh9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgha",
+       "text": "Camp Professional responders:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkghd",
+       "text": "Mike Lim",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkghe",
+       "text": ", Co-founder & Director of Innotrek Pte Ltd, Singapore",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkghh",
+       "text": "Michelle Gulter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkghi",
+       "text": ", Managing Director Australia Fireside Camps, Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkghl",
+       "text": "Dr. Simon Sambrano",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkghm",
+       "text": ", Director, Iguanas Educación al Aire Libre, Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgho",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkghp",
+       "text": "Fr. Mark Obayi",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkghq",
+       "text": ", Catholic Archdiocese, Ibadan & Lanate Project, Nigeria",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkght",
+       "text": "Hosts:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkghw",
+       "text": "Gabrielle Raill, ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkghx",
+       "text": "Canada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkghz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgi0",
+       "text": "Kate Smith, ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgi1",
+       "text": "Thailand",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgi3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgi4",
+       "text": "ICF Academy team:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgi6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgi7",
+       "text": "Gabrielle Raill, Canada – Gwynn Powell, USA – Simon Sambrano, Venezuela – Alexia Sideri, Greece – Pablo Casas, Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgi9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgia",
+       "text": "Fun Facts:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgic",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgid",
+       "text": "99 registered",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgif",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgig",
+       "text": "79 participants at the live",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgii",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgij",
+       "text": "23 countries",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgil",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgim",
+       "text": "Total duration: 125 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgio",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgip",
+       "text": "Mean participation time: 97 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgiu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgiv",
+       "text": "Favorite quotes of the event",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgiw",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgiy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgiz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgj9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgja",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgje",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/18.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/19.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgjh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgjk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgjl",
+       "text": "Video recording of S2 E1:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgjn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgjo",
+       "_type": "link",
+       "href": "https://youtu.be/mZN-R9oXSto"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgjp",
+       "text": "https://youtu.be/mZN-R9oXSto",
+       "marks": [
+        "kkkgjo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgjv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkgjx",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgjw",
+       "text": "The video recording of S2 E1, as well as any translations and the links that were mentioned during the event, are available in the Resource Library of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgjy",
+       "text": "ICF Connect",
+       "marks": [
+        "kkkgjx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgjz",
+       "text": ". You may log in to access them. If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s2-e1-collaborating-with-gen-z-report/"
+}

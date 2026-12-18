@@ -1,0 +1,595 @@
+{
+ "_id": "post-wp-6139",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S2 E3: Marketing the Camp Experience"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s2-e3-marketing"
+ },
+ "publishedAt": "2022-02-25T09:41:53Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-Academy-report-S2-E3-WEBSITE-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "February 22, 2022   Session Description: Learn how to turn your camp’s stories into marketing gold! With the right messaging, your camp will be able to better communicate who you are and what you do to recruit staff and campers! Learn how large corporations use…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfqj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqk",
+       "text": "February 22, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqq",
+       "text": "Session Description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqt",
+       "text": "Learn how to turn your camp’s stories into marketing gold!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqw",
+       "text": "With the right messaging, your camp will be able to better communicate who you are and what you do to recruit staff and campers! Learn how large corporations use data and think about how to apply those strategies to your marketing plan. Be inspired by what other camps are doing from Travis Allison.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfqy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfqz",
+       "text": "Leave with a sneak peek behind the new #ThanksToCamp program.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfr1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfr2",
+       "text": "Speakers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfr4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfr5",
+       "text": "Travis Allison",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfr7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfr9",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfr8",
+       "text": "Travis Allison hates mushy fruit but loves jam. It’s not just fruit that Travis thinks about in great detail. His creative and conscientious persona has made him a keynote speaker at camp conferences across the US, Canada, and Russia. Travis knows his mission: to help organizations create spaces where children and young adults can be truly noticed and appreciated. Go Camp Pro: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfra",
+       "text": "https://gocamp.pro/",
+       "marks": [
+        "kkkfr9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfrd",
+       "text": "Tuğberk Hasanoğlu",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfrg",
+       "text": "Tuğberk is an experienced digital marketing consultant and has been working with businesses across EMEA and APAC at Google for 6 years. He is currently an automation product lead for small and mid-sized business sales teams in APAC. Prior to his current role, he worked with advertisers from retail, finance, branding and education verticals to help them achieve their business objectives with Google marketing solutions. He was a camper and coach at Future Stars where he grew up during teenage years. He still uses his leadership and problem-solving learnings from camp to solve business challenges at work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfri",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfrj",
+       "text": "Session video recording:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfrn",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfro",
+       "text": "▶ Video",
+       "marks": [
+        "kkkfrn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfrr",
+       "text": "Host:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfru",
+       "text": "John Jorgenson",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfrx",
+       "text": "Co-host:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfrz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfs0",
+       "text": "Kate Taylor",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfs2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfs3",
+       "text": "Breakout room hosts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfs5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfs6",
+       "text": "Albina Khazieva, Ruth Feng, Luis Rivero",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfs8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfs9",
+       "text": "ICF Academy Support Team:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsc",
+       "text": "Dr. Gwynn Powell, Dr. Simon Sambrano, Alexia Sideri, Pablo Casas",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsi",
+       "text": "Fun Facts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsm",
+       "text": "3 breakout rooms with closed captions in Russian, Spanish, and Chinese",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfsl",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/02/20-countries.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfso",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsp",
+       "text": "Participants: 73",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfss",
+       "text": "Countries: 20",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsv",
+       "text": "Total time: 98 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfsx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfsy",
+       "text": "Mean participation time: 70 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkft3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkft4",
+       "text": "Favorite quotes of the event:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkft6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkft7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0002.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkft8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0003.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkft9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0004.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfta",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0005.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkftb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0006.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkftc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0007.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkftd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0008.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfte",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0009.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkftf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/02/ICF-FB-BANNERS_page-0010.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkftl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkftm",
+       "text": "The notes, translations and the links that were mentioned during the event, are",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfto",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkftp",
+       "text": "available in the Resource Library of ICF Connect, in the ICF Academy folder",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkftr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfts",
+       "text": ". You may log in to access them in",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkftu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkftv",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkftw",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkftv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfty",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkftz",
+       "text": ". If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s2-e3-marketing/"
+}

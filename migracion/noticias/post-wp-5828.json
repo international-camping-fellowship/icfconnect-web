@@ -1,0 +1,307 @@
+{
+ "_id": "post-wp-5828",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News from Venezuela"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-from-venezuela"
+ },
+ "publishedAt": "2022-01-10T17:10:16Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/venezuela-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Camps from the Venezuelan Camp Association ran a number of successful programs last December, bringing a “world of outdoor experience” and joy to hundreds of Venezuelan children during the Christmas holidays. After 18+ months of restrictions children in Venezuela have returned to camps at full…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkg5s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg5t",
+       "text": "Camps from the Venezuelan Camp Association ran a number of successful programs last December, bringing a “world of outdoor experience” and joy to hundreds of Venezuelan children during the Christmas holidays.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg5v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg5w",
+       "text": "After 18+ months of restrictions children in Venezuela have returned to camps at full throttle since last July. Campers were eager to share and learn with their peers in the nature settings that provide so many benefits for their development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg5y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg5z",
+       "text": "The holiday season was also the perfect opportunity for camps to give back through programs for underprivileged communities and families at risk. Campers enjoyed wonderful days to connect and grow while developing their social-emotional abilities. These camps were aimed for children who traditionally do not have access to private camps and are offered by participating camps completely free of charge to the participating families. All expenses and costs were covered by the organizations and their donors who understand the value of outdoor programs for children’s development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg61",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg62",
+       "text": "Well done, Venezuelan camps!!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg64",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg65",
+       "text": "To learn more about the camps participating in this program, visit the camp profiles on Instagram: @lallanada @lafogata @comunidadeswao @iguanascamp @mgcampamento @campingshangrila @camplajugada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg6a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/VE-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg6d",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg6e",
+       "text": "VE 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg6n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/VE-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg6q",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg6r",
+       "text": "VE 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg70",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/VE-5.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg73",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg74",
+       "text": "VE 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkg7d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/VE-6.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg7g",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg7h",
+       "text": "VE 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg7q",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg7r",
+       "text": "“Show your Picture of the summer”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg7t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg7u",
+       "text": "To celebrate the reopening of camps last summer, a friendly contest was organized by the Venezuelan Camp Association (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg7v",
+       "text": "Asovencamp",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg7w",
+       "text": ").",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg7y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg7z",
+       "text": "The contest invited each camp member to select a single photograph on the theme of “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg80",
+       "text": "Picture of the Summer",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkg81",
+       "text": "”. A small panel of camp professionals and the general public reviewed and voted for their favorites using Instagram.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg83",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg84",
+       "text": "Each picture reflected the camp spirit and fulfillment that campers and staff had during the 2021 come back to camp season.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg86",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg87",
+       "text": "To see the participant pictures and winners please visit @asovencamp on Instagram and enjoy the wonderful emotions captured on these photos forever.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkg89",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkg8a",
+       "text": "Camps are back!! And we could not be happier ?",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-from-venezuela/"
+}

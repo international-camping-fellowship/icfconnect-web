@@ -1,0 +1,1314 @@
+{
+ "_id": "post-wp-2936",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC Board Election Results – 2020"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-board-election-results-2020"
+ },
+ "publishedAt": "2020-02-05T00:47:28Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF is pleased to announce and present the following members who will lead the ICF Board in the year ahead. These people were acclaimed into their positions. They will now begin to staff the Board with other volunteers (Step Two on the “Steps to Building…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkn8x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn8z",
+       "_type": "link",
+       "href": "https://icfconnect.net/building-a-board-for-icf-2020-2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn8y",
+       "text": "ICF is pleased to announce and present the following members who will lead the ICF Board in the year ahead. These people were acclaimed into their positions. They will now begin to staff the Board with other volunteers (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn90",
+       "text": "Step Two on the “Steps to Building a Board”",
+       "marks": [
+        "kkkn8z"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn91",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn97",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/02/Fahri-headshot.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9c",
+       "text": "Fahrettin Gozet, President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9i",
+       "text": "Acclaimed",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9k",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn9l",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9q",
+       "text": "Founding Director of Future Stars in Turkey (1989 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9t",
+       "text": "Founding President of Turkish Camps Association (2010-2016)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9w",
+       "text": "Spokesperson for camp industry in Turkey",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn9y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn9z",
+       "text": "ICF member (2007 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkna1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkna2",
+       "text": "ICF Steering Committee Member (2008-2011)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkna4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkna5",
+       "text": "Board member – Asia Oceania Camping Fellowship (2011-2016)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkna7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkna8",
+       "text": "Board member – ICF (2011-2014, 2014-2017, 2017-2020)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknaa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknab",
+       "text": "Member – ICF Visioning Team",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknad",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknae",
+       "text": "Chairman of International Camping Congress 2014 Turkey",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknag",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknah",
+       "text": "Initiated ICF Connect platform (2014 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknaj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknak",
+       "text": "Presenter in Russia, USA, Canada, Greece, Switzerland, Australia, Mongolia, Venezuela, Mexico, Colombia, Japan, China, Malaysia, Hong Kong, Taiwan, Belgium, Germany, Ukraine, Taiwan, Bulgaria, Germany and Austria for ICF purposes.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknam",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknan",
+       "text": "Co-chair ICF-AO 2019 Malaysia and ICC 2020 China",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknap",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknaq",
+       "text": "Vice President – ICF (2014-2020)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknau",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknav",
+       "text": "Statement of Intent:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknb0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknb1",
+       "text": "ICF brings us together with people with whom we can build partnerships. If I were asked: “WHAT DOES ICF DO?” my answer is very simple:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknb5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknb6",
+       "text": "ICF CONNECTS",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknb8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknb9",
+       "text": "ICF CARES",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknbb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknbc",
+       "text": "ICF HELPS TO DEVELOP",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknbg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknbh",
+       "text": "I have had the privilege of being On the ICF Board with two amazing presidents: Valery Kostin and John Jorgenson. Both of them were true examples of the 3 tasks above. They built bridges between countries and people. I have been watching these two charismatic leaders of camp industry as well as other board members for quite a long time. I have learnt a great deal from all of them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknbl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknbm",
+       "text": "In the meantime I have done my best to support ICF goals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknbq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknbr",
+       "text": "When I was recently asked “Do you plan to run for ICF president?” My answer was “I AM READY” ICF has a strong foundation and an amazing potential to grow by keeping its well- working model and values.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknbv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknbw",
+       "text": "As the new Board of ICF 2020-2023, we will also work for:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknc0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknc1",
+       "text": "BIGGER FAMILY (Expansion to new countries; higher membership numbers)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknc3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknc4",
+       "text": "STRONGER BODY (Diversified revenue sources; effective governance; stronger communication)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknc6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknc7",
+       "text": "RECOGNITION – COLLABORATION (Camp/Education partnerships; Outreach to other NGO’s)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkncb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkncc",
+       "text": "After serving ICF for 12 years in total and last 6 years as the vice-president, taking part in the “visioning” and “structuring” teams, having congress experience, visiting many ICF countries and gaining diplomacy experience, I believe I can carry the ICF flag forward.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkncg",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/02/Jeff-Bradshaw.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkncl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkncm",
+       "text": "Jeff Bradshaw, Vice-President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkncr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkncs",
+       "text": "Acclaimed",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknck",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkncu",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkncv",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkncz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknd0",
+       "text": "Founding Director and CEO of Camp Wenonah (1998 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknd2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknd3",
+       "text": "Past Director of private, agency, day and religiously affiliated camps",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknd5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknd6",
+       "text": "Current President Ontario Camps Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknd8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknd9",
+       "text": "OCA Service (Board member, Conference Chair, Skills Weekend Coordinator, standards visitor, committee work, task forces)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkndb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndc",
+       "text": "Past President Canadian Camping Association (two terms)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknde",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndf",
+       "text": "CCA Service (Treasurer)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkndh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndi",
+       "text": "ICF Steering Committee and Board Members (1987 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkndk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndl",
+       "text": "Presenter in Russia, Australia, the United States, Cyprus, Belgium, Turkey, Venezuela, Mexico, Colombia, Ecuador, Japan, Taiwan, Malaysia and China",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkndn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndo",
+       "text": "Facilitated Basic Camp Management program, in eight provinces in Canada",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknds",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndt",
+       "text": "Statement of Intent:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkndy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkndz",
+       "text": "I believe passionately in the International Camping Fellowship. I have been fortunate in my life to have known and worked alongside many of the Founders as well as key leaders since the inception of ICF in the late 1980s. Each has left a lasting impression and inspired me to continue to contribute in meaningful ways to the further success of ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkne3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkne4",
+       "text": "Having seen first-hand the growth of ICF since the early 1990s, I can attest to the power of the work that we do around the world. The establishment and support of national and regional camping associations; the strength of educational events including the ICDC and ICCs; the continued connection of camping leaders and camping programs and the engagement of many under an umbrella of peace.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkne8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkne9",
+       "text": "ICF has grown exponentially in membership numbers over the past decade. There is work to be done with membership benefits. A more robust communication strategy that provides regular information of value would be high on that list.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkned",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknee",
+       "text": "ICF needs to create MORE opportunities for engagement across more platforms. ICF needs to invest in technology that allows for ease of connection including video conferencing. ICF needs to focus on the educational opportunities within the association and continue to look for ways to expand. The ICDC program is terrific. Where else can this program be held? The ICC experience continues to evolve and I look forward to playing a central role with the 2023 ICC and others that follow. The ICF Ambassador program is still in its infancy. It needs further refinement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknej",
+       "text": "A robust Board is required that has a balance of new perspectives and energy along with seasoned leadership. I believe I can play a sizeable role with my experience on the Board.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknen",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkneo",
+       "text": "With the addition of paid support staff, ICF has the capability to increase our service to members and I look forward to nurturing this aspect of the ICF experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknes",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknet",
+       "text": "As an international camping community, we have made great strides since 1987 to bring together a world of outdoor experience. I look forward to seeing more lives impacted by the power of the ICF experience and also looking to evolve, strengthen and deepen our commitment to camping leaders around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkknex",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/02/Jill.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkknf2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknf3",
+       "text": "Jill Dundas, Treasurer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknf8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknf9",
+       "text": "Acclaimed",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknf1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfb",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkknfc",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfh",
+       "text": "ICF-Treasurer (2012 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfk",
+       "text": "ICC Participant: Toronto, Australia, Turkey, Sochi",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfn",
+       "text": "ICC Committee: Sochi (International Speaker Program), China (International Speaker Program)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfq",
+       "text": "Canadian Camping Association President (2013 – 2016)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknft",
+       "text": "Ontario CA: Vice President, Conference Chair, Public Awareness Chair, ED Search, participant at conferences since 1986",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfw",
+       "text": "Society of Camp Directors (Canada)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknfy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknfz",
+       "text": "American Camps Association Conference participant: intermittent since 1986",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkng3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkng4",
+       "text": "Statement of intent:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkng9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknga",
+       "text": "My intent is to manage the business of the ICF in accordance to the legislative requirements of incorporation. More importantly the goal of this role is to advise the Board on the ability to meet the goals they set forward and ensure that monies are available for such use. Understanding this role over the past years provides opportunity to finalize some outstanding projects, have an individual shadow the role so that succession planning can take place to hand over this role.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknge",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkngf",
+       "text": "With the contracting of paid support this role should be less burdensome in the future and practices are established to allow the work to be done from any country. My ultimate goal; to hand over a clean process for ease of use!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkngj",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/02/Marco-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkngo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkngp",
+       "text": "Marco Reyes, Secretary",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkngu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkngv",
+       "text": "Acclaimed",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkngn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkngx",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkngy",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknh2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknh3",
+       "text": "Owner/director of YMCE Camp Greenwoods (2010to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknh5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknh6",
+       "text": "Participant ICC in Hong Kong, Turkey, Russia.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknh8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknh9",
+       "text": "Delegate in numerous ACA Conferences as well as, Canadian camp conferences, WAIC, YMCA.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknhc",
+       "text": "Co-founders of the China Camp Education Alliance",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknhf",
+       "text": "Consistently involvement in China Camp matters",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknhi",
+       "text": "Consultant for various camping groups and companies in China",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknhn",
+       "text": "Statement of intent:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknht",
+       "text": "By running for a second term with ICF, I am hoping to continue on all ICF developments and take advantage of the experience gained in the first term.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknhx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknhy",
+       "text": "I am committed to bringing fresh perspectives to the Board and an inside look into Asian camping with an International looking glass. I am dedicated to perfecting my craft as Secretary and assisting the President and colleagues to the fullest.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkni2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkni3",
+       "text": "I believe that we can streamline our organizations as whole, and I will volunteer my time until our missions are met. I am especially eager to participating in the upcoming ICF Visioning exercise as it is of top importance to our organization and future.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkni7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkni8",
+       "text": "I am committed to seeing ICF continue in the right direction under both new leadership, new structure and new systems",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkknie",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkknif",
+       "_type": "link",
+       "href": "https://icfconnect.net/news/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkknig",
+       "text": "Back to ICF News",
+       "marks": [
+        "strong",
+        "kkknif"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-board-election-results-2020/"
+}

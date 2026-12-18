@@ -1,0 +1,287 @@
+{
+ "_id": "post-wp-8078",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "13th International Camping Congress"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc2026"
+ },
+ "publishedAt": "2024-05-10T21:33:54Z",
+ "categories": [
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC-2026-WEBSITE-BANNER-2_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "🌟 Exciting News! 🌟 We are thrilled to announce that the 13th International Camping Congress (ICC2026) will be hosted in China! Mark your calendars for 6-10 November, 2026, as we gather camp professionals, industry leaders, researchers and outdoor educators from around the globe for an…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkb4e",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkb4f",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC2026-IN-CHINA.mp4?_=4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb4g",
+       "text": "▶ Video",
+       "marks": [
+        "kkkb4f"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb4k",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb4l",
+       "text": "🌟 Exciting News! 🌟",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb4n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb4o",
+       "text": "We are thrilled to announce that the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4p",
+       "text": "13th International Camping Congress (ICC2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4q",
+       "text": " will be hosted in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4r",
+       "text": "China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4s",
+       "text": "! Mark your calendars for ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4t",
+       "text": "6-10 November, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4u",
+       "text": ", as we gather camp professionals, industry leaders, researchers and outdoor educators from around the globe for an unforgettable event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb4w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb4x",
+       "text": "Join us in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb4y",
+       "text": ", for a unique opportunity to explore China’s breathtaking landscapes, rich cultural heritage, and vibrant camping community. The congress will feature insightful keynote speeches, interactive workshops, and networking opportunities that showcase the beauty of camps in China and around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb50",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb51",
+       "text": "Whether you’re a seasoned camp professional, a business professional in the outdoor industry, or a young camp pro, the 13th International Camping Congress in China promises to be ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb52",
+       "text": "a gathering like no other",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb53",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb55",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb56",
+       "text": "Stay tuned",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkb57",
+       "text": " for more details regarding registration, speakers, and program highlights. Get ready to connect, learn, and experience the best of camps around the world, in the heart of China!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb5b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC2026-SIGNING-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb5e",
+       "text": "ICC2026 signing ICC2026OC President Alex Wang",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb5i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC2026-SIGNING.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb5k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb5l",
+       "text": "ICC2026 signing May 10 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb5p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC2026-SIGNING-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb5r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb5s",
+       "text": "ICC2026 signing ICF President Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkb5z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/Butterfly-in-China.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkb64",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkb65",
+       "text": "#ICC2026China #CampsInChina #campprofessional #OutdoorAdventure #ThanksToCamp #icf_campingfellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc2026/"
+}

@@ -1,0 +1,1204 @@
+{
+ "_id": "post-wp-5080",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "News Briefs – September 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-briefs-september-2021"
+ },
+ "publishedAt": "2021-09-09T12:43:20Z",
+ "categories": [
+  "news-briefs",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/NEWS-BRIEFS-SEPT-21-BANNER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Debriefing Tip – Begin With The End In Mind: Mark Collard has offered up useful information for every occasion through his business at Playmeo. Mark is both an ICF member and a regular contributor at conference and workshops. https://www.playmeo.com/debriefing-tip-begin-with-the-end-in-mind/   Annual Camp Workshop of the Mexican…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkijj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkijm",
+       "_type": "link",
+       "href": "https://www.playmeo.com/debriefing-tip-begin-with-the-end-in-mind/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkijk",
+       "text": "Debriefing Tip – Begin With The End In Mind: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkijl",
+       "text": "Mark Collard has offered up useful information for every occasion through his business at Playmeo. Mark is both an ICF member and a regular contributor at conference and workshops. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkijn",
+       "text": "https://www.playmeo.com/debriefing-tip-begin-with-the-end-in-mind/",
+       "marks": [
+        "kkkijm"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkijs",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/Man-starting-his-journey-joshua-ness-0XftWmRbZ_0-unsplash-576x548-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkijx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkik0",
+       "_type": "link",
+       "href": "http://www.campamentosdemexico.com/eventos/"
+      },
+      {
+       "_key": "kkkik3",
+       "_type": "link",
+       "href": "https://icfconnect.net/annual-camp-workshop-in-mexico-tac-2021/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkijy",
+       "text": "Annual Camp Workshop of the Mexican Camp Association (TAC21)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkijz",
+       "text": ": An ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkik1",
+       "text": "amazing event",
+       "marks": [
+        "kkkik0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkik2",
+       "text": " with more than 200 participants, speakers from Mexico, Spain and Colombia. Great energy and lots of good vibes about camps getting back on their feet! We can’t wait for the next one! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkik4",
+       "text": "https://icfconnect.net/annual-camp-workshop-in-mexico-tac-2021/",
+       "marks": [
+        "kkkik3"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkik8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/TAC21.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkikd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiki",
+       "_type": "link",
+       "href": "https://www.leadnow.org/"
+      },
+      {
+       "_key": "kkkikl",
+       "_type": "link",
+       "href": "https://drive.google.com/file/d/1ZuA9VeVYmMmC19xlPwmEGh-tHWM867V0/view"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkike",
+       "text": "Trauma Recovery",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikf",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikg",
+       "text": "Coloring Pages",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikh",
+       "text": ", by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikj",
+       "text": "Lead Inc.",
+       "marks": [
+        "kkkiki"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikk",
+       "text": " Coloring is a great way to take time for yourself and relax. 20 pages of printable & colorable trauma recovery affirmations: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikm",
+       "text": "https://drive.google.com/file/d/1ZuA9VeVYmMmC19xlPwmEGh-tHWM867V0/view",
+       "marks": [
+        "kkkikl"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkikq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/LEAD-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkikv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkikw",
+       "text": "The overnight camp experience, A through Z: A photo essay",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkikx",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkikz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkil0",
+       "_type": "link",
+       "href": "http://www.ourkids.net"
+      },
+      {
+       "_key": "kkkil3",
+       "_type": "link",
+       "href": "https://www.ourkids.net/camp/abcs-overnight.php"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkil1",
+       "text": "Our Kids",
+       "marks": [
+        "kkkil0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkil2",
+       "text": " is based in Canada and has been a strong supporter of camping over many years. Last spring Andrew and Margaret Stawicki presented this photo essay for all of us to enjoy as we prepared for the summer ahead. The hope was to present and capture the feelings that we know camp can generate. Writer: Geoff Davies. Photo Editors: Andrew and Margaret Stawicki. Photo from Camp Chikopi, Peter Power. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkil4",
+       "text": "https://www.ourkids.net/camp/abcs-overnight.php",
+       "marks": [
+        "kkkil3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkil8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/K-KIDS-Camp_Chikopi-2017.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkild",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkile",
+       "text": "5-Minute Fridays is",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkilf",
+       "text": ": Twelve 5-minute professional development videos every Friday morningMeet the 5-Minute Fridays Team!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkill",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkilm",
+       "text": "Beth Allison,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkilo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkilp",
+       "text": "Staff Training and Development Specialist & Co-Founder of",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkilr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkils",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkilt",
+       "text": "Go Camp Pro",
+       "marks": [
+        "kkkils"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkim0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkim1",
+       "text": "Travis Allison,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkim3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkim4",
+       "text": "Camp Marketing Expert & Co-Founder of",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkim6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkim7",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkim8",
+       "text": "Go Camp Pro",
+       "marks": [
+        "kkkim7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkimf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkimg",
+       "text": "Michael Brandwein",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkimi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkimj",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiml",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkimm",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/reh8hohq0md2ldt6/aHR0cHM6Ly9taWNoYWVsYnJhbmR3ZWluLmNvbS95b3V0aC5odG1s"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkimn",
+       "text": "Speaker and Camp Trainer",
+       "marks": [
+        "kkkimm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkimu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkimv",
+       "text": "Ruby Compton,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkimx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkimy",
+       "text": "Chief Exploration Officer of",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkin0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkin1",
+       "_type": "link",
+       "href": "https://rubyoutdoors.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkin2",
+       "text": "Ruby Outdoors",
+       "marks": [
+        "kkkin1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkin9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkina",
+       "text": "Simone Gamble",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkinc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkind",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkinf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkking",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/l2hehmho3l20m8ag/aHR0cHM6Ly9nb2NhbXAucHJvL3NpbW9uZQ=="
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkinh",
+       "text": "Diversity and Inclusion Consultant",
+       "marks": [
+        "kkking"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkinj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkink",
+       "text": "with",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkinm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkinn",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/dpheh0hq0e6492ul/aHR0cHM6Ly9vYWFhcnMuY29tLw=="
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkino",
+       "text": "OAAARS",
+       "marks": [
+        "kkkinn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkinv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkinw",
+       "text": "Chris Hudson",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiny",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkinz",
+       "text": ", Director and Founder of",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkio1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkio2",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/9qhzhnhgpdwqvzuz/aHR0cHM6Ly93d3cuY2FtcGhpZ2hsaWdodC5jb20v"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkio3",
+       "text": "Camp Highlight",
+       "marks": [
+        "kkkio2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkio5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkio6",
+       "text": "and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkio8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkio9",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/3ohphkhq73mo5zhp/aHR0cHM6Ly9nb2NhbXAucHJvL2Nocmlz"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkioa",
+       "text": "CampHacker podcaster.",
+       "marks": [
+        "kkkio9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkioh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkioi",
+       "text": "John “Jorgi” Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiok",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiol",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkion",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkioo",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/n2hohvhn3vq89et0/aHR0cDovL3d3dy50YXdpbmdvLm5ldC9hYm91dC10aGUtb3V0ZG9vci1jZW50cmUvb3VyLXN0YWZmLmh0bWw="
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiop",
+       "text": "Director at Camp Tawingo",
+       "marks": [
+        "kkkioo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkior",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkios",
+       "text": ", former president of the Ontario Camps Association AND the Canadian Camps Association as well as the",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiou",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiov",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/48hvheh0rml5dwuq/aHR0cHM6Ly9pY2Zjb25uZWN0Lm5ldC9qb2huLWpvcmdpLWpvcmdlbnNvbi1ob25vdXJlZC1pbi1vbnRhcmlvLWNhbmFkYS8="
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiow",
+       "text": "International Camping Fellowship",
+       "marks": [
+        "kkkiov"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkip3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkip4",
+       "text": "Matt Wilfrid,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkip6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkip7",
+       "text": "Executive Producer of Podcasting and Consultant with",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkip9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkipa",
+       "_type": "link",
+       "href": "https://gocamp.pro/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkipb",
+       "text": "Go Camp Pro",
+       "marks": [
+        "kkkipa"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkipi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkipj",
+       "text": "Liz Ramirez",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkipl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkipm",
+       "text": ", Dual Degree Candidate (MBA & MSW) & Executive Assistant & Consultant with",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkipo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkipp",
+       "_type": "link",
+       "href": "https://click.convertkit-mail4.com/38ukrdo494bkhe0de2cr/dpheh0hq0e6492ul/aHR0cHM6Ly9vYWFhcnMuY29tLw=="
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkipq",
+       "text": "OAAARS",
+       "marks": [
+        "kkkipp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkipx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkipy",
+       "text": "Chris Rehs-Dupin",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiq0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiq1",
+       "text": ", Co-Founder at",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiq3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiq4",
+       "_type": "link",
+       "href": "https://www.transplaining.info/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiq5",
+       "text": "Transplaining LLC",
+       "marks": [
+        "kkkiq4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqd",
+       "text": "Jolly Corley",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqg",
+       "text": ", Director at",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqi",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkiqj",
+       "_type": "link",
+       "href": "https://www.robindel.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqk",
+       "text": "Camp Robindel",
+       "marks": [
+        "kkkiqj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqn",
+       "text": "and Summer Camp Consultant",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqv",
+       "text": "Alyssa Porter",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiqx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiqy",
+       "text": ", Director of Youth and Family Programs at",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkir0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkir1",
+       "_type": "link",
+       "href": "https://www.chq.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkir2",
+       "text": "Chautauqua Institution",
+       "marks": [
+        "kkkir1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkir6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkir7",
+       "text": "A wide variety of topics hand-picked for Camp Pros like you: marketing, staff recruiting, staff training, leadership techniques for Camp Directors, time-saving strategies, prioritization skills to be as effective as possible.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkirb",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/5-MIN-FRIDAYS-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkirg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkirj",
+       "_type": "link",
+       "href": "https://linktr.ee/womenincamping"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkirh",
+       "text": "Women In Camp Summit – Call for speakers",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkiri",
+       "text": ": Have you always been interested in speaking at a camp conference, but didn’t know how to break in to that world? Are you an experienced speaker with something new to share? Do you know someone who fits this profile? The Women in Camp Summit is the place for you (or the person you know)!The Women in Camp Summit is looking for camp pros who are women*, non-binary, or from other gender minorities who would like to share their wisdom with the WIC world! Submit your proposal BEFORE SEPTEMBER 25TH for consideration by their selection committee – and if you only have the seed of an idea, that’s OK too! They have experienced speaker coaches who are available to help you grow that seed into a flourishing presentation. Click the link for more information: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkirk",
+       "text": "https://linktr.ee/womenincamping",
+       "marks": [
+        "kkkirj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkirl",
+       "text": "* when we say “women” we mean ALL women",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkirp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WIC-2-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkirt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WIC-1-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkis1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkis4",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=QNko4-c0MFU"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkis2",
+       "text": "Instagram stories compilation from the Ontario Camp Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkis3",
+       "text": ": It’s been an exciting and rewarding summer for OCA Approved Camps! Some camps opened their traditional programs. Some camps pivoted to new programs to support their communities at camp and at home. Some camps chose not to open this year for many different reasons. No matter how our OCA Approved camps chose to move forward this summer, the OCA team couldn’t be more proud to call them Members! Enjoy this video of some of the most favorite moments from the summer in OCA Approved Camps ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkis5",
+       "text": "https://www.youtube.com/watch?v=QNko4-c0MFU",
+       "marks": [
+        "kkkis4"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkis6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkis7",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkis8",
+       "text": "▶ Video",
+       "marks": [
+        "kkkis7"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-briefs-september-2021/"
+}

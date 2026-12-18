@@ -1,0 +1,1972 @@
+{
+ "_id": "post-wp-5143",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "European Camp Meeting – Russia comes to Greece"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "russia-in-greece"
+ },
+ "publishedAt": "2021-09-14T09:12:53Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/ICF-WEBSITE-BANNER-ECM-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "After almost 2 years of a pause due to pandemic restrictions, the Russian Camp Association MOO “SDO” recently took the initiative to re-open camp conversation s by organizing a gathering of European camp professionals in Greece. The meeting took place in the picturesque resort community…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkhva",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvb",
+       "text": "After almost 2 years of a pause due to pandemic restrictions, the Russian Camp Association MOO “SDO” recently took the initiative to re-open camp conversation s by organizing a gathering of European camp professionals in Greece.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhve",
+       "text": "The meeting took place in the picturesque resort community of Loutraki, Greece on the coast of the Aegean Sea on October 14-24, 2021. The purpose of the meeting was to renew and extend the dialogue between Russian and European camp professionals as well as with other organizers of children’s recreation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvh",
+       "text": "The program followed on the heels of an annual meeting of the Russian group held in Moscow the previous week. Over 40 Russian camp professionals were joined by associates from Greece, Spain, Turkey and Belgium. There were various presentations, networking opportunities, discussions, project developments and excursions to local Greek camps. In addition there were some tours Greek archaeological sites and cities of interest.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvk",
+       "text": "The participants at this first European Meeting of Camp Professionals included Board members of MOO “SDO” (Russia), heads of several regional camp associations in Russia (Tyumen, Perm, St Petersburg, Moscow, Samara) public organizations for children’s recreation, camp owners and directors. Fahrettin Gozet – ICF President, Valery Kostin – ICF Past President, Alexia Sideri, Valeriy Dolgikh and Carolina Fleix-Wright – ICF Board Members were also present.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvn",
+       "text": "The outcomes of this meeting have been so profound that the Russian Camp Association MOO “SDO” is discussing the repetition of this type of sharing event in October 2022 in another European country.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvq",
+       "text": "Presentations:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvt",
+       "text": "“International Camp Movement in a Pandemic” – Fahrettin Gozet, ICF President; Camp Future Stars camp, Turkey.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvw",
+       "text": "“New point on the map – Spanish Camps Association”, Carolina Fleix-Wright, ICF Board member, English Summer Camp, Barcelona, ​​",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhvy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhvz",
+       "text": "“Greek camps: yesterday, today, tomorrow” Anastasia Bouka, “SportKids camp”, Loutraki, Greece",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhw1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhw2",
+       "text": "“Pivot point. Scaling experience in European countries” Ivanova Tatiana, Head of the recreation and education program for children “Tochka Opory”.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhw4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhw5",
+       "text": "“Children’s camp in the frame. Positive camp video projects” Dudkov Dmitry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhw7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhw8",
+       "text": "“Cooperation projects within the framework of the International Community of Camps” – Alexia Sideri, ICF Board Member; Delphicamp, Greece.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwb",
+       "text": "“Festival movement of youth, as a direction of increasing the prestige of the profession of a counselor and securing personnel in camp pedagogy”. Sergey Mankov, Forus, Russia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwe",
+       "text": "“The paths that unite us: children’s camps in Europe” Alexia Sideri, ICF Board; “Delphicamp”, Greece.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwh",
+       "text": "“Summer lessons 2021”. Nadezhda Mikhailovna Sukholapova, President of the St. Petersburg public organization of leaders and organizers of children’s recreation and health improvement of the Association “Adults and Children”",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwk",
+       "text": "Round table “International partnership projects of camps”. Moderator Valery Kostin ICF Past President",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwn",
+       "text": "Round table “European contacts of children’s camps: opportunities for cooperation and partnership.” Moderator Valeriy Dolgikh, ICF Board Member; New Generation Camp, Perm, Russia and Alexia Sideri ICF Board Member, Delphicamp, Greece.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwq",
+       "text": "“The author in the camp, or camp as art.” Svetlana Petrova, St Petersburg Camp Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhws",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwt",
+       "text": "“Inclusion in the children’s camp: what you need to know” Lyudmila Sekreteva",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhww",
+       "text": "“The role of a public organization in ensuring the right of children to rest and health improvement in the Tyumen region” Larisa Shilova President Tyumen Camp Association, Tyumen, Russia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhwy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhwz",
+       "text": "“Organization and conduct of interesting specialized shifts in the camp” Savelyeva Oksana Petrovna, Cand. ped. Sciences, Associate Professor, Leading specialist in NMR CHU DO PJSC “MMK” “DOOK”",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhx1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhx2",
+       "text": "“Working with international campers and staff in a cross-cultural children’s environment” Makarova Elena Valerievna, Business coach, coach, psychotherapist, Active member of the Professional Psychotherapeutic League, Consultant of educational programs of the Sodruzhestvo Foundation",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhx4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhx5",
+       "text": "“Camp in Present Continuous” Irina Lotova, Russian Camp Programs Association.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhx7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhx9",
+       "_type": "link",
+       "href": "about:blank"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhx8",
+       "text": "These and additional presentations will be available in the resource library of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxa",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkhx9"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxb",
+       "text": " , “European Camp Meeting 2021” for ICF Affiliates (free) and ICF Members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhxd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhxe",
+       "text": "A big thank you to our ICF volunteers who helped with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxf",
+       "text": "live",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxg",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxh",
+       "text": "translations",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhxi",
+       "text": ": Valery Kostin (Past ICF President), Liliana Kostina, Oksana Petrovskaya (ICF Ambassador for Russia) and Ksenia Zubarevaa!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhxm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-21-at-13.45.32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhxo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhxp",
+       "text": "Valery Kostin",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhxt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/Liliana.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhxv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhxw",
+       "text": "Liliana Kostina",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhy0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/OKSANA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhy2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhy3",
+       "text": "Oksana Petrovskaya",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhy7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/ksenia.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhy9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhya",
+       "text": "Ksenia Zubarevaa",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhye",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-37-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhyg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhyh",
+       "text": "Translations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhym",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhyn",
+       "text": "Excursions:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhyp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhyq",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=R4AJKb6TUQc&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=2"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhyr",
+       "text": "Ranch Camp",
+       "marks": [
+        "kkkhyq"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhyt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhyu",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=pJu0Fo-dxTU&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhyv",
+       "text": "SportCamp",
+       "marks": [
+        "kkkhyu"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhyx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhyy",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=v8fybctv4mk&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhyz",
+       "text": "Athitakis Camp",
+       "marks": [
+        "kkkhyy"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhz1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhz2",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=ikn_J66P8_Q&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=5"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhz3",
+       "text": "Nafplio",
+       "marks": [
+        "kkkhz2"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhz5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhz6",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=vhOSHluQ3Uc&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhz7",
+       "text": "Epidavrus / Ancient theater",
+       "marks": [
+        "kkkhz6"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhz9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhza",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=Rx9rYwJXGi0&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhzb",
+       "text": "Athens / Acropolis",
+       "marks": [
+        "kkkhza"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhzd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhze",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=8p4-N_CmKZQ&list=PLBYn098zGD_CYygosEP98VFEGvX8WM662&index=6"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhzf",
+       "text": "Sounio / Temple of Posidon",
+       "marks": [
+        "kkkhze"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhzh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhzj",
+       "_type": "link",
+       "href": "https://youtube.com/playlist?list=PLBYn098zGD_CYygosEP98VFEGvX8WM662"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhzi",
+       "text": "Thanks to our member Taras Kononets, you may view the videos from the excursions in the ICF YouTube Channel playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhzk",
+       "text": "https://youtube.com/playlist?list=PLBYn098zGD_CYygosEP98VFEGvX8WM662",
+       "marks": [
+        "kkkhzj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhzo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhzp",
+       "text": "In the words of Valery Dolgikh, Board Chair of MOO “SDO”, their association is hoping to continue visiting and networking with the rest of Europe by making the European Camp Meeting an annual event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhzs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhzu",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhzt",
+       "text": "European camps interested wishing to learn more, participate in, host tours or co-host a future European Camp Meeting email us at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhzv",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkkhzu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhzz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/casino_loutraki_hotel_swimming_pool_beach_5-1030x687-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki01",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki02",
+       "text": "Casino Loutraki Hotel",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki06",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/casino_loutraki_hotel-generic_2-1030x687-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki08",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki09",
+       "text": "Casino Loutraki Hotel",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki0d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/casino_loutraki_hotel-generic_7-1030x687-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki0f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki0g",
+       "text": "Casino Loutraki Hotel",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki0k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/244787255_5056182787728538_8393755242227593056_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki0m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki0n",
+       "text": "Parthenon, Acropolis, Athens",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki0u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/245790881_238463628305957_4443905920207315782_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki0w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki0x",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki11",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/245946456_238463624972624_6764482938310014966_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki13",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki14",
+       "text": "Awards",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki18",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/246043117_238463631639290_6563557507825278392_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki1a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki1b",
+       "text": "Awards",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki1f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247439880_5056183374395146_4556257701381620516_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki1h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki1i",
+       "text": "Presidential Guard",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki1p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247598390_5056182817728535_3604108566715776445_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki1r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki1s",
+       "text": "Acropolis",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki1w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247608069_5056183074395176_8218259258805090570_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki1y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki1z",
+       "text": "Athens",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki23",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247703587_5056183331061817_4176326181844464127_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki25",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki26",
+       "text": "Caryatids",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki2a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247708455_5056182751061875_8185151283810627978_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki2c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki2d",
+       "text": "Odeon of Herodes Atticus",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki2k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/247910621_5056183161061834_4647739643341576328_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkki2o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/248308778_5056183024395181_1114795572442588304_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki2q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki2r",
+       "text": "Odeon of Herodes Atticus",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki2v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/248344201_5056182744395209_6095957031792741878_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkki2z",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/248360885_5056183237728493_7104835081869167046_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki32",
+       "text": "Acropolis",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki39",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/248396729_5056183017728515_465224162425531565_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki3b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki3c",
+       "text": "Acropolis",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki3g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/evrovstrechi-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki3i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki3j",
+       "text": "Loutraki",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki3n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/evrovstrechi-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki3p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki3q",
+       "text": "Visit to the Mayor of Loutraki",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki3u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/evrovstrechi-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki3w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki3x",
+       "text": "ICF president and participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki44",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki46",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki47",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki4b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki4d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki4e",
+       "text": "Sergey and Tatiana",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki4i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkki4m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki4o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki4p",
+       "text": "Group photo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki4w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkki50",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-8-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki52",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki53",
+       "text": "Larissa and Galina",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki57",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/loutraki-2021-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki59",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki5a",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki5e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki5g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki5h",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki5o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-40.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki5q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki5r",
+       "text": "Larissa",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki5v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-43.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki5x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki5y",
+       "text": "Camp visit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki62",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-46.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki64",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki65",
+       "text": "Camp visit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki69",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-48.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki6b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki6c",
+       "text": "Camp visit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki6j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-19-50.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki6l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki6m",
+       "text": "Camp visit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki6q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-16.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki6s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki6t",
+       "text": "Camp visit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki6x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-25.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki6z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki70",
+       "text": "Loutraki",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki74",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-28.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki76",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki77",
+       "text": "Group photo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki7e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-31.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkki7i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-33.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki7k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki7l",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki7p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-35.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki7r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki7s",
+       "text": "Dmitri",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki7w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-37.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki7y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki7z",
+       "text": "Group photo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki86",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki88",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki89",
+       "text": "Group photo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki8d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-48.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki8f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki8g",
+       "text": "Greek flag",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki8k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki8m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki8n",
+       "text": "Panel",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki8r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-21-59.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki8t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki8u",
+       "text": "Presentations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki91",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-22-01.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki93",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki94",
+       "text": "Logo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki98",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-32-54.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki9a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki9b",
+       "text": "Ludmila and Fahrettin",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki9f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-32-56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki9h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki9i",
+       "text": "Ludmila",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki9m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-32-58.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki9o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki9p",
+       "text": "Irina and Fahrettin",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkki9w",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-33-00.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkki9y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkki9z",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkia3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/photo_2021-10-18_19-33-02.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkia5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkia6",
+       "text": "Loutraki view",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiaa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-16-at-09.59.57.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiac",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiad",
+       "text": "Alexia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiah",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-16-at-09.59.58.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiao",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-16-at-21.12.05.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkias",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-16-at-21.12.45.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiaw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-16-at-21.12.46.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkib0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-17.40.16.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkib2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkib3",
+       "text": "Alexia, Marina, Fotini,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiba",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-22.59.32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkibe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.30.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkibg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkibh",
+       "text": "Selfie",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkibl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.31-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkibp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.32-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkibw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkic0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.33-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkic4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.33.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkic8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.00.34.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkicf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-18-at-23.13.06.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkicj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-21-at-07.07.09.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkicl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkicm",
+       "text": "Swimming",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkicq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-21-at-07.12.56.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkics",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkict",
+       "text": "Dancing",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkicx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/WhatsApp-Image-2021-10-21-at-14.13.48.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkicz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkid0",
+       "text": "Acropolis Athens",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkid7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/SPAIN-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkidc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidd",
+       "text": "#ICFConnect #ICFEvents #ThanksToCamp #Greece #Russia",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/russia-in-greece/"
+}

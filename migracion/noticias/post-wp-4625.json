@@ -1,0 +1,619 @@
+{
+ "_id": "post-wp-4625",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S1 E3: Building a trusting team in 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s1-e3-building-a-trusting-team-in-2021"
+ },
+ "publishedAt": "2021-03-31T13:49:11Z",
+ "categories": [
+  "events",
+  "academy",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/FINAL-WEBSITE-HEADER-5.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These workshops take place under the umbrella of ICF Academy. The more we learn from each other the better we can support one another! We…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjzp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjzq",
+       "text": "ICF has developed a training series of free online/live educational workshops designed to inform and support the international camping community. These workshops take place under the umbrella of ICF Academy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjzu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjzv",
+       "text": "The more we learn from each other the better we can support one another!",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjzy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjzz",
+       "text": "We have several types of learning opportunities planned!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk01",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk02",
+       "text": "Webinars with facilitation by presenters.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk04",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk05",
+       "text": "Workshops.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk07",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk08",
+       "text": "Roundtable discussions (using a town hall meeting format).",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0b",
+       "text": "Camp virtual tours.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0e",
+       "text": "The third event of ICF Academy took place on March 16th, 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0j",
+       "text": "Title",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk0k",
+       "text": ": S1 E3: Building a trusting team in 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0n",
+       "text": "Presenter",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk0o",
+       "text": ": Michelle Cummings (USA)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0t",
+       "text": "ICF Academy team:",
+       "marks": [
+        "underline"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk0v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk0w",
+       "text": "Gabrielle Raill – Canada / Gwynn Powell – USA / Simon Sambrano – Venezuela / Alexia Sideri – Greece / Pablo Casas – Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk11",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk12",
+       "text": "Fun facts",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk13",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk15",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk16",
+       "text": "85 participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk18",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk19",
+       "text": "19 countries (even Belgium where it was 1am!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1c",
+       "text": "People stayed for an average time of 81 mins (out of a total of 105 min)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1f",
+       "text": "89% of the participants say that they will be able to use what they learned in S1 E3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1i",
+       "text": "83% of the participants said that S1 E3 was excellent and “the best”!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1l",
+       "text": "78% of the participants said that they will definitely participate at the next episode of ICF Academy (14% said they will think about it!)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1q",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1r",
+       "text": "Favorite quote of the event",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1s",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1x",
+       "text": "Provide your staff with an experience and then they will understand why they have to learn it. And then, they will lean in a little bit more when you go to teach it to them",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk21",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk22",
+       "text": "– Michelle Cummings",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk27",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkk29",
+       "_type": "link",
+       "href": "https://youtu.be/VXZkds1IDKY"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk28",
+       "text": "Video recording of S1 E3 Building a trusting team in 2021: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2a",
+       "text": "https://youtu.be/VXZkds1IDKY",
+       "marks": [
+        "strong",
+        "kkkk29"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2d",
+       "text": "The video recording of S1 E3, as well as any translations and the links that were mentioned during the event, are available in the Resource Library of ICF Connect. You may log in to access them. If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk2l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-MICHELLE.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2p",
+       "text": "S1 E3 MICHELLE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk2y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-IG-POSTS.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk31",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk32",
+       "text": "S1 E3 IG POSTS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk3b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-1-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3f",
+       "text": "S1 E3 POST 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk3o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-JORGI.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3s",
+       "text": "S1 E3 JORGI",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk41",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-2-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk44",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk45",
+       "text": "S1 E3 POST 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk4e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-6-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4h",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4i",
+       "text": "S1 E3 POST 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk4r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-7-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4v",
+       "text": "S1 E3 POST 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk54",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-8-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk57",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk58",
+       "text": "S1 E3 POST 8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk5h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/S1-E3-POST-9-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5k",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5l",
+       "text": "S1 E3 POST 9",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s1-e3-building-a-trusting-team-in-2021/"
+}

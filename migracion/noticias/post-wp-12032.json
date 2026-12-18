@@ -1,0 +1,437 @@
+{
+ "_id": "post-wp-12032",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC2026 post-Congress Program: Greater Bay Area Regional Event"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc2026-post-congress-program-gba-regional-event"
+ },
+ "publishedAt": "2026-08-22T08:44:49Z",
+ "categories": [
+  "events",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/08/congressTours-en.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICC2026, the 13th International Camping Congress, will feature not only the main congress venue but also a series of distinctive regional programs in other key areas of China before and after the congress. Through diverse settings, enriching content, and unique local experiences, these regional programs…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2fb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2fc",
+       "text": "ICC2026, the 13th International Camping Congress, will feature not only the main congress venue but also a series of distinctive regional programs in other key areas of China before and after the congress. Through diverse settings, enriching content, and unique local experiences, these regional programs will provide global participants with deeper opportunities for professional exchange and immersive exploration of local camp education practices. Each regional program is thoughtfully designed to combine professional discussions, forum sessions, local camp visits, and immersive cultural experiences. Participants will not only gain valuable industry insights but also enjoy an authentic journey to discover the diverse culture, landscapes, and unique charm of China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fe",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ff",
+       "text": "ICC2026 post-Congress Program: Greater Bay Area Regional Event",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2fi",
+       "text": "Date: November 11–14, 2026 (Arrival day: November 10; Departure day: November 15)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2fl",
+       "text": "Location: Guangzhou, Guangdong Province, China, and other cities in the Greater Bay Area",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2fp",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2fq",
+       "text": "▶ Video",
+       "marks": [
+        "kkk2fp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ft",
+       "text": "Follow the ICC2026 mascot to discover the highlights of the GBA Post-Congress Program!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2fw",
+       "_type": "link",
+       "href": "https://youtu.be/u9E96ShJwRU?si=V3ocx2TPMHx4Sc2M"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2fx",
+       "text": "Video ESP version",
+       "marks": [
+        "kkk2fw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2fz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2g0",
+       "text": "The GBA Regional Event is a thoughtfully designed and dynamic extension of ICC2026 that goes far beyond a traditional “tour”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2g2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2g3",
+       "text": "This comprehensive and multi-layered program combines:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2g5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2g6",
+       "text": "2 days of professional exchange and urban cultural immersion, and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2g8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2g9",
+       "text": "2 days of camp visits and field exploration",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gc",
+       "text": "Set in the vibrant Greater Bay Area (GBA)—one of the world’s most dynamic regions, this experience is designed not just for sightseeing, but for meaningful connection, dialogue, and discovery.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ge",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gf",
+       "text": "As you travel from Northern China to the South, you will step into a different rhythm of China where innovation meets heritage, and where the camp and youth development sector is rapidly evolving.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gi",
+       "text": "More importantly, this journey is about building bridges between regions, between cultures, and between people who share a common commitment to young people’s growth and global understanding.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gl",
+       "text": "We hope the GBA Post-Congress Program will offer you not only new insights, but also inspiration and opportunities for partnerships that extend far beyond ICC2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gn",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2go",
+       "_type": "link",
+       "href": "https://icc2026china.org/static/download/ev.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gp",
+       "text": "Download program handbook",
+       "marks": [
+        "kkk2go"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gr",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2gs",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/08/GBA-Chair-Invitation-Letter-Jorgi.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gt",
+       "text": "Invitation to the Congress and Post-Congress events",
+       "marks": [
+        "kkk2gs"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2gy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2gz",
+       "text": "How to Register for the GBA Event",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2h1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2h5",
+       "_type": "link",
+       "href": "https://jsj.top/f/PpFQLq"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2h2",
+       "text": "Step 1: Submit your registration information",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2h3",
+       "text": "\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2h6",
+       "text": "https://jsj.top/f/PpFQLq",
+       "marks": [
+        "kkk2h5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2h8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2hc",
+       "_type": "link",
+       "href": "https://buy.stripe.com/14AfZg7mjaUBgeUeZjes004"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2h9",
+       "text": "Step 2: Complete the payment",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ha",
+       "text": "\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hd",
+       "text": "Payment Link",
+       "marks": [
+        "kkk2hc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2hf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2hg",
+       "text": "PS:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hh",
+       "text": " Please use the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hi",
+       "text": "same email address as the one provided in your registration form",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hj",
+       "text": " when making the payment. Once we receive both your registration and payment details, we will send you a confirmation email directly.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc2026-post-congress-program-gba-regional-event/"
+}

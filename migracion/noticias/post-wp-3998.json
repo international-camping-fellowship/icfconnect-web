@@ -1,0 +1,612 @@
+{
+ "_id": "post-wp-3998",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Future Conferences"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "future-conferences"
+ },
+ "publishedAt": "2020-12-29T08:48:21Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2020/12/Future-conferences-2021-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "American Camp Association National Conference For the first time in its 100+ year history, the 2021 ACA National Conference will be offered in a 100-percent virtual format. The ICF will have a booth at the virtual exhibit hall, so make sure to stop by! The event will…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkllw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkllx",
+       "text": "American Camp Association National Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkklm0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/ACA-Conference-logo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklm2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklm4",
+       "_type": "link",
+       "href": "https://icfconnect.net/events/2021-2/#1606255542861-abd0cf85-a889"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklm3",
+       "text": "For the first time in its 100+ year history, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklm5",
+       "text": "2021 ACA National Conference ",
+       "marks": [
+        "kkklm4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklm6",
+       "text": "will be offered in a 100-percent virtual format.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmc",
+       "text": "The ICF will have a booth at the virtual exhibit hall, so make sure to stop by!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmh",
+       "text": "The event will be hosted on an intuitive virtual conference platform — Pheedloop",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmk",
+       "text": "Live general sessions and substantial selection of live educational breakouts offered Tuesday through Thursday, February 2–4",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmn",
+       "text": "Opportunities throughout each day for informal and formal networking",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmq",
+       "text": "A virtual exhibit hall with time to shop, meet live, or schedule visits",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklms",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmt",
+       "text": "Budget-friendly registration rates",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmw",
+       "text": "Social time",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklmy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklmz",
+       "text": "Research Forum with sessions and poster presentations",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkln1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkln2",
+       "text": "Access to select breakout session recordings after the conference",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkln4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkln5",
+       "text": "Just-in-time education with a special focus on managing COVID-19 for a successful 2021 summer camp season",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkln7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkln8",
+       "text": "Conference Information",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklna",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklnc",
+       "_type": "link",
+       "href": "https://www.acacamps.org/conference/virtualschedule"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklnb",
+       "text": "The conference ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnd",
+       "text": "Schedule-at-a-Glance",
+       "marks": [
+        "kkklnc"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklne",
+       "text": " is now available!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklng",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklni",
+       "_type": "link",
+       "href": "https://www.acacamps.org/sites/default/files/page_documents/conference/2021-NC-Brochure.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklnh",
+       "text": "Download the ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnj",
+       "text": "Program Preview Brochure",
+       "marks": [
+        "kkklni"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnk",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnl",
+       "text": "– NEW!",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklnn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklnp",
+       "_type": "link",
+       "href": "http://www.acacamps.org/conference/program"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklno",
+       "text": "Download the ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnq",
+       "text": "Program Schedule Grid",
+       "marks": [
+        "kkklnp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnr",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklns",
+       "text": "– NEW!",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklnu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklnw",
+       "_type": "link",
+       "href": "https://www.acacamps.org/conference/virtualkindred"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklnv",
+       "text": "Learn more about ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklnx",
+       "text": "Kindred/Council Events",
+       "marks": [
+        "kkklnw"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklnz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklo1",
+       "_type": "link",
+       "href": "https://www.acacamps.org/conference/2021exhibitors"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklo0",
+       "text": "See a list of ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklo2",
+       "text": "current exhibitors",
+       "marks": [
+        "kkklo1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklo3",
+       "text": ".",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklob",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkloc",
+       "text": "Australian Camps Association National Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkklof",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/ACA-AUS.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkloh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkloi",
+       "text": "The ACA’s biennial National Conferences are always a great opportunity to improve your professional knowledge and capacity whilst enjoying the company of friends and colleagues from around the country. After a great Conference in Queensland in 2019, they will return to Victoria in April 2021 (14 – 16 April 2021) with the theme of ‘Recharge’ – so important after the challenges of 2020.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklok",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklol",
+       "_type": "link",
+       "href": "https://icfconnect.net/events/2021-2/#1606255047391-c733395b-431b"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklom",
+       "text": "https://icfconnect.net/events/2021-2/#1606255047391-c733395b-431b",
+       "marks": [
+        "kkklol"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklou",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklov",
+       "text": "Ontario Camps Association Annual Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkloy",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/12/OCA-Colour.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkklp0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklp1",
+       "text": "The OCA will be combining several of their usual conferences (Staff Summit, OCA Connects Annual Conference and Health Care Conference) into a series of virtual events this spring (2021).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklp3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklp4",
+       "text": "“Spring into Summer: An OCA Educational Series” will have events spread out over a number of weeks in March and April, focusing on content from the OCA Committees, COVID Taskforce, and other key streams. They are hoping to have one in-person event featuring their preferred vendors, likely outside, depending on restrictions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklp6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkklp8",
+       "_type": "link",
+       "href": "https://www.ontariocampsassociation.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklp7",
+       "text": "Stay tuned for more information at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklp9",
+       "text": "https://www.ontariocampsassociation.ca/",
+       "marks": [
+        "kkklp8"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/future-conferences/"
+}

@@ -1,0 +1,453 @@
+{
+ "_id": "post-wp-9661",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "100 Years of Camping in Mongolia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "100-years-of-camping-in-mongolia"
+ },
+ "publishedAt": "2026-01-08T14:28:54Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/MONGOLIA-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "A Century of Camping: Join the 100th Anniversary Celebration in Mongolia The International Camping Fellowship is thrilled to invite our global community to a historic milestone. In 2026, Mongolia celebrates the 100th anniversary of the establishment of children’s camps, a testament to the country’s deep-rooted…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk630",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk631",
+       "text": "A Century of Camping: Join the 100th Anniversary Celebration in Mongolia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk635",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/01/88159c53-4f7c-45dc-9f9e-1713a66bf4d4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk637",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk638",
+       "text": "The International Camping Fellowship is thrilled to invite our global community to a historic milestone. In 2026, Mongolia celebrates the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk639",
+       "text": "100th anniversary of the establishment of children’s camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63a",
+       "text": ", a testament to the country’s deep-rooted commitment to youth development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63d",
+       "text": "To honor this legacy, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63e",
+       "text": "National Camping Association of Mongolia (NCAM)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63f",
+       "text": " will host the International Conference: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63g",
+       "text": "“Children’s Camp Development – 100”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63h",
+       "text": " in Ulaanbaatar.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63j",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63k",
+       "text": "📍 Event Overview",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63n",
+       "text": "Date:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63o",
+       "text": " 24 April 2026",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63r",
+       "text": "Location:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63s",
+       "text": " Ulaanbaatar, Mongolia",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63v",
+       "text": "Theme:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk63w",
+       "text": " Advancing the impact of camps on child development and shaping the strategic future of the industry.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk63y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk63z",
+       "text": "Global Reach:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk640",
+       "text": " Expecting leaders and scholars from over 20 countries.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk642",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk643",
+       "text": "Training:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk644",
+       "text": " the ICDC will take place from 19 to 23 April 2026",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk646",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk647",
+       "text": "🌟 Why Attend?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk649",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64a",
+       "text": "This is more than a conference; it is a bridge between the rich history of Mongolian camping and the global future of our profession. Attendees will participate in:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64d",
+       "text": "High-Level Dialogue:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk64e",
+       "text": " Engage with scholars, researchers, and government decision-makers.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64h",
+       "text": "Knowledge Exchange:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk64i",
+       "text": " Share best practices on how camps transform modern society.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64l",
+       "text": "Cultural Immersion:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk64m",
+       "text": " The program includes guided visits to Mongolian children’s camps and exclusive official cultural events.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64p",
+       "text": "💼 Invitation & Logistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64s",
+       "text": "The NCAM is offering a generous hospitality package for international speaker representatives: Local expenses (lodging and meals) are covered",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk64t",
+       "text": " for speakers.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk64u",
+       "text": " International travel expenses will be the responsibility of the participants",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64w",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk64x",
+       "text": "📅 How to RSVP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk64z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk651",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/01/MONGOLIA-APRIL-2026-INVITATION.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk650",
+       "text": "We would be honored to have the ICF community represented at this centennial celebration. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk652",
+       "text": "For the invitation, tentative program, and presenter guidelines click here",
+       "marks": [
+        "kkk651"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/100-years-of-camping-in-mongolia/"
+}

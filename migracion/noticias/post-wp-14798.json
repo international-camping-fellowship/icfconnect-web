@@ -1,0 +1,589 @@
+{
+ "_id": "post-wp-14798",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S7E1: Celebrating ICC2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s7e1-celebrating-icc2026"
+ },
+ "publishedAt": "2026-12-02T11:22:27Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-BANNER-FOR-WEBSITE-1-scaled.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF Academy Launches Season 7 with a Deep Dive into ICC2026: Learnings and Impressions from the Congress in China The global camping community is coming back together! The International Camping Fellowship (ICF) is thrilled to announce the premiere of ICF Academy Season 7, kicking off…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk47",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk48",
+       "text": "ICF Academy Launches Season 7 with a Deep Dive into ICC2026: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk49",
+       "text": "Learnings and Impressions from the Congress in China",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4c",
+       "text": "The global camping community is coming back together! The International Camping Fellowship (ICF) is thrilled to announce the premiere of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4d",
+       "text": "ICF Academy Season 7",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4e",
+       "text": ", kicking off with a high-energy, info-packed virtual panel: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4f",
+       "text": "S7E1: Celebrating ICC2026 — Learnings and Impressions from the Congress in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4g",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4j",
+       "text": "Welcome to the premiere of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4k",
+       "text": "ICF Academy S7E1",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4l",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4m",
+       "text": "Celebrating ICC2026 — Learnings and Impressions from the Congress in China",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4n",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4q",
+       "text": "Recorded live on December 8, 2026, this high-energy, 60-minute virtual panel brings together the global camping community to reflect on standout moments, key takeaways, and new international connections forged at the 13th International Camping Congress (ICC2026) in China. Whether you walked the halls of ICC2026 in person or couldn’t make the trip, this conversation captures the fresh perspectives, shared challenges, and bold ideas shaping the future of youth development around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4t",
+       "text": "Meet Your Facilitator & Panelists",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4w",
+       "text": "Leading the conversation is facilitator ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4x",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4y",
+       "text": ", who will moderate a dynamic discussion among three distinguished international camp leaders and ICC2026 presenters.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk50",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk51",
+       "text": "Kurt R. Podeszwa — President & CEO, Camp Aranzazu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk52",
+       "text": " A Marine Corps veteran and nationally recognized specialist in adaptive camp programming for individuals with disabilities and chronic illnesses, Kurt has over 30 years of experience in youth development and nonprofit management. He has served as President and CEO of Camp Aranzazu in Rockport, Texas since September 2021, following 16 years as Camp Director at Camp For All in Burton, Texas, and earlier work with inner-city youth before focusing on special populations in 2000. He is also the founder of Journey Consulting, faculty for Expert Online Training, author of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk53",
+       "text": "Programming for All",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk54",
+       "text": ", an active leader within the American Camp Association (including on the National Board of Directors, National Standards Commission, and Texoma Section Board), and a recipient of the ACA National Service Award. At ICC2026, he led the parallel session ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk55",
+       "text": "“Beyond the ‘Disability’ Label — Designing Camp Experiences for Children with Chronic Illness and Disabilities.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk57",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk58",
+       "text": "Irina Lotova — Founder, GREAT CHANGE CAMP",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk59",
+       "text": " Irina is the founder of Great Change Camp in Russia and brings a focus on organizational culture, succession, and leadership in contemporary camps. At ICC2026, she presented on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5a",
+       "text": "“It’s Business, but It’s Personal: Culture, Succession & Leadership in Contemporary Camps”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5b",
+       "text": ").",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5e",
+       "text": "Pablo Casas Alatriste — President, International Camping Fellowship & Founder/CEO, Kin Camp ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5f",
+       "text": "Serving as President of the ICF and based in Mexico City, Pablo is also the Founder and Director General/CEO of Kin Camp and leads Kin Corp, bringing extensive experience directing school, vacation, and corporate camp programs in Mexico, as well as serving on the industrial engineering faculty at Universidad Iberoamericana (UIA). Having grown up around camps, he has led Kin Camp, an ICF member organization, for well over a decade and shared insights at ICC2026 through his session exploring ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5g",
+       "text": "The “Gratitude Economy”",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5h",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5j",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5k",
+       "text": "🌐 CONNECT WITH THE INTERNATIONAL CAMPING FELLOWSHIP (ICF)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk5o",
+       "_type": "link",
+       "href": "https://www.icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5n",
+       "text": "Explore upcoming ICF Academy sessions, resources, and global initiatives: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5p",
+       "text": "https://www.icfconnect.net",
+       "marks": [
+        "kkkk5o"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5r",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk5t",
+       "_type": "link",
+       "href": "https://youtu.be/aItYVLQKCEE"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5s",
+       "text": "Video recording of this session: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5u",
+       "text": "https://youtu.be/aItYVLQKCEE",
+       "marks": [
+        "kkkk5t"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5x",
+       "text": "Questions or inquiries: info@icfconnect.net",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk60",
+       "text": "#ICFAcademy #ICC2026 #InternationalCampingFellowship #CampLeadership #GlobalCampCommunity #YouthDevelopment #SummerCamp #ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk63",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk64",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk65",
+       "text": "▶ Video",
+       "marks": [
+        "kkkk64"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk67",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk68",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk69",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6a",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6c",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6d",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6g",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-12-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-quotes-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6m",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-GABZ.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6q",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-KURT.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-IRINA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk6y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-Pablo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk75",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-BANNER-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk77",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk79",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-media/icf-photos/icf-congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk78",
+       "text": "Find photos from ICC2026 and other past Congresses ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk7a",
+       "text": "here",
+       "marks": [
+        "kkkk79"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s7e1-celebrating-icc2026/"
+}

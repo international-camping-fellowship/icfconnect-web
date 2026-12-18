@@ -1,0 +1,739 @@
+{
+ "_id": "post-wp-14098",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Sharing Wisdom, Sparking Futures: The ICC2026 Concludes in China"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc2026-concludes"
+ },
+ "publishedAt": "2026-11-10T11:50:07Z",
+ "categories": [
+  "events",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Sharing Wisdom, Sparking Futures: The 13th International Camping Congress (ICC2026) Concludes in China CHONGLI, CHINA — November 10, 2026 — The global camping community gathered in the heart of the Zhangjiakou Chongli Winter Olympics core area from November 6 to 10 for a historic milestone:…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk9f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9g",
+       "text": "Sharing Wisdom, Sparking Futures: The 13th International Camping Congress (ICC2026) Concludes in China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9j",
+       "text": "CHONGLI, CHINA — November 10, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk9k",
+       "text": " — The global camping community gathered in the heart of the Zhangjiakou Chongli Winter Olympics core area from November 6 to 10 for a historic milestone: the 13th International Camping Congress (ICC2026), held concurrently with the 10th Children’s Camp Education Conference (CCEC2026). Marking the first time in its 39-year history that the Congress has been hosted in the Chinese mainland, the event brought together more than 900 camp practitioners, education researchers, investors, government officials, and youth delegates from over 30 countries and regions—including the United States, Canada, Russia, Australia, Spain, Mexico, India, Japan, Singapore, and Mongolia—with an equal 1:1 ratio of international to domestic guests.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9n",
+       "text": "Hosted by the International Camping Fellowship (ICF), organized by the CCEA Camp Education Development Centre (CCEA), and co-organized by Thaiwoo Ski Resort & Town, the gathering served as a premier global platform to exchange knowledge and chart the future of outdoor and experiential education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9p",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9q",
+       "text": "A Global Torch Carried Across Five Continents",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9t",
+       "text": "Since its founding in Canada in 1987, the triennial International Camping Congress has stood as the highest-level international summit in the camping education field, traveling across the globe to the United States, Russia, Japan, Australia, Turkey, and Spain before arriving in China for its 13th edition.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9w",
+       "text": "In camp culture, the torch is far more than a ceremonial prop—it embodies the enduring spirit of the campfire. Leading up to ICC2026, the Global Campfire Relay Torchbearer Program united more than 30 countries, carrying the flame across five continents. The opening ceremony kicked off with a futuristic “Lion Dance with Robots – Awakening the Future” performance by Agile Robots and a Chinese lion dance troupe, followed by super torchbearers and junior torchbearers—including representatives from the Hong Kong Camping Association alongside international delegates from Australia, Latin America, Canada, Mongolia, and Russia—taking the stage in turn to pass the flame. From this relay, the GCCN Global Campfire Network was born to keep international camp leaders connected long after the Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9z",
+       "text": "Welcoming delegates to the opening ceremony, ICF President (2023–2026) Fahrettin Gözet spoke to the shared purpose that unites camp professionals across borders:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkka1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka2",
+       "text": "“Every three years, people leave their camps, offices, and homelands, bringing together different languages, cultures, and realities, all for a common belief. We believe in the power of camps. At each ICC, we sow seeds: seeds of new ideas, seeds of inspiration, seeds of friendship, and a little bit of magic. We take these seeds home, into our camps, organizations, and communities. On behalf of the International Camping Fellowship, I am honored to announce the official opening of ICC2026! Welcome to China, welcome to ICC, welcome home.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkka4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka5",
+       "text": "Opening remarks were also delivered by CCEA Honorary Chairman Zhao Wei, New Oriental Education & Technology Group Chairman Yu Minhong (via video) and Senior Vice President Shi Ke, and Thaiwoo Resort Town President Zhou Wenqian.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkka7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkka8",
+       "text": "Six Pillars of Exchange: “Sharing Wisdom, Sparking Futures”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkaa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkab",
+       "text": "Guided by the theme “Sharing Wisdom, Sparking Futures,” ICC2026 structured its program around six core pillars addressing both educational pedagogy and the broader camping ecosystem:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkad",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkae",
+       "text": "Camp and AI:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkaf",
+       "text": " Exploring how emerging technological tools, robotics, and AI agents empower camp operations, experience design, and measurable learning outcomes.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkah",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkai",
+       "text": "Campsites, Culture, and Sports:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkaj",
+       "text": " Examining how campsites take root, adapt, and integrate meaningfully into diverse local cultural and athletic environments.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkal",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkam",
+       "text": "Camp and Education:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkan",
+       "text": " Advancing teaching methodologies, project-based learning (PBL), curriculum design, and learning theories that position camps as vital educational venues.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkap",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkaq",
+       "text": "Camp and Diversified Development:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkar",
+       "text": " Expanding the social impact, inclusivity, and community functions of camps beyond traditional “play and learn” models.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkat",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkau",
+       "text": "Camp and Industrial Economy:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkav",
+       "text": " Focusing on operational efficiency, risk management, human capital development, industry standardization, and long-term sustainability.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkax",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkay",
+       "text": "China Camp & Global Insights:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkaz",
+       "text": " Fostering mutual learning through international perspectives and lessons drawn from both Chinese and global camping practices.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkb1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkb2",
+       "text": "Inside the Multi-Day Program",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkb4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkb5",
+       "text": "Spanning multiple venues across Thaiwoo Resort Town—including Binliya Hotel, Thaiwoo Hotel, the Hyatt Regency Grand Ballroom, and the Phoebe Theatre—the Congress unfolded across three intensive program phases:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkb7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkb8",
+       "text": "Opening Day Plenaries & Global Campfire:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkb9",
+       "text": " Following the opening ceremony, delegates heard major keynotes from global leaders, including American Camp Association (ACA) President Henry DeHart, Asia Data Group Co-President Zhang Li, Sport and Recreation Victoria Executive Director David Strickland, Women in Camp co-founder Gabrielle Raill, and Orlyonok Russian Children’s Centre Director Alexander Dzheus. Afternoon sessions featured the ICF International Camping Fellowship Awards Ceremony and high-level roundtables on experiential learning in the AI era, culminating in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkba",
+       "text": "ICF Global Campfire Night",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbb",
+       "text": " at the mid-mountain Spanish restaurant.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbe",
+       "text": "Deep Dive Day & Parallel Forums:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbf",
+       "text": " The second phase split into specialized, concurrent tracks covering AI-enabled camp management, hand-built nature trails, risk analysis, and talent retention. Highlights included the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbg",
+       "text": "Women in Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbh",
+       "text": " salon and “Her Spark” open-mic stage, a dedicated ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbi",
+       "text": "Youth Session",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbj",
+       "text": " featuring camp song and folk game leadership from TAWINGO Camp, Orlyonok, and ARTEK, and an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbk",
+       "text": "Intangible Cultural Heritage",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbl",
+       "text": " exhibition showcasing Shaanxi heritage crafts alongside Russian and Buryat-Mongolian traditional games. A special cross-cultural ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbm",
+       "text": "“OCEAN DAY”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbn",
+       "text": " event brought together Russia’s “Ocean” All-Russian Children’s Centre and China’s Mountain & River Warriors.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbq",
+       "text": "Closing Day & Specialized Summits:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbr",
+       "text": " The final conference day featured deep dives into regenerative outdoor education (including Green Camp Bali), inclusive camps for children with chronic illnesses and disabilities, spirituality in camp, and a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbs",
+       "text": "Youth Summit",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbt",
+       "text": " hosted by the Russian Camp Association. A dedicated ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbu",
+       "text": "Ski Camp Special Workshop & Partnering Session",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbv",
+       "text": " also examined China’s youth snow sports industry and its transition from winter-only programming to four-season operations, concluding with the official Closing Ceremony and Closing Banquet.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkby",
+       "text": "Bridging Global Vision with Local Growth",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkc0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkc1",
+       "text": "Running alongside ICC2026 was the 10th CCEC Children’s Camp Education Conference. Established in 2015, CCEC has grown into China’s largest and most authoritative industry gathering, helping guide the nation’s camping education sector from sporadic seasonal activities into a structured, systematic industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkc3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkc4",
+       "text": "Following the official closing ceremony on November 9, delegates embarked on post-conference camp visits and field exchanges beginning November 10, experiencing Chinese camp operations firsthand. As the seeds planted in Chongli travel back to camps and communities worldwide, the International Camping Fellowship looks forward to continued collaboration with our partners at CCEA and practitioners across every continent to champion the healthy, innovative, and sustainable growth of camping education globally.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkc6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkc9",
+       "_type": "link",
+       "href": "http://www.youtube.com/playlist?list=PLBYn098zGD_ASUhDJbcszKfROIkC1EWCA"
+      },
+      {
+       "_key": "kkkkcc",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-media/icf-photos/icf-congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkc7",
+       "text": "Watch Highlights from ICC2026:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkc8",
+       "text": " Relive keynotes, cultural performances, and moments from Chongli on the official ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkca",
+       "text": "ICC 2026 China YouTube Playlist",
+       "marks": [
+        "kkkkc9"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkcb",
+       "text": " hosted by the International Camping Fellowship. View ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkcd",
+       "text": "photos from ICC2026 here",
+       "marks": [
+        "kkkkcc"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkce",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkch",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkci",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkcj",
+       "text": "▶ Video",
+       "marks": [
+        "kkkkci"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkcm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkcn",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkco",
+       "text": "▶ Video",
+       "marks": [
+        "kkkkcn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkcr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkcs",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkct",
+       "text": "▶ Video",
+       "marks": [
+        "kkkkcs"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkcw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkcx",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkcy",
+       "text": "▶ Video",
+       "marks": [
+        "kkkkcx"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc2026-concludes/"
+}

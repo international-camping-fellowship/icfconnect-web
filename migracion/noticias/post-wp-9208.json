@@ -1,0 +1,211 @@
+{
+ "_id": "post-wp-9208",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Join the Story: The International Camping Congress is Going to China!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "join-the-story-icc-china"
+ },
+ "publishedAt": "2025-09-12T12:55:46Z",
+ "categories": [
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC-2026-WEBSITE-BANNER-2_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "For over 40 years, the International Camping Congress has brought together passionate leaders from across the globe to share wisdom and shape the future of camping. From Toronto to Tokyo, we’ve built a global campfire, creating a community bound by shared purpose. In November 2026,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vs",
+       "text": "For over 40 years, the International Camping Congress has brought together passionate leaders from across the globe to share wisdom and shape the future of camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7vr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/ICC2026_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vv",
+       "text": "From Toronto to Tokyo, we’ve built a global campfire, creating a community bound by shared purpose.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vy",
+       "text": "In November 2026, the tradition continues! The 13th International Camping Congress invites you to Thaiwoo Ski Resort in China to connect, collaborate, and explore the future of our industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7w0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7w1",
+       "text": "Ready to join the story? Stay tuned! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7w2",
+       "text": "Registration information and special early bird offers will be announced at a later date.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7w4",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk7w6",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/internationalcampingcongress/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7w5",
+       "text": "Join our official Facebook group: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7w7",
+       "text": "https://www.facebook.com/groups/internationalcampingcongress/",
+       "marks": [
+        "kkk7w6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7w9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7wb",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wa",
+       "text": "More information on the Congress will also be posted ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7wc",
+       "text": "here",
+       "marks": [
+        "kkk7wb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7wd",
+       "text": ", as it becomes available",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7wg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7wh",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wi",
+       "text": "▶ Video",
+       "marks": [
+        "kkk7wh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7wn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wo",
+       "text": "#ICC2026 #InternationalCampingCongress #GlobalCampfire #CampingLeaders #FutureOfCamping #ICC #campprofessional #ThanksToCamp #Networking",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/join-the-story-icc-china/"
+}

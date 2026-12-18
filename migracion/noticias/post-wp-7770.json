@@ -1,0 +1,233 @@
+{
+ "_id": "post-wp-7770",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Association of Program Camps 2024 Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "program-camps-2024-conference"
+ },
+ "publishedAt": "2024-03-06T12:11:56Z",
+ "categories": [
+  "association-news",
+  "events"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/PROGRAM-CAMPS-BANNER.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "February 20-22, 2024 The Association of Program Camps held their annual conference from 20-22 February 2024. The conference was attended by CEOs of children’s camps from all regions of Russia. The main themes of the conference were Inspiration, Experience, and Development, with focuses on Team,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbia",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbib",
+       "text": "February 20-22, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbid",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbie",
+       "text": "The Association of Program Camps held their annual conference from 20-22 February 2024. The conference was attended by CEOs of children’s camps from all regions of Russia. The main themes of the conference were Inspiration, Experience, and Development, with focuses on Team, Marketing, and Sales. The event featured 21 speakers and had a total of 137 participants. The conference provided an excellent opportunity for attendees to network and learn from each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbig",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/apl1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbih",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.32_90a11650.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbii",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.30_9a87358c.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbij",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/apl.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbik",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.20_38b939fa.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbil",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/1jwN9rGHt1w.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbim",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/2Uy817nxPmQ.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbin",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/5Ao7qmIHP0E.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbio",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/6ZEQ6XFlIFo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbip",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/AnGjA2WyUlo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/apl2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbir",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/LqVHJKW-gSA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbis",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/mIQ_isyXnIA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbit",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/xmv-YivpPbo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.18_1a2e7c62.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.18_80587cac.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.19_ef5bc02a.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbix",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.20_9c9c7eec.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.22_905dc1f0.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbiz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.24_1ba2944a.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.24_0137a1e2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.25_1c1c1d0f.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.28_3ee33a75.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.28_d21d83c2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.29_4efc8480.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.29_508a8c91.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbj6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/Αρχείο-εικόνας-WhatsApp-2024-03-05-στις-18.31.32_c8a7bf89.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/program-camps-2024-conference/"
+}

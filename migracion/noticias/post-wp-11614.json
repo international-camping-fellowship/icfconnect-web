@@ -1,0 +1,867 @@
+{
+ "_id": "post-wp-11614",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Torchbearer Relay Stop #2: Guangdong Province"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "torchbearer-relay-2-guangdong"
+ },
+ "publishedAt": "2026-05-11T20:29:08Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/TORCHBEARER-ARTICLE-2_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3cl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cm",
+       "text": "As the global camping community counts down to the 13th International Camping Congress (ICC2026) this November in Thaiwoo, China, the spirit of collaboration is already on the move. In the months leading up to this landmark event, past ICF President John Jorgenson is traveling across China to experience the ICC2026 Torchbearer Program firsthand. This special series of articles follows his journey from province to province, offering an insider’s look at how Chinese camp professionals are blending rich cultural heritage, diverse landscapes, and innovative educational models to shape the future of camp education. Join us as we trace the steps of the Torchbearer Relay, celebrating the local leadership and unique youth experiences paving the way to the Congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3co",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cp",
+       "text": "Torchbearer Relay Stop #2: Guangdong Province",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cs",
+       "text": "The Heart of Campfire Connections: Lingnan Cultural Impression Park",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cv",
+       "text": "Located on Xiaoguwei Island in the Pearl River, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3cw",
+       "text": "Lingnan Cultural Impression Park",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3cx",
+       "text": " serves as the proud headquarters for both Campfire Connections and the Torchbearer Relay Program. The park is a vibrant tapestry of ancestral halls, traditional Cantonese folk life, and an open-air theater showcasing diverse cultural events—making it a premier destination for local, national, and international study tours.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3d0",
+       "text": "Xiaoguwei Island also serves as a convenient springboard to other regional cultural treasures, such as the beautifully revitalized ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d1",
+       "text": "Yongqing Fang Scenic Area",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d2",
+       "text": " in Guangzhou’s historic Liwan District (Xiguan area). Yongqing Fang masterfully blends traditional Lingnan architecture with modern creativity, featuring restored alleyways, trendy cafés, boutique shops, and cultural museums.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3d4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3d5",
+       "text": "Congress Attendees, Take Note!",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d6",
+       "text": " While northern China may be chilly in November for the main International Camping Congress (ICC2026), a second spectacular event—the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d7",
+       "text": "Greater Bay Area Camp Conference",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d8",
+       "text": "—will take place in the warm, humid climate of Guangzhou.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3da",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3db",
+       "text": "Following my travels to the Anhui Camp Experience, I arrived in Guangzhou for a series of key collaborations with the Campfire Connections team. Between productive workshop sessions at the office, I enjoyed frequent walks through the park, browsing local shops and sampling occasional Cantonese delicacies, before diving back into our work on the Torchbearer Relay.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3de",
+       "text": "Academic Synergy: Sun Yat-sen University",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dh",
+       "text": "Our first official stop was ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3di",
+       "text": "Sun Yat-sen University",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3dj",
+       "text": ", a prestigious institution named in honor of the founder of the Chinese revolution that overthrew the Qing Dynasty. During my visit, I explored the campus museum and met with faculty from the tourism department.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dm",
+       "text": "Across China, there is a growing, vital dialogue regarding the intersection of camps, camp education, and study tours with domestic and international tourism. Our discussions focused on:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3do",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dp",
+       "text": "Understanding the broader impact and integration of camps within the tourism sector.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ds",
+       "text": "Exploring how to better equip undergraduate students to pursue successful, impactful careers in camp education.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3du",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dv",
+       "text": "Community Integration: Champion Camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dy",
+       "text": "While ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3dz",
+       "text": "Champion Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3e0",
+       "text": " is technically an “urban camp,” that label barely scratches the surface of its profound mission. After operating successfully for years in another part of the region, the camp recently relocated to the historic village of Dongguan, near Guangzhou. I had the privilege of reviewing several exciting projects currently underway, even as the facility continues to host vibrant day and overnight groups.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3e3",
+       "text": "What makes Champion Camp truly remarkable is its long-term, joint collaboration with the local community and regional government—a true win-win-win blueprint for the community, the camp clientele, and the organization itself.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3e6",
+       "text": "The Facility at a Glance",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3e9",
+       "text": "Beyond the standard layout of dormitories, activity spaces, dining halls, and sports fields, Champion Camp is introducing world-class features:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3eb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ec",
+       "text": "Sports & Agriculture:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ed",
+       "text": " Eight new pickleball courts designed to host tournaments and sports groups, adjacent to developing agricultural parklands.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ef",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3eg",
+       "text": "Art & Nature:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3eh",
+       "text": " A landscaped watercourse designed by an internationally renowned artist, alongside a butterfly conservatory and garden curated by a visiting botanist.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ej",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ek",
+       "text": "Cultural Heritage:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3el",
+       "text": " A traditional Chinese cooking laboratory, paired with immediate access to the rich history of Dongguan village.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3en",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3eo",
+       "text": "Dongguan is the ancestral home of He Jingtang, the visionary architect behind the magnificent China Art Museum in Shanghai. Campers have the unique opportunity to explore the village and visit an equally stunning local museum dedicated to his life and architectural legacy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3eq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3er",
+       "text": "Nurturing Lifelong Bonds: Indigo Cyan Camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3et",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3eu",
+       "text": "Like many camps globally, the administrative office of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ev",
+       "text": "Indigo Cyan Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ew",
+       "text": " is nestled in the heart of the city, while their expansive traditional camp site operates far to the north. However, their urban headquarters is far more than just a space for computers and marketing posters.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ey",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ez",
+       "text": "The city office pulls double duty as a creative sanctuary:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3f1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3f2",
+       "text": "Public Gallery:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3f3",
+       "text": " Part of the space is shared with a local artist, serving as a public gallery.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3f5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3f6",
+       "text": "The Guqin Workshops:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3f7",
+       "text": " Another section hosts specialized workshops where campers return regularly to design and craft their own ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3f8",
+       "text": "guqin",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3f9",
+       "text": "—a beautiful, ancient Chinese stringed instrument.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fc",
+       "text": "Crafting a guqin requires months of meticulous, patient labor. This long-term commitment is nurtured by deeply caring staff who guide the youth through every step of the process. Programs like this foster lifelong relationships between the youth and Indigo Cyan. Just like the best camps worldwide, these deep roots often inspire passionate campers to return as dedicated staff members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fe",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ff",
+       "text": "Looking Ahead to November",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fi",
+       "text": "My recent visits to Guangzhou have revealed an incredibly impressive array of camp programs. The upcoming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3fj",
+       "text": "Greater Bay Area Conference (November 12–13)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3fk",
+       "text": " will include an additional two days of touring these exceptional camps, while also highlighting the region’s top tourist destinations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fn",
+       "text": "So, when you pack for ICC2026, be sure to include some summer clothing and plan for an unforgettable second leg of your journey in Southern China!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3fs",
+       "_type": "link",
+       "href": "https://icc2026china.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fq",
+       "text": "Learn more about ICC 2026 and register here:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3fr",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ft",
+       "text": "https://icc2026china.org/",
+       "marks": [
+        "kkk3fs"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3fx",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fy",
+       "text": "▶ Video",
+       "marks": [
+        "kkk3fx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164759_658.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164802_530.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164805_035.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164810_090.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164819_545.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164828_529.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164837_824.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164846_625.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164849_769.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3g9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164853_666.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3ga",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164903_250.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3gb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164905_857.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3gc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/07/微信图片_2026-06-12_164908_499.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ge",
+       "text": "Next Stop:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3gf",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3gg",
+       "text": "Atop the Great Wall at Shaanxi-Yulin.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gj",
+       "text": "Previous stops:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gl",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3gm",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wandering-canadian/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gn",
+       "text": "un Canadien errant (A wandering Canadian)",
+       "marks": [
+        "kkk3gm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gp",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3gq",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/torchbearer-relay-1-anhui/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gr",
+       "text": "Torchbearer Relay Stop #1: Anhui Province",
+       "marks": [
+        "kkk3gq"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/torchbearer-relay-2-guangdong/"
+}

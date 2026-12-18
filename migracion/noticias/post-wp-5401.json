@@ -1,0 +1,309 @@
+{
+ "_id": "post-wp-5401",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – November 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-november-2021"
+ },
+ "publishedAt": "2021-11-09T11:46:23Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/ICF-WEBSITE-BANNER-FINALLY-11.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, We are almost at the end of another year. 2022 is around the corner. I believe that 2022 will arrive with health and good feelings. The current ICF Board has completed its first year. It has not been an easy year. We…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgxt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxu",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgxv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/11/Fahri-1-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgxx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgxy",
+       "text": "We are almost at the end of another year. 2022 is around the corner. I believe that 2022 will arrive with health and good feelings.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgy0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgy1",
+       "text": "The current ICF Board has completed its first year. It has not been an easy year. We have had to update the plans we made before the pandemic and adjust to the new reality in the World and in our industry. I can’t thank my colleagues in the ICF board enough for all the time they gave to and work they did for ICF voluntarily. I am so proud to be a part of this amazing team.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgy3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgy4",
+       "text": "Recently, the ICF Family was saddened with the loss of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgy5",
+       "text": "Beverly Ball",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgy6",
+       "text": ". She was a great leader and role model for all of us. Our thoughts are with Armand, his family and friends as they mourn her loss and celebrate her life. May she rest in peace. Life goes on and we all keep walking and moving forward together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgy8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgy9",
+       "text": "In this issue of ICF Newsletter, I am very excited to share some wonderful news items with you:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyc",
+       "text": "Our past-president and backbone of ICF, John Jorgenson has been presented with the 2021 ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyd",
+       "text": "Camp Without Borders Award",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgye",
+       "text": " from the Russian Camp Association MOO-SDO. This is the highest camp award in Russia and we are very proud of Jorgi.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyh",
+       "text": "Russian camp leaders decided to conduct an annual meeting in Europe each year and the first meeting took place in October in Greece. The seminar was very successful with presentations by the participants from Russia, Greece, Spain and Turkey. They were very informative and inspiring. Of course, the best part of the gathering was the social and network times when we were laughing and sharing together.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyk",
+       "text": "ICF membership chair ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyl",
+       "text": "Pablo Casas",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgym",
+       "text": " is very active on preparing agreements with Association Network members in many countries. Some agreements have alreay been signed and more will be finalized soon.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyp",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyq",
+       "text": "ICF Academy Team",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyr",
+       "text": " is working on the new program and we will announce the new program, new ideas and new speakers very soon. Our focus is on the future – it is time for our industry to look forward.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyu",
+       "text": "I am confident that 2022 is our turning point. Camps around the world are recovering and getting into shape again.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgyw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgyx",
+       "text": "In 2023, our plan is to bring the entire world of camp and outdoor education together with an in-person ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyy",
+       "text": "International Camping Conference",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgyz",
+       "text": " in Europe as we move towards a brighter future together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgz1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgz2",
+       "text": "Fahrettin Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgz4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgz5",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-november-2021/"
+}

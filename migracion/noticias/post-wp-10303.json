@@ -1,0 +1,231 @@
+{
+ "_id": "post-wp-10303",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – March 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-mar-2026"
+ },
+ "publishedAt": "2026-03-22T17:20:46Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/03/presidents-remarks-MAR-2026_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, We are living in a time of transformation—globally, socially, and within our field. And yet, one thing remains constant: the profound role that camps play in shaping resilient, empathetic, and capable young people. This is our shared purpose, and it has never…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk55p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55q",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55v",
+       "text": "We are living in a time of transformation—globally, socially, and within our field. And yet, one thing remains constant: the profound role that camps play in shaping resilient, empathetic, and capable young people. This is our shared purpose, and it has never been more important.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk55u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Fahri-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk55x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk55y",
+       "text": "Across the world, ICF continues to evolve as a truly global movement. From new partnerships to expanding professional development programs, from regional growth to global gatherings, we are building something much bigger than an organization — we are strengthening a worldwide community united by impact.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk560",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk561",
+       "text": "As we look ahead to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk562",
+       "text": "International Camping Congress 2026 in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk563",
+       "text": ", I see more than an event. I see a milestone. A moment where ideas, cultures, and experiences come together to define the next chapter of camp and outdoor education. I encourage each of you to be part of that moment.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk565",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk566",
+       "text": "At the same time, we are entering an important period of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk567",
+       "text": "leadership transition",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk568",
+       "text": ". Very soon, we will welcome a new President and Executive Board who will take on the responsibility of guiding ICF into its next phase. I am confident that this new leadership team will bring fresh energy, new perspectives, and the vision needed to carry ICF to even greater heights.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk56a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk56b",
+       "text": "Leadership is never about one individual — it is about continuity, shared values, and the courage to move forward. What we have built together as a community is strong, and the future ahead is even stronger.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk56f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk56g",
+       "text": "What gives me the greatest confidence is you — our global network. From every corner of the world, your passion, creativity, and commitment continue to push this movement forward. Together, we are not just responding to change; we are helping shape it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk56j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk56k",
+       "text": "Let us continue to think boldly, collaborate openly, and lead with purpose.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk56m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk56n",
+       "text": "The best of ICF is still ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk56p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk56q",
+       "text": "Warm regards,\n ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk56t",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk56u",
+       "text": "\n President\n International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-mar-2026/"
+}

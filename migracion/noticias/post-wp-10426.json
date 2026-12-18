@@ -1,0 +1,727 @@
+{
+ "_id": "post-wp-10426",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "2026 Dare to Lead Award Recipients"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "2026-dare-to-lead-award-recipients"
+ },
+ "publishedAt": "2026-04-02T10:02:04Z",
+ "categories": [
+  "association-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/DARE-TO-LEAD-2026-BANNER_page-0001-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Celebrating Global Leadership: The 2026 Dare to Lead Award At the International Camping Fellowship (ICF), our mission is to foster a global community of camp professionals who share a commitment to the transformative power of the camp experience. Central to that mission is the advancement…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkk4sn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/Dare-to-Lead-2026-Eblast-Graphics.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4sp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4sq",
+       "text": "Celebrating Global Leadership: The 2026 Dare to Lead Award",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ss",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4st",
+       "text": "At the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4su",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4sv",
+       "text": ", our mission is to foster a global community of camp professionals who share a commitment to the transformative power of the camp experience. Central to that mission is the advancement of diverse leadership and the breaking of systemic barriers. This is why we are immensely proud to stand alongside the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4sw",
+       "text": "Women in Camp Summit (WICS)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4sx",
+       "text": " in celebrating the recipients of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4sy",
+       "text": "2026 Dare to Lead Award: Kelley Freridge and Laurie Pearson.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4t0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4t1",
+       "text": "The Dare to Lead Award is not simply a recognition of tenure; it is a tribute to those who exhibit the courage to reshape our industry. These individuals bring those from the margins to the center, advocating for a camp community that is more inclusive, reflective, and equitable for women, nonbinary folx, and BIPOC professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4t3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4t4",
+       "text": "Meet the 2026 Recipients",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4t6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4t7",
+       "text": "The ICF joins Colette Marquardt, CEO of ACA Illinois, in honoring these two trailblazers whose work ripples far beyond their local borders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4tb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/KELLEY.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4td",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4te",
+       "text": "Kelley Freridge",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4th",
+       "text": "Chief Marketing Officer, Alliance for Camp Health",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ti",
+       "text": " Kelley’s career is a masterclass in using narrative and strategic engagement to build “communities of care.” From her leadership at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tj",
+       "text": "American Camp Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tk",
+       "text": " to her roles at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tl",
+       "text": "Patagonia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tm",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tn",
+       "text": "Chaco",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4to",
+       "text": ", she has consistently used her platform to drive transformational impact. As an elected leader on the Rockford Public Schools Board of Education, she proves that the values we teach at camp—belonging, confidence, and intentionality—are essential in every facet of public life.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4ts",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/Laurie.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tv",
+       "text": "Laurie Pearson",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ty",
+       "text": "Senior Director of Research & Learning, American Camp Association, Inc.",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tz",
+       "text": " Data and research are the backbone of a modern, professionalized camping industry. For nearly a decade, Laurie has translated complex research into accessible, field-driven tools that empower camp staff globally. Through her work with the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u0",
+       "text": "Character at Camp Initiative",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u1",
+       "text": ", she has ensured that camps have the resources and funding necessary to innovate. Her dedication extends to her volunteer service on the board of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u2",
+       "text": "Clearwater Camp for Girls",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u3",
+       "text": ", embodying the lifelong commitment we strive to see in our alumni.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4u5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4u6",
+       "text": "Why “Daring to Lead” Matters",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4u8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4u9",
+       "text": "The criteria for this award mirror the values the ICF holds dear. To lead “daringly” in 2026 means:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4uf",
+       "text": "Widening the Circle:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4uh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ui",
+       "text": "Actively moving people from the margins to the center of our professional community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4up",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4uq",
+       "text": "Critical Thinking:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4us",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ut",
+       "text": "Challenging how our work in camp impacts the broader world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4v0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4v1",
+       "text": "Mentorship:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4v3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4v4",
+       "text": "Lifting others through collaboration rather than competition.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vc",
+       "text": "Resource Access:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ve",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vf",
+       "text": "Breaking down barriers to information so that all professionals, regardless of geography or budget, can thrive.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vn",
+       "text": "“Kelley and Laurie are reshaping the system from the grassroots, and their impact will continue for generations to come.” —",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vq",
+       "text": "Colette Marquardt",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vv",
+       "text": "A Legacy of Excellence",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vy",
+       "text": "Kelley and Laurie join an esteemed lineage of past recipients who have helped define the modern camping movement:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4w3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4w4",
+       "text": "Gwynn Powell",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4w6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4w7",
+       "text": "(2023)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4we",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wf",
+       "text": "Niambi Jaha-Echols",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wi",
+       "text": "(2021)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wq",
+       "text": "Jacqui Raill",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ws",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wt",
+       "text": "(2020)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4x0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4x1",
+       "text": "Sam Thompson",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4x3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4x4",
+       "text": "(2019)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xc",
+       "text": "Colette Marquardt",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xf",
+       "text": "(2018)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xk",
+       "text": "The International Camping Fellowship congratulates these incredible leaders. Their bravery and vision make the global camp community stronger, kinder, and more resilient.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4xo",
+       "_type": "link",
+       "href": "https://www.womenincampsummit.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xn",
+       "text": "Join us in celebrating Kelley and Laurie! To learn more about the work of the Women in Camp Summit and how you can support their mission of advocacy and inclusion, visit their ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4xp",
+       "text": "website",
+       "marks": [
+        "strong",
+        "kkk4xo"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4xq",
+       "text": " and get involved.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/2026-dare-to-lead-award-recipients/"
+}

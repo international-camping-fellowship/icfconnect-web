@@ -1,0 +1,247 @@
+{
+ "_id": "post-wp-4470",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ACA National Conference 2021 – “Innovation”"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "aca-national-conference-2021-innovation"
+ },
+ "publishedAt": "2021-03-09T17:14:36Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/2021-NC-logo-VIRTUAL-1200px-2.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The American Camp Association’s Annual National Conference has become second only to the ICF Congress as a gathering of international camp professionals. For many years, Linda Pulliam, longstanding ICF Board member, acted tirelessly to provide opportunities for education, networking and collaboration around ACA National. Study…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkksa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksb",
+       "text": "The American Camp Association’s Annual National Conference has become second only to the ICF Congress as a gathering of international camp professionals. For many years, Linda Pulliam, longstanding ICF Board member, acted tirelessly to provide opportunities for education, networking and collaboration around ACA National. Study tours, International Room hosting, ACA President Reception, information sessions and Congress promotions were just part of the connection that international delegates to ACA National could expect.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkse",
+       "text": "Until this year…",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksh",
+       "text": "Not only had Linda retired from ICF/ACA liaison work, CoVid 19 forced the conversion of ACA National into a virtual conference event. Those challenges did not prevent the ICF from presenting itself to the 1500 registered delegates and participating in the conference. While international delegates were not able to meet and share as they have in the past, ICF was able to contribute to and benefit from the Conference in many ways.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksk",
+       "text": "ICF’s presence at the ACA National Conference 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksn",
+       "text": "Fahrettin Gözet brought ICF greetings to ACA friends alongside a new China Congress video.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkksr",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkss",
+       "text": "▶ Video",
+       "marks": [
+        "kkkksr"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksv",
+       "text": "Alexia Sideri, Pablo Casas and Gwynn Powell were gracious hosts at the ICF Booth in the virtual Exhibit Hall offering up conversation, information, handouts and videos for the visitors. Three lucky visitors won ICF ball caps in exchange for their participation at the booth: Tom Holland (Wilderness Adventure), Zach Sekine-Tenny (Camp Program Manager of the Carnegie Museum of Natural History), and Abigail Stuart (Director of Operations of Doxazo Camp).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkksy",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/ICF-baseball-cap-black-and-white-2-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkt0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkt1",
+       "text": "Gabrielle Raill and John Jorgenson delivered a session on the topic of the 2020 ICF campaign of ThanksToCamp. It was very well-received by participants and is now recorded for future use.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkt4",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/TTC-ACA-2-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkt6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkt7",
+       "text": "The ever popular ThanksToCamp video was also featured at a special Innovations Showcase in the program.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkta",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkktb",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkktc",
+       "text": "▶ Video",
+       "marks": [
+        "kkkktb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkth",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkti",
+       "text": "ICF was also represented at the ACA Research Social and Acorn Society Social. At the latter event, Don and Carole Cheley were recognized for their leadership and generosity to the camping community across the United States and across the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkktl",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/cheley.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkktn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkto",
+       "text": "Like all of the many ACA conferences of the past, we have been able to share and learn a great deal at this year’s event. Some of the “Innovations” of the ACA National 2021 will be transferred to a future ICF Congress and we look forward to a time when we can all meet again at both ACA National Conference and ICF International Congress.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/aca-national-conference-2021-innovation/"
+}

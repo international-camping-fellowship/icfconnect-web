@@ -1,0 +1,687 @@
+{
+ "_id": "post-wp-5446",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "NCAM News – National Camping Association of Mongolia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "news-from-mongolia-ncam"
+ },
+ "publishedAt": "2021-11-10T08:26:59Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The past year was one of hope and expectation for children and youth of Mongolia. Due to the spread of Covid-19, children’s camps did not operate across the country in 2021. Daily life has slowly returned to normal for many people in Mongolia. In September,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgqd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqe",
+       "text": "The past year was one of hope and expectation for children and youth of Mongolia. Due to the spread of Covid-19, children’s camps did not operate across the country in 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgqg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqh",
+       "text": "Daily life has slowly returned to normal for many people in Mongolia. In September, kindergartens, schools and universities, opened their doors to in-person learning but children’s camps were not allowed to operate at any time during the year. Children missed the opportunity to spend their leisure time at camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgqj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqk",
+       "text": "Despite the difficult times that Mongolia has faced, the National Camping Association of Mongolia (NCAM) implemented the following activities:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgqm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqn",
+       "text": "printed and distributed the second handbook “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqo",
+       "text": "Games for Children’s Development",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqp",
+       "text": "”.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgqr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqs",
+       "text": "organized with a financial support the online training for camp staff- camp directors, methodologists and counsellors, camp medical doctors. More than 80 participants attended. Training materials involved 2 handbooks: “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqt",
+       "text": "Promotion of Children’s Development",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqu",
+       "text": "” (8 chapters) and “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqv",
+       "text": "Games for Children’s Development",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgqw",
+       "text": "” (6 chapters).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgqy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgqz",
+       "text": "NCAM actively participated in the ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr0",
+       "text": "#ThankstoCamp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr1",
+       "text": " campaign. 6 camps, 2 from Ulaanbaatar and 4 camps from provinces, joined the campaign. Messages/voices reached the public through video produced by camps, posters, presentations by past/current presidents of ICF, founders of ICF and former campers translated from English into Mongolian.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgr3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgr4",
+       "text": "Representatives from NCAM participated in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr5",
+       "text": "International Scientific Conference ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr6",
+       "text": "on “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr7",
+       "text": "Modern issues in the child development II",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgr8",
+       "text": "” and made a presentation on the current situation and development trends on children’s camps, at the educational breakout sessions.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgra",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgrb",
+       "text": "The NCAM has developed and approved a fifteen year ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgrc",
+       "text": "Strategic Plan of NCAM for 2021-2036",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgrd",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgrh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/book-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgrj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgrk",
+       "text": "Promotion of Children’s Development",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgro",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/book-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgrq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgrr",
+       "text": "Games for Children’s Development",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgrv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/International-Scientific-Conference.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgrx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgry",
+       "text": "International Scientific Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgs2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/Strategic-Plan-of-NCAM.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgs4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgs5",
+       "text": "Strategic Plan of NCAM",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgsa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgsb",
+       "text": "In order to bring the voices of camp professionals to the policy and decision makers, some NCAM Board members met the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgsc",
+       "text": "Minister of Human Development and Social Welfare",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgsd",
+       "text": ", briefed the minister on the situation of children’s camps in Mongolia, and raised issues in which areas they need support from the Government such as how to promote partnership between the government and NCAM.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgsf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgsg",
+       "text": "During the meeting with Minister the Board members briefed her on the current situation of children’s camps in the country. They submitted a project proposal for Government support in the elaboration of a policy document on development of guidelines for accreditation of children’s camps and in conducting a survey on implementation of standard by camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgsi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgsj",
+       "text": "NCAM representatives at the meeting were Mrs T Tuvshin, President of NCAM, adviser to the minister; Mrs. T.Tsendsuren, Head of Faculty of Social Worker and Methodology, board member, and Mrs Ch.Byambasuren, Executive Director NCAM.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgsm",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/11/Visit-with-the-minister.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgso",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgsp",
+       "text": "In additional news, the Government of Mongolia has allocated funds to establish the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgsq",
+       "text": "International Children’s Centre “Nairamdal-2”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgsr",
+       "text": " on the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgss",
+       "text": "Huvsgul Lake",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgst",
+       "text": " in Huvsgul province. Huvsgul Lake is located in Northwest of Mongolia and is regarded as “the younger sister” of Baikal Lake. Nairamdal-2 is scheduled to go into operation in 2023/2024 with a capacity to welcome 1000 children in the summer and 500 children in the winter.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgsy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgsz",
+       "text": "Other News: INTERNATIONAL CHILDREN’S COMPLEX NAIRAMDAL (2021)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgt1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgt2",
+       "text": "Covid-19, and its global impact, became the focus of the last two years to the present. Across the world, the pandemic has had huge consequences – health, social, economic and emotional. It has put immense strain on children’s camp around the world. Nairamdal had to close temporarily. The pandemic situation forced us to move, where possible, to online offerings.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgt4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgt5",
+       "text": "With significant advances in digital communications and with the greater connectivity that technological globalization has brought to our world, the time is right to use the possibilities of remote attendance and delivering our camp programs online that cannot attend in our camp program in person.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgt7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgt8",
+       "text": "Therefore, we have converted our annual festival Mungun Kharaatsai to an online event. Due to the spread of coronavirus infection, many international theater festivals and international events were cancelled and our annual event “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgt9",
+       "text": "Mungun Kharaatsai",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgta",
+       "text": "” international children’s festival was also cancelled for 2 years. We wanted to give young people who love and miss theater an opportunity to participate in an international online event, watch theater performances from other countries, think, discuss, hear the voices of peers from different parts of the world and theater professionals involved in the creation of performances, and feel that the world is still there.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgtc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgtd",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgte",
+       "text": "Mungun Kharaatsai International Children’s Art Festival",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtf",
+       "text": " was organized in two stages with the support of the Swiss Development Agency. More than 170 children and adolescents from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtg",
+       "text": "Russia, China, Cambodia, Indonesia, Belarus and Afghanistan",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgth",
+       "text": " submitted their video performances and more than 40 children participated in the live event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgtj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgtk",
+       "text": "In addition, ICC Nairamdal successfully converted and delivered our camp program online. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtl",
+       "text": "‘Nairamdal 43’ (e-camp program)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtm",
+       "text": " has been successfully organized between 19 to 21, July 2021.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgto",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgtp",
+       "text": "Nairamdal complex joined the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtq",
+       "text": "#ThanksToCamp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtr",
+       "text": " campaign organized by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgts",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgtt",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgtv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgtw",
+       "text": "The #ThanksToCamp campaign held from 6th April till 4th May. The campaign aims to reach out the decision makers around the world and to get their support for the future of camps, spreading the voice of camps and raising awareness of the importance of camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgu2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgu3",
+       "text": "The International Children’s Complex ‘Nairamdal’ joined the #ThanksToCamp campaign with the invitation of the National Camping Association of Mongolia. The complex spread Facebook posts, news, videos to the public through Nairamdal’ s official Facebook page. Within the framework of the campaign, we have shared 31 Facebook posts, news, pictures, videos and also 28 camp alumni have joined in the campaign.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgu7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/virtual-festival.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgub",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/virtual-camp-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkguf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/virtual-camp-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkguj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/ttc-2-mongolia.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgun",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/11/ttc-1-mongolia.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/news-from-mongolia-ncam/"
+}

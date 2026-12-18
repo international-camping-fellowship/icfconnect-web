@@ -1,0 +1,731 @@
+{
+ "_id": "post-wp-15121",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "A “Mic Drop Moment” for Camp: Scott Brody Reflects on ICC 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "scott-brody-reflects-on-icc-2026"
+ },
+ "publishedAt": "2026-12-04T16:11:15Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/mic-drop-scott_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "In a recent Camp Caucus reflection, Scott Brody—Cochair of the American Camp Association’s Government Relations Committee—shares his takeaways from attending last month’s International Camping Congress (ICC 2026) in China alongside ACA colleagues. Reflecting on conversations with camp leaders from around the world, he explores how…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkkk0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkk4",
+       "_type": "link",
+       "href": "https://www.acacamps.org/blog/camp-people-around-world"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk1",
+       "text": "In a recent ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkk2",
+       "text": "Camp Caucus",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkk3",
+       "text": " reflection, Scott Brody—Cochair of the American Camp Association’s Government Relations Committee—shares his takeaways from attending last month’s International Camping Congress (ICC 2026) in China alongside ACA colleagues. Reflecting on conversations with camp leaders from around the world, he explores how camps navigate growth and collaboration, why uniquely human skills matter so much in an age of AI, and how framing camp around child development, mental health, and workforce readiness resonates with policymakers. Read his full reflection below, or view the original ACA post here ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkk5",
+       "text": "https://www.acacamps.org/blog/camp-people-around-world",
+       "marks": [
+        "kkkkk4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkk7",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk8",
+       "text": "Camp People from Around the World",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkka",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkb",
+       "text": "Scott Brody",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkke",
+       "text": "December 3, 2026",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkh",
+       "text": "And a Mic Drop Moment",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkk",
+       "text": "At last month’s International Camp Fellowship conference in China, the room held camp directors, national association leaders, and operators from dozens of countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkn",
+       "text": "China, Mexico, Venezuela, Spain, Uzbekistan, Mongolia, Japan, and many more.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkq",
+       "text": "Henry DeHart, Kurt Podeszwa, and I were there representing ACA. (Much more about Henry’s and Kurt’s contributions and talks at this conference next time. They were some of the highlights of the whole event.)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkks",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkt",
+       "text": "So many things stood out about this look at the camp industry through an international lens, including that camp people are just camp people everywhere.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkw",
+       "text": "But two things were clear: camps around the world are watching how we do it, and there is much to learn about innovations occurring all over the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkky",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkz",
+       "text": "Let’s start with the learning from us piece. Part of that is a longevity thing. The United States has been running a camp industry at national scale for over a century and with greater market penetration than pretty much anyone else anywhere. But time isn’t the whole story. Because many of the questions coming at ACA were about how.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk11",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk12",
+       "text": "Older and Newer",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk14",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk15",
+       "text": "From the camp industry across the globe, no matter the country, we received many similarly themed questions. Especially how the 20,000+ camp programs across the US thrive at scale.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk17",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk18",
+       "text": "How does an industry with thousands of camps actually hang together?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1b",
+       "text": "What should camp staff be learning that will matter 20 years from now?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1e",
+       "text": "How do camps work together when they are also competing for the same families?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1h",
+       "text": "ACA has been asking and trying to answer these questions for a long time. So many other countries are just getting started.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1k",
+       "text": "Another difference that stood out: how camps treat each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1n",
+       "text": "In many newer camp markets, camps are competing for oxygen. They see each other entirely as competitors.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1q",
+       "text": "Here in North America, we moved mostly past the local competition piece many years ago. We know that when it comes to kids and camp, we aren’t really competing with the camp down the road, and who has what kind of program, pool, or facility.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1t",
+       "text": "Camps are competing against every other experience a family could choose instead of camp. A bad camp experience is bad for all of us. And a great camp experience expands the camp market for all of us.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1w",
+       "text": "Oh, and camp really, really helps kids.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1z",
+       "text": "One Shared Question",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk21",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk22",
+       "text": "Though we approached the concept of “summer camp” from many different perspectives across our global industry, one question kept coming up. The same one we are already wrestling with here.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk24",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk25",
+       "text": "How do we help kids be ready for what comes next?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk27",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk28",
+       "text": "For most of the conference, that question meant AI.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2b",
+       "text": "Camp people around the world are landing on the same framing. AI versus kids. AI versus the job market. AI versus the human skills that only grow in human environments.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2e",
+       "text": "Turns out camp has been building those human skills for 150 years. We used different words for it along the way. Grit. Belonging. Connection. Communication. Now is the time to lean into uniquely human skills. A lot of that comes down to the ability to look up from a screen and look at a person.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2h",
+       "text": "Every country at the conference is trying to figure out how to build what camps have been doing for generations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2k",
+       "text": "And they are most definitely looking at ACA for the blueprint.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2n",
+       "text": "Back to Washington",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2q",
+       "text": "I think ACA’s job at that conference was in translation. And I don’t mean making sure we “understood” the words each rep was speaking (there were a lot of languages).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2t",
+       "text": "I think we were showing a room of camp pros from around the world how a mature camp industry actually operates and how we communicate with our market and with each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2w",
+       "text": "The Camp Caucus work in Washington is this same kind of translation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2z",
+       "text": "ACA has started describing 150 years of camp work in the language policymakers are already using when they talk about where the next generation of federal investment is going.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk32",
+       "text": "Child development. Child care. Workforce development. Mental health. Inspired and caring human beings.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk34",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk35",
+       "text": "Camps keep doing what camps have been doing. We get strategic about the messaging, the engagement, the education, and the advocacy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk37",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk38",
+       "text": "When we explained that adaptive framing to leaders at the conference, it landed.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3b",
+       "text": "One of them called it a mic drop moment. “You’re playing an entirely different game here. Tell us how you play this game.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3e",
+       "text": "There were dozens of countries represented and camp directors from every one of them trying to build what we have long worked to build.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3h",
+       "text": "America is in a tough spot with much of the world on a lot of fronts. On camp, we are a model.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3k",
+       "text": "That felt worth seeing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3p",
+       "text": "For camps everywhere,",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3u",
+       "text": "Scott Brody",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3y",
+       "text": "Cochair, ACA Government Relations Committee",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkk42",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/scott-brody.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk44",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk45",
+       "text": "Scott Brody is ACA’s Government Affairs co-chair and leads the association’s advocacy efforts in Washington, DC. He served as ACA National Board Chair during the COVID-19 crisis, helping guide camps nationwide through safe reopening while securing unprecedented federal support. A camp director for more than 30 years, Scott is Director Emeritus of Camps Kenwood & Evergreen and owner of Everwood Day Camp and Camp Sewataro. He has dedicated his career to advancing the life-changing impact of camp and championing its value on a national stage.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/scott-brody-reflects-on-icc-2026/"
+}

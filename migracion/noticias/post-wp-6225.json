@@ -1,0 +1,435 @@
+{
+ "_id": "post-wp-6225",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Camping Congress 2023 in Tarragona, Spain"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "signing-of-icc2023-spain"
+ },
+ "publishedAt": "2022-03-25T08:59:44Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/03/ICF-WEBSITE-BANNER-signing.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camping Fellowship has chosen the PortAventura Convention Center for the celebration of the International Camping Congress 2023   International Camping Congress (ICC) is a gathering of camp and outdoor education professionals from around the world. It is organized every 3 years and brings…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfn0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfn1",
+       "text": "The International Camping Fellowship has chosen the PortAventura Convention Center for the celebration of the International Camping Congress 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfn6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfn7",
+       "text": "International Camping",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfn8",
+       "text": " ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfn9",
+       "text": "Congress",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfna",
+       "text": " (ICC) is a gathering of camp and outdoor education professionals from around the world. It is organized every 3 years and brings together both academics, researchers and practitioners alike. It aims to share practical experience of camps, latest research on youth development and new industry trends. It also celebrates and presents the culture and history of the host country.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfnc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfnd",
+       "text": "Founded in 1987, ICF is a worldwide association of camp professionals who share their enthusiasm, knowledge and commitment to the camp experience. There have been twelve Congresses spread over 40 years of ICF history. Previous Congresses have been held in Canada, United States, Australia, Russia, Mexico, Hong Kong and Turkey. In 2023, this historic and international event will be held for the first time in Spain, specifically, in the province of Tarragona.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfnf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfng",
+       "text": "A scheduled signing of the joint agreement to hold the congress at PortAventura Convention Centre, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfnh",
+       "text": "from October 4 to 8, 2023 ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfni",
+       "text": "took place on March 22. The agreement is signed by Fernando Aldecoa, PortAventura World general director; Laura Valdeolivas, PortAventura Business & Events director; and Carolina Fleix Wright, ICF Representative.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfnl",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/Firma-ICC2023-PortAventura-World-Convention-Center-2-SMALLER-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfnn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfno",
+       "text": "Carolina Fleix is co-owner of the family business ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfnp",
+       "text": "English Summer S.A",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfnq",
+       "text": " based in Tarragona. The company has been organizing summer camps for more than 40 years. In addition, Carolina has been ICF Ambassador to Spain, is a current ICF Board and is Co-Chair of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfnr",
+       "text": "ICC 2023 Spain",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfns",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfnv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/Material_Grafico_PortAventura_Convention_Centre_Terrazas_y_Espacios_Comunes_1-1920x1280-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfnx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfny",
+       "_type": "link",
+       "href": "https://www.portaventuraworld.com/en"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfnz",
+       "text": "PortAventura World",
+       "marks": [
+        "kkkfny",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfo0",
+       "text": ", one of the main destinations for family leisure in Europe, will be the main center of this global meeting of camp professionals. It is the venue for both the primary meeting spaces and the accommodation of national and international guests during the 4 days of the Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfo3",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/ICC2023-PortAventura-World-Convention-Center-2-SMALLER.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfo5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfo6",
+       "text": "The theme and logo of the Congress reflects the culture and heritage of the region as well as the mission of the ICF itself. The presentation of the logo of the Congress includes “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfo7",
+       "text": "Fem Pinya",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfo8",
+       "text": "“, an expression of Catalan culture from the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfo9",
+       "text": "Castells,",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfoa",
+       "text": " to symbolize the union makes us stronger. The Congress theme of “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfob",
+       "text": "Come Together to Rise Higher",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfoc",
+       "text": "” reflects ICF commitment to “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfod",
+       "text": "Bringing Together the World of Outdoor Experience",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfoe",
+       "text": "” and the desire to lift up our most precious gift – the children of our communities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfoh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/ICC_2023_Horizontal_Date.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfoj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfok",
+       "text": "Future steps for the development of the Congress include various meetings with national associations and public bodies to solicit support and collaboration towards the realization of this exceptional event. The ICF expects to showcase the commitment to children, nature and camps in Spain as well as to share stories and knowledge from around the world across 130 countries represented in the ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfom",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfon",
+       "text": "International Camping Fellowship official website:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfop",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfoq",
+       "_type": "link",
+       "href": "https://icfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfor",
+       "text": "https://icfconnect.net/",
+       "marks": [
+        "kkkfoq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfot",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfou",
+       "text": "PortAventura Business and Events official website:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfow",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfox",
+       "_type": "link",
+       "href": "https://www.portaventuraevents.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfoy",
+       "text": "https://www.portaventuraevents.com/",
+       "marks": [
+        "kkkfox"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfp0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfp1",
+       "text": "Official website of the International Camping Congress 2023 (under construction):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfp3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfp4",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfp5",
+       "text": "https://www.icc2023spain.org/",
+       "marks": [
+        "kkkfp4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfp8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/Material_Grafico_Hoteles_Hotel_PortAventura_5-Hotel-PortAventura-1920x1180-1.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/signing-of-icc2023-spain/"
+}

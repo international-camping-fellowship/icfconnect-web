@@ -1,0 +1,551 @@
+{
+ "_id": "post-wp-4565",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Meet our Members: Nars International Children’s Camp"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "meet-our-members-nars-international-childrens-camp"
+ },
+ "publishedAt": "2021-03-11T12:29:04Z",
+ "categories": [
+  "members",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-WEBSITE-HEADER-2.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Nars International Children’s Camp is a place proud for their friendly environment and quality of services. They welcome all campers who enjoy nature. Nars International Children’s Camp was established in 1972. It is located 20km from Ulaanbaatar, the capital of Mongolia. About 240 to 300…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkkaf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkag",
+       "text": "Nars International Children’s Camp is a place proud for their friendly environment and quality of services. They welcome all campers who enjoy nature.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkai",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkaj",
+       "text": "Nars International Children’s Camp was established in 1972. It is located 20km from Ulaanbaatar, the capital of Mongolia. About 240 to 300 campers can be hosted in each session during the summer and about 40 staff. Each session can last from 5 to 14 days.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkal",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkam",
+       "text": "Their facilities include: a formal restaurant, a cultural center, a dance hall, courts for basketball, volleyball, soccer, gym sets, table tennis, spaces for national games including chess and checkers (draughts). In 2014, the new management of Nars International Children’s Camp started operating the camp according to international standards.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkao",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkap",
+       "text": "Nars camp is a member of the International Camping Fellowship and a member of the National Camping Association of Mongolia. They regularly participate in events, meetings and conferences organized by the International Camping Fellowship and the Asia-Oceania section of the ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkar",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkas",
+       "text": "Since 2017, they have been organizing yearly camper and staff exchange programs with the International Children’s Center Artek Camp. For 2021, they will welcome three counsellors from the International Children’s Center Artek to work at Nars for six weeks, an agreement made via the National Camping Association of Mongolia. Moreover, they are also included in the campers’ exchange program implemented between the National Camping Association of Mongolia and the Rotary Club of North Balwyn in Melbourne, Australia. Through the exchange programs, they welcome campers from Russia, China and Australia, during their international session.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkax",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkb0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkb1",
+       "text": "NARS 1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkba",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbe",
+       "text": "NARS 2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkbn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbr",
+       "text": "NARS 3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkc0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkc3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkc4",
+       "text": "NARS 4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkcd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkcg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkch",
+       "text": "NARS 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkcq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkct",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkcu",
+       "text": "NARS 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkd3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkd6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkd7",
+       "text": "NARS 8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkdg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdk",
+       "text": "NARS 10",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkdt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdx",
+       "text": "NARS 11",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkke6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkke9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkea",
+       "text": "NARS 12",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkej",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkem",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkken",
+       "text": "NARS 15",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkew",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkez",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkf0",
+       "text": "NARS 20",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkf9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-28.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkfc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkfd",
+       "text": "NARS 28",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-29.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkfp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkfq",
+       "text": "NARS 29",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkfz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-36.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkg2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkg3",
+       "text": "NARS 36",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkgc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-38.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkgf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkgg",
+       "text": "NARS 38",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkgp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/NARS-39.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkgs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkgt",
+       "text": "NARS 39",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkgz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkh0",
+       "text": "Contact Nars International Children’s Camp:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkh2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkh4",
+       "_type": "link",
+       "href": "http://narscamp.mn/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkh3",
+       "text": "Website: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkh5",
+       "text": "http://narscamp.mn/",
+       "marks": [
+        "kkkkh4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkh7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkh9",
+       "_type": "link",
+       "href": "mailto:narscamp72@gmail.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkh8",
+       "text": "Email: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkha",
+       "text": "narscamp72@gmail.com",
+       "marks": [
+        "kkkkh9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkhc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkhe",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCWlaoZ_Ou_aIA7g4DE1pSxg/featured"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkhd",
+       "text": "YouTube:",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkhf",
+       "text": "https://www.youtube.com/channel/UCWlaoZ_Ou_aIA7g4DE1pSxg/featured",
+       "marks": [
+        "kkkkhe"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/meet-our-members-nars-international-childrens-camp/"
+}

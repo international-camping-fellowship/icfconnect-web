@@ -1,0 +1,190 @@
+{
+ "_id": "post-wp-5708",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Association Mexicana de Campamentos: New Board"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "association-mexicana-de-campamentos-new-board"
+ },
+ "publishedAt": "2022-01-03T16:06:25Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/01/New-AMC-Board-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Mexican Camp Association (AMC) has announced the results of elections and appointments. Meet Jessica Lajud, the new AMC President. Jessica is the CEO of Bonding and is a veteran member of the AMC Board. Jessica is ready to do her best in her new…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkgk4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgk5",
+       "text": "The Mexican Camp Association (AMC) has announced the results of elections and appointments. Meet Jessica Lajud, the new AMC President. Jessica is the CEO of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgk6",
+       "text": "Bonding",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkgk7",
+       "text": " and is a veteran member of the AMC Board.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgk9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgka",
+       "text": "Jessica is ready to do her best in her new role as President and happy to be strengthen AMC’s role within ICF. She indicated that the AMC and its members enjoy being part of the ICF and the international camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgke",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgkf",
+       "text": "“We will love to participate in more activities and we can promote them through Oscar Bücheler, our ICF Ambassador. We would be pleased to have your participation in our Webinars or TAC (Annual Camp Conference) in February 2022. AMC Board members are very interested in reinforcing the camp industry in México not just as a summer job, but also as a profession for the people that love doing camps.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgkj",
+       "text": "As Past President of the AMC, Pablo Casas, reported that it has been an enormous pleasure to lead the AMC for the past 6 years and he is confident that with Jessica’s boost, the AMC will continue to grow and become more professional.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgkl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgkm",
+       "text": "New AMC board:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkgkp",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/01/New-AMC-Board.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgkr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgks",
+       "text": "Diana Ramirez continues in the new term as the General Manager. Oscar Bücheler continues in the role of the ICF ambassador in Mexico for another term",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgkw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgkx",
+       "text": "“I am so grateful with the past and present Mexican board for thinking of me for this position, I am sure that all of us, together, will continue the good work and the bond between ICF, Mexico and all the countries inside this wonderful team.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgl0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgl1",
+       "text": "Oscar offered words of support to Jessica and the new Board and a desire to accomplish great things together. He went on to thank Pablo for his leadership to create a stronger AMC and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkgl5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkgl6",
+       "text": "“… thank you for giving your time, knowledge and passion for making ICF a great community.”",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/association-mexicana-de-campamentos-new-board/"
+}

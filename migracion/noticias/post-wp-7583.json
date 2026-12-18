@@ -1,0 +1,259 @@
+{
+ "_id": "post-wp-7583",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – January 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-jan-2024"
+ },
+ "publishedAt": "2024-01-09T19:49:06Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/01/presidents-remarks-JAN_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear Members of the International Camping Fellowship and the Global Camp Community, As we step into the promising embrace of the New Year, I extend my warmest greetings to each and every one of you. The year 2023 was marked by a tremendous gathering of…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbyl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbym",
+       "text": "Dear Members of the International Camping Fellowship and the Global Camp Community,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbyo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbyr",
+       "text": "As we step into the promising embrace of the New Year, I extend my ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbys",
+       "text": "warmest greetings",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbyt",
+       "text": " to each and every one of you. The year 2023 was marked by a tremendous gathering of minds and hearts at the International Camping Congress in Spain. The ideas, innovations, and camaraderie that blossomed during this event have set the stage for an exciting journey ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbyq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/01/Fahri-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbyv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbyw",
+       "text": "The ICF Congress Committee has been diligently working on evaluating bids, and I am pleased to announce that we are on the verge of unveiling the host country for the upcoming congress. The next International Camping Congress promises to be ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbyx",
+       "text": "another milestone",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbyy",
+       "text": " in our shared pursuit of advancing camping principles, fostering global connections, and enriching the lives of individuals through the camp experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbz0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbz1",
+       "text": "As we eagerly await the revelation of the next congress host country, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbz2",
+       "text": "let us carry forward the spirit of collaboration and learning that we cultivated in Spain.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbz3",
+       "text": " Our community thrives on the diversity of ideas and experiences, and it is this richness that propels us towards new horizons.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbz5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbz6",
+       "text": "In the spirit of unity and growth, I encourage each member to contribute actively to the ongoing dialogue within the International Camping Fellowship. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbz7",
+       "text": "Share",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbz8",
+       "text": " your insights, experiences, and innovative approaches that can elevate our collective understanding of camping’s transformative power.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbza",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzb",
+       "text": "May this New Year be filled with fresh opportunities, meaningful connections, and the realization of the goals we set forth during the ICC 2023.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbzf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzg",
+       "text": "Together, let us continue to build a global community that fosters the values of camping and outdoor education.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbzj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzk",
+       "text": "Wishing you all a year filled with adventure, resilience, and the joy of creating lasting memories.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbzm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzn",
+       "text": "Warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbzp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzq",
+       "text": "Fahrettin (Fahri) Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbzs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbzt",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-jan-2024/"
+}

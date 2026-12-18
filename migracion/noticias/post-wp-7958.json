@@ -1,0 +1,329 @@
+{
+ "_id": "post-wp-7958",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF in China – March 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-in-china"
+ },
+ "publishedAt": "2024-03-28T14:56:38Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ICF-in-China-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Following two highly successful conferences in China (March 16-18, March 19-21) two ICF presidents have continued to explore and support the growth of camp and camp education across this vast nation. Alongside Marco Reyes (ICF Treasurer living in China) and Ruth Feng (ICF Board Regional…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbcg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbch",
+       "text": "Following two highly successful conferences in China (March 16-18, March 19-21) two ICF presidents have continued to explore and support the growth of camp and camp education across this vast nation. Alongside Marco Reyes (ICF Treasurer living in China) and Ruth Feng (ICF Board Regional Representative in China), ICF was well represented at these and other events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbcj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbck",
+       "text": "8th CCEA Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbcm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbco",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/8th-china-camp-education-conference/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbcn",
+       "text": "The Children’s Camp Education Alliance held its ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbcp",
+       "text": "eighth Conference",
+       "marks": [
+        "kkkbco"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbcq",
+       "text": " (and first in-person event since COVID pandemic) at Chongli – site of many ski and hill events of the 2022 Winter Olympics. Presentations and workshops covered a wide range of topics.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbcs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CCEA-1-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbct",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CCEA-2-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbcu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CCEA-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbcv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CCEA-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbcw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbcx",
+       "text": "2nd China-Russia Expo",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbcz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbd1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/2nd-chinese-russian-forum-of-childrens-camps/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbd0",
+       "text": "The Institute for Camp Education hosted the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbd2",
+       "text": "second China-Russia Expo and Business Forum",
+       "marks": [
+        "kkkbd1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbd3",
+       "text": ". Almost 100 visitors from Russia, Mongolia, Uzbekistan, Singapore and Canada met with China camp professionals to explore business opportunities in both countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbd5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ICE-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbd7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbd8",
+       "text": "Camp Study Tours",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbda",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbdb",
+       "text": "Valery and ICE hosts, Dr. Aijun Nie and Diandian Duan, then led the Russian delegation for further camp visits and study tours in Nanjing, Guangzhou and Hainan.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/ICE-2-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbdh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbdi",
+       "text": "Camp Life Achievement Program",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbdk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbdl",
+       "text": "Meanwhile Jorgi and Ruth travelled and concentrated on the development of a new and novel program of ICF – Camp Life Achievement. This program is the first of its kind for ICF as it is designed to reach children, young people and families to explain and promote bringing ‘Camp to Life’. The program is being piloted in China and the current work is to gather like-minded sponsors, camps, educators and organizations to join in this important initiative.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbdn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbdo",
+       "text": "Teaching and Learning!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbdq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbdr",
+       "text": "Jorgi and Ruth met with potential partners in Beijing, Weifang, Nanjing and Guangzhou. They also addressed a master’s class in tourism management at South China Normal University.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbdz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbe0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbe1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/03/CHINA-13.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-in-china/"
+}

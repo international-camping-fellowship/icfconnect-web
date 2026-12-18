@@ -1,0 +1,321 @@
+{
+ "_id": "post-wp-8286",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – October 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-october-2024"
+ },
+ "publishedAt": "2024-10-02T15:14:54Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/10/presidents-remarks-October-banner_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Members, As we move into the final quarter of 2024, I am filled with gratitude for the strength and commitment of our global camping community. Your dedication continues to inspire and pave the way for meaningful growth and collaboration. We are making great…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkadj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkadk",
+       "text": "Dear ICF Members,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkadm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkadn",
+       "text": "As we move into the final quarter of 2024, I am filled with gratitude for the strength and commitment of our global camping community. Your dedication continues to inspire and pave the way for meaningful growth and collaboration.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkadp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkads",
+       "text": "We are making great strides with preparations for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkadt",
+       "text": "2026 International Camping Congress (ICC) in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkadu",
+       "text": ". The Organizing Committee has been working tirelessly to ensure an incredible event, and we will soon be able to share more exciting updates with you. ICC2026 promises to be an enriching experience for all, and I hope you will mark your calendars fpr early November of 2026 and plan to join us.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkadr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/10/FAHRI-PRES-REM-MAY-2024.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkadw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkadx",
+       "text": "Equally exciting is the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkady",
+       "text": "ICDC event in Canada",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkadz",
+       "text": ", where we will gather for intensive training and discussions on youth development and camping practices. Canada has always been a cornerstone of camping excellence, and we are looking forward to the fresh ideas and global collaboration that will emerge from this year’s ICDC.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkae1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkae2",
+       "text": "I am also pleased to share that the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkae3",
+       "text": "ICF Board",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkae4",
+       "text": " will be gathering for our annual meetings in Canada from October 28–31. This will be a crucial opportunity for us to review the year’s progress and plan for the future of our organization. I would like to extend a special thanks to our Vice President, Jeff Bradshaw, for his tremendous efforts in organizing this important event. His leadership and dedication have been instrumental in bringing us together, and we are grateful for his continued support.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkae6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkae7",
+       "text": "Season 5 of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkae8",
+       "text": "ICF Academy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkae9",
+       "text": " will commence on October 22. With new learning opportunities and expert-led sessions, this season promises to be more engaging than ever. I encourage you all to take part in this enriching experience, whether as participants or supporters, to keep pushing the boundaries of our shared knowledge.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaeb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaec",
+       "text": "Our",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaed",
+       "text": " ICF Awards nominations are now open",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaee",
+       "text": ", and I encourage you to reflect on the individuals and organizations making a difference in our community. This is your chance to recognize the outstanding work being done across the globe, honoring those who embody the spirit of camping and youth development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaeg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaeh",
+       "text": "Finally, it is with a heavy heart that I inform you of the recent passing of two pillars of our ICF family: Past President ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaei",
+       "text": "Jenny Bowker",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaej",
+       "text": " and long-time member ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkaek",
+       "text": "Tetsuo Sakai",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkael",
+       "text": ". Both Jenny and Tetsuo dedicated countless years to enriching the camping movement, leaving an enduring legacy that will continue to inspire us all. Their contributions and memories will forever remain a part of the ICF, and I invite you to join me in honoring their lives and their immeasurable impact.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaen",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaeo",
+       "text": "Thank you for your unwavering commitment to the ICF and the world of camping. Together, we continue to shape the future for the next generation of campers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaeq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaer",
+       "text": "Warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkaev",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/10/FAHRIS-SIGNATURE-NEW-AS-OF-2024.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaex",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaey",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaf0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaf1",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-october-2024/"
+}

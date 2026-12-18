@@ -1,0 +1,132 @@
+{
+ "_id": "post-wp-4520",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "A fundraising campaign in honor of Don & Carole Cheley"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "a-fundraising-campaign-in-honor-of-don-carole-cheley"
+ },
+ "publishedAt": "2021-03-11T10:21:00Z",
+ "categories": [
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/03/FINAL-WEBSITE-HEADER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The American Camp Association’s Acorn Society has honored Don and Carole Cheley for their tireless work to support the advancement of the camp experience by establishing a fundraising campaign in their honor. In the announcement, it was noted that both Don and Carole Cheley have also supported the international…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkkrs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkrt",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkru",
+       "text": "American Camp Association’s Acorn Society",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkrv",
+       "text": " has honored Don and Carole Cheley for their tireless work to support the advancement of the camp experience by establishing a fundraising campaign in their honor. In the announcement, it was noted that both Don and Carole Cheley have also supported the international camp community through their years of work as ICF Board members.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkrx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkry",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkrz",
+       "text": "Cheley Family Endowment at the American Camping Foundation",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkks0",
+       "text": " will permanently support the American camp movement by funding critical projects that help achieve ACA’s strategic goals and foster evidence-based approaches to articulate the value of the camp experience. Everyone is invited to give generous support in recognition of the many years of Don Cheley’s tireless and visionary leadership of the American Camping Foundation. His inspired leadership has nurtured and championed its growth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkks2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkks4",
+       "_type": "link",
+       "href": "https://acacamps.formstack.com/forms/cheley_family_endowment"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkks3",
+       "text": "You can read more here and contribute if you would like to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkks5",
+       "text": "https://acacamps.formstack.com/forms/cheley_family_endowment",
+       "marks": [
+        "kkkks4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkks8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/03/cheley.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/a-fundraising-campaign-in-honor-of-don-carole-cheley/"
+}

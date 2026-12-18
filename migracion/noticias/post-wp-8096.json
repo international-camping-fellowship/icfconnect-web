@@ -1,0 +1,245 @@
+{
+ "_id": "post-wp-8096",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – May 2024"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-may-2024"
+ },
+ "publishedAt": "2024-05-21T11:14:29Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/presidents-remarks-MAY_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Members and Colleagues,   As we step into the vibrant and busy summer season, I am thrilled to share some exciting updates and accomplishments within our community. We are eagerly looking forward to the International Camping Congress (ICC) 2026 in China, an event…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkapj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkapk",
+       "text": "Dear ICF Members and Colleagues,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkapr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/Αρχείο-εικόνας-WhatsApp-2024-05-21-στις-11.00.34_f0a77cad.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkapt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkapu",
+       "text": "As we step into the vibrant and busy summer season, I am thrilled to share some exciting updates and accomplishments within our community. We are eagerly looking forward to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkapv",
+       "text": "International Camping Congress (ICC) 2026 in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkapw",
+       "text": ", an event that promises to be a milestone for our fellowship and the global camping community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkapy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkapz",
+       "text": "ICF Academy",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaq1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaq2",
+       "text": "I would like to extend my heartfelt congratulations to the ICF Academy Team for successfully concluding another impactful season. Your dedication and hard work continue to elevate the standards of our programs and inspire many.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaq4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaq5",
+       "text": "ICDC & other training events",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaq7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaq8",
+       "text": "A special mention goes to the team behind the successful International Camp Director Course (ICDC) training in China. Your efforts have significantly contributed to enhancing the skills and knowledge of camp leaders, ensuring a brighter future for camps worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqb",
+       "text": "Kudos to everyone involved in the Training Seminar in Mongolia. Your commitment to fostering a culture of continuous learning and improvement is commendable.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqe",
+       "text": "Lastly, I would like to recognize the ASOVENCAMP annual meeting. Your collaborative spirit and shared vision are vital in driving our mission forward.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqh",
+       "text": "We know there are so many camp events going on all around the world, and we camp people are working hard to make positive changes in the lives of young people and the future. Your tireless efforts are truly making a difference, and it is inspiring to see the impact of our collective work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqk",
+       "text": "As summer approaches, we know that all of us will be incredibly busy with our respective camps and projects. I wish each and every one of you an amazing summer filled with growth, joy, and unforgettable experiences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqn",
+       "text": "Best regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqq",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkaqs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkaqt",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-may-2024/"
+}

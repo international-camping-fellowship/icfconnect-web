@@ -1,0 +1,175 @@
+{
+ "_id": "post-wp-9185",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "A Gathering of Mexican Camp Directors"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexican-camp-directors-2025"
+ },
+ "publishedAt": "2025-09-12T12:04:37Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/AMC-2025-DIRECTORS-RETREAT_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The Mexican Camp Association recently held its annual Camp Directors’ Gathering, bringing together camp leaders from across the country. Continuing a tradition of collaboration now in its sixth year, this gathering provides a crucial opportunity for directors to connect, share insights, and reflect on the…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkk7zo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/AMC-2025-DIRECTORS-RETREAT-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7zq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7zr",
+       "text": "The Mexican Camp Association recently held its annual Camp Directors’ Gathering, bringing together camp leaders from across the country. Continuing a tradition of collaboration now in its sixth year, this gathering provides a crucial opportunity for directors to connect, share insights, and reflect on the past camp season.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7zt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7zu",
+       "text": "This year’s event took place from September 9th to 11th at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zv",
+       "text": "Camp Santa Ursula",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zw",
+       "text": " in San Luis Potosí. The agenda focused on reviewing the previous season’s successes and challenges to identify best practices and foster collective growth. A highlight of the gathering was a powerful session on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zx",
+       "text": "Mental Training",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zy",
+       "text": ", which was very well received by all in attendance.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk800",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk801",
+       "text": "These annual meetings are a cornerstone of the Mexican camp community. They play a vital role in strengthening the industry by promoting professional development and ensuring a higher standard of practice for the upcoming season. Just as importantly, the gathering helps forge lasting friendships and collaborative relationships among camp leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk805",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/09/AMC-2025-DIRECTORS-RETREAT-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk807",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk808",
+       "text": "What’s next? The association is already planning the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk809",
+       "text": "Annual Camp Workshop",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80a",
+       "text": " for all staff members, scheduled for February, 2026. Be sure to stay tuned for more details on this “magical experience”!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk80d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk80e",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk80f",
+       "text": "▶ Video",
+       "marks": [
+        "kkk80e"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexican-camp-directors-2025/"
+}

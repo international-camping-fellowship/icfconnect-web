@@ -1,0 +1,247 @@
+{
+ "_id": "post-wp-4089",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Report and News from the National Camping Association of Mongolia (NCAM)"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "report-and-news-from-the-national-camping-association-of-mongolia-ncam"
+ },
+ "publishedAt": "2021-01-08T16:20:04Z",
+ "categories": [
+  "association-news",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/135604962_152856176607550_2177776001208958607_n-2-scaled.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "National Camping Association of Mongolia (NCAM) 2019-2020 The National Camping Association of Mongolia (NCAM) provides support to camps across the country with methodology, training and knowledge through workshops and exchanges. NCAM’s guideline of standards and recommended practices was developed and first published in 2006. In…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkklbj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbk",
+       "text": "National Camping Association of Mongolia (NCAM)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbn",
+       "text": "2019-2020",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbq",
+       "text": "The National Camping Association of Mongolia (NCAM) provides support to camps across the country with methodology, training and knowledge through workshops and exchanges.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbt",
+       "text": "NCAM’s guideline of standards and recommended practices was developed and first published in 2006. In response to an NCAM survey and recommendations from members, the document has been revised in its 4th",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklbx",
+       "text": "In cooperation with the Ministry of Labor and Social Welfare, NCAM organized a workshop on methodology of camp programs. The workshop was conducted during May in 2019 and included Camp directors, teachers and counselors.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklbz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklc0",
+       "text": "On the international front, NCAM partnered with the Rotary Club of North Balwyn, Melbourne, Australia to coordinate an exchange program. In January, 2020, Mongolian students were welcomed by Jenny Bowker, past-President of ICF during the study tour in Victoria.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklc2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklc3",
+       "text": "NCAM has published “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkklc4",
+       "text": "Promotion of Children’s Development",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkklc5",
+       "text": "“. It is a handbook that outlines the context of development programs for children. It elaborates on the structure, content and administration of youth programs in children’s camps, schools, dormitories, and youth homes. A second handbook on games for children’s development is scheduled for publication before the end of January 2021.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkklc7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklc8",
+       "text": "Report on COVID 19",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkklca",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkklcb",
+       "text": "Due to the COVID 19 pandemic, only 10 of 45 of the NCAM member camps opened in the summer of 2020.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkklcf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/135604962_152856176607550_2177776001208958607_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklcj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/136084927_157129745884061_8995711232856367601_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklcq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/134942150_705939616776583_5175376968621339029_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkklcu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/135623073_474846593913798_1085916912192778349_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkld1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/136823748_407742273829323_249917979927540911_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkld5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/135204989_3127712200662344_3529187622637988868_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkldc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/135486922_418031522847176_153528311952504271_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkldg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/01/134947563_714843032500599_6620103397492108197_n.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/report-and-news-from-the-national-camping-association-of-mongolia-ncam/"
+}

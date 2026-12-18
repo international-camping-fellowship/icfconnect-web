@@ -1,0 +1,318 @@
+{
+ "_id": "post-wp-5133",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Feedback from the #ThanksToCamp 2021 Post Survey"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "feedback-from-the-thankstocamp-2021-post-survey"
+ },
+ "publishedAt": "2021-09-13T19:01:44Z",
+ "categories": [
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/TTC-BANNER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The TTC 2021 Post Survey was sent out in 7 different languages and the responses came back in all 7 languages! Below you will find some of the comments. If you would like to be more involved with the next TTC campaign, please contact ICF…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkidf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidg",
+       "text": "The TTC 2021 Post Survey was sent out in 7 different languages and the responses came back in all 7 languages!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkidi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidj",
+       "text": "Below you will find some of the comments.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkidl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkidn",
+       "_type": "link",
+       "href": "https://icfconnect.net/events/thankstocamp/thankstocamp-campaign-2021/"
+      },
+      {
+       "_key": "kkkidq",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidm",
+       "text": "If you would like to be more involved with the next ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkido",
+       "text": "TTC campaign",
+       "marks": [
+        "kkkidn"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkidp",
+       "text": ", please contact ICF at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkidr",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkkidq"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkids",
+       "text": " – we always need more volunteers!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkidu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidv",
+       "text": "The Program is brilliant. We all are very grateful for this idea and your great enthusiasm.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkidx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkidy",
+       "text": "Keep on promoting camping",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkie0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkie1",
+       "text": "Thanks so much for helping me to discover my true self which has set me on the path where i am currently at. #ThanksToCamp I am a better version of me",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkie3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkie4",
+       "text": "Repeat annually, please!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkie6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkie7",
+       "text": "Cool campaign! I’m participating for the second year! I think that it is necessary to more actively involve the children and parents themselves in this action. It’s cool that the geography of this action is growing:))",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkie9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiea",
+       "text": "In the future, we will try to continue this activity as much as possible.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiec",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkied",
+       "text": "Very good, they make the community more united!!!!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkief",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkieg",
+       "text": "It brings strong awareness to the families and people in general but it still needs more call to action to believe and sign campers for the summer.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiej",
+       "text": "It helped a lot for parents to see us.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkiel",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiem",
+       "text": "IT WAS BETTER THAN IN PREVIOUS YEARS",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkieo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkiep",
+       "text": "I think it was very well organized! The result was much better than last year!",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiet",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/TTC-PHOTO-COLLAGE-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkiex",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/TTC-PHOTO-COLLAGE-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkif1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/TTC-PHOTO-COLLAGE-3.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/feedback-from-the-thankstocamp-2021-post-survey/"
+}

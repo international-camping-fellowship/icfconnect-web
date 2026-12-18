@@ -1,0 +1,631 @@
+{
+ "_id": "post-wp-7196",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICDC in Spain!"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icdc-in-spain"
+ },
+ "publishedAt": "2023-07-31T08:56:47Z",
+ "categories": [
+  "events",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/ICDC-SPAIN_page-0002.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkd5s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5t",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers. The International Camp Directors Course will be held prior to ICC 2023 in English and Spanish translation will be provided. An ICDC train-the-trainer course will be offered as well (in English).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5v",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd5w",
+       "text": "Location",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd5x",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd5z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd60",
+       "text": "Finca Tamarit (Camí Castell de Tamarit, 43008 Tamarit, Tarragona, Spain)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd62",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd63",
+       "text": "Date and time",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd64",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd66",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd67",
+       "text": "ICDC",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd68",
+       "text": ": September 30 at 2pm – October 4 at 12pm and",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6b",
+       "text": "ICDC Train the Trainer",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6c",
+       "text": ": September 28 at 2pm – October 4 at 12pm.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6e",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6f",
+       "text": "Course fee",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6g",
+       "text": " (includes all materials, instruction, lodging and meals):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6j",
+       "text": "ICDC",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6k",
+       "text": ": 750 euros. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6l",
+       "text": "Train the Trainer ICDC",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6m",
+       "text": ": 950 euros",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6p",
+       "text": "Course language",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6q",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6t",
+       "text": "the ICDC will be running in English and Spanish translation will be provided. The ICDC Train the Trainer course will be held in English.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6v",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd6w",
+       "text": "ICDC Faculty",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd6x",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd6z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd70",
+       "text": "Connie Coutellier (USA)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd72",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd73",
+       "text": "Juan Mario Gutierrez (COL)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd75",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd76",
+       "text": "Tennant Kiu (SGP)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd78",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd79",
+       "text": "Participants will be transferred to the ICC 2023 location upon completion of the ICDC.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7b",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkd7c",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScl0XduBJka8xNIail4N9Dyr0FnK1BxaY7Oeipbed8OtH0RXw/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd7d",
+       "text": "APPLY FOR THE ICDC HERE",
+       "marks": [
+        "strong",
+        "kkkd7c"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd7j",
+       "text": "Registration process",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd7m",
+       "text": "Registration process for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd7n",
+       "text": "ICDC course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd7o",
+       "text": " (participants limited to max 35):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7q",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd7s",
+       "_type": "link",
+       "href": "https://forms.gle/RkUQtb4nTvsxUTmx7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd7r",
+       "text": "ICDC participant applies for the course by filling in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd7t",
+       "text": "application form",
+       "marks": [
+        "strong",
+        "kkkd7s"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd7u",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd7x",
+       "text": "ICDC committee (Faculty) approves their participation via email",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd7z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd81",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd80",
+       "text": "Only after approval by the ICDC Committee: Participant makes payment via their account in ICF Connect (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd82",
+       "text": "myicfconnect.net",
+       "marks": [
+        "kkkd81"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd83",
+       "text": " – log in – select ICDC event from left hand side menu – register for ICDC – proceed with payment via PayPal)",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd85",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd86",
+       "text": "Registration process for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd87",
+       "text": "ICDC Train-the-Trainer course",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd88",
+       "text": " (participants limited to max 12):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd8a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd8c",
+       "_type": "link",
+       "href": "https://forms.gle/QgGHn6mMMEXeZ99W7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd8b",
+       "text": "ICDC participant applies for the course by filling in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd8d",
+       "text": "application form",
+       "marks": [
+        "kkkd8c"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd8e",
+       "text": " .",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd8g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd8h",
+       "text": "ICDC committee (Faculty) approves their participation via email",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd8j",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd8l",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd8k",
+       "text": "Only after approval by the ICDC Committee: Participant makes payment via their account in ICF Connect (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd8m",
+       "text": "myicfconnect.net",
+       "marks": [
+        "kkkd8l"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd8n",
+       "text": " – log in – select ICDC Train-the-Trainer event from left hand side menu – register for ICDC Train-the-Trainer – proceed with payment via PayPal",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd8t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd8u",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd8v",
+       "text": "▶ Video",
+       "marks": [
+        "kkkd8u"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icdc-in-spain/"
+}

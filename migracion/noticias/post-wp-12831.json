@@ -1,0 +1,2219 @@
+{
+ "_id": "post-wp-12831",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC 2026: Meet Our Global Speakers"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2026-global-speakers"
+ },
+ "publishedAt": "2026-08-20T14:17:29Z",
+ "categories": [
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ICC2026-SPEAKERS-BANNER-1.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "This coming November, the global outdoor education and camp movement converges in the scenic mountains of Chongli, Zhangjiakou. The 13th International Camping Congress (ICC 2026) will take place at the Thaiwoo Ice & Snow Resort, bringing together camp directors, educators, researchers, and youth leaders from…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk2hl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2hm",
+       "text": "This coming November, the global outdoor education and camp movement converges in the scenic mountains of Chongli, Zhangjiakou. The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hn",
+       "text": "13th International Camping Congress (ICC 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ho",
+       "text": " will take place at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hp",
+       "text": "Thaiwoo Ice & Snow Resort",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2hq",
+       "text": ", bringing together camp directors, educators, researchers, and youth leaders from every corner of the globe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2hs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ht",
+       "text": "Under the overarching banner of international collaboration and innovation, ICC 2026 is designed around six core pillars:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2hv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2hw",
+       "text": "Camp & Technology",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2hy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2hz",
+       "text": "Camp & Culture",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2i1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2i2",
+       "text": "Camp & Education",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2i4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2i5",
+       "text": "Camp & Diversity and Inclusion",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2i7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2i8",
+       "text": "Camp & Industrial Economy",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ia",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ib",
+       "text": "China Camp & Global Insights",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ig",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ih",
+       "text": "Inspiring Keynote Addresses",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ij",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ik",
+       "text": "The keynote stage at ICC 2026 will address critical shifts facing the next generation—from AI and algorithms to emotional resilience and international unity. Below is the list of the international keynote speakers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2im",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2in",
+       "text": "Keynote Speaker",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2io",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ip",
+       "text": "Country",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2iq",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ir",
+       "text": "Topic",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2it",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2iu",
+       "text": "Henry DeHart",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2iv",
+       "text": " · USA · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2iy",
+       "text": "Global Campfire – The Power of We",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2j0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2j1",
+       "text": "Jeff Bradshaw",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2j2",
+       "text": " · Canada · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2j5",
+       "text": "International Camping Fellowship Awards",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2j7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2j8",
+       "text": "Igor Dinner",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2j9",
+       "text": " · Russia · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jc",
+       "text": "Reverse Mentorship – Intergenerational Communication as the Foundation of Effective Camp Management",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2je",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2jf",
+       "text": "Pep Esteve",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jg",
+       "text": " · Spain · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jj",
+       "text": "Beyond Fun – Building Emotional Competence Through the Camp Experience",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2jl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2jm",
+       "text": "Heena Patel",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jn",
+       "text": " · India · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jq",
+       "text": "From Camps to Catalysts – Transforming Youth Development Through Research, Innovation, and Global Collaboration",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2js",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2jt",
+       "text": "David Strickland",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ju",
+       "text": " · Australia · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2jx",
+       "text": "Partnering for Impact",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2jz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2k0",
+       "text": "Alexander Dzheus",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2k1",
+       "text": " · Russia · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2k4",
+       "text": "Oases of Humanity – Raising Generation Alpha in the Age of Algorithms",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2k6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2k7",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2k8",
+       "text": " · Canada · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2kb",
+       "text": "#ThankstoCamp – Turning Camp Stories into a Movement",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2kd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ke",
+       "text": "World-Class Breakout Sessions & Presenters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2kg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2kh",
+       "text": "In addition to the main keynotes, an incredible lineup of international practitioners and researchers will share operational systems, staff training frameworks, inclusive design models, and cultural exchange methodologies.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2kj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2kk",
+       "text": "Leadership, Culture & Operations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2km",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2kn",
+       "text": "Carolina Fleix Wright",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ko",
+       "text": " (Spain) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2kp",
+       "text": "The Best Camps Are Felt, Not Explained",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2kr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ks",
+       "text": "Elena Filkina",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2kt",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ku",
+       "text": "Crafting Perfection: The Hidden Camp System",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2kw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2kx",
+       "text": "Fahrettin Gözet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ky",
+       "text": " (Turkey) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2kz",
+       "text": "Building Camp Culture in Emerging Markets",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2l1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2l2",
+       "text": "Francisco Labiaga",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2l3",
+       "text": " (Mexico) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2l4",
+       "text": "The Formula to become an Extraordinary Camp Leader: 4 Systems That Turn Chaos Into a 5-Star Experience",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2l6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2l7",
+       "text": "Irina Lotova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2l8",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2l9",
+       "text": "Culture, Succession, and Leadership in Camps",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2lb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2lc",
+       "text": "Jane McCutcheon",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ld",
+       "text": " (Canada) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2le",
+       "text": "Fifty Years of Camp Leadership Reflections",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2lg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2lh",
+       "text": "Jeff Bradshaw",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2li",
+       "text": " (Canada) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2lj",
+       "text": "ICF: Past, Present, and Future",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ll",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2lm",
+       "text": "Jim Cain",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ln",
+       "text": " (USA) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2lo",
+       "text": "Team Building Without Borders",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2lq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2lr",
+       "text": "Pablo Casas Alatriste",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ls",
+       "text": " (Mexico) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2lt",
+       "text": "The Thank You Economy",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2lv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2lw",
+       "text": "Polina Eletskaya",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2lx",
+       "text": " (Malaysia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ly",
+       "text": "Scaling Camp Internationally – From Local Success to Global Growth",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2m0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2m1",
+       "text": "Sarah Vanasse",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2m2",
+       "text": " (Canada) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2m3",
+       "text": "The Magic of the All-Camp Gathering",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2m5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2m6",
+       "text": "Steve Haines",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2m7",
+       "text": " (USA) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2m8",
+       "text": "People Over Product",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ma",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2mb",
+       "text": "Tennant Kiu",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mc",
+       "text": " (Singapore) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2md",
+       "text": "Beyond the Experience Assumption",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2mf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2mg",
+       "text": "Staff Development, Training & Well-being",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2mi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2mj",
+       "text": "Andrea Veloz Blanco",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mk",
+       "text": " (Venezuela) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ml",
+       "text": "7 Keys for Talent Attraction and Retention",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2mn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2mo",
+       "text": "Andrey Bereznikov",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mp",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mq",
+       "text": "Preventing Counselor Burnout",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ms",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2mt",
+       "text": "Federico Rivero",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mu",
+       "text": " (Venezuela) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mv",
+       "text": "Making Every Moment an E.P.I.C. Experience",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2mx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2my",
+       "text": "Juan Mario Gutierrez",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2mz",
+       "text": " (Colombia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2n0",
+       "text": "Rethinking Seasonal Staff Capabilities",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2n2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2n3",
+       "text": "Oksana Savelieva",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2n4",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2n5",
+       "text": "Multi-Level Counselor Training",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2n7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2n8",
+       "text": "Diversity, Inclusion & Social Impact",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2na",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2nb",
+       "text": "Ulmas Muminov",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nc",
+       "text": " (Uzbekistan) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nd",
+       "text": "Camps as Social Elevators",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2nf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ng",
+       "text": "Fr Mark Obayi",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nh",
+       "text": " (Nigeria) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ni",
+       "text": "Igniting Camp Movements in Unfunded Regions",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2nk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2nl",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nm",
+       "text": " (Canada) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nn",
+       "text": "Women in Camping",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2np",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2nq",
+       "text": "Kurt Podeszwa",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nr",
+       "text": " (USA) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ns",
+       "text": "Beyond Disability: Accessible Camp Design",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2nu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2nv",
+       "text": "Masako Harigaya",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nw",
+       "text": " (Japan) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2nx",
+       "text": "Inclusive Camps: From Teaching to Living Together",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2nz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2o0",
+       "text": "Rayyan Affan Bin Basir",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2o1",
+       "text": " (Singapore) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2o2",
+       "text": "Adventure Without Barriers",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2o4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2o5",
+       "text": "Global Relations, Research & Outdoor Education",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2o7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2o8",
+       "text": "Kiky Reski Amrullah",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2o9",
+       "text": " (Indonesia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oa",
+       "text": "Beyond Sustainability – Regenerative Learning in Outdoor Education",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2oc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2od",
+       "text": "Natalia Solovei",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oe",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2of",
+       "text": "Inclusive Patriotism & Global Connections",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2oh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2oi",
+       "text": "Xenia Bezhenar",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oj",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ok",
+       "text": "Global Leadership Pipelines",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2om",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2on",
+       "text": "Jorge Meizner",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oo",
+       "text": " (Mexico) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2op",
+       "text": "Designing for Youth Development",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2or",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2os",
+       "text": "Irina Serebriakova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ot",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ou",
+       "text": "Designing Cross-Cultural Camp Exchanges",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ow",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ox",
+       "text": "Zoya Lavrentyeva",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oy",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2oz",
+       "text": "Axiological Foundations of Camp Communities",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2p1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2p2",
+       "text": "David Berkey",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2p3",
+       "text": " (USA) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2p4",
+       "text": "Spirituality and the Camp Experience",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2p6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2p7",
+       "text": "Kaory Rios",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2p8",
+       "text": " (Mexico) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2p9",
+       "text": "From Camp to the Big Screen",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pc",
+       "text": "Larisa Shilova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pd",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pe",
+       "text": "Public and Children’s Relations",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ph",
+       "text": "Svetlana Petrova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pi",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pj",
+       "text": "Program Diversity and Modern Trends",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pm",
+       "text": "Tamara Vikhareva & Nailia Utesheva",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pn",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2po",
+       "text": "From Celebration to Sustainable Dialogue",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pr",
+       "text": "Elena Zhivoglyad, Anastasiia Gorokhova & Anna Mamykina",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ps",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2pt",
+       "text": "The Artek Mission in a Multipolar World",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pw",
+       "text": "Valeriy Dolgikh",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2px",
+       "text": " (Russia) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2py",
+       "text": "Camp & Government Partnerships",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2q0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2q1",
+       "text": "Teresa Tucker",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2q2",
+       "text": " (USA) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2q3",
+       "text": "S’mores, Stories, and Safety",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2q5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2q6",
+       "text": "Dr. Simon Sambrano, Luciana Contreras & Laura Martinez",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2q7",
+       "text": " (Venezuela) – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2q8",
+       "text": "Nature’s Wake-Up Call: Camp Staff as First Responders",
+       "marks": [
+        "em"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qa",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2qb",
+       "_type": "link",
+       "href": "http://www.icc2026china.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qc",
+       "text": "Join Us in Thaiwoo!",
+       "marks": [
+        "kkk2qb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qf",
+       "text": "Beyond the structured sessions, the congress serves as a vibrant global hub where lifelong professional connections and international partnerships are forged around shared campfires, informal discussions, and collaborative workshops. It is a rare opportunity to engage directly with peers from every continent, exchange local insights, and build lasting friendships that strengthen the global camp community long after the congress concludes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2qj",
+       "_type": "link",
+       "href": "http://www.icc2026china.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qi",
+       "text": "Visit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2qk",
+       "text": "icc2026china.org",
+       "marks": [
+        "kkk2qj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ql",
+       "text": " to register as a delegate and secure your place among leaders from around the world this November in Thaiwoo, China!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2qo",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026-registration-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qp",
+       "text": "ICC2026 registration link here",
+       "marks": [
+        "kkk2qo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ALEXANDER.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ALISHER.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ANASTASIIA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ANASTASIIA.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ANDREY-B.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ANNA-M.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/CAROLINA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/DAVID-B.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2qz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/DAVID-S.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ELENA-F.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ELENA-Z.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/FAHRETTIN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/FEDERICO-R.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/FR-MARK.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/GABRIELLE.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/HEENA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/HENRY.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IGOR.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IRINA-L.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ra",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/IRINA-S.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/JACOB.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/JEFF.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/JIM.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2re",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/JORGE.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/JUAN-MARIO.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/KAORY.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/KIKI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ri",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/KURT.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/LARISA-S.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/MASAKO.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/NAILIA-U.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/Nailia.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/NATALIA-S.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ro",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/OKSANA-S.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/PABLO.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/PAOLINA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/PEP.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/RAYYAN.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/SARAH.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ru",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/STEVE-H.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/SVETLANA-P.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TAMARA-V.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TENNANT.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ry",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/TERESA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2rz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/VALERIY.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2s0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/09/ZOYA-L.jpg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2026-global-speakers/"
+}

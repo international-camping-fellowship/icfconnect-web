@@ -1,0 +1,178 @@
+{
+ "_id": "post-wp-7659",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "8th China Camp Education Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "8th-china-camp-education-conference"
+ },
+ "publishedAt": "2024-02-26T09:09:29Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/02/CCEA-2024-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "8th China Camp Education Conference March 16-18, 2024 Dive into the future of education at the 8th China Camp Education Conference in 2024, where the theme China’s pan-camp education development and the integration of cultural tourism – Reborn, Reshape, Blossom will take center stage. Join…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkbrv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbrw",
+       "text": "8th China Camp Education Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbs0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbs1",
+       "text": "March 16-18, 2024",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbs3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbs4",
+       "text": "Dive into the future of education at the 8th China Camp Education Conference in 2024, where the theme China’s pan-camp education development and the integration of cultural tourism – Reborn, Reshape, Blossom will take center stage. Join camp professionals from March 16 to 18, 2024, at the picturesque Taiwu Ski Town in Chongli, Zhangjiakou City, Hebei Province, for a transformative experience that will shape the future of education and cultural tourism.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbs6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbs7",
+       "text": "Organizers: Children’s Camp Education Alliance",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkbsb",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2024/02/CCEA-2024-official.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkbsd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkbsf",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdooractivityproviders?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkbsi",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/professionals?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkbsl",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campmanagers?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkbse",
+       "text": "#icf_camping_fellowship #icfconnect #thankstocamp #campeducation ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsg",
+       "text": "#outdooractivityproviders",
+       "marks": [
+        "kkkbsf"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsh",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsj",
+       "text": "#campprofessionals",
+       "marks": [
+        "kkkbsi"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsk",
+       "text": " # camppro ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsm",
+       "text": "#campmanagers",
+       "marks": [
+        "kkkbsl"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkbsn",
+       "text": " #conference #lifelonglearning",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/8th-china-camp-education-conference/"
+}

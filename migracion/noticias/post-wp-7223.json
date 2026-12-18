@@ -1,0 +1,3200 @@
+{
+ "_id": "post-wp-7223",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICC 2023 Sponsors and Exhibitors"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icc-2023-sponsors-and-exhibitors"
+ },
+ "publishedAt": "2023-10-13T11:05:11Z",
+ "categories": [
+  "icf-news",
+  "icc",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/10/SPONSORS-AND-EXHIBITORS_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The 12th International Camping Congress may have concluded, but there is still time to meet the sponsors and take advantage of any Congress discounts the exhibitors have to offer.   Official Sponsors English Summer S.A. English Summer S.A. It is a family business that organizes…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkcmf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcmg",
+       "text": "The 12th International Camping Congress may have concluded, but there is still time to meet the sponsors and take advantage of any Congress discounts the exhibitors have to offer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcml",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcmm",
+       "text": "Official Sponsors",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcmq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/ES-HP.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcms",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcmt",
+       "text": "English Summer S.A.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcmv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcmw",
+       "text": "English Summer S.A. It is a family business that organizes language camps in Spain, mainly in English, but also in other languages such as Spanish for foreign students. In addition, they also offer language courses abroad for young people, adults and professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcmy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcmz",
+       "text": "They are the main organizer of ICC 2023, alongside ICF, and the dedication and the hard work of the Fleix-Wright family, was the greatest contribution to a successful Congress!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcn1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcn2",
+       "_type": "link",
+       "href": "https://www.englishsummer.com/en/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcn3",
+       "text": "https://www.englishsummer.com/en/",
+       "marks": [
+        "kkkcn2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcn8",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcn9",
+       "text": "Supporters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcne",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/conferience-logo-BLACK-LETTERS-White-background.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcni",
+       "text": "Conferience",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcnl",
+       "text": "Conferience is an application that allows you to better organize your event and facilitates the interaction between participants. The application adapts to your needs and is ideal for any kind of event. You can choose the package that suits you best.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcno",
+       "text": "ICC 2023 used the Conferience app during the Congress and it got positive reviews by the delegates. Please find photos in the media wall, the notes from the presentations keep getting added in the shared files. There is also a congress feedback button. If you were at the congress, please press that and help us get even better next time!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcnr",
+       "text": "The congress app will be active until the end of January 2024!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcnu",
+       "text": "Find out about the special discount for ICC 2023 delegates and ICF members!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcnw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcnx",
+       "_type": "link",
+       "href": "http://www.conferience.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcny",
+       "text": "www.conferience.com",
+       "marks": [
+        "kkkcnx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkco6",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/PORT-AVENTURA-HORIZONTAL-LOGO-PAW-M2R-CMYK.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkco8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkco9",
+       "text": "Port Aventura World",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcob",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcod",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Resort"
+      },
+      {
+       "_key": "kkkcog",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Salou"
+      },
+      {
+       "_key": "kkkcoj",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Vila-seca"
+      },
+      {
+       "_key": "kkkcom",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Province_of_Tarragona"
+      },
+      {
+       "_key": "kkkcop",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Costa_Daurada"
+      },
+      {
+       "_key": "kkkcos",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Catalonia"
+      },
+      {
+       "_key": "kkkcov",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Spain"
+      },
+      {
+       "_key": "kkkcoy",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/PortAventura_Park"
+      },
+      {
+       "_key": "kkkcp1",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Amusement_park"
+      },
+      {
+       "_key": "kkkcp4",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/Spain"
+      },
+      {
+       "_key": "kkkcp7",
+       "_type": "link",
+       "href": "https://en.wikipedia.org/wiki/RV_park"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcoc",
+       "text": "PortAventura World is an entertainment ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoe",
+       "text": "resort",
+       "marks": [
+        "kkkcod"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcof",
+       "text": " in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoh",
+       "text": "Salou",
+       "marks": [
+        "kkkcog"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoi",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcok",
+       "text": "Vila-seca",
+       "marks": [
+        "kkkcoj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcol",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcon",
+       "text": "Tarragona",
+       "marks": [
+        "kkkcom"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoo",
+       "text": ", on the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoq",
+       "text": "Costa Daurada",
+       "marks": [
+        "kkkcop"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcor",
+       "text": " in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcot",
+       "text": "Catalonia",
+       "marks": [
+        "kkkcos"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcou",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcow",
+       "text": "Spain",
+       "marks": [
+        "kkkcov"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcox",
+       "text": ". It is built around the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcoz",
+       "text": "PortAventura Park",
+       "marks": [
+        "kkkcoy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp0",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp2",
+       "text": "theme park",
+       "marks": [
+        "kkkcp1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp3",
+       "text": ", which attracts around 3.5 million visitors per year, making it the most visited theme park in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp5",
+       "text": "Spain",
+       "marks": [
+        "kkkcp4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp6",
+       "text": " and the sixth most visited theme park in Europe. The resort includes a second theme park, Ferrari Land, since 2017 and also includes PortAventura Caribe Aquatic Park, six hotels, a convention center, and an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp8",
+       "text": "RV park",
+       "marks": [
+        "kkkcp7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcp9",
+       "text": ". It is one of the biggest resorts in Southern Europe which attracts around five million visitors per year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcpb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcpc",
+       "_type": "link",
+       "href": "https://www.portaventuraworld.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcpd",
+       "text": "https://www.portaventuraworld.com/",
+       "marks": [
+        "kkkcpc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcpk",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/0cfe9bea21f235bc67128ffd79a16c696513ecdda26c6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcpm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcpn",
+       "text": "Patronat de Turisme de Tarragona",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcpp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcpq",
+       "text": "The team of professionals from the Catalan Tourist Board conduct promotional activities and commercial actions from both their headquarters in Catalonia and the 12 tourist promotion offices that they have around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcps",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcpt",
+       "text": "Their goal is to help build a stronger Catalonia brand and to continue making Catalonia one of the world’s most attractive tourist destinations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcpv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcpw",
+       "_type": "link",
+       "href": "https://web.gencat.cat/en/inici/index.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcpx",
+       "text": "https://web.gencat.cat/en/inici/index.html",
+       "marks": [
+        "kkkcpw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcpz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcq0",
+       "_type": "link",
+       "href": "https://www.catalunya.com/?language=en"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcq1",
+       "text": "https://www.catalunya.com/?language=en",
+       "marks": [
+        "kkkcq0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcq8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/acj_h3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcqb",
+       "text": "Agència Catalana de la Joventut",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcqe",
+       "text": "The Agència Catalana de la Joventut (ACJ) is a public law entity, with its own legal personality, which is attached to the competent department in youth matters through the General Directorate of Youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcqh",
+       "text": "Its purpose is to provide services to young people, run programs of interest to young people and manage the services that the Generalitat Administration deploys in this matter, in addition to advising local bodies on youth policies.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcqk",
+       "_type": "link",
+       "href": "https://dretssocials.gencat.cat/ca/agenciajoventut"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcql",
+       "text": "https://dretssocials.gencat.cat/ca/agenciajoventut",
+       "marks": [
+        "kkkcqk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcqs",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/388067ae4c4099ce3327729856e353626513ed74cce8e.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcqv",
+       "text": "Asociacion Hotelera de Tarragona",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcqx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcqy",
+       "text": "The Federation of Hospitality Business Associations of the Province of Tarragona (AEHT Federation) is 46 years old and brings together more than 800 members and 17 territorial and sectoral associations throughout the province of Tarragona.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcr0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcr1",
+       "text": "In recent years they have experienced exponential growth: they have doubled the number of associates and employees; they have tripled the number of gastronomic events and they have been spokespersons in the media and key interlocutors with political representatives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcr3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcr4",
+       "text": "In recent years they have continued to defend, promote, bring together and create cohesion in the hotel sector in Camp de Tarragona and the Terres de l’Ebre; to become a federation representative of the diversity and wealth of the territory and to continue evolving alongside our hotels, bars and restaurants.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcr6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcr7",
+       "_type": "link",
+       "href": "https://aeht.es/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcr8",
+       "text": "https://aeht.es/",
+       "marks": [
+        "kkkcr7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcrd",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcre",
+       "text": "Exhibitors",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcrj",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/VIRISTAR-LOGO-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcrl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcrm",
+       "text": "VIRISTAR",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcro",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcrp",
+       "text": "Exemplary Global Consulting",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcrr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcrs",
+       "text": "Best-in-class strategic consulting and training services to outdoor, business and education professionals worldwide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcru",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcrw",
+       "_type": "link",
+       "href": "https://www.viristar.com/wilderness-outdoor-risk-management"
+      },
+      {
+       "_key": "kkkcrz",
+       "_type": "link",
+       "href": "https://www.viristar.com/wilderness-outdoor-risk-management"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcrv",
+       "text": "Viristar provides a suite of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcrx",
+       "text": "training solutions",
+       "marks": [
+        "kkkcrw"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcry",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcs0",
+       "text": "custom consulting services",
+       "marks": [
+        "kkkcrz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcs1",
+       "text": " to support organizations in managing their risk to the highest standards.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcs3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcs4",
+       "text": "Find out about the special discount for ICC 2023 delegates and ICF members!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcs6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcs8",
+       "_type": "link",
+       "href": "https://www.viristar.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcs7",
+       "text": "Find out more here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcs9",
+       "text": "https://www.viristar.com/",
+       "marks": [
+        "kkkcs8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcsc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcsd",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcse",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcsd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcso",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/Xcamp-Vector1128.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcsr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcss",
+       "text": "XCAMP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcsu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcsv",
+       "text": "Never before has the camp secretariat achieved such results with the least cost and the greatest benefit of solving everyday problems with its campers!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcsx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcsy",
+       "_type": "link",
+       "href": "http://www.xcamp.gr/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcsz",
+       "text": "Xcamp",
+       "marks": [
+        "kkkcsy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkct0",
+       "text": " is the number one Issue Tracker and communication app between Camp administration and Camp leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkct2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkct3",
+       "text": "Find out about the special discount for ICC 2023 delegates and ICF members!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkct5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkct6",
+       "_type": "link",
+       "href": "https://xcamp.gr/videos/Xcamp-ENG.mp4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkct7",
+       "text": "Watch a demo to understand where Xcamp can help you",
+       "marks": [
+        "kkkct6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkct9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcta",
+       "_type": "link",
+       "href": "https://xcamp.gr/videos/Xcamp-ENG.mp4?_=3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkctb",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcta"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkctc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcte",
+       "_type": "link",
+       "href": "http://www.Xcamp.gr"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkctd",
+       "text": "For more info, visit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkctf",
+       "text": "www.Xcamp.gr",
+       "marks": [
+        "kkkcte"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcth",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcti",
+       "text": "Panos Tzellos",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkctk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkctl",
+       "text": "+306951979547 (Viber, WhatsApp)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkctn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcto",
+       "_type": "link",
+       "href": "mailto:info@conferience.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkctp",
+       "text": "info@conferience.com",
+       "marks": [
+        "kkkcto"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkctw",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/Walltopia-LOGO.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcty",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkctz",
+       "text": "WALLTOPIA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcu1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcu2",
+       "text": "Building walls and bridges since 1998",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcu4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcu5",
+       "text": "Walltopia is the world’s leader in the design and manufacture of climbing walls and active entertainment solutions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcu7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcu8",
+       "text": "Walltopia is a manufacturing company that started out in 1998 with the purpose of designing and manufacturing the most advanced climbing facilities in the world. They have produced over 1800 projects in 78 countries and on 6 continents. Their products are installed across adventure parks, amusement parks, shopping malls, gyms, recreational areas, ski resorts, schools & universities, hotels and more.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcub",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcuc",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcud",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcuc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcuf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcug",
+       "_type": "link",
+       "href": "https://walltopia.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcuh",
+       "text": "https://walltopia.com/",
+       "marks": [
+        "kkkcug"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcuo",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/logo_nombre.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcuq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcur",
+       "text": "CAMPAPP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcut",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcuu",
+       "text": "Organización, gestión y control de viajes y campamentos.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcuw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcux",
+       "text": "CampApp – Organization, management and control of camps, excursions and other events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcuz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcv0",
+       "text": "Find out about the special discount for ICC 2023 delegates and ICF members!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcv2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcv4",
+       "_type": "link",
+       "href": "https://campapp.app/welcome"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcv3",
+       "text": "For more information visit: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcv5",
+       "text": "https://campapp.app/welcome",
+       "marks": [
+        "kkkcv4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcv8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcv9",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcva",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcv9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcvh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/Logo-Sentinel_Playing-ideas-to-life-2-colors-01.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcvk",
+       "text": "SENTINEL",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcvn",
+       "text": "Sentinel: Creative and professional solutions",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcvq",
+       "text": "Sentinel helps companies create unforgettable experiences through the manufacture of board games, toys and promotional gifts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcvt",
+       "text": "Sentinel manufactures for third parties; they help companies and entrepreneurs to make their projects come true. They create unforgettable experiences for your teams, clients and strategic partners.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcvw",
+       "text": "Find out more about Sentinel here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcvy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcvz",
+       "_type": "link",
+       "href": "https://sentinelcat.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcw0",
+       "text": "https://sentinelcat.com/",
+       "marks": [
+        "kkkcvz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcw7",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/la-granja-logo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcw9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcwa",
+       "text": "LA GRANJA",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcwc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcwd",
+       "text": "La Granja is dedicated to bringing the world of nature, farm animals and horses closer to schoolchildren in the country, as well as training their emotional skills to through activities and adventure circuits, with a method, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcwe",
+       "text": "La Granja Method ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcwf",
+       "text": "©",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcwh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcwi",
+       "_type": "link",
+       "href": "http://www.lagranjatc.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcwj",
+       "text": "http://www.lagranjatc.com/",
+       "marks": [
+        "kkkcwi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcwm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcwn",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcwo",
+       "text": "▶ Video",
+       "marks": [
+        "kkkcwn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcwv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/Gotoco_Tefl-Tour.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcwx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcwy",
+       "text": "GOTOCO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcx0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcx1",
+       "text": "Gotoco offers a comprehensive solution for summer camp staffing worldwide. With partners spanning across 12 countries in Europe, Southeast Asia, China, Colombia, Japan, and more, we offer an all-encompassing all service package.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcx3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcx4",
+       "text": "We support every step of the process:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcx6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcx7",
+       "text": "**Recruitment:** We source and vet talented candidates, ensuring they meet your camp’s specific needs for camp counsellors or summer English teachers (or both!) All candidates undergo TEFL training through a British government OFQUAL-recognised course.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcx9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxa",
+       "text": "**Interview and Application Coordination:** We handle the logistics, making the process of selecting and onboarding candidates smooth and efficient. Once candidates are onboarded, we support all admin including criminal record checks.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxd",
+       "text": "**Travel Arrangements:** From flights bookings to Visa documentation and insurance, we take care of all travel-related admin. We ensure that participants reach you, no matter what travel or flight complications they may face.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxg",
+       "text": "**24/7 Support:** During the summer camp season, we provide round-the-clock support, including management support for our partners and even counselling services for candidates.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxj",
+       "text": "**post programme support and motivation ** we recruit fantastic candidates and motivate them to fulfil their commitments by offering a highly desired post camp cultural tour of your local area. All participants are engaged in our teacher training course for which they need good references in order to graduate – because they are participating in order to gain experience and skills, they are usually super motivated and engaged!",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxm",
+       "text": "Over the past year, we’ve worked with our camp partners to support approximately 1200 young adults to serve as summer English teachers and camp counselors. Our recruitment pool includes graduates from our own English teacher training institution along with university partners all over the UK.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxp",
+       "text": "We are an award winning and highly reviewed social enterprise with over a decade working in this function. As advocates of youth and cultural exchange, we’re proud to work alongside the British equivalent of the Erasmus scheme.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxs",
+       "text": "Choose Gotoco for seamless, reliable, and globally-minded summer staffing solutions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcxu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcxv",
+       "_type": "link",
+       "href": "https://www.go-to.co/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcxw",
+       "text": "https://www.go-to.co/",
+       "marks": [
+        "kkkcxv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkcy3",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/10/LOGOSIGNO1_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcy5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcy6",
+       "text": "SIGNO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcy8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcy9",
+       "text": "At Signo we take care of your image and bring your events to life.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcyb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcyc",
+       "text": "Signo is a company created in 1979 that has a team of more than 30 professionals in the different fields of graphic arts who help make this possible. Always in constant evolution and committed to providing efficient, fast and quality service to all our clients.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcye",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcyf",
+       "text": "In the more than 3,000 m2 of our facilities, you can find a wide variety of state-of-the-art machinery, such as our computer equipment, digital printers, plotters, screen printing machines, pad printing, etc. to be able to serve the best finishes and with the highest quality in all products.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcyh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcyi",
+       "_type": "link",
+       "href": "https://signo.cat/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcyj",
+       "text": "https://signo.cat/",
+       "marks": [
+        "kkkcyi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcyr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcys",
+       "text": "#icc2023spain #icfconnect #ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkcyu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkcyw",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/viristarconsulting?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkcyz",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/sentinelcat?__eep__=6&__cft__%5b0%5d=AZXicb-sRpgmZ0wEA5eMd_IdIP3SXJydTjEAyhTRWDipPbkfaYwC5gSz-uNlHPkXMyNsjzVdKNHbxcQhMQAe9H7N56IcQzJn_1WIs4HY1yTjU20i4jzCZ_0ofnM4e31wm0AmvEhSRxxrbE2DnfYVLn1PXA9gsyQc845yJpSD5f9LAR25hYPO91gVy1IwezWR8ws&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkcz2",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/sentinel?__eep__=6&__cft__%5b0%5d=AZXicb-sRpgmZ0wEA5eMd_IdIP3SXJydTjEAyhTRWDipPbkfaYwC5gSz-uNlHPkXMyNsjzVdKNHbxcQhMQAe9H7N56IcQzJn_1WIs4HY1yTjU20i4jzCZ_0ofnM4e31wm0AmvEhSRxxrbE2DnfYVLn1PXA9gsyQc845yJpSD5f9LAR25hYPO91gVy1IwezWR8ws&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkcz5",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/lagranja?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkcz8",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/signonews?__eep__=6&__cft__%5b0%5d=AZXCKW_Z_dcOb_XObx1oDjiMMIcP5u5DXShC9_xxEC_8sUefXajZ7LJy7KFdYKidxZwMueA0rarIS8el0kbP5IKlbDdqBnd9pc-Ct3ooOuAWW7kCP4wa-Bu2tSBmiQHMHUVrr0c7FGUpwf_OevIK1-pnA1rhdX0gCZc-ABO3H7X5hT9DMtWfspGRRrGYrvyd7a4&__tn__=*NK-y%5d-R"
+      },
+      {
+       "_key": "kkkczb",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/signoreus?__eep__=6&__cft__%5b0%5d=AZXCKW_Z_dcOb_XObx1oDjiMMIcP5u5DXShC9_xxEC_8sUefXajZ7LJy7KFdYKidxZwMueA0rarIS8el0kbP5IKlbDdqBnd9pc-Ct3ooOuAWW7kCP4wa-Bu2tSBmiQHMHUVrr0c7FGUpwf_OevIK1-pnA1rhdX0gCZc-ABO3H7X5hT9DMtWfspGRRrGYrvyd7a4&__tn__=*NK-y%5d-R"
+      },
+      {
+       "_key": "kkkcze",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/signosemprealteuservei?__eep__=6&__cft__%5b0%5d=AZXCKW_Z_dcOb_XObx1oDjiMMIcP5u5DXShC9_xxEC_8sUefXajZ7LJy7KFdYKidxZwMueA0rarIS8el0kbP5IKlbDdqBnd9pc-Ct3ooOuAWW7kCP4wa-Bu2tSBmiQHMHUVrr0c7FGUpwf_OevIK1-pnA1rhdX0gCZc-ABO3H7X5hT9DMtWfspGRRrGYrvyd7a4&__tn__=*NK-y%5d-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkcyv",
+       "text": "#conferience #EnglishSummer ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcyx",
+       "text": "#viristarconsulting",
+       "marks": [
+        "kkkcyw"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcyy",
+       "text": " @WALLTOPIACHANNEL #campappES @campappes ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz0",
+       "text": "#sentinelcat",
+       "marks": [
+        "kkkcyz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz1",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz3",
+       "text": "#sentinel",
+       "marks": [
+        "kkkcz2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz4",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz6",
+       "text": "#LaGranja",
+       "marks": [
+        "kkkcz5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz7",
+       "text": " @XCamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcz9",
+       "text": "#SignoNews",
+       "marks": [
+        "kkkcz8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkcza",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczc",
+       "text": "#SignoReus",
+       "marks": [
+        "kkkczb"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczd",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczf",
+       "text": "#SignoSempreAlteuServei",
+       "marks": [
+        "kkkcze"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkczh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkczi",
+       "text": "#TarragonaTurisme #joventutcat #portaventuraoficial #aneacamp #gotoco1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkczn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkczo",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdooreducation?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkczr",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/wildernessriskmanagement?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkczu",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorrecreation?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkczx",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorsafety?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd00",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorrisk?__eep__=6&__cft__%5b0%5d=AZVINkf13k3d40PXiQiuCn_BHUBTcMdTE628Ow4-XCpNAZEsgNAgNS9MDXby0oFC-1TP-T0sOV1yxg-5w6JfgQYRr6nr5AOEh7x-jF7XV1dYYlVCy0HGGj7Jbj5WUwoVDfpI6scII_O5ZuSo0NULbVCKpvd9EH_Y962FCJTqQ90PnMO_1jX69wYV8rHakm0fC2c&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkczp",
+       "text": "#outdooreducation",
+       "marks": [
+        "kkkczo"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczq",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczs",
+       "text": "#wildernessriskmanagement",
+       "marks": [
+        "kkkczr"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczt",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczv",
+       "text": "#outdoorrecreation",
+       "marks": [
+        "kkkczu"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczw",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczy",
+       "text": "#outdoorsafety",
+       "marks": [
+        "kkkczx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkczz",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd01",
+       "text": "#outdoorrisk",
+       "marks": [
+        "kkkd00"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd03",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd04",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingindustry?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd07",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingindustryprofessionals?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0a",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/indoorclimbing?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0d",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbinggym?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0g",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingwall?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0j",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingwalldesign?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0m",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingwallconstruction?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0p",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingwallengineering?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0s",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingwallproduction?__eep__=6&__cft__%5b0%5d=AZWMXSz_X8q143VV4Bpy1S7swwymXVws-YpjsBeYMdID-NjDrEcf-5FfMZ30cFusWWt-sqh6zAMQaEk1nYGWcVA3AaK53v47FuI3dP4gQUMtwLV6Gec6ud_yhJNDvPsQIndNomNs3s6URyKmJr1QDjNFXxrNj-_rgtClAX1ciYd9xIcaP1mq7AQVrrLdIEdiHfc&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0v",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/boulderinggym?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd0y",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/loveclimbing?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd11",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/boulderwalls?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd14",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/trainingboard?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd17",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbinggym?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1a",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/boulderinggym?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1d",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/indoorclimbing?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1g",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/climbingtraining?__eep__=6&__cft__%5b0%5d=AZWwyo_7BaV0qpTm0BVL58oVK2OvXKy_elQHEBIfaY-GOf5-m419kZERsMcwEiB9k_L-wE6IQin_VStrlrpoyG0aTq94rEnm-ppuAnJoVVFrkLMRjyf2zx6i5aJlnZsdVg5q3DNFIlUQw5cOPt7UTYTfyfj4H06crVt3lUT1fxZ01--niUavInTMCFNtlpO0HFU&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd05",
+       "text": "#climbingindustry",
+       "marks": [
+        "kkkd04"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd06",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd08",
+       "text": "#climbingindustryprofessionals",
+       "marks": [
+        "kkkd07"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd09",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0b",
+       "text": "#indoorclimbing",
+       "marks": [
+        "kkkd0a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0c",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0e",
+       "text": "#climbinggym",
+       "marks": [
+        "kkkd0d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0h",
+       "text": "#climbingwall",
+       "marks": [
+        "kkkd0g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0k",
+       "text": "#climbingwalldesign",
+       "marks": [
+        "kkkd0j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0l",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0n",
+       "text": "#climbingwallconstruction",
+       "marks": [
+        "kkkd0m"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0o",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0q",
+       "text": "#climbingwallengineering",
+       "marks": [
+        "kkkd0p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0r",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0t",
+       "text": "#climbingwallproduction",
+       "marks": [
+        "kkkd0s"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0u",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0w",
+       "text": "#boulderinggym",
+       "marks": [
+        "kkkd0v"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0x",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd0z",
+       "text": "#loveclimbing",
+       "marks": [
+        "kkkd0y"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd10",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd12",
+       "text": "#boulderwalls",
+       "marks": [
+        "kkkd11"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd13",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd15",
+       "text": "#trainingboard",
+       "marks": [
+        "kkkd14"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd16",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd18",
+       "text": "#climbinggym",
+       "marks": [
+        "kkkd17"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd19",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1b",
+       "text": "#boulderinggym",
+       "marks": [
+        "kkkd1a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1c",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1e",
+       "text": "#indoorclimbing",
+       "marks": [
+        "kkkd1d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1h",
+       "text": "#climbingtraining",
+       "marks": [
+        "kkkd1g"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd1j",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd1k",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/playingideastolife?__eep__=6&__cft__%5b0%5d=AZXicb-sRpgmZ0wEA5eMd_IdIP3SXJydTjEAyhTRWDipPbkfaYwC5gSz-uNlHPkXMyNsjzVdKNHbxcQhMQAe9H7N56IcQzJn_1WIs4HY1yTjU20i4jzCZ_0ofnM4e31wm0AmvEhSRxxrbE2DnfYVLn1PXA9gsyQc845yJpSD5f9LAR25hYPO91gVy1IwezWR8ws&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1n",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/packaging?__eep__=6&__cft__%5b0%5d=AZWs2o_rMnVYOlP0dZXdC6XE3AMx3KB_CbJxUCiJW96JkLVcTJUDqKYsMYG1DlY5l9ipafbV39smRSeB5WroRmmfQFxRCWvnF3DyJ4rVJNv8OWfHzyKIZZXsG0N9Yn4-eVxeMAAeytKZe4qiLyPSQh5Xklgy0JfIrQzUVhiTrr2Y52Qokg7b97t2NyFHKAFlUCs&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1q",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/fabricacionamedida?__eep__=6&__cft__%5b0%5d=AZWs2o_rMnVYOlP0dZXdC6XE3AMx3KB_CbJxUCiJW96JkLVcTJUDqKYsMYG1DlY5l9ipafbV39smRSeB5WroRmmfQFxRCWvnF3DyJ4rVJNv8OWfHzyKIZZXsG0N9Yn4-eVxeMAAeytKZe4qiLyPSQh5Xklgy0JfIrQzUVhiTrr2Y52Qokg7b97t2NyFHKAFlUCs&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1t",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ecodise%C3%B1o?__eep__=6&__cft__%5b0%5d=AZWs2o_rMnVYOlP0dZXdC6XE3AMx3KB_CbJxUCiJW96JkLVcTJUDqKYsMYG1DlY5l9ipafbV39smRSeB5WroRmmfQFxRCWvnF3DyJ4rVJNv8OWfHzyKIZZXsG0N9Yn4-eVxeMAAeytKZe4qiLyPSQh5Xklgy0JfIrQzUVhiTrr2Y52Qokg7b97t2NyFHKAFlUCs&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd1w",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/eco?__eep__=6&__cft__%5b0%5d=AZWs2o_rMnVYOlP0dZXdC6XE3AMx3KB_CbJxUCiJW96JkLVcTJUDqKYsMYG1DlY5l9ipafbV39smRSeB5WroRmmfQFxRCWvnF3DyJ4rVJNv8OWfHzyKIZZXsG0N9Yn4-eVxeMAAeytKZe4qiLyPSQh5Xklgy0JfIrQzUVhiTrr2Y52Qokg7b97t2NyFHKAFlUCs&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd1l",
+       "text": "#playingideastolife",
+       "marks": [
+        "kkkd1k"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1m",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1o",
+       "text": "#packaging",
+       "marks": [
+        "kkkd1n"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1p",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1r",
+       "text": "#fabricacionamedida",
+       "marks": [
+        "kkkd1q"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1s",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1u",
+       "text": "#ecodiseño",
+       "marks": [
+        "kkkd1t"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1v",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd1x",
+       "text": "#eco",
+       "marks": [
+        "kkkd1w"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd1z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd20",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/activitatsenfamilia?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd23",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/queferabarcelona?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd26",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/actividadesinfantil?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd29",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/activitatsinfants?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2c",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/educaci%C3%B3?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2f",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/educaci%C3%B3emocional?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2i",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/infants?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2l",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/educaci%C3%B3emocionalaplicada?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2o",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/plansenfamilia?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2r",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/actividadesenfamilia?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2u",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/activitatsnatura?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd2x",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/estiu?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd30",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/verano?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd33",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/colonies?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd36",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/campamentos?__eep__=6&__cft__%5b0%5d=AZWB216rZOqJgJ2IYWfhGNW8vl_dr_tDLl-Kky_wgt8h-J7MdZr57-alIe87mRtxAE-NOCk6qiZHVPTSrJ1sA3dwsqADckKZ8xl9zFDte3FhvBBsMAWKKAYHHTP3a8GmHR7CT9Jfg0OcvrH4dtZUxMj6wtiqnKEkzgIW_H4zaMapT-nq0IRHjgkM5buIc8l-Xt4&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd21",
+       "text": "#activitatsenfamilia",
+       "marks": [
+        "kkkd20"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd22",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd24",
+       "text": "#queferabarcelona",
+       "marks": [
+        "kkkd23"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd25",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd27",
+       "text": "#actividadesinfantil",
+       "marks": [
+        "kkkd26"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd28",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2a",
+       "text": "#activitatsinfants",
+       "marks": [
+        "kkkd29"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2b",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2d",
+       "text": "#educació",
+       "marks": [
+        "kkkd2c"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2e",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2g",
+       "text": "#educacióemocional",
+       "marks": [
+        "kkkd2f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2h",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2j",
+       "text": "#infants",
+       "marks": [
+        "kkkd2i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2k",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2m",
+       "text": "#educacióemocionalaplicada",
+       "marks": [
+        "kkkd2l"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2n",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2p",
+       "text": "#plansenfamilia",
+       "marks": [
+        "kkkd2o"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2q",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2s",
+       "text": "#actividadesenfamilia",
+       "marks": [
+        "kkkd2r"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2t",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2v",
+       "text": "#activitatsnatura",
+       "marks": [
+        "kkkd2u"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2w",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2y",
+       "text": "#estiu",
+       "marks": [
+        "kkkd2x"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd2z",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd31",
+       "text": "#verano",
+       "marks": [
+        "kkkd30"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd32",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd34",
+       "text": "#colonies",
+       "marks": [
+        "kkkd33"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd35",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd37",
+       "text": "#campamentos",
+       "marks": [
+        "kkkd36"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkd39",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkd3a",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/educaci%C3%B3nemocional?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3d",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/naturaleza?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3g",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/caballos?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3j",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/planenfamilia?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3m",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ni%C3%B1os?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3p",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/padres?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3s",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/madres?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3v",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/educacionemocionalaplicada?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd3y",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/m%C3%A8todelagranja?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd41",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/autoestima?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd44",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/competencias?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd47",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/inteligenciaemocional?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4a",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/recursoseducativos?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4d",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/estiu?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4g",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/activitatsestiu?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4j",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/casal?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4m",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/esplaiestiu?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4p",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/somelqueplantem?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4s",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/hort?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkd4v",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/pagesia?__eep__=6&__cft__%5b0%5d=AZUCZlkOiTBwttOw7-3BkSdnBb3Mceo2wlVNOMWDMqxZRzZQlXF4snMwy8Dm1mjIiI51s5xJpyH9vbzm5oPsTO8k0hFHAUFiegob3IjWGLjOXgk1ogoweP8qmpjA3pIWztVUnoJCAnxc21y81tMjkjO8jYr0nHsU0pk0248j2IsKtLlCOvRoJhv6noS0I4HG9OU&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkd3b",
+       "text": "#Educaciónemocional",
+       "marks": [
+        "kkkd3a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3c",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3e",
+       "text": "#naturaleza",
+       "marks": [
+        "kkkd3d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3h",
+       "text": "#caballos",
+       "marks": [
+        "kkkd3g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3k",
+       "text": "#planenfamilia",
+       "marks": [
+        "kkkd3j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3l",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3n",
+       "text": "#niños",
+       "marks": [
+        "kkkd3m"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3o",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3q",
+       "text": "#padres",
+       "marks": [
+        "kkkd3p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3r",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3t",
+       "text": "#madres",
+       "marks": [
+        "kkkd3s"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3u",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3w",
+       "text": "#Educacionemocionalaplicada",
+       "marks": [
+        "kkkd3v"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3x",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd3z",
+       "text": "#mètodelagranja",
+       "marks": [
+        "kkkd3y"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd40",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd42",
+       "text": "#autoestima",
+       "marks": [
+        "kkkd41"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd43",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd45",
+       "text": "#competencias",
+       "marks": [
+        "kkkd44"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd46",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd48",
+       "text": "#inteligenciaemocional",
+       "marks": [
+        "kkkd47"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd49",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4b",
+       "text": "#recursoseducativos",
+       "marks": [
+        "kkkd4a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4c",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4e",
+       "text": "#estiu",
+       "marks": [
+        "kkkd4d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4f",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4h",
+       "text": "#activitatsestiu",
+       "marks": [
+        "kkkd4g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4i",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4k",
+       "text": "#casal",
+       "marks": [
+        "kkkd4j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4l",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4n",
+       "text": "#esplaiestiu",
+       "marks": [
+        "kkkd4m"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4o",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4q",
+       "text": "#somelqueplantem",
+       "marks": [
+        "kkkd4p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4r",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4t",
+       "text": "#hort",
+       "marks": [
+        "kkkd4s"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4u",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkd4w",
+       "text": "#pagesia",
+       "marks": [
+        "kkkd4v"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icc-2023-sponsors-and-exhibitors/"
+}

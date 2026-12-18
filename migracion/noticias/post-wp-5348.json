@@ -1,0 +1,2877 @@
+{
+ "_id": "post-wp-5348",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Camp Events Around the World"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "camp-events-around-the-world"
+ },
+ "publishedAt": "2021-10-29T09:51:14Z",
+ "categories": [
+  "association-news",
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/10/ICF-WEBSITE-BANNER-EVENTS.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "These are some events camp professionals around the world can look forward to, in chronological order. If there is an event you think should be added to this list, please email us the information at communications@icfconnect.net   Date / Place November 3-4, 2021 – Australia/Online…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkh0x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh0y",
+       "text": "These are some events camp professionals around the world can look forward to, in chronological order.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh10",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh12",
+       "_type": "link",
+       "href": "mailto:communications@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh11",
+       "text": "If there is an event you think should be added to this list, please email us the information at ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh13",
+       "text": "communications@icfconnect.net",
+       "marks": [
+        "kkkh12",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh18",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/Copy-of-OH-Emerging-line-up-9.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh1d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh1e",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh1f",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh1g",
+       "text": "November 3-4, 2021 – Australia/Online",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh1i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh1j",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh1k",
+       "text": " ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh1n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh1o",
+       "text": "Outdoor Health Symposium",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh1s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh1t",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh1u",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh1v",
+       "text": "As governments and policy-makers grapple with new challenges, and the Australian community adapts to new realities, Outdoor Healthcare provides promising cost-effective benefits for our physical, mental, social and cultural health.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh1z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh20",
+       "text": "Theme: Outdoor Health – A Natural Necessity",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh24",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh25",
+       "text": "Around the world, humans are either responding to threats posed by covid-19, or beginning to establish a new ‘post-covid normal’. Meanwhile, rates of species extinction are reaching alarming levels, and the effects of climate change are being experienced first-hand by many around the globe. Just like sea levels, rates of human physical-, mental- and social ill health continue to rise. This culmination of human-nature and planetary change calls for a new ‘normal’, or perhaps a remembering of old ways, and makes approaches like Outdoor Health a natural necessity.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh29",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh2a",
+       "text": "Purpose: Share leadership, depth and innovation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh2e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh2f",
+       "text": "This year’s Symposium is an opportunity to engage with and contribute to innovations in outdoor health research and practice. Presentations will span Indigenous health practices, Nature-based health interventions for emerging conditions, and Outdoor health for whole populations. As governments and policy-makers grapple with new challenges, and the Australian community seeks to adapt to new realities, Outdoor Healthcare provides promising cost-effective benefits for our physical, mental, social and cultural health.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh2i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh2l",
+       "_type": "link",
+       "href": "https://symposium.outdoorhealthcare.org.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh2j",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2k",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2m",
+       "text": "https://symposium.outdoorhealthcare.org.au/",
+       "marks": [
+        "kkkh2l"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh2o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh2r",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorhealthsymposium?__eep__=6&__cft__%5b0%5d=AZXbL4RZJcPI29m4Ze9_qtfYu-_43Kr7X0vqbNos4EbWWdRijCAQ8SBGUVTLr20U40XzfW_5jL-bKJv8Yo-2NwrpgZ4W7cWRn5Jrw4JhNCXnfQlUO31SxoDiVJf-qGBctZ4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkh2u",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/outdoorhealthcare?__eep__=6&__cft__%5b0%5d=AZXbL4RZJcPI29m4Ze9_qtfYu-_43Kr7X0vqbNos4EbWWdRijCAQ8SBGUVTLr20U40XzfW_5jL-bKJv8Yo-2NwrpgZ4W7cWRn5Jrw4JhNCXnfQlUO31SxoDiVJf-qGBctZ4&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkh2x",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/aabat?__eep__=6&__cft__%5b0%5d=AZXbL4RZJcPI29m4Ze9_qtfYu-_43Kr7X0vqbNos4EbWWdRijCAQ8SBGUVTLr20U40XzfW_5jL-bKJv8Yo-2NwrpgZ4W7cWRn5Jrw4JhNCXnfQlUO31SxoDiVJf-qGBctZ4&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh2p",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2q",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2s",
+       "text": "#outdoorhealthsymposium",
+       "marks": [
+        "kkkh2r"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2t",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2v",
+       "text": "#outdoorhealthcare",
+       "marks": [
+        "kkkh2u"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2w",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh2y",
+       "text": "#aabat",
+       "marks": [
+        "kkkh2x"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh32",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/ICF-logo.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh34",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh35",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh36",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh37",
+       "text": "November 16 & 18, 2021 – Online",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh39",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh3a",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh3b",
+       "text": " ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh3e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh3f",
+       "text": "ICF Ambassadors’ Annual Meetings",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh3j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh3k",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh3l",
+       "text": " · This is the time of year that ICF Ambassadors reconnect, share camp related updates from their respective countries and prepare their plans from the upcoming months.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh3q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh3r",
+       "text": "This event is only by invitation, to ICF Ambassadors.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh3u",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh3x",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/ambassadors/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh3v",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh3w",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh3y",
+       "text": "https://icfconnect.net/about-icf/ambassadors/",
+       "marks": [
+        "kkkh3x"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh40",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh41",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh42",
+       "text": " · #ICFAmbassadors #ICFConnect #ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh47",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/V-All-Russian-Scientific-and-Practical-Conference-Children-s-Rest-in-a-Changing-World.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh49",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh4a",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4b",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4c",
+       "text": "November 18-20, 2021 – Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh4e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh4f",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4g",
+       "text": " ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh4j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh4k",
+       "text": "V All-Russian Scientific and Practical Conference “Children’s Rest in a Changing World”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh4o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh4p",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4q",
+       "text": " · The conference will be held in Novosibirsk in person on November 18-20, 2021, with the aim of summarizing research and popularizing best practices in the field of children’s recreation in the Russian Federation, exchange of innovations and regional experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh4t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh4w",
+       "_type": "link",
+       "href": "https://frdl.ru/news/detskij-otdyh-v-menjajuschemsja-mire.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh4u",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4v",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh4x",
+       "text": "https://frdl.ru/news/detskij-otdyh-v-menjajuschemsja-mire.html",
+       "marks": [
+        "kkkh4w"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh4z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh50",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh51",
+       "text": " · #ФОНДРАЗВИТИЯДЕТСКИХЛАГЕРЕЙ",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh56",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/Competition-of-counselor-skills-PRO-counselor.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh58",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh59",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh5a",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh5b",
+       "text": "November 19-21, 2021 – Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh5g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh5h",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh5f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh5j",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh5n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh5o",
+       "text": "Competition of counselor skills “PRO counselor”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh5s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh5t",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh5u",
+       "text": " · Location: St. Petersburg, Leningrad region",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh5z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh60",
+       "text": "Organizers: Russian Camp Program Association",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh64",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh65",
+       "text": "Competition of counseling skills from the Association of programmed children’s camps",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh69",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh6a",
+       "text": "The annual competition in the field of counselor skills “PRO-counselor” has been held (since 2018) for experienced and novice counselors (people aged 18 and over who have worked at least one shift in the camp).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh6e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh6f",
+       "text": "The project is implemented in 3 days on a suburban site, in the format of a small shift in a camp only for counselors.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh6j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh6k",
+       "text": "The purpose of the Competition: increasing the level of pedagogical skills and methodological literacy of teaching staff (counselors) in St. Petersburg and Leningrad Oblast.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh6n",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh6q",
+       "_type": "link",
+       "href": "http://www.procamps.ru/копия-главная-1"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh6o",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh6p",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh6r",
+       "text": "www.procamps.ru/копия-главная-1",
+       "marks": [
+        "kkkh6q"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh6t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh6u",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh6v",
+       "text": " · #proвожатый",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh70",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/VIII-Moscow-meeting-of-counselors.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh72",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh73",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh74",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh75",
+       "text": "November 27-28, 2021 – Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh7a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh7b",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh79",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh7d",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh7h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh7i",
+       "text": "VIII Moscow meeting of counselors",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh7m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh7q",
+       "_type": "link",
+       "href": "https://mosgortur.ru/shkolavozhatih"
+      },
+      {
+       "_key": "kkkh7t",
+       "_type": "link",
+       "href": "https://vk.com/vozhatie_mosgortur"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh7n",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh7o",
+       "text": " · Registration on the website ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh7r",
+       "text": "mosgortur.ru",
+       "marks": [
+        "kkkh7q"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh7s",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh7u",
+       "text": "vk.com/vozhatie_mosgortur",
+       "marks": [
+        "kkkh7t"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh7y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh7z",
+       "text": "Intellectual game “Green suitcase”, apply",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh81",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh82",
+       "_type": "link",
+       "href": "https://vk.com/wall-24459494_8348"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh83",
+       "text": "https://vk.com/wall-24459494_8348",
+       "marks": [
+        "kkkh82"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh87",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh88",
+       "text": "Training “Trends of childhood” and “100 formats of events”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8d",
+       "text": "Leader Dance Festival, apply",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8f",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh8g",
+       "_type": "link",
+       "href": "https://vk.com/wall-24459494_8348"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8h",
+       "text": "https://vk.com/wall-24459494_8348",
+       "marks": [
+        "kkkh8g"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8m",
+       "text": "Organizers: GAUK, Mosgortur",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8r",
+       "text": "Contact: Udalova Yulia Vladimirovna,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh8u",
+       "_type": "link",
+       "href": "mailto:Yudalova@mosgortur.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8v",
+       "text": "Yudalova@mosgortur.ru",
+       "marks": [
+        "kkkh8u"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh8y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh91",
+       "_type": "link",
+       "href": "https://www.sdorus.ru/event/viii-moskovskij-slet-vozhatyh/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh8z",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh90",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh92",
+       "text": "https://www.sdorus.ru/event/viii-moskovskij-slet-vozhatyh/",
+       "marks": [
+        "kkkh91"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh94",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkh97",
+       "_type": "link",
+       "href": "https://vk.com/feed?section=search&q=%23%D0%9C%D0%BE%D1%81%D0%B3%D0%BE%D1%80%D1%82%D1%83%D1%80"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh95",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh96",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh98",
+       "text": "#Мосгортур",
+       "marks": [
+        "kkkh97"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh99",
+       "text": " #вожатых",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkh9c",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/WIC-2021-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh9e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh9f",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh9g",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkh9h",
+       "text": "December 10, 2021 – Online",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh9m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh9n",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh9l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh9p",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh9t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh9u",
+       "text": "Women in Camp Summit",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkh9y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkha2",
+       "_type": "link",
+       "href": "https://acai.wildapricot.org/EmailTracker/LinkTracker.ashx?linkAndRecipientCode=7DNuxbsdnipSsMPc8MHeWxafCN2Rutu2o0ho%2fl7QS7hjjJeNZcak9OKDhhCMT5b1ppCFk6KOZrVt2CaqIRHx1i1Vzo9Q2Pdcvzr18a1mvD4%3d"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkh9z",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkha0",
+       "text": " · Join #ladycamppros from across the industry for a shorter, more concise ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkha3",
+       "text": "Women In Camp Summit on December 10th",
+       "marks": [
+        "kkkha2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkha4",
+       "text": " from 1:15pm to 4:00pm EST. There will still be break-out sessions and their outstanding keynote speaker. And of course, with the usual WIC flare…and maybe a coffee recipe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkha8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkha9",
+       "text": "The price for this year has decreased to $25.Registration at this new rate is already live here:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhab",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhac",
+       "_type": "link",
+       "href": "https://acai.wildapricot.org/event-4464244"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhad",
+       "text": "https://acai.wildapricot.org/event-4464244",
+       "marks": [
+        "kkkhac"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhag",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhaj",
+       "_type": "link",
+       "href": "http://www.acail.org/women-in-camp-summit.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhah",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhai",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhak",
+       "text": "http://www.acail.org/women-in-camp-summit.html",
+       "marks": [
+        "kkkhaj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkham",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhan",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhao",
+       "text": " · #wic2021 #womenincamp2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhas",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/Диалоги-профессионалов.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhau",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhav",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhaw",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhax",
+       "text": "January 19-21, 2022 – Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhb2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhb3",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhb1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhb5",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhb9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhba",
+       "text": "Open seminar of organizers of children’s recreation “Dialogues of professionals – We are together”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhbe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhbf",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhbg",
+       "text": " ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhbj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhbk",
+       "text": "international section",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhbm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhbn",
+       "text": "analysis of activities in the field of children’s recreation for the year",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhbp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhbq",
+       "text": "visiting children’s camps in the Tyumen region",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhbx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhby",
+       "text": "Organizers: Association of organizers of recreation and health improvement of the population of the Tyumen region “We are together”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhc2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhc3",
+       "text": "The Tumen regional camp association “We are together” hosts a traditional educational event that leads trends and defines the development sector of children`s recreation for 2022. The seminar is orientational and focused on developing a strategy of children`s recreation for 2023 as well.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhc7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhc8",
+       "text": "The main topic of the seminar is the social impact of the children`s recreation sphere: planning, implementation tools, efficiency evaluation, humanitarian benefits.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhcc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhcd",
+       "text": "The seminar is supported by the Tumen Social Development Department, Interregional public organization “Assistance of Children`s Recreation”, International Camping Fellowship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhch",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhci",
+       "text": "Participants from different regions of Russian and international colleagues worldwide are welcome to join the event.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhcm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhcn",
+       "text": "The organizers are open to dialogue and collaboration, new experience exchange and bold solutions promotion.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhcr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhcs",
+       "text": "The seminar is hosted in Tumen at “Olimpiyskaya Rebyachka” camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhcw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhcx",
+       "text": "E-mail:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhcz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhd0",
+       "_type": "link",
+       "href": "mailto:zlk@rebyachka.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhd1",
+       "text": "zlk@rebyachka.ru",
+       "marks": [
+        "kkkhd0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhd3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhd4",
+       "text": ",",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhd6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhd7",
+       "_type": "link",
+       "href": "mailto:centr@rebyachka.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhd8",
+       "text": "centr@rebyachka.ru",
+       "marks": [
+        "kkkhd7"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhdb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhde",
+       "_type": "link",
+       "href": "https://www.sdorus.ru/event/otkrytyj-seminar-organizatorov-detskogo-otdyha-dialogi-professionalov-my-vmeste/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhdc",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhdd",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhdf",
+       "text": "https://www.sdorus.ru/event/otkrytyj-seminar-organizatorov-detskogo-otdyha-dialogi-professionalov-my-vmeste/",
+       "marks": [
+        "kkkhde"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhdj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhdk",
+       "_type": "link",
+       "href": "http://www.vmestemy.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhdl",
+       "text": "www.vmestemy.ru",
+       "marks": [
+        "kkkhdk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhdo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhdp",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhdq",
+       "text": " · #Мывместе",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhdv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/Interregional-festival-competition-of-play-and-theatrical-groups-Children-s-fun.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhdx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhdy",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhdz",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhe0",
+       "text": "January 26-30, 2022 – Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhe5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhe6",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhe4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhe8",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhec",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhed",
+       "text": "Interregional festival-competition of play and theatrical groups “Children’s fun”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkheh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhei",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhej",
+       "text": " · Organizers: Association of organizers of recreation and health improvement of the population of the Tyumen region “We are together”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhem",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhep",
+       "_type": "link",
+       "href": "https://www.sdorus.ru/event/mezhregionalnyj-festival-konkurs-igrovyh-i-teatralnyh-kollektivov-rebyachi-zabavy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhen",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkheo",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkheq",
+       "text": "https://www.sdorus.ru/event/mezhregionalnyj-festival-konkurs-igrovyh-i-teatralnyh-kollektivov-rebyachi-zabavy/",
+       "marks": [
+        "kkkhep"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhes",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhet",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkheu",
+       "text": " · #Мывместе",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhez",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/2022-ACA-National-Conference.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhf1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhf2",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhf3",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhf4",
+       "text": "February 8-11, 2022 – USA",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhf9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhfa",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhf8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhfc",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhfg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhfh",
+       "text": "2022 ACA National Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhfl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhfm",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhfn",
+       "text": " · Registration is open for the 2022 National Conference, which is scheduled for February 8–11 in Portland, Oregon. Four-plus packed days of quality education, social and issues-based networking, professional trade-show access and special events are designed to boost your professional development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhfs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhft",
+       "text": "Register by December 16 to take advantage of early-bird discounts. Don’t miss this great opportunity to save!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhfv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhfw",
+       "_type": "link",
+       "href": "https://bit.ly/3EE41ll?fbclid=IwAR2KP50sJG6-bXgg9Ob4uCk8RUVN29dLPoXb75MANNTRevJPhqXW3Y1Myys"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhfx",
+       "text": "https://bit.ly/3EE41ll",
+       "marks": [
+        "kkkhfw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhg0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhg3",
+       "_type": "link",
+       "href": "https://www.acacamps.org/conference"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhg1",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhg2",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhg4",
+       "text": "https://www.acacamps.org/conference",
+       "marks": [
+        "kkkhg3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhg6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhg9",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/acanat22?__eep__=6&__gid__=465079580222900&__cft__%5b0%5d=AZXv_bxhxzBtAPXSc_H4elK2W9TfneCp94ykfCHazBqipIHa8vffVHlH4xgKSOi1S540CA71wjhU2lqt9OGk_ita0Af7R-qlFnLfopj6x77Uq6RQU0VnlTPgh-V39RHQuc1xTDRPbIudAwwGVKBEZg8_Gps2m924VYzWNHLGeA6F_wPPYLhthVbrOWt95Nri4WY&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhg7",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhg8",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhga",
+       "text": "#acanat22",
+       "marks": [
+        "kkkhg9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhgc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhgd",
+       "text": "Also visit ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhge",
+       "text": "the ACA Calendar of Events for ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhgf",
+       "text": "ACA national and local events, programs that have received educational endorsement from ACA (events and webinars), and other events",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhgh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhgi",
+       "_type": "link",
+       "href": "https://www.acacamps.org/staff-professionals/events-professional-development/events"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhgj",
+       "text": "https://www.acacamps.org/staff-professionals/events-professional-development/events",
+       "marks": [
+        "kkkhgi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhgn",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/oca-logo-dark.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhgp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhgq",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhgr",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhgs",
+       "text": "February 17, 2022 – Canada",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhgx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhgy",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhgw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhh0",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhh4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhh5",
+       "text": "Ontario Camp Association Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhh9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhha",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhhb",
+       "text": " · · One day in-person event February 17/22 in Mississauga, Ontario",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhhg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhhh",
+       "text": "· Virtual two-day event March 29 and 30, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhhl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhhm",
+       "text": "· Vendor online events in early February and early April",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhhp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhhq",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhhr",
+       "text": " · More info early December at",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhhw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhhx",
+       "_type": "link",
+       "href": "https://ontariocampsassociation.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhhy",
+       "text": "https://ontariocampsassociation.ca/",
+       "marks": [
+        "kkkhhx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhi1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhi2",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhi3",
+       "text": " · #OntarioCampsAssociation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhi8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/ICDC-ALUMNI-2019-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhia",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhib",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhic",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhid",
+       "text": "July 3-6, 2022 – Australia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhii",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhij",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhih",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhil",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhip",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhiq",
+       "text": "International Camp Directors Course (ICDC)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhiu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhiv",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhiw",
+       "text": " · The International Camp Directors Course (ICDC) has been developed by the ICF, as a professional development course for camp managers, directors and operators and other experienced outdoor professionals. The curriculum in Australia has been adapted to align with the local industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhj1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhj2",
+       "text": "Event Location: Lilydale Lakeside Conference and Event Centre",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhj5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhj8",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/events/icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhj6",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhj7",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhj9",
+       "text": "https://auscamps.asn.au/events/icdc",
+       "marks": [
+        "kkkhj8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhjb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhjc",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhjd",
+       "text": " · #ICDC #ICFConnect #ThanksToCamp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkhji",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/10/NOEC-Logo-2022-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhjk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhjl",
+       "text": "Date / Place",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhjm",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhjn",
+       "text": "September 26-29, 2022 – Australia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhjs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhjt",
+       "text": "Title",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhjr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhjv",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhjz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhk0",
+       "text": "National Outdoor Education Conference 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhk4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhk5",
+       "text": "Info",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhk6",
+       "text": " · The 2022 biennial National Outdoor Education Conference will be hosted by Outdoors NSW & ACT from 26 – 29 September 2022 at the Fairmont Resort, Blue Mountains, New South Wales.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhkb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhkc",
+       "text": "This is a National event for all Outdoor Leaders, Practitioner’s, Educators and Education Institutions that are serious about the outcomes of Outdoor Education for our communities. Learn from leading practitioner’s, academics and successful businesses in new innovations, considerations to overcome the challenges of the future… which look a little different to the challenges we might have thought we would be facing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhkg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhkh",
+       "text": "The theme this year is to reconnect with one another in the industry and work on our future opportunities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhkl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhkm",
+       "text": "RECONNECTING FOR OUR FUTURE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhkq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhkr",
+       "text": "Event Location: Fairmont Resort, Blue Mountains, New South Wales",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhku",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkhkx",
+       "_type": "link",
+       "href": "https://www.outdoorsnswact.org/event-details/national-outdoor-education-conference-2022"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhkv",
+       "text": "Link",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhkw",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhky",
+       "text": "https://www.outdoorsnswact.org/event-details/national-outdoor-education-conference-2022",
+       "marks": [
+        "kkkhkx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhl0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhl1",
+       "text": "Hashtag(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkhl2",
+       "text": " · #noec2022",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/camp-events-around-the-world/"
+}

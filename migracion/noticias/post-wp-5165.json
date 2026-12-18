@@ -1,0 +1,203 @@
+{
+ "_id": "post-wp-5165",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – September 2021"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-presidents-remarks-september-2021"
+ },
+ "publishedAt": "2021-09-17T13:46:28Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/09/ICF-WEBSITE-BANNER-FINALLY-9.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Family, Two summers have passed since Covid-19 entered our lives and we began living with the new reality. Many countries have vaccinated more than half of their populations and every other month more countries get access to vaccines. Schools have opened almost everywhere…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkhub",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/FAHRI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhud",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhue",
+       "text": "Dear ICF Family,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhug",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhuh",
+       "text": "Two summers have passed since Covid-19 entered our lives and we began living with the new reality.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhuj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhuk",
+       "text": "Many countries have vaccinated more than half of their populations and every other month more countries get access to vaccines. Schools have opened almost everywhere around the World and children are gathering with their friends and teachers. This is good news for our industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhum",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhun",
+       "text": "During the past summer, ICF was in contact with various colleagues from several countries sharing the excitement and happiness of those who were able to open their camps and manage to run them in the best way possible.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhup",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhuq",
+       "text": "There are so many lessons to learn from and ideas to share with each other. ICF will continue playing a role to CONNECT and HELP TO DEVELOP global camping industry via ICF Academy, congresses and new projects. You will hear from us soon.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhut",
+       "text": "ICC 2020 China could not happen because of the global lock down but we guarantee that our next ICC will be a great gathering for the international camp community. We will share information about the next congress very soon and we are certain that everyone will be excited to return to this broader camping event…",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhuv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhuw",
+       "text": "In the following weeks we will also share more camp information about different countries, post-summer seminars, national and regional conferences via our social media. Please follow ICF on Instagram and Facebook to stay updated and please share more information with us. Our communication team is happy to post and re-post it so that others can see.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhuy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhuz",
+       "text": "We are close to the end of the tunnel. Brighter days are soon.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhv1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhv2",
+       "text": "Yours in camping,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhv4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhv5",
+       "text": "Fahrettin Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkhv7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkhv8",
+       "text": "ICF President",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-presidents-remarks-september-2021/"
+}

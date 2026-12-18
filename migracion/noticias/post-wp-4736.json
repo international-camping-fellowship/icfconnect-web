@@ -1,0 +1,228 @@
+{
+ "_id": "post-wp-4736",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Project Team Conference in Moscow Russia"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "project-team-conference-in-moscow-russia"
+ },
+ "publishedAt": "2021-04-18T11:00:30Z",
+ "categories": [
+  "events",
+  "icf-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/Russian-conference-WEBSITE-HEADER.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The International Children Center Artek has continued its leadership in education by hosting approximately top-level teachers from across Russia in a conference on the subject developing leaders for social change. Titled “Project Team”, the three-day event took place at the Cosmos Hotel in Moscow but…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkjge",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjgf",
+       "text": "The International Children Center Artek has continued its leadership in education by hosting approximately top-level teachers from across Russia in a conference on the subject developing leaders for social change. Titled “",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgg",
+       "text": "Project Team",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgh",
+       "text": "”, the three-day event took place at the Cosmos Hotel in Moscow but included virtual participation by former ICF Presidents ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgi",
+       "text": "Valery Kostin",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgj",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgk",
+       "text": "John Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgl",
+       "text": ", providing the camp perspective from outside Russia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjgn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjgo",
+       "text": "Other hosts and presenters included ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgp",
+       "text": "Kdani Kavizina",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgq",
+       "text": ", Head of Educational Programs at the FSBI “RosPatriotCenter” and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgr",
+       "text": "Georgi Bolotov",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgs",
+       "text": ", federal expert of the All-Russian Youth Projects Competition 2019-2020, assistant professor of youth sociology at the Saratov State University, Cand. Sc. (Sociology)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjgu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjgv",
+       "text": "Subjects included methods for creating, managing and optimizing teams of youth and adults. In addition, there were tours to the «",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgw",
+       "text": "Skolkovo",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjgx",
+       "text": "» Innovation Center; discussions of effective technological support and project reporting from the working groups.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkjgz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkjh0",
+       "text": "Project Team 2021",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkjh1",
+       "text": " was a very camp-like, experience-based effort to increase awareness on effective routes to social change.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjh5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.50-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjh9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.50-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjhd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.51-PM-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjhk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.50-PM.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjho",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.51-PM-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkjhs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2021/04/WhatsApp-Image-2021-04-17-at-7.01.51-PM.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/project-team-conference-in-moscow-russia/"
+}

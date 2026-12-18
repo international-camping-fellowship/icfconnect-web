@@ -1,0 +1,348 @@
+{
+ "_id": "post-wp-6386",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mexico’s 2022 Camp Director Retreat"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mexicos-2022-camp-director-retreat"
+ },
+ "publishedAt": "2022-09-25T09:49:25Z",
+ "categories": [
+  "association-news",
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/ICF-WEBSITE-BANNER-FINALLY_page-0005.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Since 2018 the Mexican Camping Association (AMC) has carried out a “Camp Director Retreat”. This event, exclusively for Owners and Camp Directors of member camps of the AMC, allows the participants to share and discuss current issues facing the camp industry. The directors enjoy some fellowship, learn…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfaj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfak",
+       "text": "Since 2018 the Mexican Camping Association (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfal",
+       "text": "AMC",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfam",
+       "text": ") has carried out a “Camp Director Retreat”. This event, exclusively for Owners and Camp Directors of member camps of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfan",
+       "text": "AMC, ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfao",
+       "text": "allows the participants to share and discuss current issues facing the camp industry. The directors enjoy some fellowship, learn more about each other’s operations and seek to work as a community to drive continuous improvement and best practices for the camp industry in Mexico.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfaq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfar",
+       "text": "The 2022 Retreat took place in the jungle of Jalcomulco in the state of Veracruz, Mexico, and it lasted 3 days at the end of September.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfat",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfau",
+       "text": "Amongst the topics discussed were new strategies looking forward year 2023 and its new challenges, the emotional issues in our kids today, and the situation about anxiety cases at camps this past season, strategies on how to work with mental health issues of campers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfaz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.56.36.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.56.36-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.56.38-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.39.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.38.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.38-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.38-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.38-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.38-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.37.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfb9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.37-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfba",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.37-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.36.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.35.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.35-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.35-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.34.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.34-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.33.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.33-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.32.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.32-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.32-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbm",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.32-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.31.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.31-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.31-3.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.31-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.31-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.30.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.19.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.19-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.18.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.17.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/WhatsApp-Image-2022-09-30-at-18.55.17-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfby",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/mexico-meeting-4.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfbz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/mexico-meeting-1.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfc0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/mexico-meeting-2.jpeg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfc1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/10/mexico-meeting-3.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mexicos-2022-camp-director-retreat/"
+}

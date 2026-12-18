@@ -1,0 +1,533 @@
+{
+ "_id": "post-wp-9073",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Mongolia’s Voice Heard: Delegates Drive Global Camp Connections at ACA Conference"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "mongolia-at-aca-conference"
+ },
+ "publishedAt": "2025-02-22T09:35:51Z",
+ "categories": [
+  "events",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/Mongolia-at-ACA-US_page-0001.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "The 2025 ACA National Conference, held from February 18–21 in Dallas, TX, was a resounding success for the nine Mongolian delegates representing organizations like the National Association of Mongolia, International Children’s Complex Nairamdal, Nairamdal-2, Nairamdaliin Erdenes Camp, Sansar International Children’s Camp, and Dream Camp. Their participation showcased Mongolia’s growing role in the global camp community…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8v0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8v1",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v2",
+       "text": "2025 ACA National Conference",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v3",
+       "text": ", held from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v4",
+       "text": "February 18–21 in Dallas, TX",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v5",
+       "text": ", was a resounding success for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v6",
+       "text": "nine Mongolian delegates",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v7",
+       "text": " representing organizations like the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v8",
+       "text": "National Association of Mongolia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8v9",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8va",
+       "text": "International Children’s Complex Nairamdal",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vb",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vc",
+       "text": "Nairamdal-2",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vd",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ve",
+       "text": "Nairamdaliin Erdenes Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vf",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vg",
+       "text": "Sansar International Children’s Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vh",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vi",
+       "text": "Dream Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vj",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8vn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8vq",
+       "text": "Their participation showcased Mongolia’s growing role in the global camp community and its dedication to youth development. The conference featured over ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vr",
+       "text": "150 educational sessions",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vs",
+       "text": ", keynote speakers, and networking opportunities, covering topics like business operations, staff training, youth development, and emerging technologies. Special events, including the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vt",
+       "text": "Exhibit Hall",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8vu",
+       "text": ", networking meetups, and a community service project, further enriched the experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8vw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8vy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8vz",
+       "text": "During their U.S. visit, the delegation, led by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w0",
+       "text": "E. Bilguun, Executive Director of Sansar International Children’s Camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w1",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w2",
+       "text": "D. Munkhjargal, Founder",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w3",
+       "text": ", toured the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w4",
+       "text": "YMCA of the Rockies",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w5",
+       "text": " in Colorado and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w6",
+       "text": "Cheley Colorado Camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w7",
+       "text": ", gaining valuable insights into camp operations, programming, and sustainability. These visits fostered meaningful discussions and culminated in the signing of a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w8",
+       "text": "cooperation agreement",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8w9",
+       "text": ", paving the way for future collaborations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8wb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8wc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8wg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8wh",
+       "text": "At the ACA conference, the delegates connected with global camp representatives, explored innovative programs, and discussed future partnerships. These interactions not only deepened their understanding of global camp practices but also opened doors for collaborations that will benefit Mongolia’s youth.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8wl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8wn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8wo",
+       "text": "Mongolia’s commitment to youth empowerment is further exemplified by the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8wp",
+       "text": "Nairamdal 2 International Children’s Complex",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8wq",
+       "text": ", a state-funded initiative in the breathtaking Khuvsgul region. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8wr",
+       "text": "Announced by Mr. Dorjsuren, Head of Pre-Operation Administration, at the 2025 ACA National Conference in Dallas",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ws",
+       "text": ", this project highlights Mongolia’s dedication to youth development and environmental stewardship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8wu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-5.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ww",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8wx",
+       "text": "Nairamdal 2 will accommodate ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8wy",
+       "text": "1,000 children in summer",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8wz",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x0",
+       "text": "500 in winter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x1",
+       "text": ", offering immersive learning experiences near ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x2",
+       "text": "Khuvsgul Lake",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x3",
+       "text": ", Mongolia’s “Blue Pearl.” Surrounded by pristine forests and majestic mountains, the camp will focus on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x4",
+       "text": "environmental education, leadership, and resilience",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8x5",
+       "text": ", equipping children with the skills to tackle climate change and protect natural resources.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8x9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/04/ACA-MONGOLIA-6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xc",
+       "text": "Khuvsgul Lake, holding ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8xd",
+       "text": "70% of Mongolia’s fresh water",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8xe",
+       "text": " and revered as a sacred site, provides an ideal setting for fostering environmental awareness and cultural appreciation. Through hands-on conservation efforts and eco-friendly activities, Nairamdal 2 will nurture a generation of responsible global citizens.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xh",
+       "text": "Mongolia’s investment in Nairamdal 2 and its active participation in global forums like the ACA National Conference demonstrate its commitment to building a sustainable future through youth empowerment. By equipping children with the skills to navigate environmental challenges, embrace cultural diversity, and lead with integrity, Mongolia is paving the way for a brighter future—not just for its own citizens, but for the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xk",
+       "text": "As we celebrate this remarkable initiative, we extend our heartfelt appreciation to the Mongolian government for its visionary leadership.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/mongolia-at-aca-conference/"
+}

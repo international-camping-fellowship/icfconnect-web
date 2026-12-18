@@ -1,0 +1,363 @@
+{
+ "_id": "post-wp-10673",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Catalonia’s School Camps in Crisis"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "catalonia-school-camps-crisis-teacher-pay-dispute"
+ },
+ "publishedAt": "2026-04-22T09:56:46Z",
+ "categories": [
+  "association-news",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/Spain-video-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Catalonia’s School Camps in Crisis: Bookings Plummet 53% Amid Teacher Pay Dispute Barcelona, April 2026 – The educational landscape in Catalonia is facing a silent but devastating upheaval. As the 2026-2027 school year approaches, the Association of Camps in Catalonia (ACCAC) has sounded a dire…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4ig",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ih",
+       "text": "Catalonia’s School Camps in Crisis: Bookings Plummet 53% Amid Teacher Pay Dispute",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4il",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/SPAIN-VIDEO-COVER.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4in",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4io",
+       "text": "Barcelona, April 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ip",
+       "text": " – The educational landscape in Catalonia is facing a silent but devastating upheaval. As the 2026-2027 school year approaches, the Association of Camps in Catalonia (ACCAC) has sounded a dire alarm: reservations for school camps have plummeted by 53%. This sharp decline is not due to a lack of interest from families, but rather a strategic protest by public school teachers that has left the leisure sector as an unintended “bargaining chip.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ir",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4is",
+       "text": "The Core of the Conflict: Unpaid Overtime",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4iu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4iv",
+       "text": "The root of the issue lies in a deepening rift between public school teachers and the Department of Education. For years, teachers have argued that the “extra” days spent at school camps—often involving 24-hour responsibility for students—are not properly compensated.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ix",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4iy",
+       "text": "Teachers are now demanding that they be paid specifically for the hours worked outside of standard school schedules. “Many people don’t realize that we receive no extra pay for overnight stays or the immense responsibility of being away from home with students,” explained a spokesperson for the Maresme-La Selva Teachers’ Assembly. As a pressure tactic, hundreds of schools across the territory have voted to suspend all extracurricular outings and overnight stays for the upcoming academic year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4j0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4j1",
+       "text": "A Sector on the Brink",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4j3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4j4",
+       "text": "In a recent interview with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4j5",
+       "text": "3Cat",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4j6",
+       "text": ", the vice president of the Association of Camps in Catalonia highlighted the catastrophic economic impact of this boycott. For many camp facilities, school trips are not just a part of their business—they are the backbone.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4j8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4j9",
+       "text": "85% of Turnover:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ja",
+       "text": " School camps represent the vast majority of the annual income for these facilities.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jd",
+       "text": "141 Million Euro Risk:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4je",
+       "text": " The sector warns of potential losses exceeding €140 million if the boycott persists.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jh",
+       "text": "Job Losses:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ji",
+       "text": " With 60% of the total educational leisure sector at risk, approximately 5,000 jobs—many held by young people—are now in jeopardy.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jl",
+       "text": "The ACCAC has compared the current situation to the darkest days of the COVID-19 pandemic, warning that smaller, family-run facilities may be forced to close permanently if a resolution is not reached soon.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jo",
+       "text": "The Human Cost: Children in the Middle",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jr",
+       "text": "Beyond the balance sheets, there is a significant educational loss. School camps are a cornerstone of the Catalan educational model, providing students with unique opportunities for social integration, environmental education, and personal autonomy.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ju",
+       "text": "While the Federation of Parents’ Associations (Affac) acknowledges the teachers’ right to demand decent working conditions, they describe the cancellation of these trips as “very bad news” for the children. Parents find themselves caught in the middle: supporting the teachers’ fight for fair wages while grieving the loss of a formative childhood experience for their children.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4jx",
+       "text": "Looking Ahead",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4jz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4k0",
+       "text": "The protest, which began in regions like Maresme and La Selva, has now spread to over 585 schools across Catalonia. As the Department of Education and the unions remain in a deadlock, the leisure sector is calling for urgent mediation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4k2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4k3",
+       "text": "“Warning: this is getting out of hand, and no one is seeing it coming,” an ACCAC spokesperson warned. Without a government commitment to address teacher compensation for overnight stays, the 2026-2027 school year may be the first in decades where the traditional Catalan ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4k4",
+       "text": "colonies",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4k5",
+       "text": " fall silent.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/catalonia-school-camps-crisis-teacher-pay-dispute/"
+}

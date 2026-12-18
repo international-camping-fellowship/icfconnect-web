@@ -1,0 +1,944 @@
+{
+ "_id": "post-wp-8928",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "S5 E5: International Perspectives on Summer Camp Best Practices"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "s5-e5-international-perspectives-on-best-practices"
+ },
+ "publishedAt": "2025-03-18T12:06:00Z",
+ "categories": [
+  "academy",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5E5-website-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "International Perspectives on Summer Camp Best Practices: Q&A Panel March 18, 2025 Session description:  A great summer camp is more than just activities—it’s an experience shaped by a clear mission, strong leadership, and a commitment to youth development. Join industry experts from the ICF community…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8dj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8dk",
+       "text": "International Perspectives on Summer Camp Best Practices: Q&A Panel",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8dm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8dn",
+       "text": "March 18, 2025",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8dp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8dq",
+       "text": "Session description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ds",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8du",
+       "text": "A great summer camp is more than just activities—it’s an experience shaped by a clear mission, strong leadership, and a commitment to youth development. Join industry experts from the ICF community as they share insights on how a camp’s purpose can influence everything from programming to marketing to staff culture. Whether you’re looking to refine your camp’s vision or gain new ideas for creating meaningful experiences, this interactive panel will provide global perspectives and actionable takeaways.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8dw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8dx",
+       "text": "We’ll explore:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8dz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8e0",
+       "text": "✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8e1",
+       "text": "Mission-Driven Camps:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8e2",
+       "text": " How a clear purpose shapes programs, marketing, and overall success.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8e4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8e5",
+       "text": "✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8e6",
+       "text": "Authentic Marketing:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8e7",
+       "text": " Strategies for communicating a camp’s deeper mission beyond just activities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8e9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ea",
+       "text": "✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eb",
+       "text": "Youth Development:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ec",
+       "text": " How meaningful programming fosters character growth and lifelong impact.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ee",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ef",
+       "text": "✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eg",
+       "text": "Staff Leadership & Culture:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eh",
+       "text": " Best practices for training staff to embody and pass on camp values.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ej",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ek",
+       "text": "Hosts",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8el",
+       "text": ": Gabrielle Raill & Ruth Feng",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8en",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8eo",
+       "text": "Panelists",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ep",
+       "text": ": John Jorgenson, Kate Taylor, Pablo Casas Alatriste, Dr. Simon Sambrano",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8er",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8es",
+       "text": "A special “Thank you!” to the ICF Academy team for coordinating the presentation of this episode: Dr. Gwynn Powell, Gabrielle Raill, Kate Taylor, Luciana Contreras & Alexia Sideri. An even more special thanks to Robert and Luciana for interpreting live!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ev",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8ew",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ex",
+       "text": "▶ Video",
+       "marks": [
+        "kkk8ew"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ez",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8f0",
+       "text": "Some statistics",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8f2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8f3",
+       "text": "85 participants joined for the live episode, from 13 countries (Belgium, Canada, China, Colombia, Cyprus, Grece, Mexico, Peru, Spain, Türkiye, USA, Venezuela, Vietnam).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8f5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PRESENTERS-CHI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8f6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PANELISTS-GABZ.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8f7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PANELISTS-JORGI.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8f8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PANELISTS-KATE.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8f9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PANELISTS-PABLO.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-PANELISTS-SIMON.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-quote-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-quote-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-quote-3a.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fe",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-quote-3b.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8ff",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-slides-mission.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-slides-marketing.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-slides-program.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-slides-camp-spirit.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8fj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/03/S5-E5-slides-newsletter.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fl",
+       "text": "Useful links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8fo",
+       "_type": "link",
+       "href": "http://www.womenincampsummit.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fp",
+       "text": "www.womenincampsummit.com",
+       "marks": [
+        "kkk8fo"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8fs",
+       "_type": "link",
+       "href": "http://www.icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ft",
+       "text": "www.icfconnect.net",
+       "marks": [
+        "kkk8fs"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8fw",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fx",
+       "text": "https://www.thankstocamp.org/",
+       "marks": [
+        "kkk8fw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8g1",
+       "_type": "link",
+       "href": "https://shorturl.at/TuMa3"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8g0",
+       "text": "Sign up to the ICF newsletter to receive the recording of this session, as well as the next ICF Newsletter! ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8g2",
+       "text": "https://shorturl.at/TuMa3",
+       "marks": [
+        "kkk8g1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8g4",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8g6",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8g5",
+       "text": "Support ICF by becoming a member: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8g7",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk8g6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8g9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8gb",
+       "_type": "link",
+       "href": "about:blank"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ga",
+       "text": "Don’t forget to subscribe to the ICF YouTube channel!",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gc",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkk8gb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ge",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8gg",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icf_camping_fellowship"
+      },
+      {
+       "_key": "kkk8gj",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingfellowship"
+      },
+      {
+       "_key": "kkk8gm",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfconnect"
+      },
+      {
+       "_key": "kkk8gp",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfacademy"
+      },
+      {
+       "_key": "kkk8gs",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/icfnews"
+      },
+      {
+       "_key": "kkk8gv",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/internationalcampingcongress"
+      },
+      {
+       "_key": "kkk8gy",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thankstocamp"
+      },
+      {
+       "_key": "kkk8h1",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/planforcamp"
+      },
+      {
+       "_key": "kkk8h4",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morethanjustfun"
+      },
+      {
+       "_key": "kkk8h7",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/becauseofcamp"
+      },
+      {
+       "_key": "kkk8ha",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/sendmetocamp"
+      },
+      {
+       "_key": "kkk8hd",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vamosdecampamento"
+      },
+      {
+       "_key": "kkk8hg",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/graciasalcamp"
+      },
+      {
+       "_key": "kkk8hj",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/vivelescamps"
+      },
+      {
+       "_key": "kkk8hm",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/thingswemissfromcamp"
+      },
+      {
+       "_key": "kkk8hp",
+       "_type": "link",
+       "href": "https://www.youtube.com/hashtag/morepeopleoutdoorsmoreoften"
+      },
+      {
+       "_key": "kkk8hs",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/womenincamping?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkk8hv",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/ladycamppros?__eep__=6&__cft__%5b0%5d=AZVKpTmmco_WhPC0XBQrwOa684SSVthDgreWYK5et51p75spOwoWYPrb55NhfoQXh4SMTrAXFvqo5TiJe-jEI6xuSJU5EjESjdDfyTqMNeQvd92GoZpfCzhcRblhlNSaKZNvCWUSTz0k-3J9utdRSQKBXLOwuLjvVk6E2PP6gaoTpgkMdvPI3RwubbSnBqykIts&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gf",
+       "text": "#campprofessional ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gh",
+       "text": "#icf_camping_fellowship",
+       "marks": [
+        "kkk8gg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gi",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gk",
+       "text": "#internationalcampingfellowship",
+       "marks": [
+        "kkk8gj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gl",
+       "text": " @internationalcampingfellowship ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gn",
+       "text": "#icfconnect",
+       "marks": [
+        "kkk8gm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8go",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gq",
+       "text": "#icfacademy",
+       "marks": [
+        "kkk8gp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gr",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gt",
+       "text": "#icfnews",
+       "marks": [
+        "kkk8gs"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gu",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gw",
+       "text": "#internationalcampingcongress",
+       "marks": [
+        "kkk8gv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gx",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8gz",
+       "text": "#thankstocamp",
+       "marks": [
+        "kkk8gy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h0",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h2",
+       "text": "#planforcamp",
+       "marks": [
+        "kkk8h1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h3",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h5",
+       "text": "#morethanjustfun",
+       "marks": [
+        "kkk8h4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h6",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h8",
+       "text": "#becauseofcamp",
+       "marks": [
+        "kkk8h7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8h9",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hb",
+       "text": "#sendmetocamp",
+       "marks": [
+        "kkk8ha"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hc",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8he",
+       "text": "#VamosDeCampamento",
+       "marks": [
+        "kkk8hd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hf",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hh",
+       "text": "#graciasalcamp",
+       "marks": [
+        "kkk8hg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hi",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hk",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkk8hj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hl",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hn",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkk8hm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ho",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hq",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkk8hp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hr",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ht",
+       "text": "#womenincamping",
+       "marks": [
+        "kkk8hs"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hu",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hw",
+       "text": "#ladycamppros",
+       "marks": [
+        "kkk8hv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8hx",
+       "text": " #wics",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/s5-e5-international-perspectives-on-best-practices/"
+}

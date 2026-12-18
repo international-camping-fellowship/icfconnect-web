@@ -1,0 +1,665 @@
+{
+ "_id": "post-wp-6491",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S3 E2: Good Happens when the World of Camp Gathers: ICC Retrospective and Preview"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s3-e2"
+ },
+ "publishedAt": "2022-12-06T16:49:42Z",
+ "categories": [
+  "academy",
+  "icc"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/ICF-WEBSITE-BANNER-FINALLY-1_page-0003.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Join in this celebration of ICF Congress’s past and learn insider tips about ICC Spain 2023! Think of this session as the “good parts” version of the learning from past congress!  We will hear from ICF Board Members about the plans in motion to rekindle…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkewx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkewy",
+       "text": "Join in this celebration of ICF Congress’s past and learn insider tips about ICC Spain 2023!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkex0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkex1",
+       "text": "Think of this session as the “good parts” version of the learning from past congress! We will hear from ICF Board Members about the plans in motion to rekindle the ICF community in Spain!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkex3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkex4",
+       "text": "SPEAKERS",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkex5",
+       "text": ": ICF Board Members and Volunteers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkex7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkex8",
+       "text": "A special “Thank you!” to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkex9",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkexa",
+       "text": " for coordinating the presentation of this episode!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkexc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkexd",
+       "text": "Date",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkexe",
+       "text": ": November 29, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkexh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkexi",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkexj",
+       "text": "▶ Video",
+       "marks": [
+        "kkkexi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkexl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkexp",
+       "_type": "link",
+       "href": "https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkexm",
+       "text": "Subscribe to the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkexn",
+       "text": "ICF YouTube channel",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkexo",
+       "text": ":",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkexq",
+       "text": " https://www.youtube.com/channel/UCGLnzrLEGF9Z5LLnvjhsv4w",
+       "marks": [
+        "kkkexp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkexu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkexv",
+       "text": "93 participants from 19 countries: Brazil, Canada, China, Colombia, France, Greece, Japan, Latvia, Mexico, Mongolia, Nigeria, Pakistan, Russia, Singapore, Spain, Turkey, USA, Venezuela, Vietnam.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkey0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/QUOTE-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkey4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/QUOTE-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkey8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/QUOTE-3.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeyf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/QUOTE-4.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkeyj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/12/QUOTE-5.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeyo",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeyp",
+       "text": "Links mentioned in the video:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeyr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkeyu",
+       "_type": "link",
+       "href": "http://www.icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeys",
+       "text": "ICC website",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeyt",
+       "text": ", information and registrations: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeyv",
+       "text": "www.icc2023spain.org",
+       "marks": [
+        "kkkeyu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkeyx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkez0",
+       "_type": "link",
+       "href": "mailto:info@icc2023spain.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeyy",
+       "text": "ICC contact email",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkeyz",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkez1",
+       "text": "info@icc2023spain.org",
+       "marks": [
+        "kkkez0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkez3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkez6",
+       "_type": "link",
+       "href": "https://fb.me/e/1Vd5Vbxk7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkez4",
+       "text": "ICC facebook event",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkez5",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkez7",
+       "text": "https://fb.me/e/1Vd5Vbxk7",
+       "marks": [
+        "kkkez6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkez9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkezc",
+       "_type": "link",
+       "href": "https://www.facebook.com/groups/455212286763010/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkeza",
+       "text": "ICC facebook group",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezb",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezd",
+       "text": "https://www.facebook.com/groups/455212286763010/",
+       "marks": [
+        "kkkezc"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkezf",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkezi",
+       "_type": "link",
+       "href": "https://www.icc2023spain.org/#newsletter"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkezg",
+       "text": "Subscribe to the ICC 2023 newsletter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezh",
+       "text": " here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezj",
+       "text": "https://www.icc2023spain.org/#newsletter",
+       "marks": [
+        "kkkezi"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezk",
+       "text": " and get the latest information first!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkezm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkezq",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkezn",
+       "text": "To become an ICF member or to renew your ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezo",
+       "text": "membership",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezp",
+       "text": " go to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezr",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkezq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkezt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkezv",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkezu",
+       "text": "For ICF membership questions: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkezw",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkkezv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkezy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf01",
+       "_type": "link",
+       "href": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkezz",
+       "text": "ICC 2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf00",
+       "text": " YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf02",
+       "text": "https://www.youtube.com/playlist?list=PLBYn098zGD_BC08OUBicH3J_G9s-W3I6S",
+       "marks": [
+        "kkkf01"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf04",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf07",
+       "_type": "link",
+       "href": "https://www.youtube.com/playlist?list=PLBYn098zGD_BcaCC-zToH2cu9UNXVzNjB"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf05",
+       "text": "ICF past congresses",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf06",
+       "text": " YouTube playlist: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf08",
+       "text": "https://www.youtube.com/playlist?list=PLBYn098zGD_BcaCC-zToH2cu9UNXVzNjB",
+       "marks": [
+        "kkkf07"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkf0b",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/12/S3-E2-SM-POST-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkf0d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkf0f",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/vivelescamps?__eep__=6&__cft__%5b0%5d=AZX81I6uXkw4HW7V0ZyWeSjPwU_N3d7pdPNiDrv-3nQsNz0SUJyo1QT46ymbpbzsYzvItW9-XefGgLdOOp4DWWq3FIxjpek8WPt6N3-2bSEpcYe2af9rKdIhejErwslnTTAn-AVmiL-hpYrizL43fu6p&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkf0i",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/thingswemissfromcamp?__eep__=6&__cft__%5b0%5d=AZVQqb6bUEgwUo3EfF2B6zsk2RLJuditpK5dSkOjxuckPAkZVObPWJU2EyUWYs_uEuTnggTIFZ16IUG75DPbaNrg7BINO78T_8OUkTxbaO1gdTYXQ9i4Ne1gyEPAVTrHJ-fT5L5EElcFb_OuzuPYTjH6&__tn__=*NK-R"
+      },
+      {
+       "_key": "kkkf0l",
+       "_type": "link",
+       "href": "https://www.facebook.com/hashtag/morepeopleoutdoorsmoreoften?__eep__=6&__cft__%5b0%5d=AZVvLUe64uHkaSw-s3hLgE6WInmFLpY4NEvCI94t_f_rXMEOdYc0hCI618CZODxLyKOy_vF9FzbOBjGTAZLA37iVVuGt0Q9nG3hGZk060HMWqGiBdOSeCKcggYMQu3fn_xCd1Q4olj2kaxNygGC1111Z&__tn__=*NK-R"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkf0e",
+       "text": "#icc2023spain #icf_camping_fellowship #internationalcampingfellowship @internationalcampingfellowship #icfconnect #icfacademy #icfnews #internationalcampingcongress #thankstocamp #planforcamp #morethanjustfun #becauseofcamp #sendmetocamp #VamosDeCampamento #graciasalcamp ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf0g",
+       "text": "#Vivelescamps",
+       "marks": [
+        "kkkf0f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf0h",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf0j",
+       "text": "#thingswemissfromcamp",
+       "marks": [
+        "kkkf0i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf0k",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkf0m",
+       "text": "#MorePeopleOutdoorsMoreOften",
+       "marks": [
+        "kkkf0l"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s3-e2/"
+}

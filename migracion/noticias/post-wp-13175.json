@@ -1,0 +1,287 @@
+{
+ "_id": "post-wp-13175",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Letter from the ICF President – October 6, 2026"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "letter-from-the-icf-president-oct-6-2026"
+ },
+ "publishedAt": "2026-10-06T09:07:56Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/4-letter-from-the-ICF-President-banner.png"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Friends, There is still time to join us at ICC2026 in China. If you are still considering whether to come, I would simply say: come and experience an amazing country, meet wonderful colleagues from the Chinese camp industry, and reconnect with camp friends…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1z5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1z6",
+       "text": "Dear ICF Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1z8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1z9",
+       "text": "There is still time to join us at ICC2026 in China.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zc",
+       "text": "If you are still considering whether to come, I would simply say: come and experience an amazing country, meet wonderful colleagues from the Chinese camp industry, and reconnect with camp friends from around the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ze",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zf",
+       "text": "Our colleagues in China have been working incredibly hard to prepare this Congress. We see and appreciate the Presidents, executives and leaders who represent the organizing team, but we also know that behind them is a wonderful group of people working quietly, often without recognition, to make every detail possible.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zi",
+       "text": "We may not know many of them yet. We may not know their names or see the countless hours they have already given. But we know they are there — working behind the scenes, solving problems, making arrangements and making sacrifices because they want to welcome us to their country and to their camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zl",
+       "text": "And I am especially looking forward to meeting these people.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zo",
+       "text": "When we arrive in China, I hope we will not only thank the people we see on the stage. I hope we will find those who have been working behind the scenes, look them in the eyes, and give them a big hug to say:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zt",
+       "text": "“Thank you. We know what you have done for us.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1zx",
+       "text": "That is what ICF is about.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1zz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk200",
+       "text": "It is about people, friendship, sharing, learning and discovering that although our countries and cultures may be different, our love for camp brings us together.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk202",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk203",
+       "text": "So, if you are still thinking about joining us, there is still time. Come to China. Come to ICC2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk205",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk206",
+       "text": "Let us experience this wonderful country together, meet our Chinese camp colleagues, make new friends and celebrate what makes our international camp community so special.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk208",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk209",
+       "text": "I cannot wait to see you there — and, most importantly, to give many of you a hug.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20c",
+       "text": "With warmest regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20f",
+       "text": "Fahri Gözet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20i",
+       "text": "President",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk20k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk20l",
+       "text": "International Camping Fellowship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk20p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/10/4-Letter-from-the-ICF-President-photot.jpeg",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/letter-from-the-icf-president-oct-6-2026/"
+}

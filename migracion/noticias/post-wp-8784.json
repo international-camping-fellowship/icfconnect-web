@@ -1,0 +1,293 @@
+{
+ "_id": "post-wp-8784",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF President’s Remarks – Jan/Feb 2025"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-president-jan-feb-2025"
+ },
+ "publishedAt": "2025-02-18T18:00:49Z",
+ "categories": [
+  "president",
+  "newsletter"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/presidents-remarks-JAN-FEB-2025-2.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Dear ICF Community, As we step into the new year, I want to take a moment to extend my warmest wishes to each of you. The beginning of the year is a time of renewal, planning, and looking ahead to the exciting opportunities that await…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8xm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xn",
+       "text": "Dear ICF Community,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xq",
+       "text": "As we step into the new year, I want to take a moment to extend my warmest wishes to each of you. The beginning of the year is a time of renewal, planning, and looking ahead to the exciting opportunities that await us in the world of camping. I hope 2025 brings success, inspiration, and growth to all our members, camps, and organizations around the globe.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8xu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/Fahri-remarks.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8xx",
+       "text": "For many of you, preparations for the upcoming summer season are already in full swing. This period is filled with energy and anticipation, as we create experiences that shape the lives of countless young people. I wish you all the best as you refine your programs, train your staff, and prepare your campgrounds to welcome campers once again. Your dedication to outdoor education and youth development is what makes our global community so special, and I am confident that this year will bring even greater achievements.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8xz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8y0",
+       "text": "At ICF, we are also gearing up for a year filled with meaningful initiatives and collaborations. Our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y1",
+       "text": "membership renewal period ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y2",
+       "text": "is underway, and I encourage you all to stay connected and engaged with our ever-growing network. The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y3",
+       "text": "ICF Academy",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y4",
+       "text": " continues to provide valuable resources and insights, with new episodes and reports coming soon.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8y6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8y7",
+       "text": "In addition, planning for the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y8",
+       "text": "13th International Camping Congress (ICC2026) in China ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8y9",
+       "text": "is progressing steadily. We are excited to share more updates as the program takes shape, promising an unforgettable event that will bring together camp professionals from all over the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8yb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8yc",
+       "text": "Beyond ICF, the international camp community is bustling with activity. The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8yd",
+       "text": "ACA National Conference",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ye",
+       "text": " in the USA, the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8yf",
+       "text": "TAC Workshop & ICDC in Mexico",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8yg",
+       "text": ", and various ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8yh",
+       "text": "camp conferences in Australia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8yi",
+       "text": " are just a few examples of how our field is thriving. Around the world, we are seeing exciting developments in Japan, Venezuela, Spain, Ukraine, Canada, Russia, and Uzbekistan—each contributing to the collective growth of our global movement.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8yk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8yl",
+       "text": "As we navigate these first months of 2025, I encourage you to stay engaged, share your stories, and celebrate the incredible work being done in our community. ICF remains committed to fostering connections, providing valuable resources, and championing the transformative power of camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8yn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8yo",
+       "text": "Wishing you all a fantastic start to the year and a successful season ahead.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8yq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8yr",
+       "text": "With warm regards,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8yv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/11/Fahris-signature-white.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8yx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8yy",
+       "text": "Fahrettin Gozet",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8z0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8z1",
+       "text": "ICF President 2023 – 2026",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-president-jan-feb-2025/"
+}

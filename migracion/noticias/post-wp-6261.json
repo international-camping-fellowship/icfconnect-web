@@ -1,0 +1,525 @@
+{
+ "_id": "post-wp-6261",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy S2 E4: ICF Camp Tours – Greece"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-academy-s2-e4-icf-camp-tours-greece"
+ },
+ "publishedAt": "2022-03-29T14:21:56Z",
+ "categories": [
+  "events",
+  "academy",
+  "study-tours",
+  "icf-news"
+ ],
+ "mainImage": {
+  "_type": "image",
+  "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2022/03/ICF-Academy-S2-E4-REPORT-banner.jpg"
+ },
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "March 22, 2022   Session Description: Join us to meet Alexia Sideri, the owner and director of Delphicamp in Greece and to take a tour of camp. We will look behind the program successes and learn about all aspects of the Delphicamp operation – from history to administration,…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkfjv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfjw",
+       "text": "March 22, 2022",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfk1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfk2",
+       "text": "Session Description:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfk4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfk5",
+       "text": "Join us to meet Alexia Sideri, the owner and director of Delphicamp in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfk6",
+       "text": "Greece",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfk7",
+       "text": " and to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfk8",
+       "text": "take a tour of camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfk9",
+       "text": ". We will look behind the program successes and learn about all aspects of the Delphicamp operation – from history to administration, services to operations, camp operations in Greece and more.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfkb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfkc",
+       "text": "Learn how ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfkd",
+       "text": "your camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfke",
+       "text": " can join the ICF Camp Study Tour Program and be ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfkf",
+       "text": "featured",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfkg",
+       "text": " in future episodes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfki",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfkj",
+       "text": "Speakers:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfkl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfkm",
+       "text": "John (Jorgi) Jorgenson",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfkn",
+       "text": ", Past ICF, OCA and CCA President, and Camp Tawingo director.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfkp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfkq",
+       "text": "Alexia Sideri",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkfkr",
+       "text": ", ICF Board Member, and Delphicamp owner/director.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfkt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfku",
+       "text": "Session video recording:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfkx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfky",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfkz",
+       "text": "▶ Video",
+       "marks": [
+        "kkkfky"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfl1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfl2",
+       "text": "Host:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfl4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfl5",
+       "text": "Gabrielle Raill",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfl7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfl8",
+       "text": "Breakout room hosts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfla",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkflb",
+       "text": "Olga Golshukh, Luis Rivero",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfld",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfle",
+       "text": "ICF Academy Support Team:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkflh",
+       "text": "Dr. Gwynn Powell, Dr. Simon Sambrano",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfln",
+       "text": "Fun Facts:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkflr",
+       "text": "2 breakout rooms with closed captions in Russian and Spanish",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkflq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/S2-E4-COUNTRIES.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkflu",
+       "text": "Participants: 77",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkflx",
+       "text": "Countries: 23",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkflz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfm0",
+       "text": "Total time: 90 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfm2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfm3",
+       "text": "Mean participation time: 71 min",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfm8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfm9",
+       "text": "Favorite quotes of the chat:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkfmc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2022/03/S2-E4-QUOTES_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfmg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfmh",
+       "text": "The notes, translations and the links that were mentioned during the event, are",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfmj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfmk",
+       "text": "available in the Resource Library of ICF Connect, in the ICF Academy folder",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfmm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfmn",
+       "text": ". You may log in to access them in",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfmp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkfmq",
+       "_type": "link",
+       "href": "http://www.myicfconnect.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfmr",
+       "text": "www.myicfconnect.net",
+       "marks": [
+        "kkkfmq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkfmt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkfmu",
+       "text": ". If you do not have an ICF Connect account you may create one as an Affiliate at no cost.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-academy-s2-e4-icf-camp-tours-greece/"
+}

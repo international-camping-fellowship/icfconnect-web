@@ -1,0 +1,1156 @@
+{
+ "_id": "post-wp-3054",
+ "_type": "post",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Board Appointed Positions – 2020"
+  }
+ ],
+ "slug": {
+  "_type": "slug",
+  "current": "icf-board-appointed-positions-2020"
+ },
+ "publishedAt": "2020-03-24T13:22:42Z",
+ "categories": [
+  "association-news",
+  "icf-news"
+ ],
+ "excerpt": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "ICF is pleased to announce and present the following ICF members who will join the ICF Advisory Board in the year ahead. These people have been appointed into their positions by the Elected Board as per Step Two of “Steps to Building a Board”. Step…"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkmyy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmz0",
+       "_type": "link",
+       "href": "https://icfconnect.net/building-a-board-for-icf-2020-2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmyz",
+       "text": "ICF is pleased to announce and present the following ICF members who will join the ICF Advisory Board in the year ahead. These people have been appointed into their positions by the Elected Board as per ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmz1",
+       "text": "Step Two of “Steps to Building a Board”",
+       "marks": [
+        "kkkmz0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmz2",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmz4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmz5",
+       "text": "Step Three of “Steps to Building a Board” sees the addition of three more Board Members elected by ICF Ambassadors (in April 2020).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkmzb",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/pablo.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmzf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmzg",
+       "text": "Pablo Casas Alatriste, Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmzl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmzm",
+       "text": "ICF Board Member – Membership",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmze",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmzo",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmzp",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmzt",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkmzv",
+       "_type": "link",
+       "href": "https://kincamp.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkmzu",
+       "text": "Founding Director of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmzw",
+       "text": " KinCamp ",
+       "marks": [
+        "kkkmzv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkmzx",
+       "text": " (2005 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkmzz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn01",
+       "_type": "link",
+       "href": "https://www.campamentosdemexico.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn00",
+       "text": "President of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn02",
+       "text": "Mexican Camping Association",
+       "marks": [
+        "kkkn01"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn03",
+       "text": " (2015 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn05",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn06",
+       "text": "Founder of Alqima Colonia Creative (2015 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn08",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn09",
+       "text": "ICF Board Member (Association Network, Ambassador Attaché 2016 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn0e",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Valeriy.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn0j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn0k",
+       "text": "Valeriy Dolgikh, Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn0p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn0q",
+       "text": "ICF Board Member – Program Development",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn0i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn0s",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn0t",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn0x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn0z",
+       "_type": "link",
+       "href": "http://english.novoepokolenie.com/index/about_the_camp/0-4"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn0y",
+       "text": "Owner/director of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn10",
+       "text": "New Generation Camp",
+       "marks": [
+        "kkkn0z"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn11",
+       "text": " (1999-Present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn13",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn14",
+       "text": "Staff Member – Zvyzdochka and Ural Dawns",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn16",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn17",
+       "text": "ICF Ambassador to Russia 2017-2020",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn19",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn1a",
+       "text": "International Camp Conference Presenter",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn1f",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Carolina.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn1k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn1l",
+       "text": "Carolina Fleix-Wright, Spain",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn1q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn1r",
+       "text": "ICF Board Member – Congress Liaison",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn1j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn1t",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn1u",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn1y",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn20",
+       "_type": "link",
+       "href": "http://www.englishsummer.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn1z",
+       "text": "Owner/director of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn21",
+       "text": "English Summer S. A.",
+       "marks": [
+        "kkkn20"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn22",
+       "text": " (1988 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn24",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn26",
+       "_type": "link",
+       "href": "http://www.englishsummer.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn25",
+       "text": "Director – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn27",
+       "text": "English Summer S. A.",
+       "marks": [
+        "kkkn26"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn28",
+       "text": " (1980-2010)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn2b",
+       "text": "ICC Committee: Sochi (International Speaker Program), China (International Speaker Program)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn2e",
+       "text": "English Language Instructor",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn2h",
+       "text": "Congress Delegate – ICC 2014",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn2m",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Michael.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn2s",
+       "text": "Michael Jacobus, USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn2y",
+       "text": "ICF Board Member – Business Development",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn2q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn30",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn31",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn35",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn36",
+       "text": "Camp Director (1990 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn38",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn3a",
+       "_type": "link",
+       "href": "https://www.resetsummercamp.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn39",
+       "text": "Executive Director, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn3b",
+       "text": "Reset Summer Camp",
+       "marks": [
+        "kkkn3a"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn3c",
+       "text": " (2017 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn3e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn3f",
+       "text": "International Camp Conference Presenter",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn3h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn3i",
+       "text": "Internationally Recognized Author and Consultant – Child Development",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn3n",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Tennant.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn3s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn3t",
+       "text": "Tennant Kiu, Singapore",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn3y",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn3z",
+       "text": "ICF Board Member – ICDC Liaison",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn3r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn41",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn42",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn46",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn47",
+       "text": "Director – Singapore Adventure and Leadership Training",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn49",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4a",
+       "text": "ICDC Faculty/Trainer",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn4c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4d",
+       "text": "Asst National Training Commission – Singapore Scout Association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn4f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4g",
+       "text": "Head Consultant for PWC Singapore",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn4l",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Alexia.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn4q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4r",
+       "text": "Alexia Sideri, Greece",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn4w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4x",
+       "text": "ICF Board Member – Communication",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn4p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn4z",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn50",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn54",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn55",
+       "text": "ICF Board Member – Membership (2015 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn57",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn59",
+       "_type": "link",
+       "href": "https://www.delphicamp.gr/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn58",
+       "text": "Owner/Director – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn5a",
+       "text": "DELPHICAMP",
+       "marks": [
+        "kkkn59"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn5b",
+       "text": " (1993 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn5e",
+       "text": "International Camp Conference Presenter",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn5g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn5i",
+       "_type": "link",
+       "href": "http://www.pelk.gr/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn5h",
+       "text": "Active Member – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn5j",
+       "text": "Greek Private Camps Association",
+       "marks": [
+        "kkkn5i"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "image",
+     "_key": "kkkn5o",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2020/03/Simon.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn5t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn5u",
+       "text": "Simón Sambrano P-G",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn5z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn60",
+       "text": "Venezuela",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn65",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn66",
+       "text": "ICF Board Member – Ambassador Attaché",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn5s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn68",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn69",
+       "text": "Background:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn6d",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn6f",
+       "_type": "link",
+       "href": "https://www.facebook.com/IguanasEducacionalAireLibre/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn6e",
+       "text": "Owner/director – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn6g",
+       "text": "Iguanas Educacion al Aire Libre",
+       "marks": [
+        "kkkn6f"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkn6h",
+       "text": " (2006 to present)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn6j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn6k",
+       "text": "Monash University – Masters in Organizational Leadership (2013)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn6m",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn6n",
+       "text": "University lecturer, organizational consultant and Congress/Conference presenter in +15 countries around the world.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn6p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn6q",
+       "text": "Lead Trainer – ICF-International Camp Director Course",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkn6x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkn6y",
+       "_type": "link",
+       "href": "https://icfconnect.net/news/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkn6z",
+       "text": "Back to ICF News",
+       "marks": [
+        "strong",
+        "kkkn6y"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrl": "/icf-board-appointed-positions-2020/"
+}
