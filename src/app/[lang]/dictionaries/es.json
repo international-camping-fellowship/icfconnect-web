@@ -6,9 +6,10 @@
   "nav": {
     "language": "Idioma",
     "menu": "Menú",
-    "members": "Área de miembros",
     "home": "Inicio",
-    "skip": "Ir al contenido"
+    "skip": "Ir al contenido",
+    "signIn": "Acceso",
+    "contact": "Contacto"
   },
   "home": {
     "eyebrow": "Desde 1987 · Profesionales de campamentos de más de 100 países",
@@ -56,9 +57,16 @@
     "newsTitle": "Últimas noticias",
     "newsAll": "Todas las noticias",
     "newsNote": "Vista previa: estos artículos siguen en el sitio actual (en inglés).",
-    "membersTitle": "Un espacio solo para miembros",
-    "membersBody": "Muy pronto, los miembros entrarán solo con su correo y un código de un solo uso —sin contraseñas— para acceder a recursos según su tipo de membresía.",
-    "comingSoon": "Próximamente"
+    "comingSoon": "Próximamente",
+    "findTitle": "Encuentra un campamento cerca de ti",
+    "findBody": "Descubre campamentos miembros de la ICF en más de 100 países.",
+    "findCta": "Buscar campamentos",
+    "libraryTitle": "La Biblioteca de la ICF",
+    "libraryBody": "Guías, investigación y grabaciones de ICF Academy, abiertas a todo público, con una colección adicional para miembros.",
+    "libraryOpen": "Biblioteca abierta",
+    "libraryMembers": "Biblioteca para miembros",
+    "spacesTitle": "Espacios privados",
+    "spacesBody": "Miembros, alumni del ICDC y representantes de asociaciones entran solo con su correo y un código de un solo uso, sin contraseñas."
   },
   "page": {
     "inProgressTitle": "Esta página se está renovando",
@@ -66,21 +74,43 @@
     "autoBadge": "Se actualiza sola con la base de miembros",
     "inThisSection": "En esta sección"
   },
-  "members": {
-    "title": "Área de miembros",
-    "lead": "Los miembros entrarán con su correo registrado. Te enviaremos un código de un solo uso: sin contraseñas que recordar.",
-    "email": "Tu correo registrado",
-    "send": "Enviarme un código",
-    "notMember": "¿Aún no eres miembro?",
-    "join": "Únete a la ICF"
-  },
   "footer": {
     "about": "Una comunidad mundial de profesionales de campamentos, fundada en 1987.",
     "contact": "Dudas sobre membresía",
     "legal": "Legal",
-    "rights": "International Camping Fellowship"
+    "rights": "International Camping Fellowship",
+    "trademark": "El logo de la ICF es una marca comercial (™) de la International Camping Fellowship. Su uso está restringido."
   },
   "preview": {
     "banner": "Vista previa del nuevo sitio de la ICF — el sitio oficial sigue siendo icfconnect.net"
+  },
+  "access": {
+    "members": "Solo miembros",
+    "icdc-alumni": "Solo alumni del ICDC",
+    "association-reps": "Solo representantes de asociaciones",
+    "lockedTitle": "Esta zona es privada",
+    "lockedBody": "Entra con tu correo registrado. Te enviaremos un código de un solo uso, sin contraseñas.",
+    "signIn": "Acceder",
+    "form": "Incluye un formulario en línea conectado a nuestra base de datos"
+  },
+  "signIn": {
+    "title": "Acceso",
+    "lead": "Escribe tu correo registrado. Si tienes acceso, te enviaremos un código de un solo uso: sin contraseñas que recordar.",
+    "email": "Tu correo registrado",
+    "send": "Enviarme un código",
+    "unlocks": "Tu correo te da acceso a:",
+    "notMember": "¿Aún no eres miembro?",
+    "join": "Únete a la ICF"
+  },
+  "findCamp": {
+    "searchLabel": "Busca por nombre o ciudad",
+    "countryLabel": "País",
+    "allCountries": "Todos los países",
+    "exampleNote": "Vista previa del diseño: el directorio mostrará automáticamente los campamentos miembros reales a partir de nuestra base de membresías.",
+    "exampleCamp": "Campamento de ejemplo",
+    "visit": "Visitar sitio web",
+    "listTitle": "¿No aparece tu campamento?",
+    "listBody": "Los campamentos miembros aparecen en el directorio como parte de su membresía.",
+    "listCta": "Hazte campamento miembro"
   }
 }

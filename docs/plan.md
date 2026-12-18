@@ -28,7 +28,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Propuesta de diseño visual en el staging (`docs/diseno.md`): portada, secciones, páginas y acceso de miembros
 - [ ] **Aprobación del comité** del mapa del sitio y del diseño
 - [ ] Revisión de las traducciones al ruso y al chino por hablantes nativos
-- [ ] Confirmar uso de las fotos, conseguir el logo en vectorial (SVG/PDF) y confirmar precios de membresía
+- [x] Logo oficial en vectorial convertido para la web; ™ en los logos y aviso de marca en el pie de página
+- [x] Fotos del sitio actual autorizadas; precios de membresía confirmados
+- [x] Ajuste de estructura: Biblioteca (abierta + miembros), zonas de alumni del ICDC y de representantes de asociaciones, Encuentra un campamento
+- [ ] Recibir más fotos de la ICF (campamentos de distintos países, ICDC, congresos)
 - [ ] Elegir el CMS para el equipo editorial (ver `arquitectura.md`)
 
 ## Etapa 4: Migración del contenido
@@ -36,12 +39,16 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Traducciones a es / ru / zh
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
-## Etapa 5: Miembros
+## Etapa 5: Miembros, formularios y zonas privadas
 - [ ] Proyecto de Supabase con correo de la ICF
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)
-- [ ] Área de miembros con acceso por correo + código
-- [ ] Niveles de acceso según el tipo de membresía
-- [ ] Secciones que se actualizan solas con datos de miembros
+- [ ] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
+- [ ] Biblioteca para miembros con niveles según el tipo de membresía
+- [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)
+- [ ] Formulario de inscripción al ICDC y comunidad de alumni
+- [ ] Registro de asociaciones y representantes, y su zona privada
+- [ ] Encuentra un campamento con los campamentos miembros reales, por país
+- [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 
 ## Etapa 6: Revisión
 - [ ] Revisión del comité en staging

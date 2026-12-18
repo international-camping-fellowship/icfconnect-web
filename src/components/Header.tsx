@@ -4,6 +4,7 @@ import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { navSections } from "@/content/site-map";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
+import { LockIcon } from "./Icons";
 
 export default function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
@@ -12,7 +13,8 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
         {dict.nav.skip}
       </a>
       <div className="hidden border-b border-forest-800/10 md:block">
-        <div className="mx-auto flex max-w-7xl items-center justify-end px-6 py-1.5">
+        <div className="mx-auto flex max-w-7xl items-center justify-end gap-6 px-6 py-1.5">
+          <Link href={`/${locale}/contact`} className="text-sm text-forest-800 hover:underline">{dict.nav.contact}</Link>
           <LanguageSwitcher current={locale} label={dict.nav.language} />
         </div>
       </div>
@@ -22,12 +24,12 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
         </Link>
 
         {/* Menú de escritorio */}
-        <nav className="hidden items-center gap-1 lg:flex" aria-label={dict.nav.menu}>
+        <nav className="hidden items-center gap-0.5 lg:flex" aria-label={dict.nav.menu}>
           {navSections.map((section) => (
             <div key={section.slug} className="group relative">
               <Link
                 href={`/${locale}/${section.slug}`}
-                className="block rounded-md px-3 py-2 font-medium text-forest-800 hover:bg-forest-800/5"
+                className="block whitespace-nowrap rounded-md px-2.5 py-2 text-[15px] font-medium text-forest-800 hover:bg-forest-800/5"
               >
                 {section.title[locale]}
               </Link>
@@ -38,9 +40,10 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
                       <li key={page.slug}>
                         <Link
                           href={`/${locale}/${section.slug}/${page.slug}`}
-                          className="block rounded-lg px-3 py-2 text-sm text-ink hover:bg-sand-100"
+                          className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm text-ink hover:bg-sand-100"
                         >
                           {page.title[locale]}
+                          {page.access && <LockIcon className="h-3.5 w-3.5 shrink-0 text-forest-600" />}
                         </Link>
                       </li>
                     ))}
@@ -53,10 +56,11 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
 
         <div className="flex items-center gap-3">
           <Link
-            href={`/${locale}/members`}
-            className="hidden rounded-full bg-leaf-400 px-4 py-2 text-sm font-semibold text-forest-900 hover:bg-leaf-500 sm:inline-block"
+            href={`/${locale}/sign-in`}
+            className="hidden items-center gap-2 rounded-full bg-leaf-400 px-4 py-2 text-sm font-semibold text-forest-900 hover:bg-leaf-500 sm:inline-flex"
           >
-            {dict.nav.members}
+            <LockIcon />
+            {dict.nav.signIn}
           </Link>
 
           {/* Menú de celular: funciona sin JavaScript */}
@@ -69,9 +73,10 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
               <div className="mb-4 md:hidden">
                 <LanguageSwitcher current={locale} label={dict.nav.language} />
               </div>
-              <Link href={`/${locale}/members`} className="mb-4 block rounded-full bg-leaf-400 px-4 py-3 text-center font-semibold text-forest-900">
-                {dict.nav.members}
+              <Link href={`/${locale}/sign-in`} className="mb-4 block rounded-full bg-leaf-400 px-4 py-3 text-center font-semibold text-forest-900">
+                {dict.nav.signIn}
               </Link>
+              <Link href={`/${locale}/contact`} className="mb-2 block text-sm text-forest-800 underline">{dict.nav.contact}</Link>
               {navSections.map((section) => (
                 <div key={section.slug} className="border-b border-forest-800/10 py-3">
                   <Link href={`/${locale}/${section.slug}`} className="block py-1 font-serif text-lg text-forest-800">

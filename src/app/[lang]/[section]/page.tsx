@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { siteMap, findSection } from "@/content/site-map";
 import PageHero from "@/components/PageHero";
 import OldContentNotice from "@/components/OldContentNotice";
+import PageBadges from "@/components/PageBadges";
 import { getDictionary, getLocale } from "../dictionaries";
 
 export function generateStaticParams() {
@@ -40,11 +41,8 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
                 >
                   <h3 className="font-serif text-xl text-forest-800 group-hover:underline">{page.title[locale]}</h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-ink/70">{page.summary[locale]}</p>
-                  {page.auto && (
-                    <p className="mt-4 flex items-center gap-2 text-xs text-forest-600">
-                      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-leaf-500" />
-                      {dict.page.autoBadge}
-                    </p>
+                  {(page.access || page.form || page.auto) && (
+                    <div className="mt-4"><PageBadges page={page} dict={dict} /></div>
                   )}
                 </Link>
               ))}

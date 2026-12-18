@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { sampleNews } from "@/content/sample-news";
 import { findSection } from "@/content/site-map";
+import { LockIcon, PinIcon } from "@/components/Icons";
 import { getDictionary, getLocale } from "./dictionaries";
 
 const programCards = [
@@ -84,6 +85,21 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Encuentra un campamento */}
+      <section className="relative isolate overflow-hidden">
+        <Image src="/images/canoa.webp" alt="" fill sizes="100vw" className="-z-10 object-cover object-[50%_70%]" />
+        <div className="absolute inset-0 -z-10 bg-forest-950/55" />
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-6 py-20">
+          <div>
+            <h2 className="font-serif text-3xl text-white md:text-4xl">{h.findTitle}</h2>
+            <p className="mt-2 text-lg text-white/85">{h.findBody}</p>
+          </div>
+          <Link href={`/${locale}/find-a-camp`} className="inline-flex items-center gap-2 rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">
+            <PinIcon /> {h.findCta}
+          </Link>
+        </div>
+      </section>
+
       {/* Próximo congreso */}
       <section className="bg-forest-800">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-6 py-12">
@@ -147,15 +163,24 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Área de miembros */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-forest-800 to-forest-950 p-10 md:p-14">
+      {/* Biblioteca y espacios privados */}
+      <section className="mx-auto grid max-w-7xl gap-6 px-6 py-20 lg:grid-cols-2">
+        <div className="rounded-3xl border border-forest-800/10 bg-white p-10">
+          <h2 className="font-serif text-3xl text-forest-800">{h.libraryTitle}</h2>
+          <p className="mt-3 text-ink/70">{h.libraryBody}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href={`/${locale}/library/open`} className="rounded-full bg-forest-800 px-5 py-2.5 font-semibold text-white hover:bg-forest-700">{h.libraryOpen}</Link>
+            <Link href={`/${locale}/library/members`} className="inline-flex items-center gap-2 rounded-full border border-forest-800/20 px-5 py-2.5 font-semibold text-forest-800 hover:bg-forest-800/5">
+              <LockIcon /> {h.libraryMembers}
+            </Link>
+          </div>
+        </div>
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-forest-800 to-forest-950 p-10">
           <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-leaf-400/20 blur-3xl" />
-          <span className="inline-block rounded-full bg-sun-300 px-3 py-1 text-xs font-semibold text-forest-900">{h.comingSoon}</span>
-          <h2 className="mt-4 font-serif text-3xl text-white md:text-4xl">{h.membersTitle}</h2>
-          <p className="mt-3 max-w-2xl text-white/80">{h.membersBody}</p>
-          <Link href={`/${locale}/members`} className="mt-8 inline-block rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">
-            {dict.nav.members}
+          <h2 className="font-serif text-3xl text-white">{h.spacesTitle}</h2>
+          <p className="mt-3 text-white/80">{h.spacesBody}</p>
+          <Link href={`/${locale}/sign-in`} className="mt-8 inline-flex items-center gap-2 rounded-full bg-leaf-400 px-5 py-2.5 font-semibold text-forest-900 hover:bg-leaf-200">
+            <LockIcon /> {dict.nav.signIn}
           </Link>
         </div>
       </section>

@@ -6,9 +6,10 @@
   "nav": {
     "language": "语言",
     "menu": "菜单",
-    "members": "会员专区",
     "home": "首页",
-    "skip": "跳到正文"
+    "skip": "跳到正文",
+    "signIn": "登录",
+    "contact": "联系我们"
   },
   "home": {
     "eyebrow": "始于1987年 · 来自100多个国家的营地专业人士",
@@ -56,9 +57,16 @@
     "newsTitle": "最新消息",
     "newsAll": "全部新闻",
     "newsNote": "预览：这些文章目前仍在现有网站上（英文）。",
-    "membersTitle": "会员专属空间",
-    "membersBody": "会员很快只需使用电子邮箱和一次性验证码即可登录——无需密码——获取与其会员类型相应的资源。",
-    "comingSoon": "即将推出"
+    "comingSoon": "即将推出",
+    "findTitle": "查找你附近的营地",
+    "findBody": "发现遍布100多个国家的ICF会员营地。",
+    "findCta": "搜索营地",
+    "libraryTitle": "ICF资料库",
+    "libraryBody": "指南、研究和ICF学院录像——向所有人开放，另有会员专属资料。",
+    "libraryOpen": "公开资料",
+    "libraryMembers": "会员资料库",
+    "spacesTitle": "专属空间",
+    "spacesBody": "会员、ICDC校友和协会代表只需电子邮箱和一次性验证码即可登录——无需密码。"
   },
   "page": {
     "inProgressTitle": "本页面正在重建",
@@ -66,21 +74,43 @@
     "autoBadge": "根据会员数据库自动更新",
     "inThisSection": "本栏目内容"
   },
-  "members": {
-    "title": "会员专区",
-    "lead": "会员将使用注册邮箱登录。我们会发送一次性验证码——无需记住密码。",
-    "email": "你的注册邮箱",
-    "send": "发送验证码",
-    "notMember": "还不是会员？",
-    "join": "加入ICF"
-  },
   "footer": {
     "about": "成立于1987年的全球营地专业人士联谊组织。",
     "contact": "会员咨询",
     "legal": "法律信息",
-    "rights": "International Camping Fellowship"
+    "rights": "International Camping Fellowship",
+    "trademark": "ICF标志是International Camping Fellowship的商标（™），其使用受到限制。"
   },
   "preview": {
     "banner": "ICF新网站预览版——官方网站仍为 icfconnect.net"
+  },
+  "access": {
+    "members": "仅限会员",
+    "icdc-alumni": "仅限ICDC校友",
+    "association-reps": "仅限协会代表",
+    "lockedTitle": "此区域为专属区域",
+    "lockedBody": "请使用注册邮箱登录。我们会发送一次性验证码——无需密码。",
+    "signIn": "登录",
+    "form": "包含与我们数据库相连的在线表单"
+  },
+  "signIn": {
+    "title": "登录",
+    "lead": "输入你的注册邮箱。如有访问权限，我们会发送一次性验证码——无需记住密码。",
+    "email": "你的注册邮箱",
+    "send": "发送验证码",
+    "unlocks": "你的邮箱可访问：",
+    "notMember": "还不是会员？",
+    "join": "加入ICF"
+  },
+  "findCamp": {
+    "searchLabel": "按营地名称或城市搜索",
+    "countryLabel": "国家",
+    "allCountries": "所有国家",
+    "exampleNote": "设计预览：名录将根据会员数据库自动显示真实的ICF会员营地。",
+    "exampleCamp": "示例营地",
+    "visit": "访问网站",
+    "listTitle": "没有找到你的营地？",
+    "listBody": "营地会员将作为会员权益列入名录。",
+    "listCta": "成为营地会员"
   }
 }

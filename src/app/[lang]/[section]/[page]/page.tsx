@@ -4,6 +4,9 @@ import type { Metadata } from "next";
 import { siteMap, findPage } from "@/content/site-map";
 import PageHero from "@/components/PageHero";
 import OldContentNotice from "@/components/OldContentNotice";
+import PageBadges from "@/components/PageBadges";
+import AccessNotice from "@/components/AccessNotice";
+import { LockIcon } from "@/components/Icons";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 // Todas las combinaciones sección/página del mapa del sitio (generadas "de abajo hacia arriba").
@@ -34,10 +37,11 @@ export default async function ContentPage({ params }: PageProps<"/[lang]/[sectio
         ]}
         title={page.title[locale]}
         summary={page.summary[locale]}
-        badge={page.auto ? dict.page.autoBadge : undefined}
+        badges={(page.access || page.form || page.auto) ? <PageBadges page={page} dict={dict} dark /> : undefined}
       />
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl space-y-6">
+          {page.access && <AccessNotice access={page.access} locale={locale} dict={dict} />}
           <OldContentNotice dict={dict} oldUrls={page.oldUrls} />
         </div>
         <aside>
@@ -53,7 +57,10 @@ export default async function ContentPage({ params }: PageProps<"/[lang]/[sectio
                     (p.slug === page.slug ? "border-leaf-500 font-semibold text-forest-800" : "border-transparent text-ink/70 hover:text-forest-800")
                   }
                 >
-                  {p.title[locale]}
+                  <span className="inline-flex items-center gap-1.5">
+                    {p.title[locale]}
+                    {p.access && <LockIcon className="h-3 w-3 text-forest-600" />}
+                  </span>
                 </Link>
               </li>
             ))}

@@ -6,9 +6,10 @@
   "nav": {
     "language": "Language",
     "menu": "Menu",
-    "members": "Members area",
     "home": "Home",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "signIn": "Sign in",
+    "contact": "Contact"
   },
   "home": {
     "eyebrow": "Since 1987 · Camp professionals from over 100 countries",
@@ -56,9 +57,16 @@
     "newsTitle": "Latest news",
     "newsAll": "All news",
     "newsNote": "Preview: these articles still live on the current site.",
-    "membersTitle": "A space just for members",
-    "membersBody": "Soon, members will sign in with just their email and a one-time code — no passwords — to reach resources reserved for their membership type.",
-    "comingSoon": "Coming soon"
+    "comingSoon": "Coming soon",
+    "findTitle": "Find a camp near you",
+    "findBody": "Discover ICF member camps in more than 100 countries.",
+    "findCta": "Search camps",
+    "libraryTitle": "The ICF Library",
+    "libraryBody": "Guides, research and ICF Academy recordings — open to everyone, with an extra collection for members.",
+    "libraryOpen": "Open library",
+    "libraryMembers": "Members' library",
+    "spacesTitle": "Private spaces",
+    "spacesBody": "Members, ICDC alumni and association representatives sign in with just their email and a one-time code — no passwords."
   },
   "page": {
     "inProgressTitle": "This page is being rebuilt",
@@ -66,21 +74,43 @@
     "autoBadge": "Updates automatically from the members database",
     "inThisSection": "In this section"
   },
-  "members": {
-    "title": "Members area",
-    "lead": "Members will sign in with their registered email. We'll send a one-time code — no passwords to remember.",
-    "email": "Your registered email",
-    "send": "Send me a code",
-    "notMember": "Not a member yet?",
-    "join": "Join ICF"
-  },
   "footer": {
     "about": "A worldwide fellowship of camp professionals, founded in 1987.",
     "contact": "Membership questions",
     "legal": "Legal",
-    "rights": "International Camping Fellowship"
+    "rights": "International Camping Fellowship",
+    "trademark": "The ICF logo is a trademark (™) of the International Camping Fellowship. Its use is restricted."
   },
   "preview": {
     "banner": "Preview of the new ICF website — the official site is still icfconnect.net"
+  },
+  "access": {
+    "members": "Members only",
+    "icdc-alumni": "ICDC alumni only",
+    "association-reps": "Association representatives only",
+    "lockedTitle": "This area is private",
+    "lockedBody": "Sign in with your registered email to enter. We'll send you a one-time code — no passwords.",
+    "signIn": "Sign in",
+    "form": "Includes an online form connected to our database"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "lead": "Enter your registered email. If you have access, we'll send you a one-time code — no passwords to remember.",
+    "email": "Your registered email",
+    "send": "Send me a code",
+    "unlocks": "Your email gives you access to:",
+    "notMember": "Not a member yet?",
+    "join": "Join ICF"
+  },
+  "findCamp": {
+    "searchLabel": "Search by camp name or city",
+    "countryLabel": "Country",
+    "allCountries": "All countries",
+    "exampleNote": "Design preview: the directory will list real ICF member camps automatically from our membership database.",
+    "exampleCamp": "Example camp",
+    "visit": "Visit website",
+    "listTitle": "Is your camp missing?",
+    "listBody": "Camp members are listed in the directory as part of their membership.",
+    "listCta": "Become a camp member"
   }
 }

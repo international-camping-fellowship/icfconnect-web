@@ -33,21 +33,28 @@ Están definidos en `src/app/globals.css`.
 ## Elementos
 
 - **Franja amarilla de "vista previa"** arriba: aparece en el staging y desaparece en producción.
-- **Encabezado** fijo con logo, menú, selector de idioma (conserva la página al cambiar de idioma) y botón de Área de miembros.
+- **Encabezado** fijo con logo (con ™), menú, Contacto, selector de idioma (conserva la página al cambiar de idioma) y botón de **Acceso**.
+- **Pie de página** con el logo en blanco (con ™) y el aviso: "El logo de la ICF es una marca comercial (™) de la International Camping Fellowship. Su uso está restringido." en los 4 idiomas.
 - **Portada**: foto grande, visión de la ICF, programas con fotos, próximo congreso (ICC2029, Querétaro),
-  tipos de membresía con precios, últimas noticias y adelanto del Área de miembros.
+  buscador de campamentos, tipos de membresía con precios, últimas noticias, Biblioteca y espacios privados.
 - **Páginas de sección** con tarjetas y **páginas interiores** con un menú lateral de la sección.
-- **Área de miembros**: diseño del acceso con correo + código (todavía no funciona; se conecta en la etapa 5).
+- **Acceso**: diseño del ingreso con correo + código y lista de zonas privadas (todavía no funciona; se conecta en la etapa 5).
+- **Zonas privadas**: candado 🔒 en el menú y en las tarjetas; dentro, un aviso para entrar con el correo.
+- **Encuentra un campamento**: diseño del buscador por país, con tarjetas de ejemplo (todavía sin datos reales).
 - **Ícono del sitio** (pestaña del navegador): la mariposa.
 
 ## Imágenes
 
-Logo y fotos tomados de la biblioteca de medios del sitio actual (`public/brand/` y `public/images/`).
-**Por confirmar con el comité:** que podemos usar esas fotos en el sitio nuevo y, si existe, conseguir el logo en
-formato vectorial (SVG o PDF) para que se vea perfecto en cualquier tamaño.
+- **Logo:** archivos oficiales de la ICF (PDF/AI vectoriales, 4 versiones) convertidos para la web en `public/brand/`:
+  `icf-logo-color.svg`, `icf-mark-color.svg` (solo "icf"), `icf-logo-black.svg`, `icf-mark-black.svg`,
+  `icf-logo-white.svg` (para fondos oscuros) e `icf-logo.png` (el que usa el encabezado). El ícono del sitio es la mariposa
+  recortada del logo vectorial.
+- El **™** se agrega junto al logo en el encabezado y el pie (no está dentro de los archivos originales).
+- **Fotos:** de la biblioteca de medios del sitio actual (`public/images/`). La ICF confirmó que se pueden usar
+  y puede aportar muchas más.
 
 ## Textos
 
 - Los textos de la portada y los nombres de secciones salen del sitio actual, traducidos al español, ruso y chino.
 - **Por revisar:** las traducciones al ruso y al chino las hizo Claude; conviene que una persona que hable cada idioma las revise.
-- Precios de membresía tomados de la página actual "Membership Types & Benefits": confirmar que siguen vigentes.
+- Precios de membresía tomados de la página actual "Membership Types & Benefits" (confirmados por la ICF el 18/12/2026).

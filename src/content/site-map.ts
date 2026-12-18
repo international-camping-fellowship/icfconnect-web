@@ -8,6 +8,14 @@ import type { Locale } from "@/i18n/config";
 
 export type Localized = Record<Locale, string>;
 
+/**
+ * Quién puede ver una página restringida. Se entra con el correo registrado + un código (ver docs/arquitectura.md).
+ * - members: miembros de la ICF (el nivel de acceso puede variar según el tipo de membresía)
+ * - icdc-alumni: personas que tomaron el ICDC
+ * - association-reps: representantes de asociaciones nacionales o regionales
+ */
+export type Access = "members" | "icdc-alumni" | "association-reps";
+
 export type SitePage = {
   slug: string;
   title: Localized;
@@ -16,6 +24,10 @@ export type SitePage = {
   oldUrls: string[];
   /** Se actualizará sola con la base de miembros. */
   auto?: boolean;
+  /** Página restringida: solo para este grupo. Sin valor = pública. */
+  access?: Access;
+  /** Tiene un formulario cuyas respuestas van a la base de datos. */
+  form?: boolean;
 };
 
 export type SiteSection = SitePage & {
@@ -24,9 +36,10 @@ export type SiteSection = SitePage & {
   children: SitePage[];
 };
 
-const P = (slug: string, title: Localized, summary: Localized, oldUrls: string[], auto = false): SitePage => ({
-  slug, title, summary, oldUrls, auto,
-});
+const P = (
+  slug: string, title: Localized, summary: Localized, oldUrls: string[],
+  extra: Pick<SitePage, "auto" | "access" | "form"> = {},
+): SitePage => ({ slug, title, summary, oldUrls, ...extra });
 
 export const siteMap: SiteSection[] = [
   {
@@ -87,6 +100,14 @@ export const siteMap: SiteSection[] = [
         { en: "International Camp Director Course", es: "Curso Internacional de Directores de Campamento", ru: "Международный курс директоров лагерей", zh: "国际营地主任课程" },
         { en: "Recognized professional training for experienced camp leaders, offered in several countries each year.", es: "Formación profesional reconocida para líderes de campamento con experiencia, en varios países cada año.", ru: "Признанное профессиональное обучение для опытных руководителей лагерей, ежегодно в разных странах.", zh: "面向资深营地领导者的专业认证培训，每年在多个国家开展。" },
         ["/icf-programs/international-camp-director-course/", "/icf-programs/international-camp-director-course/previous-icdcs/", "/international-camp-director-trainer-course/", "/icf-media/icf-photos/icdc-courses/"]),
+      P("icdc-registration",
+        { en: "ICDC registration", es: "Inscripción al ICDC", ru: "Регистрация на ICDC", zh: "ICDC报名" },
+        { en: "Sign up for an upcoming International Camp Director Course.", es: "Inscríbete en un próximo Curso Internacional de Directores de Campamento.", ru: "Запишитесь на ближайший Международный курс директоров лагерей.", zh: "报名参加即将举办的国际营地主任课程。" },
+        [], { form: true }),
+      P("icdc-alumni",
+        { en: "ICDC alumni community", es: "Comunidad de alumni del ICDC", ru: "Сообщество выпускников ICDC", zh: "ICDC校友社区" },
+        { en: "A private space for ICDC graduates to stay in touch, share resources and keep learning.", es: "Un espacio privado para que quienes cursaron el ICDC sigan en contacto, compartan recursos y sigan aprendiendo.", ru: "Закрытое пространство, где выпускники ICDC общаются, делятся материалами и продолжают учиться.", zh: "ICDC毕业生的专属空间，保持联系、分享资源并持续学习。" },
+        [], { access: "icdc-alumni" }),
       P("academy",
         { en: "ICF Academy", es: "ICF Academy", ru: "ICF Academy", zh: "ICF学院" },
         { en: "Free online workshops, webinars and roundtables. The more we learn from each other, the better we can support one another.", es: "Talleres, webinars y mesas redondas en línea y gratuitos. Cuanto más aprendemos unos de otros, mejor nos apoyamos.", ru: "Бесплатные онлайн-семинары, вебинары и круглые столы. Чем больше мы учимся друг у друга, тем лучше поддерживаем друг друга.", zh: "免费的在线工作坊、网络研讨会和圆桌讨论。我们相互学习越多，就越能彼此支持。" },
@@ -99,7 +120,7 @@ export const siteMap: SiteSection[] = [
         { en: "Awards & recognition", es: "Premios y reconocimientos", ru: "Награды и признание", zh: "奖项与表彰" },
         { en: "Celebrating excellence in camping, with all past recipients.", es: "Celebramos la excelencia en los campamentos, con todos los galardonados anteriores.", ru: "Признание выдающихся достижений в лагерном деле и все прошлые лауреаты.", zh: "表彰营地领域的卓越贡献，并列出历届获奖者。" },
         ["/icf-programs/awards/", "/icf-programs/awards/icf-award-recipients/", "/icf-programs/awards/awards-nomination-form/", "/icf-programs/awards/icf-milestone-program/", "/2020-icf-award-recipients/", "/2024-icf-award-recipients/", "/icf-programs/awards/2026-icf-award-recipients/"],
-        true),
+        { auto: true }),
       P("youth-achievement-award",
         { en: "Youth Achievement Award", es: "Youth Achievement Award", ru: "Youth Achievement Award", zh: "青年成就奖" },
         { en: "A program that recognizes young people's growth through camp.", es: "Un programa que reconoce el crecimiento de los jóvenes a través del campamento.", ru: "Программа, отмечающая развитие молодёжи через лагерь.", zh: "表彰青少年通过营地获得成长的项目。" },
@@ -129,19 +150,64 @@ export const siteMap: SiteSection[] = [
       P("join",
         { en: "Membership types & how to join", es: "Tipos de membresía y cómo unirte", ru: "Виды членства и как вступить", zh: "会员类型与加入方式" },
         { en: "Compare memberships, benefits and fees, and apply online.", es: "Compara membresías, beneficios y cuotas, y solicita en línea.", ru: "Сравните виды членства, преимущества и взносы и подайте заявку онлайн.", zh: "比较会员类型、权益和费用，并在线申请。" },
-        ["/membership/how-to-join/", "/membership/icf-online-membership-application-form/", "/membership/membership-links/"]),
+        ["/membership/how-to-join/", "/membership/icf-online-membership-application-form/", "/membership/membership-links/"],
+        { form: true }),
       P("association-network",
         { en: "Association Network", es: "Red de asociaciones", ru: "Сеть ассоциаций", zh: "协会网络" },
         { en: "National and regional camp associations that are ICF members.", es: "Asociaciones nacionales y regionales de campamentos miembros de la ICF.", ru: "Национальные и региональные ассоциации лагерей — члены ICF.", zh: "作为ICF会员的国家和地区营地协会。" },
-        ["/membership/association-network/"], true),
+        ["/membership/association-network/"], { auto: true }),
+      P("association-reps",
+        { en: "Association representatives' area", es: "Zona de representantes de asociaciones", ru: "Раздел для представителей ассоциаций", zh: "协会代表专区" },
+        { en: "A private space for representatives of national and regional camp associations: shared documents, meetings and updates.", es: "Un espacio privado para representantes de asociaciones nacionales y regionales: documentos compartidos, reuniones y novedades.", ru: "Закрытое пространство для представителей национальных и региональных ассоциаций: общие документы, встречи и новости.", zh: "国家和地区营地协会代表的专属空间：共享文件、会议和最新动态。" },
+        [], { access: "association-reps", form: true }),
       P("business-affiliates",
         { en: "Business Affiliates", es: "Empresas afiliadas", ru: "Бизнес-партнёры", zh: "企业会员" },
         { en: "Companies that support and partner with the camping community.", es: "Empresas que apoyan y colaboran con la comunidad de campamentos.", ru: "Компании, которые поддерживают лагерное сообщество и сотрудничают с ним.", zh: "支持营地社区并与之合作的企业。" },
-        ["/membership/business-affiliates/", "/membership/business-affiliates/campfront/", "/membership/business-affiliates/ccusa/", "/membership/business-affiliates/viristar/", "/membership/business-affiliates/touch-adventures/"], true),
+        ["/membership/business-affiliates/", "/membership/business-affiliates/campfront/", "/membership/business-affiliates/ccusa/", "/membership/business-affiliates/viristar/", "/membership/business-affiliates/touch-adventures/"], { auto: true }),
       P("premium-supporters",
         { en: "Premium Supporters", es: "Patrocinadores Premium", ru: "Премиум-сторонники", zh: "高级支持者" },
         { en: "Organizations that make an extra commitment to ICF's mission.", es: "Organizaciones que hacen un compromiso adicional con la misión de la ICF.", ru: "Организации, особо поддерживающие миссию ICF.", zh: "对ICF使命做出额外承诺的组织。" },
-        ["/membership/icf-premium-supporter/", "/icf_premium_supporter_application_formsaf/"], true),
+        ["/membership/icf-premium-supporter/", "/icf_premium_supporter_application_formsaf/"], { auto: true, form: true }),
+    ],
+  },
+  {
+    slug: "find-a-camp",
+    inNav: true,
+    title: { en: "Find a camp", es: "Encuentra un campamento", ru: "Найти лагерь", zh: "查找营地" },
+    summary: {
+      en: "Camps that are members of ICF, around the world. Search by country.",
+      es: "Campamentos miembros de la ICF en todo el mundo. Busca por país.",
+      ru: "Лагеря — члены ICF по всему миру. Поиск по странам.",
+      zh: "全球ICF会员营地，可按国家搜索。",
+    },
+    oldUrls: [],
+    auto: true,
+    children: [],
+  },
+  {
+    slug: "library",
+    inNav: true,
+    title: { en: "Library", es: "Biblioteca", ru: "Библиотека", zh: "资料库" },
+    summary: {
+      en: "Resources for the camping community: an open collection for everyone and a members-only collection.",
+      es: "Recursos para la comunidad de campamentos: una colección abierta a todo público y otra exclusiva para miembros.",
+      ru: "Материалы для лагерного сообщества: открытая коллекция для всех и коллекция только для членов.",
+      zh: "为营地社区提供的资源：面向所有人的公开资料和会员专属资料。",
+    },
+    oldUrls: ["/camp-resources/"],
+    children: [
+      P("open",
+        { en: "Open library", es: "Biblioteca abierta", ru: "Открытая библиотека", zh: "公开资料" },
+        { en: "Guides, research, ICF Academy recordings and documents, free for everyone.", es: "Guías, investigación, grabaciones de ICF Academy y documentos, gratis para todos.", ru: "Руководства, исследования, записи ICF Academy и документы — бесплатно для всех.", zh: "指南、研究、ICF学院录像和文件，所有人均可免费使用。" },
+        ["/camp-resources/", "/icf-programs/research/", "/icf-programs/icf-academy/past-icf-academy-episodes/"]),
+      P("members",
+        { en: "Members' library", es: "Biblioteca para miembros", ru: "Библиотека для членов", zh: "会员资料库" },
+        { en: "Exclusive resources for ICF members. What you can see depends on your membership type.", es: "Recursos exclusivos para miembros de la ICF. Lo que ves depende de tu tipo de membresía.", ru: "Эксклюзивные материалы для членов ICF. Доступ зависит от вида членства.", zh: "ICF会员专属资源。可查看的内容取决于你的会员类型。" },
+        [], { access: "members" }),
+      P("archive",
+        { en: "Resources & archive", es: "Recursos y archivo", ru: "Материалы и архив", zh: "资源与存档" },
+        { en: "Earlier resources, including the 2020–2021 COVID-19 collection.", es: "Recursos anteriores, incluida la colección sobre COVID-19 de 2020–2021.", ru: "Прежние материалы, включая подборку о COVID-19 за 2020–2021 годы.", zh: "过往资源，包括2020–2021年新冠疫情资料合集。" },
+        ["/camp-resources/", "/camp-resources/covid-19-index-resources/", "/covid-19-resources-sharing/", "/campcares/", "/camp-cares-camp-matters/"]),
     ],
   },
   {
@@ -180,15 +246,11 @@ export const siteMap: SiteSection[] = [
         { en: "Press room", es: "Sala de prensa", ru: "Пресс-центр", zh: "新闻中心" },
         { en: "Resources for journalists and partners.", es: "Recursos para periodistas y aliados.", ru: "Материалы для журналистов и партнёров.", zh: "面向记者和合作伙伴的资料。" },
         ["/press-room/"]),
-      P("archive",
-        { en: "Resources & archive", es: "Recursos y archivo", ru: "Материалы и архив", zh: "资源与存档" },
-        { en: "Earlier resources, including the 2020–2021 COVID-19 collection.", es: "Recursos anteriores, incluida la colección sobre COVID-19 de 2020–2021.", ru: "Прежние материалы, включая подборку о COVID-19 за 2020–2021 годы.", zh: "过往资源，包括2020–2021年新冠疫情资料合集。" },
-        ["/camp-resources/", "/camp-resources/covid-19-index-resources/", "/covid-19-resources-sharing/", "/campcares/", "/camp-cares-camp-matters/"]),
     ],
   },
   {
     slug: "contact",
-    inNav: true,
+    inNav: false,
     title: { en: "Contact", es: "Contacto", ru: "Контакты", zh: "联系我们" },
     summary: {
       en: "Questions about ICF, membership or events? We're happy to help, in your language if needed.",

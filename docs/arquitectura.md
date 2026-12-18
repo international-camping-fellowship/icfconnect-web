@@ -43,6 +43,7 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
 - `src/app/[lang]/dictionaries/*.json`: textos fijos de la interfaz y de la portada.
 - `src/components/`: encabezado, pie, selector de idioma, aviso de contenido en migración, etc.
 - `src/content/sample-news.ts`: noticias de muestra (temporal, hasta tener el CMS).
+- Páginas propias: `src/app/[lang]/find-a-camp/` (buscador) y `src/app/[lang]/sign-in/` (acceso).
 - Estos textos viven en el código mientras se elige el CMS; luego el contenido editorial pasará al CMS.
 
 ## Herramientas de apoyo
@@ -58,21 +59,32 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
 - Los textos fijos de la interfaz están en `src/app/[lang]/dictionaries/`.
 - El contenido editorial vivirá en el CMS, con una versión por idioma.
 
-## Acceso para miembros
+## Acceso a zonas privadas
 
-No hay cuentas ni contraseñas. El acceso funciona así:
+No hay cuentas ni contraseñas, ni un "área de miembros" aparte: cada sección tiene su parte pública y, si aplica,
+una zona privada (ver `mapa-del-sitio.md`). El acceso funciona así:
 
-1. La persona escribe su correo en "Área de miembros".
-2. El sistema busca ese correo en la base de miembros:
-   - **No es miembro** → se le dice que no tiene acceso y se le invita a hacerse miembro.
-   - **Es miembro** → se le envía un código de 6 dígitos al correo (Supabase Auth, "email OTP").
-3. Con el código entra. Su sesión dura un tiempo y luego se le vuelve a pedir el código.
-4. Lo que puede ver depende de su **tipo de membresía** (niveles de acceso).
+1. La persona da clic en **Acceso** y escribe su correo.
+2. El sistema busca ese correo en la base de datos y averigua a qué grupos pertenece:
+   - **Miembro** (y de qué tipo: afiliado, individual, campamento, asociación, empresa, premium)
+   - **Alumni del ICDC** (registrado como participante de un ICDC terminado)
+   - **Representante de asociación** (registrado por una asociación miembro)
+3. Si no pertenece a ningún grupo → se le dice que no tiene acceso y se le invita a hacerse miembro.
+4. Si pertenece a alguno → se le envía un código de 6 dígitos (Supabase Auth, "email OTP") y con eso entra.
+5. Cada página privada declara qué grupo la puede ver (`access` en `src/content/site-map.ts`); dentro de la
+   Biblioteca para miembros, cada recurso puede pedir además un tipo de membresía ("profundidades" de acceso).
 
-Esto además confirma que el correo registrado del miembro funciona.
+Esto además confirma que el correo registrado funciona.
 
 Nota: responder "no eres miembro" permite saber si un correo está en la base. Para la ICF es aceptable; está documentado
-por si en el futuro se quiere un mensaje neutro ("si eres miembro, te llegará un código").
+por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará un código").
+
+## Formularios
+
+Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)
+guardan sus respuestas en la base de datos y alimentan las páginas que se actualizan solas. Mientras Google Sheets siga siendo
+la fuente de verdad de la membresía, el formulario de membresía escribirá también en la hoja (o la hoja se sincronizará),
+para que los Apps Script de recordatorios y certificados sigan funcionando.
 
 ## Datos de membresía: plan por etapas
 

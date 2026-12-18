@@ -1,6 +1,6 @@
 # Mapa del sitio nuevo
 
-Propuesta del 18 de diciembre de 2026, basada en el [inventario](inventario.md) del sitio actual.
+Propuesta del 18 de diciembre de 2026 (ajustada el mismo día con los comentarios de la ICF), basada en el [inventario](inventario.md) del sitio actual.
 **Pendiente: aprobación del comité.**
 
 El mapa vive en el código en `src/content/site-map.ts`: ahí están el menú, los títulos en los 4 idiomas y qué páginas del
@@ -9,28 +9,51 @@ sitio viejo se juntan en cada página nueva. Cambiar el menú = cambiar ese arch
 ## Idea general
 
 El sitio actual tiene 106 páginas en una estructura que creció con los años. La propuesta las ordena en
-**5 secciones en el menú** más el **Área de miembros**:
+**6 secciones en el menú**, más **Contacto** (arriba, junto a los idiomas) y el botón **Acceso**:
 
 | Menú | Páginas | Qué junta del sitio actual |
 |---|---|---|
 | **Sobre la ICF** | Quiénes somos · Historia y la mariposa · Consejo y gobierno · Voluntariado · Informe anual · Para madres y padres | About ICF, History, Governance, Board 2026–2029, Volunteers, Annual Report, Parents |
-| **Programas** | Congreso Internacional (ICC) · Curso de Directores (ICDC) · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y todas sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
-| **Membresía** | Tipos y cómo unirte · Red de asociaciones · Empresas afiliadas · Patrocinadores Premium | Membership, How to join, formulario de solicitud, Association Network, Business Affiliates, Premium Supporter |
-| **Noticias y medios** | Últimas noticias · Boletín · Comparte tu historia · Fotos · Videos · Sala de prensa · Recursos y archivo | News (244 entradas), E-Newsletter, Your Stories, ICF Media, Press Room, Resources y el material de COVID-19 |
-| **Contacto** | — | Contact Us |
-| **Área de miembros** (botón) | Acceso con correo + código | Nuevo |
+| **Programas** | Congreso (ICC) · Curso de Directores (ICDC) · **Inscripción al ICDC** 📝 · **Comunidad de alumni del ICDC** 🔒 · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
+| **Membresía** | Tipos y cómo unirte 📝 · Red de asociaciones · **Zona de representantes de asociaciones** 🔒📝 · Empresas afiliadas · Patrocinadores Premium 📝 | Membership, How to join, solicitud, Association Network, Business Affiliates, Premium Supporter |
+| **Encuentra un campamento** | Buscador de campamentos miembros por país | Nuevo |
+| **Biblioteca** | Biblioteca abierta · **Biblioteca para miembros** 🔒 · Recursos y archivo | Camp Resources, Research, episodios de ICF Academy, material de COVID-19 |
+| **Noticias y medios** | Últimas noticias · Boletín · Comparte tu historia · Fotos · Videos · Sala de prensa | News (244 entradas), E-Newsletter, Your Stories, ICF Media, Press Room |
 
-En el pie de página: Aviso de privacidad y Términos de uso.
+🔒 = zona privada · 📝 = formulario conectado a la base de datos
+
+En el pie de página: Contacto, Aviso de privacidad, Términos de uso y el aviso de marca del logo.
 
 El detalle completo (qué URL vieja va a cada página nueva) está en `src/content/site-map.ts` y en `inventario/contenido.csv`.
+
+## Zonas privadas
+
+No hay un "área de miembros" separada: las zonas privadas viven dentro de cada sección, junto a su parte pública.
+Se entra desde el botón **Acceso** con el correo registrado y un código de un solo uso (sin contraseñas).
+
+| Zona | Quién entra | Dónde |
+|---|---|---|
+| Biblioteca para miembros | Miembros de la ICF; lo que ve cada quien depende de su tipo de membresía | Biblioteca |
+| Comunidad de alumni del ICDC | Personas que tomaron el ICDC | Programas |
+| Zona de representantes de asociaciones | Representantes de asociaciones nacionales o regionales | Membresía |
+
+## Formularios conectados a la base de datos
+
+| Formulario | Alimenta |
+|---|---|
+| Solicitud y renovación de membresía | Base de miembros (hoy Google Sheets; después Supabase) |
+| Inscripción al ICDC | Registro de participantes; al terminar el curso, pasan a ser alumni con acceso a la comunidad |
+| Registro de asociaciones y representantes | Red de asociaciones (directorio público) y acceso a la zona de representantes |
+| Solicitud de Patrocinador Premium | Base de miembros |
 
 ## Páginas que se actualizarán solas
 
 Marcadas en el sitio con "Se actualiza sola con la base de miembros":
 
-- **Red de asociaciones**: lista de asociaciones miembro, a partir de la base de membresías.
+- **Encuentra un campamento**: los campamentos miembros, por país (aparecer en el directorio es un beneficio de la membresía de campamento).
+- **Red de asociaciones**: lista de asociaciones miembro.
 - **Empresas afiliadas** y **Patrocinadores Premium**: perfiles a partir de la base de membresías.
-- **Premios**: lista de premiados por año, a partir de una tabla de premios.
+- **Premios**: lista de premiados por año.
 
 ## Direcciones (URLs)
 
@@ -46,7 +69,7 @@ donde está ese contenido hoy. Así el comité puede revisar la estructura sin e
 
 ## Preguntas para el comité
 
-1. ¿Los nombres de las 5 secciones del menú son claros?
+1. ¿Los nombres de las 6 secciones del menú son claros?
 2. ¿Falta alguna página importante o sobra alguna?
 3. ¿"Para madres y padres" va en "Sobre la ICF" o merece estar en otro lugar?
 4. ¿Queremos el calendario de eventos como página propia? (Hoy existe pero está vacío.)
