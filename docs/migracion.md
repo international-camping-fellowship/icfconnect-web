@@ -7,7 +7,7 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 
 | Contenido | Cantidad | Estado |
 |---|---|---|
-| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ⏳ falta la llave de escritura de Sanity para subirlas |
+| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido (52) · ⏳ falta la llave de escritura de Sanity para subirlas |
 | Noticias "archivar" / "revisar" | 10 | Esperan la decisión del comité |
 | Páginas | 87 "migrar" | ⏳ Después de las noticias: se agrupan según `src/content/site-map.ts` (`oldUrls`) |
 
@@ -25,16 +25,21 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 Una llave de Sanity con permiso de escritura, guardada en el entorno de Claude (nunca en el chat ni en el repositorio):
 1. sanity.io/manage → **ICF Connect** → **API** → **Tokens** → **Add API token**. Nombre: `migracion-claude`;
    permisos: **Editor**. Copiar la llave.
-2. En la sesión de Claude: menú del entorno en la barra de título → **Edit** → **Network secrets** (o "API credentials"):
-   host `8z5zhs0u.api.sanity.io`, encabezado `Authorization`, valor `Bearer ` seguido de la llave.
-   (Si no aparece esa sección: variable de entorno `SANITY_WRITE_TOKEN` con la llave.)
+2. En Claude: arriba de la conversación, clic en el nombre del entorno (**icfconnect-web**, con icono de nube) →
+   **Edit** → **Environment variables** → agregar la línea `SANITY_WRITE_TOKEN=` seguida de la llave (sin comillas).
+   (También sirve **Network secrets**: host `8z5zhs0u.api.sanity.io`, encabezado `Authorization`, valor `Bearer ` + llave.)
 3. Abrir una **sesión nueva** en ese entorno (la llave se carga al iniciar).
 4. Al terminar la migración, **borrar la llave** en sanity.io/manage → API → Tokens.
 
 ## Para Claude: pasos
 
 Script: `scripts/migrar-noticias.ts` (Node ≥ 22, corre TypeScript directo). En la sesión: `export NODE_USE_ENV_PROXY=1
-NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`. Trabaja en el scratchpad, no en el repositorio (los datos no se suben a git).
+NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`.
+
+**Dónde están los datos:** la rama `migracion-traducciones` (carpeta `migracion/`, ver su `LEEME.md`) guarda las noticias
+convertidas, los textos y las traducciones ya hechas, para que no se pierdan entre sesiones. Nunca se une a `main`; se borra
+al terminar. Trabaja con `git worktree add ../mig migracion-traducciones` y usa `../mig/migracion` como `DIR`.
+**No corras `--preparar` sobre esa carpeta** (sobrescribe arreglos hechos a mano, p. ej. `post-wp-10347`).
 
 1. `node scripts/migrar-noticias.ts --preparar DIR` → `DIR/noticias/<_id>.json` (documento en inglés) y
    `DIR/textos/<_id>.json` (lista `[{id, text, xml?}]` a traducir; IDs `post-wp-<id de WordPress>`).
@@ -44,7 +49,12 @@ NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`. Trabaja en el scratchpad, no en e
    - No traducir nombres de personas, campamentos, organizaciones ni siglas (ICF, ICDC, ICC, ACA…). "camp" = campamento / лагерь / 营地.
    - Español latinoamericano neutro, de "tú"; chino simplificado. Tono cálido y profesional; no agregar ni quitar nada.
    - Revisar que estén todos los IDs. Si se pierde una etiqueta, el texto no se pierde (va completo al primer trozo).
-   - Trabajar por lotes (p. ej., 5 noticias por subagente), empezando por las más recientes.
+   - Trabajar por lotes (≈30,000 caracteres por subagente), empezando por las más recientes. Cada subagente usa
+     **su propia carpeta** para sus scripts (si comparten una, se pisan los archivos).
+   - Glosario ya usado: Torchbearer = Portador(es) de la Antorcha / факелоносец / 火炬手; "Board" se deja "Board" en es;
+     Thaiwoo = 太舞 en zh. Nombres de personas: en ru y zh se dejan en letras latinas salvo que el original ya sea ruso o chino.
+   - Revisar con `python3 migracion/check_tr.py migracion <ids>`, guardar dudas en `migracion/notas-revision.md` y
+     hacer commit y push a la rama al terminar cada año.
 3. `node scripts/migrar-noticias.ts --subir DIR [--solo 15121,15100]` → sube imágenes (las recuerda en
    `DIR/imagenes-subidas.json` para no repetirlas) y crea o reemplaza cada noticia con sus idiomas. Es seguro repetirlo.
 4. Revisar en el staging (`/es/news/latest`) y marcar avances en `docs/plan.md`.

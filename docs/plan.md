@@ -45,6 +45,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
 - [ ] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
 - [ ] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
+  - [x] 2026: 52 noticias traducidas y revisadas (rama `migracion-traducciones`); falta subirlas
+  - [ ] 2025 y anteriores: 182 noticias
+- [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
+- [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress
 - [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
 - [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
