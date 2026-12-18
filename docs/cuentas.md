@@ -9,7 +9,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 |---|---|---|---|---|
 | GitHub | Código del sitio (repositorio **público**) | Organización `international-camping-fellowship` | 2 owners | ✅ Creada |
 | App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
-| Vercel | Hosting y staging (plan Hobby, gratis) | Cuenta "ICF Connect", correo de la ICF | 1 (Hobby no permite más) | ✅ Creada; falta importar el repositorio |
+| Vercel | Hosting y staging (plan Hobby, gratis) | Cuenta "ICF Connect", correo de la ICF | 1 (Hobby no permite más) | ✅ Proyecto `icfconnect-web` publicado en https://icfconnect-web.vercel.app |
 | Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
 | CMS | Edición de contenido | — | — | ⏳ Por decidir |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |

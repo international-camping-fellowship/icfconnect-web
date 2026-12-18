@@ -4,18 +4,18 @@
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
-## Etapa 1: Cimientos ← *estamos aquí*
+## Etapa 1: Cimientos ✅
 - [x] Organización de GitHub `international-camping-fellowship`
 - [x] Repositorio `icfconnect-web`
 - [x] Base del sitio (Next.js) con los 4 idiomas y una página temporal
 - [x] Documentación inicial
 - [x] Staging oculto a buscadores (solo producción se deja indexar; ver `arquitectura.md`)
 - [x] Cuenta de Vercel (plan Hobby, gratis) con correo de la ICF
-- [ ] Hacer público el repositorio (el plan gratuito de Vercel no acepta repositorios privados de organizaciones)
-- [ ] Importar el repositorio en Vercel
-- [ ] Staging visible en una dirección de Vercel (`….vercel.app`) para que el comité lo revise
+- [x] Hacer público el repositorio (el plan gratuito de Vercel no acepta repositorios privados de organizaciones)
+- [x] Importar el repositorio en Vercel
+- [x] Staging visible en https://icfconnect-web.vercel.app (revisado en los 4 idiomas, también sin sesión iniciada)
 
-## Etapa 2: Inventario del sitio actual
+## Etapa 2: Inventario del sitio actual ← *estamos aquí*
 - [ ] Exportar el WordPress: contenido (Herramientas → Exportar) y biblioteca de medios
 - [ ] Lista de todas las páginas y entradas: qué se queda, qué se fusiona, qué se archiva
 - [ ] Lista de URLs actuales (para las redirecciones)

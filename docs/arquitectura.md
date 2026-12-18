@@ -6,7 +6,7 @@
 |---|---|---|
 | Sitio web | **Next.js** (React), en este repositorio | Funcionando (página temporal) |
 | Idiomas | Rutas por idioma: `/en`, `/es`, `/ru`, `/zh` | Funcionando |
-| Hosting + staging | **Vercel** (plan Hobby, gratuito) mientras se construye; cada cambio genera un enlace de vista previa | En configuración |
+| Hosting + staging | **Vercel** (plan Hobby, gratuito) mientras se construye; staging en https://icfconnect-web.vercel.app | Funcionando |
 | Contenido editorial | CMS con soporte de varios idiomas | Por decidir (etapa 3) |
 | Miembros, accesos y datos | **Supabase** (base de datos y acceso por código de correo) | Por crear (etapa 5) |
 | Membresías hoy | Google Sheets + Apps Script + Stripe / PayPal | Se mantiene por ahora |
