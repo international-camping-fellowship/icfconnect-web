@@ -53,8 +53,11 @@ Están definidos en `src/app/globals.css`.
   mayúsculas, hecho con la T y la M de la propia tipografía del logo. No se agrega aparte en el código.
 - **Guía de marca 2026** ("brand identity guidelines", revised edition): la guía de 2011 con ™ en todos los logos correctos y
   4 páginas nuevas: propiedad de la marca, quién puede usar el logo (solo miembros activos de Camp, Association, Individual
-  y Business Affiliates; los Affiliates gratuitos no), frases permitidas ("Member of ICF") y prohibidas ("Accredited by"),
-  y condiciones de uso. Pendiente de aprobación del Board.
+  y Business Affiliates, más Member Emeritus y Premium Supporters, que son membresías de por vida y no vencen; los
+  Affiliates gratuitos no), frases permitidas ("Member of ICF") y prohibidas ("Accredited by") salvo confirmación
+  específica por escrito de la ICF, y uso según el tipo de membresía ("Usage by membership type").
+  La página de introducción se titula "Our brand identity" (antes "The new approach").
+  Cambios del Board aplicados el 19-dic-2026; falta la aprobación final.
   Existe en un solo PDF con índice y las 4 versiones (EN, ES, RU, ZH; en caso de diferencias prevalece el inglés).
   Las versiones ES/RU/ZH usan la tipografía Bitter en lugar de Caecilia y les falta revisión de hablantes nativos (ru, zh).
   Los logos con ™ también se entregaron en vectores (PDF editable en Illustrator y EPS, en CMYK). El PDF y el paquete de logos se entregan a los miembros desde
