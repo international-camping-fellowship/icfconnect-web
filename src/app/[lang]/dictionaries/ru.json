@@ -72,7 +72,9 @@
     "inProgressTitle": "Эта страница обновляется",
     "inProgressBody": "Мы переносим этот материал на новый сайт. Пока его можно найти на текущем сайте icfconnect.net (на английском):",
     "autoBadge": "Обновляется автоматически из базы членов",
-    "inThisSection": "В этом разделе"
+    "inThisSection": "В этом разделе",
+    "notTranslated": "This page is not available in English yet; it is shown in its original language.",
+    "notTranslatedTo": "Эта страница ещё не переведена на русский; она показана на английском."
   },
   "footer": {
     "about": "Всемирное содружество специалистов лагерей, основанное в 1987 году.",

@@ -16,7 +16,7 @@ import { join } from "node:path";
 import { JSDOM } from "jsdom";
 import { buildPlan, applyTranslations, LANGUAGES, type Lang } from "../src/sanity/translate/segments.ts";
 
-const WP = "https://www.icfconnect.net/wp-json/wp/v2";
+export const WP = "https://www.icfconnect.net/wp-json/wp/v2";
 const PROJECT = "8z5zhs0u";
 const DATASET = "production";
 const API = `https://${PROJECT}.api.sanity.io/v2026-12-01`;
@@ -41,7 +41,7 @@ const CATEGORIES: Record<string, string> = {
 };
 
 type Span = { _type: "span"; _key: string; text: string; marks: string[] };
-type Block =
+export type Block =
   | { _type: "block"; _key: string; style: string; markDefs: { _key: string; _type: "link"; href: string }[]; children: Span[]; listItem?: string; level?: number }
   | { _type: "image"; _key: string; alt?: string; _wpSrc?: string; asset?: { _type: "reference"; _ref: string } };
 
@@ -50,9 +50,9 @@ const args = process.argv.slice(2);
 const opt = (name: string) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
 let keyCounter = 0;
 const key = () => (keyCounter++).toString(36).padStart(6, "k");
-const decode = (html: string) => new JSDOM(`<p>${html}</p>`).window.document.body.textContent?.trim() ?? "";
+export const decode = (html: string) => new JSDOM(`<p>${html}</p>`).window.document.body.textContent?.trim() ?? "";
 
-async function getJson(url: string, tries = 4): Promise<unknown> {
+export async function getJson(url: string, tries = 4): Promise<unknown> {
   for (let i = 1; ; i++) {
     try {
       const res = await fetch(url, { headers: { "User-Agent": "icfconnect-migration" } });
@@ -69,7 +69,7 @@ async function getJson(url: string, tries = 4): Promise<unknown> {
 const BLOCK_TAGS = new Set(["P", "H1", "H2", "H3", "H4", "H5", "H6", "BLOCKQUOTE", "UL", "OL", "FIGURE", "DIV", "SECTION", "ARTICLE", "TABLE", "PRE", "HR", "IFRAME", "IMG", "FIGCAPTION", "CENTER", "HEADER", "FOOTER", "ASIDE", "TBODY", "THEAD", "TR", "DL", "DT", "DD", "VIDEO"]);
 export const report = { unknownTags: new Map<string, number>(), shortcodes: 0, iframes: 0, images: 0 };
 
-function htmlToBlocks(html: string): Block[] {
+export function htmlToBlocks(html: string): Block[] {
   const doc = new JSDOM(`<body>${html}</body>`).window.document;
   const blocks: Block[] = [];
 
@@ -117,6 +117,7 @@ function htmlToBlocks(html: string): Block[] {
       const last = merged[merged.length - 1];
       if (last && last.marks.join() === s.marks.join()) last.text += s.text; else merged.push({ ...s });
     }
+    merged.forEach((s) => { s.text = s.text.replace(/ {2,}/g, " "); });
     if (merged.length) {
       merged[0].text = merged[0].text.replace(/^[ \n]+/, "");
       merged[merged.length - 1].text = merged[merged.length - 1].text.replace(/[ \n]+$/, "");
@@ -186,6 +187,8 @@ function htmlToBlocks(html: string): Block[] {
       else if (tag === "TR") {
         const b = newText("normal");
         Array.from(el.children).forEach((cell, i) => {
+          // Los párrafos dentro de una celda se vuelven texto en línea, para que cada fila quede en un solo renglón.
+          cell.querySelectorAll("p, div, h1, h2, h3, h4, h5, h6").forEach((inner) => inner.replaceWith(...Array.from(inner.childNodes), " "));
           if (i > 0) b.children.push({ _type: "span", _key: key(), text: " · ", marks: [] });
           inline(cell, b, []);
         });
@@ -286,7 +289,7 @@ async function sanity(path: string, init: RequestInit = {}) {
   return res.json();
 }
 
-async function subir(dir: string) {
+export async function subir(dir: string, folder = "noticias") {
   const cachePath = join(dir, "imagenes-subidas.json");
   const uploaded: Record<string, string> = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
 
@@ -312,11 +315,11 @@ async function subir(dir: string) {
     return uploaded[src];
   }
 
-  const solo = opt("--solo")?.split(",").map((s) => `post-wp-${s}`);
-  const files = readdirSync(join(dir, "noticias")).filter((f) => !solo || solo.includes(f.replace(".json", "")));
+  const solo = opt("--solo")?.split(",").flatMap((s) => [s, `post-wp-${s}`]);
+  const files = readdirSync(join(dir, folder)).filter((f) => !solo || solo.includes(f.replace(".json", "")));
   let done = 0;
   for (const file of files) {
-    const doc = JSON.parse(readFileSync(join(dir, "noticias", file), "utf8"));
+    const doc = JSON.parse(readFileSync(join(dir, folder, file), "utf8"));
 
     // Traducciones
     const plan = buildPlan(doc);
@@ -354,12 +357,15 @@ async function subir(dir: string) {
       body: JSON.stringify({ mutations: [{ createOrReplace: doc }] }),
     });
     done++;
-    console.log(`✓ ${done}/${files.length} ${doc.slug.current} (${doc.title.map((t: { language: string }) => t.language).join(", ")})`);
+    console.log(`✓ ${done}/${files.length} ${doc.slug?.current ?? doc.path} (${doc.title.map((t: { language: string }) => t.language).join(", ")})`);
   }
 }
 
-const prep = opt("--preparar");
-const up = opt("--subir");
-if (prep) await preparar(prep);
-else if (up) await subir(up);
-else console.log("Uso: node scripts/migrar-noticias.ts --preparar DIR | --subir DIR  (ver docs/migracion.md)");
+// Solo corre si se llama directamente (scripts/migrar-paginas.ts reutiliza estas funciones).
+if (process.argv[1]?.endsWith("migrar-noticias.ts")) {
+  const prep = opt("--preparar");
+  const up = opt("--subir");
+  if (prep) await preparar(prep);
+  else if (up) await subir(up);
+  else console.log("Uso: node scripts/migrar-noticias.ts --preparar DIR | --subir DIR  (ver docs/migracion.md)");
+}

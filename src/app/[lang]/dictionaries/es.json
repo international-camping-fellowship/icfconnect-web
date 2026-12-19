@@ -72,7 +72,9 @@
     "inProgressTitle": "Esta página se está renovando",
     "inProgressBody": "Estamos pasando este contenido al sitio nuevo. Mientras tanto, puedes encontrarlo en el sitio actual icfconnect.net (en inglés):",
     "autoBadge": "Se actualiza sola con la base de miembros",
-    "inThisSection": "En esta sección"
+    "inThisSection": "En esta sección",
+    "notTranslated": "This page is not available in English yet; it is shown in its original language.",
+    "notTranslatedTo": "Esta página todavía no está traducida al español; se muestra en inglés."
   },
   "footer": {
     "about": "Una comunidad mundial de profesionales de campamentos, fundada en 1987.",

@@ -72,7 +72,9 @@
     "inProgressTitle": "本页面正在重建",
     "inProgressBody": "我们正在将这些内容迁移到新网站。在此期间，你可以在现有网站 icfconnect.net 上找到它们（英文）：",
     "autoBadge": "根据会员数据库自动更新",
-    "inThisSection": "本栏目内容"
+    "inThisSection": "本栏目内容",
+    "notTranslated": "This page is not available in English yet; it is shown in its original language.",
+    "notTranslatedTo": "本页尚未翻译成中文，暂以英文显示。"
   },
   "footer": {
     "about": "成立于1987年的全球营地专业人士联谊组织。",

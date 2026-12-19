@@ -72,7 +72,9 @@
     "inProgressTitle": "This page is being rebuilt",
     "inProgressBody": "We are moving this content to the new site. Meanwhile, you can find it on the current icfconnect.net:",
     "autoBadge": "Updates automatically from the members database",
-    "inThisSection": "In this section"
+    "inThisSection": "In this section",
+    "notTranslated": "This page is not available in English yet; it is shown in its original language.",
+    "notTranslatedTo": "This page is not available in English yet; it is shown in its original language."
   },
   "footer": {
     "about": "A worldwide fellowship of camp professionals, founded in 1987.",

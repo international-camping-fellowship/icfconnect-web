@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { siteMap, findSection } from "@/content/site-map";
 import PageHero from "@/components/PageHero";
-import OldContentNotice from "@/components/OldContentNotice";
+import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import { getDictionary, getLocale } from "../dictionaries";
 
@@ -49,9 +49,7 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
             </div>
           </>
         ) : (
-          <div className="max-w-3xl">
-            <OldContentNotice dict={dict} oldUrls={section.oldUrls} />
-          </div>
+          <CmsContent path={section.slug} oldUrls={section.oldUrls} locale={locale} dict={dict} />
         )}
       </div>
     </>

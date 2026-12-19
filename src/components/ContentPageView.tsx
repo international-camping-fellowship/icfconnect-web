@@ -3,13 +3,13 @@ import type { Locale } from "@/i18n/config";
 import type { SiteSection, SitePage } from "@/content/site-map";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import PageHero from "@/components/PageHero";
-import OldContentNotice from "@/components/OldContentNotice";
+import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import AccessNotice from "@/components/AccessNotice";
 import { LockIcon } from "@/components/Icons";
 
 // Página de contenido del mapa del sitio: encabezado, contenido y menú lateral de la sección.
-// Si recibe `children` (p. ej. la lista de noticias), los muestra en lugar del aviso "se está renovando".
+// El contenido viene del panel (Páginas); si recibe `children` (p. ej. la lista de noticias), los muestra en su lugar.
 export default function ContentPageView({
   section, page, locale, dict, children,
 }: { section: SiteSection; page: SitePage; locale: Locale; dict: Dictionary; children?: React.ReactNode }) {
@@ -28,7 +28,7 @@ export default function ContentPageView({
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-6">
           {page.access && <AccessNotice access={page.access} locale={locale} dict={dict} />}
-          {children ?? <div className="max-w-3xl"><OldContentNotice dict={dict} oldUrls={page.oldUrls} /></div>}
+          {children ?? <CmsContent path={`${section.slug}/${page.slug}`} oldUrls={page.oldUrls} locale={locale} dict={dict} />}
         </div>
         <aside>
           <p className="text-sm font-semibold uppercase tracking-wider text-forest-600">{dict.page.inThisSection}</p>

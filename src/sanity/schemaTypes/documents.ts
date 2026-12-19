@@ -19,6 +19,7 @@ export const page = defineType({
     defineField({ name: "heroImage", title: "Main photo / Foto principal", type: "image", options: { hotspot: true } }),
     defineField({ name: "summary", title: "Summary / Resumen", type: "internationalizedArrayText" }),
     defineField({ name: "body", title: "Content / Contenido", type: "internationalizedArrayBlockContent" }),
+    defineField({ name: "oldUrls", title: "Old addresses on icfconnect.net (for redirects)", type: "array", of: [{ type: "string" }], readOnly: true }),
   ],
   preview: { select: { title: "title.0.value", subtitle: "path", media: "heroImage" } },
 });
