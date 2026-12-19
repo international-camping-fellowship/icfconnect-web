@@ -47,11 +47,13 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
   - [x] 2026: 52 noticias traducidas, revisadas y subidas al panel (se ven en el staging)
   - [x] 2025 y anteriores: 182 noticias traducidas, revisadas y subidas (dudas para revisión nativa en `migracion/notas-revision.md` de la rama `migracion-traducciones`)
-- [ ] Revisión nativa de ru y zh de las noticias (ver `notas-revision.md`)
 - [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
 - [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress (dos banners eran PDF y no se pasaron como imagen: `2025/04/Mongolia-national-meeting-banner.pdf` y `2025/12/camp-caucus-banner.pdf`)
 - [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
-- [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
+- [x] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción (25 páginas nuevas, `scripts/migrar-paginas.ts`)
+- [ ] Decidir dónde van: eventos (`/events/...`) y las introducciones de Programas y Membresía (ver `migracion.md`)
+- [ ] Decidir cómo nombrar a Taiwán en chino en la lista de Premios (ver `migracion.md`)
+- [ ] Recortar o revisar las páginas largas (Premios, Congreso, Academy): hoy juntan todo lo que había en el sitio viejo
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
   - [x] Recibidas en `icf-fotos` (privado) y revisadas: 79 elegidas y optimizadas (59 para rotar), ver `galeria/LEEME.md` en ese repositorio
   - [x] Subidas al panel como fotos aprobadas (`scripts/subir-galeria.ts`), sin logos de campamentos

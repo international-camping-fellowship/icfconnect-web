@@ -117,6 +117,12 @@ Reparto de datos:
 - **Sanity:** contenido público y editorial (páginas, noticias, Biblioteca, galería).
 - **Supabase:** datos de personas (miembros, accesos, inscripciones ICDC, representantes, fichas del directorio).
 
+Páginas del mapa del sitio: el texto vive en Sanity (tipo "Pages / Páginas"), y su campo "Dónde va" (`path`) es la dirección
+del mapa (`about/history`, o `contact` para secciones sin subpáginas). `src/components/CmsContent.tsx` lo busca
+(`src/sanity/pages.ts`, caché de 60 s); si no hay contenido, muestra el aviso "se está renovando" con enlaces al sitio viejo.
+Título y resumen siguen saliendo de `src/content/site-map.ts`, porque también arman el menú. Noticias y páginas usan el mismo
+`src/components/RichText.tsx`, que muestra tres o más fotos seguidas en cuadrícula.
+
 ## Galería de la comunidad
 
 - Los miembros suben fotos desde "Sube tus fotos" (zona privada) con etiquetas, país y crédito, y confirman que tienen

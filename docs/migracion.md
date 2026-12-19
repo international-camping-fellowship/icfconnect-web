@@ -9,7 +9,7 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 |---|---|---|
 | Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ Las 234 traducidas a es/ru/zh y subidas a Sanity (19 dic 2026) |
 | Noticias "archivar" / "revisar" | 10 | Esperan la decisión del comité |
-| Páginas | 87 "migrar" | ⏳ Después de las noticias: se agrupan según `src/content/site-map.ts` (`oldUrls`) |
+| Páginas | 87 "migrar" | ✅ Juntadas en 25 páginas nuevas, traducidas a es/ru/zh y subidas (19 dic 2026). Pendiente: 6 sin lugar en el mapa (ver abajo) |
 
 ## Cómo se traduce
 
@@ -80,3 +80,19 @@ Tres noticias tenían el texto en dos idiomas en el mismo artículo y se separar
 - `post-wp-10347` (Uruguay) también se reestructuró a mano.
 
 Imágenes de WordPress dañadas o que en realidad eran PDF se omiten al subir (el script avisa con ⚠).
+
+## Páginas
+
+`scripts/migrar-paginas.ts` (`--preparar DIR` y `--subir DIR`, igual que las noticias) junta en cada página nueva las páginas
+viejas que el mapa del sitio le asigna (`oldUrls`, en ese orden; desde la segunda, cada una lleva su título como subtítulo).
+- Se quitan los formularios viejos (el sitio nuevo tendrá los suyos) y los "shortcodes" del editor viejo; los botones quedan como enlaces.
+- No se pasan los álbumes de fotos (`/icf-media/...`, los reemplaza la Galería) ni la lista vieja de noticias (`/news/`).
+- Las versiones en español, ruso y chino de "Camp Study Tours" que ya existían se usan tal cual en vez de traducir.
+- Congreso: se quitaron unas 100 etiquetas de fotos ("ICC2026 NOV 8 150"). Tres o más fotos seguidas se ven en cuadrícula.
+- Las dudas de traducción de las páginas están en `migracion/notas-revision-paginas.md` (rama `migracion-traducciones`).
+  Hay una decisión institucional pendiente: cómo nombrar a Taiwán en chino en la lista de Premios (se dejó como en el original).
+
+Sin lugar en el mapa del sitio (decidir con el comité): `/events/`, `/events/2024-2/` (eventos 2026), `/events/thankstocamp/`,
+`/homepage/` (la portada nueva ya la reemplaza), y las introducciones de `/icf-programs/` y `/membership/`
+(hoy esas secciones muestran tarjetas con el resumen de cada página).
+
