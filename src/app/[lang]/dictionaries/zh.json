@@ -102,7 +102,22 @@
     "send": "发送验证码",
     "unlocks": "你的邮箱可访问：",
     "notMember": "还不是会员？",
-    "join": "加入ICF"
+    "join": "加入ICF",
+    "sending": "正在发送…",
+    "codeSent": "我们已将 6 位验证码发送至",
+    "code": "邮件中的验证码",
+    "enter": "登录",
+    "otherEmail": "使用其他邮箱",
+    "resend": "重新发送验证码",
+    "signedInAs": "您已登录：",
+    "signOut": "退出",
+    "status": {
+      "unknown": "我们的记录中没有这个邮箱。请使用您注册时的邮箱，或",
+      "wait": "我们已向该邮箱发送了多个验证码。请检查收件箱（及垃圾邮件），或 15 分钟后再试。",
+      "error": "发送验证码时出错，请几分钟后再试。",
+      "bad-code": "验证码无效或已过期。请检查或重新获取。",
+      "invalid-email": "请输入有效的邮箱地址。"
+    }
   },
   "findCamp": {
     "countryLabel": "国家",
@@ -129,7 +144,40 @@
     "save": "保存更改",
     "zone": "更新你的资料和名录信息",
     "instant": "更改将立即发布。你需对信息的准确性负责。",
-    "disclaimer": "每个营地自行创建和更新其信息，并对其内容全权负责。列入本名录并不意味着International Camping Fellowship对该营地、其项目或信息承担任何责任。"
+    "disclaimer": "每个营地自行创建和更新其信息，并对其内容全权负责。列入本名录并不意味着International Camping Fellowship对该营地、其项目或信息承担任何责任。",
+    "loading": "加载中…",
+    "yourDetails": "您的信息",
+    "fullName": "姓名",
+    "email": "邮箱",
+    "emailNote": "如需更改邮箱，请写信至 membership@icfconnect.net。",
+    "phone": "电话",
+    "language": "首选语言",
+    "city": "城市",
+    "foundingYear": "成立年份",
+    "inDirectory": "会员有效期内，在“会员营地”中显示此信息",
+    "saving": "正在保存…",
+    "result": {
+      "saved": "已保存",
+      "invalid": "请检查填写内容（网址以 https:// 开头，年份在 1800 年至今之间）。",
+      "denied": "登录已过期，请重新登录。",
+      "error": "保存失败，请重试。"
+    },
+    "kinds": {
+      "camp": "营地",
+      "association": "协会",
+      "business": "企业会员",
+      "individual": "个人",
+      "affiliate": "Affiliate 会员"
+    },
+    "activeUntil": "有效期至",
+    "expiredOn": "已于以下日期过期：",
+    "renewSoon": "此会员资格已过期。即将支持在线续费；在此之前请写信至 membership@icfconnect.net。",
+    "contacts": "联系人",
+    "primary": "主要联系人",
+    "contactsNote": "即将支持在此更换会员代表。目前请写信至 membership@icfconnect.net。",
+    "yourAccess": "您的权限",
+    "noActive": "无有效会员资格",
+    "affiliateSince": "Affiliate 会员起始："
   },
   "news": {
     "empty": "暂无新闻。",
@@ -166,5 +214,50 @@
     "homeLead": "ICF会员分享的精彩瞬间——每次访问都有不同的照片。",
     "homeCta": "查看相册",
     "shareCta": "你是会员吗？分享你的照片"
+  },
+  "admin": {
+    "title": "会员管理面板",
+    "lead": "查询会员、联系人、续费和已发送邮件。",
+    "noPermission": "您的账户无权访问会员管理面板。",
+    "active": "有效",
+    "expiring30": "30 天内到期",
+    "totals": "共 {members} 个会员资格 · {people} 人 · {affiliates} 位 Affiliate",
+    "search": "搜索",
+    "searchHint": "名称、邮箱或联系人",
+    "searchButton": "搜索",
+    "kind": "类型",
+    "status": "状态",
+    "all": "全部",
+    "activeOnly": "有效",
+    "expiredOnly": "已过期",
+    "people": "人员",
+    "email": "邮箱",
+    "name": "名称",
+    "affiliate": "Affiliate 起始",
+    "memberships": "会员资格",
+    "expiry": "到期",
+    "start": "开始",
+    "primaryContact": "主要联系人",
+    "noResults": "无结果",
+    "previous": "上一页",
+    "next": "下一页",
+    "details": "详情",
+    "otherStatus": "其他 ICF 身份",
+    "inDirectory": "在名录中",
+    "doNotEmail": "勿发邮件",
+    "legacyRows": "旧表格中的行",
+    "periods": "会员期与付款",
+    "payment": "付款",
+    "emailsSent": "已发送邮件",
+    "audit": "操作记录"
+  },
+  "mail": {
+    "loginCode": {
+      "subject": "您的 ICF 登录验证码",
+      "hello": "您好",
+      "body": "请使用以下验证码登录 International Camping Fellowship 网站：",
+      "expires": "验证码 10 分钟内有效，且只能使用一次。",
+      "ignore": "如果您没有申请此验证码，请忽略本邮件。"
+    }
   }
 }

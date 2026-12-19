@@ -13,6 +13,7 @@ Qué hace con cada hoja:
   "Payment Status" queda como nota del pago; las columnas de recordatorios pasan al registro de correos enviados.
 - Affiliates → personas con estatus de Affiliate (gratis) desde su "Start Date".
 - Logs, Analytics y Milestones no se cargan: el sistema nuevo los calcula.
+- Los roles del panel (tabla roles) se conservan: se leen antes de borrar y se vuelven a poner.
 """
 import datetime, json, os, re, sys, unicodedata, urllib.request, uuid
 
@@ -120,7 +121,8 @@ def main():
                 idx[h] = i
         return idx, [(n + 2, r) for n, r in enumerate(rows[1:]) if any(c not in (None, "") for c in r)]
 
-    people, members, contacts, periods, payments, emails = {}, {}, set(), [], [], []
+    people, members, contacts, periods, payments, emails = {}, {}, {}, [], [], []
+    latest = {}  # member_id -> (vencimiento, person_id): el contacto del periodo más reciente queda como principal
     stats = {"sin_pais": set(), "sin_correo": 0}
 
     def person(email, name, c, row_ref):
@@ -165,7 +167,12 @@ def main():
 
         p = person(g(r, "Email"), g(r, "Contact Person"), c, f"Membership!{n}")
         if p:
-            contacts.add((m["id"], p["id"]))
+            contacts[(m["id"], p["id"])] = True
+            if str(g(r, "Do Not Email") or "").strip().upper() == "YES":
+                p["do_not_email"] = True
+            exp = day(g(r, "Expiry Date")) or ""
+            if m["id"] not in latest or exp >= latest[m["id"]][0]:
+                latest[m["id"]] = (exp, p["id"])
         else:
             stats["sin_correo"] += 1
 
@@ -201,17 +208,17 @@ def main():
             emails.append({"kind": f"expired_{count}", "ref": expiry, "member_id": m["id"], "to_email": to,
                            "sent_at": last.isoformat(), "subject": "(hoja vieja)"})
 
-    # Primer contacto de cada membresía = principal
-    seen, contact_rows = set(), []
-    for mid, pid in contacts:
-        contact_rows.append({"member_id": mid, "person_id": pid, "is_primary": mid not in seen})
-        seen.add(mid)
+    # El contacto del periodo que vence más tarde es el principal
+    contact_rows = [{"member_id": mid, "person_id": pid, "is_primary": latest.get(mid, (None, None))[1] == pid}
+                    for mid, pid in contacts]
 
     ix, rows = sheet("Affiliates")
     g = lambda r, c: r[ix[c]] if c in ix and ix[c] < len(r) else None
     for n, r in rows:
         c = country(g(r, "Country"))
         p = person(g(r, "Email"), g(r, "Full Name"), c, f"Affiliates!{n}")
+        if p and str(g(r, "Do Not Email") or "").strip().upper() == "YES":
+            p["do_not_email"] = True
         if p and str(g(r, "Status") or "").lower() == "active":
             p["affiliate_since"] = day(g(r, "Start Date")) or p["affiliate_since"]
 
@@ -221,6 +228,8 @@ def main():
         uniq[(e["member_id"], e["kind"], e["ref"])] = e
     emails = list(uniq.values())
 
+    # Los roles del panel (quién administra) no vienen de la hoja: se guardan y se vuelven a poner después de cargar.
+    saved_roles = sql("select p.email, p.full_name, r.role from roles r join people p on p.id = r.person_id")
     print("Borrando datos anteriores…")
     sql("truncate audit_log, email_log, documents, membership_periods, payments, member_contacts, contact_change_requests, "
         "association_reps, icdc_registrations, roles, members, people restart identity cascade")
@@ -233,6 +242,14 @@ def main():
     insert("membership_periods", periods)
     if emails:
         insert("email_log", emails)
+    for r in saved_roles:
+        e = r["email"].lower()
+        if e not in people:
+            people[e] = {"id": str(uuid.uuid4()), "email": e, "full_name": r["full_name"]}
+            insert("people", [{"id": people[e]["id"], "email": e, "full_name": r["full_name"]}])
+        sql(f"insert into roles (person_id, role) values ('{people[e]['id']}', '{r['role']}') on conflict do nothing")
+    if saved_roles:
+        print(f"  roles conservados: {len(saved_roles)}")
     sql("insert into audit_log (actor_label, action, details) values ('importación', 'import', "
         f"'{json.dumps({'archivo': os.path.basename(sys.argv[1]), 'personas': len(people), 'membresias': len(members), 'periodos': len(periods)})}')")
     print(f"Listo. Filas sin correo: {stats['sin_correo']}. Países sin código: {sorted(stats['sin_pais']) or 'ninguno'}")

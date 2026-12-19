@@ -1,0 +1,126 @@
+import Link from "next/link";
+import { Fragment, Suspense } from "react";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import PageHero from "@/components/PageHero";
+import type { Locale } from "@/i18n/config";
+import { countryName } from "@/lib/countries";
+import { memberDetail } from "@/lib/members/admin-queries";
+import { getDictionary, getLocale, type Dictionary } from "../../dictionaries";
+import { staffOnly } from "../guard";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return { title: (await getDictionary()).admin.title, robots: { index: false, follow: false } };
+}
+
+// Ficha de una membresía en el panel: datos, contactos, periodos y pagos, correos enviados y bitácora.
+export default async function AdminMemberPage({ searchParams }: PageProps<"/[lang]/admin/member">) {
+  const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
+  return (
+    <Suspense fallback={<div className="mx-auto w-full max-w-7xl px-6 py-14 text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+      <Detail locale={locale} dict={dict} id={searchParams.then((p) => String(p.id ?? ""))} />
+    </Suspense>
+  );
+}
+
+const fmt = (d: string | null | undefined, locale: Locale, time = false) =>
+  d ? new Intl.DateTimeFormat(locale, time ? { dateStyle: "medium", timeStyle: "short" } : { dateStyle: "medium", timeZone: "UTC" }).format(new Date(d)) : "—";
+
+function Box({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section className="rounded-2xl border border-forest-800/10 bg-white p-6">
+      <h2 className="font-serif text-xl text-forest-800">{title}</h2>
+      <div className="mt-4 text-sm">{children}</div>
+    </section>
+  );
+}
+
+async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; id: Promise<string> }) {
+  const access = await staffOnly(locale, dict);
+  if ("blocked" in access) return access.blocked;
+  const data = await memberDetail(await id);
+  if (!data) notFound();
+  const { member: m, periods, emails, audit } = data;
+  const t = dict.admin;
+  const a = dict.account;
+  const rows: [string, React.ReactNode][] = [
+    [t.kind, a.kinds[m.kind]],
+    [a.country, countryName(m.country, locale)],
+    [a.city, m.city ?? "—"],
+    [a.website, m.website ? <a href={m.website} className="text-forest-600 underline" rel="noreferrer" target="_blank">{m.website}</a> : "—"],
+    [a.phone, m.phone ?? "—"],
+    [a.foundingYear, m.founding_year ?? "—"],
+    [t.otherStatus, m.other_icf_status ?? "—"],
+    [t.inDirectory, m.in_directory ? "✓" : "—"],
+    [t.doNotEmail, m.do_not_email ? "✓" : "—"],
+    [a.description, m.description ?? "—"],
+    [t.legacyRows, m.legacy?.rows?.join(", ") ?? "—"],
+  ];
+
+  return (
+    <>
+      <PageHero
+        crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/admin`, label: t.title }, { href: `/${locale}/admin/member?id=${m.id}`, label: m.name }]}
+        title={m.name}
+        summary={`${a.kinds[m.kind]} · ${m.active ? `${a.activeUntil} ${fmt(m.expiry_date, locale)}` : `${a.expiredOn} ${fmt(m.expiry_date, locale)}`}`}
+      />
+      <div className="mx-auto grid w-full max-w-7xl gap-6 px-6 py-12 lg:grid-cols-2">
+        <Box title={t.details}>
+          <dl className="grid grid-cols-[160px_1fr] gap-x-4 gap-y-2">
+            {rows.map(([k, v]) => (<Fragment key={k}><dt className="text-ink/60">{k}</dt><dd className="whitespace-pre-line text-ink">{v}</dd></Fragment>))}
+          </dl>
+        </Box>
+        <Box title={a.contacts}>
+          <ul className="space-y-3">
+            {m.member_contacts.map(({ is_primary, people: p }) => (
+              <li key={p.id} className="rounded-xl bg-sand-50 p-3">
+                <p className="font-medium text-forest-800">{p.full_name ?? "—"} {is_primary && <span className="ml-2 rounded-full bg-mint-200 px-2 py-0.5 text-xs">{a.primary}</span>}</p>
+                <p>{p.email}{p.do_not_email && <span className="ml-2 text-xs text-red-700">{t.doNotEmail}</span>}</p>
+                <p className="text-ink/60">{[p.phone, countryName(p.country, locale), p.language.toUpperCase()].filter(Boolean).join(" · ")}</p>
+              </li>
+            ))}
+          </ul>
+        </Box>
+        <Box title={t.periods}>
+          <table className="w-full text-left">
+            <thead className="text-forest-800"><tr><th className="py-1">{t.start}</th><th>{t.expiry}</th><th>{t.kind}</th><th>{t.payment}</th></tr></thead>
+            <tbody>
+              {periods.map((p) => (
+                <tr key={p.id} className="border-t border-forest-800/10">
+                  <td className="py-2">{fmt(p.start_date, locale)}</td>
+                  <td>{fmt(p.expiry_date, locale)}{p.duration_years ? ` (${p.duration_years})` : ""}</td>
+                  <td>{a.kinds[p.kind]}</td>
+                  <td>{p.payments ? `${p.payments.note ?? p.payments.provider}${p.payments.amount ? ` · ${p.payments.amount} ${p.payments.currency}` : ""}` : "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Box>
+        <Box title={t.emailsSent}>
+          {emails.length === 0 ? <p className="text-ink/60">—</p> : (
+            <ul className="space-y-1">
+              {emails.map((e, i) => (
+                <li key={i}><span className="font-medium">{e.kind}</span> · {fmt(e.sent_at, locale, true)} · {e.to_email}</li>
+              ))}
+            </ul>
+          )}
+        </Box>
+        <div className="lg:col-span-2">
+          <Box title={t.audit}>
+            {audit.length === 0 ? <p className="text-ink/60">—</p> : (
+              <ul className="space-y-2">
+                {audit.map((e, i) => (
+                  <li key={i}>
+                    <span className="font-medium">{e.action}</span> · {fmt(e.at, locale, true)} · {e.actor_label}
+                    {e.details != null && <pre className="mt-1 overflow-x-auto rounded bg-sand-50 p-2 text-xs">{JSON.stringify(e.details, null, 1)}</pre>}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </Box>
+        </div>
+        <p className="lg:col-span-2"><Link href={`/${locale}/admin`} className="text-forest-600 underline">← {t.title}</Link></p>
+      </div>
+    </>
+  );
+}

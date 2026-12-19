@@ -2,7 +2,7 @@
 
 Nuevo sitio web de la **International Camping Fellowship (ICF)**, que reemplazará al WordPress actual de [icfconnect.net](https://icfconnect.net).
 
-> **Estado:** etapa 3, diseño y estructura. Staging con la propuesta de diseño en 4 idiomas: https://icfconnect-web.vercel.app. El sitio actual sigue funcionando sin cambios.
+> **Estado:** etapa 3, diseño y estructura. Staging con la propuesta de diseño en 4 idiomas: https://icfconnect-web.vercel.app. Miembros (etapa 5, fase 1): acceso con correo + código, "Mi información" y panel de consulta, con una copia de prueba de la hoja de membresías. El sitio actual y la hoja de Google Sheets siguen funcionando sin cambios.
 
 ## Qué va a tener el sitio nuevo
 

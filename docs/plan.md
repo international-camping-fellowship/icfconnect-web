@@ -67,13 +67,17 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Logos con ™ y guía de marca 2026 (quién puede usar el logo y con qué frases; ver `diseno.md`)
 - [x] Board: primeros cambios a la guía (Member Emeritus y Premium Supporters, "Our brand identity", "Usage by membership type", excepción con confirmación por escrito)
 - [ ] **Board:** aprobación final de la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
-- [ ] Fase 1: tablas, carga de la copia de prueba sin duplicados, acceso con correo + código, "Mi información", panel de consulta
+- [x] Fase 1: tablas (migraciones 0001 y 0002 aplicadas), carga de la copia de prueba, acceso con correo + código, "Mi información", panel de consulta (19/12/2026)
+- [x] Rol del panel: `membership` para membership@icfconnect.net (19/12/2026; ver `miembros.md`)
+- [ ] Probar en el staging el acceso con un correo real de la copia (el código llega a la dirección de prueba)
+- [ ] Lista de posibles duplicados para que la ICF los limpie en la hoja (archivo, nunca en el repositorio)
+- [ ] Mi información: subir logo o foto de la ficha (almacenamiento privado de Supabase)
 - [ ] Fase 2: certificado, factura, logos y correos desde membership@ (en staging todo se desvía a la dirección de prueba)
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)
-- [ ] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
+- [x] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
 - [ ] Biblioteca para miembros con niveles según el tipo de membresía
 - [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)
 - [ ] Formulario de inscripción al ICDC y comunidad de alumni

@@ -102,6 +102,20 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   si esa variable falta, **no se manda nada**.
 - Para revisar la configuración sin ver secretos: abrir `/api/estado` en el sitio (solo dice sí/no y si Gmail y Supabase responden).
 
+## Estado de la fase 1 (19/12/2026)
+
+- Migraciones `0001_miembros.sql` y `0002_acceso.sql` aplicadas en Supabase con `scripts/supabase-sql.ts`.
+- Copia de prueba cargada con `scripts/importar-membresias.py ARCHIVO.xlsx --reiniciar` (desde fuera del repositorio):
+  1,312 membresías (156 vigentes), 4,968 personas, 4,739 affiliates, 1,318 periodos, 1,866 recordatorios ya enviados.
+  23 filas de Membership no tienen correo. Todos los países se convirtieron a código.
+- Al cargar, el contacto principal de cada membresía es el del periodo que vence más tarde; "Do Not Email" se pasa
+  también a la persona. El importador conserva los roles del panel al reiniciar.
+- Acceso, "Mi información" y panel de consulta funcionando (ver `arquitectura.md`, "Acceso a zonas privadas").
+- **Roles del panel:** `membership@icfconnect.net` tiene el rol `membership` (19/12/2026, decisión de la ICF); con ese
+  correo se entra a `/admin`. En el staging su código llega a la dirección de prueba. Para darle un rol a alguien (por ejemplo `admin` o `membership`), una persona técnica corre en Supabase:
+  `insert into roles (person_id, role) select id, 'membership' from people where email = 'CORREO';`
+  (si el correo no está en `people`, primero se agrega la persona).
+
 ## Fases
 
 1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.
