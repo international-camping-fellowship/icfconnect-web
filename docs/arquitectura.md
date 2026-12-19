@@ -86,11 +86,34 @@ una zona privada (ver `mapa-del-sitio.md`). El acceso funciona así:
    - **Alumni del ICDC** (registrado como participante de un ICDC terminado)
    - **Representante de asociación** (registrado por una asociación miembro)
 3. Si no pertenece a ningún grupo → se le dice que no tiene acceso y se le invita a hacerse miembro.
-4. Si pertenece a alguno → se le envía un código de 6 dígitos (Supabase Auth, "email OTP") y con eso entra.
+4. Si pertenece a alguno → se le envía un código de 6 dígitos, válido 10 minutos, y con eso entra.
 5. Cada página privada declara qué grupo la puede ver (`access` en `src/content/site-map.ts`); dentro de la
    Biblioteca para miembros, cada recurso puede pedir además un tipo de membresía ("profundidades" de acceso).
 
 Esto además confirma que el correo registrado funciona.
+
+### Cómo está hecho (fase 1, 19/12/2026)
+
+- **Supabase Auth guarda la sesión y genera el código, pero no manda correos.** El sitio pide el código con
+  `auth.admin.generateLink` (no envía nada) y lo manda con `src/lib/mail.ts`. **Por qué:** así el código respeta el
+  "modo prueba" (fuera de producción todo correo va a `MAIL_REDIRECT_TO`) y sale de membership@ con el formato de la ICF.
+- Supabase Auth tiene registrado un "Send Email Hook" vacío (`hook_send_email_noop`, migración `0002_acceso.sql`) y los
+  registros públicos apagados (`disable_signup`). **Por qué:** sin esto, cualquiera podría usar la API pública de
+  Supabase para mandarle un correo directo a un miembro, saltándose el desvío. Ajustes en `scripts/supabase-auth.ts`.
+- Pueden entrar: contactos de cualquier membresía (también vencida, para que puedan renovar), affiliates, personas con
+  rol, representantes de asociación y quien tenga una inscripción ICDC. Los **grupos** (miembro vigente, alumni,
+  representante) se calculan en `src/lib/members/viewer.ts`, que es el único lugar que decide el acceso.
+- Límite: 3 códigos por correo cada 15 minutos (se cuentan en `email_log`, tipo `login_code`). Supabase limita además los
+  intentos de verificación; como todas las verificaciones salen del servidor de Vercel, ese límite es compartido
+  (revisar si hay muchos accesos a la vez).
+- Las tablas de miembros solo se leen con la llave secreta en el servidor (`src/lib/supabase/admin.ts`). La llave pública
+  solo sirve para entrar y salir (`src/lib/supabase/server.ts`). `src/proxy.ts` renueva la sesión cuando caduca (1 hora).
+- Páginas: `/sign-in` (correo → código), `/account` ("Mi información": datos personales y de sus membresías, se publica al
+  instante y queda en `audit_log` con antes y después) y `/admin` (panel de consulta, solo lectura, para quien tenga un
+  rol en la tabla `roles`; ficha de cada membresía en `/admin/member?id=…`). Con Cache Components, lo que depende de la
+  sesión va dentro de `<Suspense>` y `getViewer` llama a `io()`.
+- La ficha del panel usa `?id=` en vez de una carpeta `[id]`: con una ruta dinámica, el selector de idioma del
+  encabezado impedía compilar.
 
 Nota: responder "no eres miembro" permite saber si un correo está en la base. Para la ICF es aceptable; está documentado
 por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará un código").

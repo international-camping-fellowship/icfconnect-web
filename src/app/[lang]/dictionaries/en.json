@@ -102,7 +102,22 @@
     "send": "Send me a code",
     "unlocks": "Your email gives you access to:",
     "notMember": "Not a member yet?",
-    "join": "Join ICF"
+    "join": "Join ICF",
+    "sending": "Sending…",
+    "codeSent": "We sent a 6-digit code to",
+    "code": "Code from the email",
+    "enter": "Sign in",
+    "otherEmail": "Use another email",
+    "resend": "Send a new code",
+    "signedInAs": "You are signed in as",
+    "signOut": "Sign out",
+    "status": {
+      "unknown": "We couldn't find that email in our records. Try the email you used to register, or",
+      "wait": "We've already sent several codes to this email. Please check your inbox (and spam) or try again in 15 minutes.",
+      "error": "Something went wrong sending the code. Please try again in a few minutes.",
+      "bad-code": "That code is not valid or has expired. Check it or ask for a new one.",
+      "invalid-email": "Please write a valid email address."
+    }
   },
   "findCamp": {
     "countryLabel": "Country",
@@ -129,7 +144,40 @@
     "save": "Save changes",
     "zone": "Update your details and your listing",
     "instant": "Changes are published immediately. You are responsible for keeping your information accurate.",
-    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information."
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information.",
+    "loading": "Loading…",
+    "yourDetails": "Your details",
+    "fullName": "Full name",
+    "email": "Email",
+    "emailNote": "To change your email, write to membership@icfconnect.net.",
+    "phone": "Phone",
+    "language": "Preferred language",
+    "city": "City",
+    "foundingYear": "Year founded",
+    "inDirectory": "Show this listing in “Member camps” while the membership is active",
+    "saving": "Saving…",
+    "result": {
+      "saved": "Saved",
+      "invalid": "Please check the fields (website must start with https://, year between 1800 and today).",
+      "denied": "Your session has expired. Please sign in again.",
+      "error": "We couldn't save. Please try again."
+    },
+    "kinds": {
+      "camp": "Camp",
+      "association": "Association",
+      "business": "Business Affiliate",
+      "individual": "Individual",
+      "affiliate": "Affiliate"
+    },
+    "activeUntil": "Active until",
+    "expiredOn": "Expired on",
+    "renewSoon": "This membership has expired. Online renewal is coming soon; meanwhile, write to membership@icfconnect.net.",
+    "contacts": "Contacts",
+    "primary": "Main contact",
+    "contactsNote": "Changing who represents this membership will be possible here soon. For now, write to membership@icfconnect.net.",
+    "yourAccess": "Your access",
+    "noActive": "No active membership",
+    "affiliateSince": "Affiliate since"
   },
   "news": {
     "empty": "No news has been published yet.",
@@ -166,5 +214,50 @@
     "homeLead": "Moments shared by ICF members — new photos every visit.",
     "homeCta": "See the gallery",
     "shareCta": "Are you a member? Share your photos"
+  },
+  "admin": {
+    "title": "Membership panel",
+    "lead": "Look up members, contacts, renewals and emails sent.",
+    "noPermission": "Your account doesn't have access to the membership panel.",
+    "active": "Active",
+    "expiring30": "Expire in 30 days",
+    "totals": "{members} memberships in total · {people} people · {affiliates} affiliates",
+    "search": "Search",
+    "searchHint": "Name, email or contact person",
+    "searchButton": "Search",
+    "kind": "Type",
+    "status": "Status",
+    "all": "All",
+    "activeOnly": "Active",
+    "expiredOnly": "Expired",
+    "people": "People",
+    "email": "Email",
+    "name": "Name",
+    "affiliate": "Affiliate since",
+    "memberships": "Memberships",
+    "expiry": "Expires",
+    "start": "Start",
+    "primaryContact": "Main contact",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "details": "Details",
+    "otherStatus": "Other ICF status",
+    "inDirectory": "In directory",
+    "doNotEmail": "Do not email",
+    "legacyRows": "Rows in the old sheet",
+    "periods": "Periods and payments",
+    "payment": "Payment",
+    "emailsSent": "Emails sent",
+    "audit": "Activity log"
+  },
+  "mail": {
+    "loginCode": {
+      "subject": "Your ICF sign-in code",
+      "hello": "Hello",
+      "body": "Use this code to sign in to the International Camping Fellowship website:",
+      "expires": "It is valid for 10 minutes and can be used only once.",
+      "ignore": "If you didn't ask for this code, you can ignore this email."
+    }
   }
 }

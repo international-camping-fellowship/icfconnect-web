@@ -2,13 +2,18 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { siteMap } from "@/content/site-map";
 import { LockIcon } from "@/components/Icons";
-import { getDictionary, getLocale } from "../dictionaries";
+import { Suspense } from "react";
+import { getViewer } from "@/lib/members/viewer";
+import type { Locale } from "@/i18n/config";
+import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
+import SignInForm from "./SignInForm";
+import { signOutAction } from "./actions";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await getDictionary()).signIn.title };
 }
 
-// Diseño del acceso con correo + código. Todavía no funciona: se conecta a Supabase en la etapa 5.
+// Acceso con correo + código (ver docs/arquitectura.md, "Acceso a zonas privadas").
 export default async function SignInPage() {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   const t = dict.signIn;
@@ -18,16 +23,11 @@ export default async function SignInPage() {
     <section className="flex flex-1 items-center bg-gradient-to-br from-forest-800 to-forest-950 py-20">
       <div className="mx-auto grid w-full max-w-5xl gap-10 px-6 md:grid-cols-[1fr_1fr] md:items-center">
         <div className="rounded-3xl bg-white p-8 shadow-2xl">
-          <span className="inline-block rounded-full bg-sun-300 px-3 py-1 text-xs font-semibold text-forest-900">{dict.home.comingSoon}</span>
-          <h1 className="mt-4 font-serif text-3xl text-forest-800">{t.title}</h1>
+          <h1 className="font-serif text-3xl text-forest-800">{t.title}</h1>
           <p className="mt-2 text-sm leading-relaxed text-ink/70">{t.lead}</p>
-          <form className="mt-6">
-            <label htmlFor="email" className="text-sm font-medium text-forest-800">{t.email}</label>
-            <input id="email" type="email" disabled placeholder="name@example.org" className="mt-1 w-full rounded-xl border border-forest-800/20 bg-sand-50 px-4 py-3 text-ink disabled:cursor-not-allowed" />
-            <button type="button" disabled className="mt-4 w-full cursor-not-allowed rounded-full bg-leaf-400/60 px-6 py-3 font-semibold text-forest-900">
-              {t.send}
-            </button>
-          </form>
+          <Suspense fallback={<div className="mt-6 h-36" aria-busy="true" />}>
+            <SignedInOrForm locale={locale} dict={dict} />
+          </Suspense>
           <p className="mt-6 border-t border-forest-800/10 pt-4 text-sm text-ink/70">
             {t.notMember}{" "}
             <Link href={`/${locale}/membership/join`} className="font-semibold text-forest-600 underline underline-offset-4">{t.join}</Link>
@@ -60,5 +60,24 @@ export default async function SignInPage() {
         </div>
       </div>
     </section>
+  );
+}
+
+// Si ya entró, en vez del formulario se muestra con qué correo y los botones para seguir o salir.
+async function SignedInOrForm({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+  const viewer = await getViewer();
+  const t = dict.signIn;
+  if (!viewer) return <SignInForm locale={locale} t={t} />;
+  return (
+    <div className="mt-6 rounded-xl bg-mint-200/60 p-4 text-sm text-forest-900">
+      <p>{t.signedInAs} <strong>{viewer.email}</strong></p>
+      <div className="mt-4 flex flex-wrap items-center gap-4">
+        <Link href={`/${locale}/account`} className="rounded-full bg-forest-800 px-5 py-2 font-semibold text-white hover:bg-forest-700">{dict.account.title}</Link>
+        <form action={signOutAction}>
+          <input type="hidden" name="locale" value={locale} />
+          <button className="text-forest-600 underline underline-offset-4">{t.signOut}</button>
+        </form>
+      </div>
+    </div>
   );
 }

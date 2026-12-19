@@ -24,3 +24,8 @@ export async function getLocale(): Promise<Locale> {
 export async function getDictionary(): Promise<Dictionary> {
   return dictionaries[await getLocale()]();
 }
+
+/** Para acciones del servidor, donde el idioma llega en el formulario y no en la dirección. */
+export function dictionaryFor(locale: Locale): Promise<Dictionary> {
+  return dictionaries[locale]();
+}
