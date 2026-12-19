@@ -65,7 +65,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Llaves de Supabase y correo de membership@ (contraseña de aplicación) en Vercel; desvío de prueba a la dirección de la ICF; revisado con `/api/estado` (19/12/2026)
 - [x] Revisar la hoja de membresías (copia) y sus Apps Script; diseño para reemplazarlos (`miembros.md`)
 - [x] Logos con ™ y guía de marca 2026 (quién puede usar el logo y con qué frases; ver `diseno.md`)
-- [ ] **Board:** aprobar la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
+- [x] Board: primeros cambios a la guía (Member Emeritus y Premium Supporters, "Our brand identity", "Usage by membership type", excepción con confirmación por escrito)
+- [ ] **Board:** aprobación final de la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
 - [ ] Fase 1: tablas, carga de la copia de prueba sin duplicados, acceso con correo + código, "Mi información", panel de consulta
 - [ ] Fase 2: certificado, factura, logos y correos desde membership@ (en staging todo se desvía a la dirección de prueba)
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
