@@ -13,6 +13,10 @@ Lee `docs/plan.md` (etapas y estado) y `docs/arquitectura.md` (decisiones técni
   explica en lenguaje sencillo y, cuando necesites que hagan algo en un servicio externo (GitHub, Vercel, Supabase, DNS),
   dales pasos numerados con los nombres exactos de los botones y menús.
 - El equipo editorial (3 personas) no edita código: el contenido debe poder editarse desde un CMS.
+- **Entregables de la ICF siempre en inglés primero**, aunque la conversación sea en español: archivos, hojas de Excel
+  (encabezados y explicaciones incluidas), reportes. Si es un documento que se va a compartir con miembros o el público,
+  va en los 4 idiomas (inglés primero, luego español, ruso y chino). La conversación sigue en el idioma de la persona.
+  (La documentación interna de `docs/` sigue en español.)
 
 ## Reglas del proyecto
 
