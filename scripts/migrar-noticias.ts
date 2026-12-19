@@ -295,11 +295,18 @@ async function subir(dir: string) {
     const res = await fetch(src, { headers: { "User-Agent": "icfconnect-migration" } });
     if (!res.ok) { console.warn(`  ⚠ imagen no disponible: ${src}`); return null; }
     const name = decodeURIComponent(new URL(src).pathname.split("/").pop() ?? "imagen");
-    const out = (await sanity(`/assets/images/${DATASET}?filename=${encodeURIComponent(name)}`, {
-      method: "POST",
-      headers: { "Content-Type": res.headers.get("content-type") ?? "application/octet-stream" },
-      body: Buffer.from(await res.arrayBuffer()),
-    })) as { document: { _id: string } };
+    let out: { document: { _id: string } };
+    try {
+      out = (await sanity(`/assets/images/${DATASET}?filename=${encodeURIComponent(name)}`, {
+        method: "POST",
+        headers: { "Content-Type": res.headers.get("content-type") ?? "application/octet-stream" },
+        body: Buffer.from(await res.arrayBuffer()),
+      })) as { document: { _id: string } };
+    } catch (e) {
+      // Algunas imágenes viejas de WordPress están dañadas o en un formato que Sanity no acepta: se omiten.
+      if (String(e).includes("Sanity 422")) { console.warn(`  ⚠ imagen no válida, se omite: ${src}`); return null; }
+      throw e;
+    }
     uploaded[src] = out.document._id;
     writeFileSync(cachePath, JSON.stringify(uploaded, null, 1));
     return uploaded[src];
