@@ -105,8 +105,10 @@ para que los Apps Script de recordatorios y certificados sigan funcionando.
 ## Datos de membresía: plan por etapas
 
 1. **Ahora:** Google Sheets es la fuente de verdad. Los formularios, pagos y Apps Script siguen igual.
-2. **Etapa 5:** una sincronización copia la hoja a Supabase (solo lectura) para que el sitio sepa quién es miembro y de qué tipo.
-3. **Después:** pagos, recordatorios y certificados se mueven al sistema nuevo y Supabase pasa a ser la fuente de verdad.
+2. **Etapa 5 (cambio de plan, 19/12/2026):** en vez de sincronizar la hoja, el sistema nuevo **reemplaza** la hoja y los
+   Apps Script (formularios, pagos, documentos, recordatorios, aniversarios y reportes). Se construye y se prueba en el
+   staging con una copia de la hoja; la hoja real no se toca. Diseño completo en `miembros.md`.
+3. **Salida a producción:** se carga la hoja real en Supabase, que pasa a ser la fuente de verdad, y se apagan los Apps Script.
 
 ## CMS: Sanity (decidido el 18/12/2026)
 

@@ -1,0 +1,89 @@
+# Miembros, renovaciones, ICDC y accesos (etapa 5)
+
+Última actualización: 19 de diciembre de 2026. **Propuesta**: se construye por fases en el staging, con una copia de prueba.
+
+## Objetivo
+
+Reemplazar la hoja de Google Sheets de membresías y sus Apps Script por el sistema del sitio (base de datos en Supabase),
+haciendo **todo lo que hoy hacen los scripts**, pero de forma directa y sin duplicados:
+
+| Hoy (Sheets + Apps Script) | En el sistema nuevo |
+|---|---|
+| Formulario de WordPress → correo → el script lee el correo (`Applications.gs`) | El formulario del sitio guarda directo en la base; el pago se confirma con Stripe/PayPal (sin leer correos) |
+| Alta y renovación son el mismo formulario → si cambia el correo o el nombre, **se duplica** | Renovar se hace **desde la membresía existente** (ver "Cómo se evitan los duplicados") |
+| Certificado + factura (Google Docs → PDF) + logos adjuntos | Certificado y factura en PDF generados por el sitio, guardados en la base y adjuntos al correo de bienvenida, con los logos y la guía de uso |
+| Avisos internos (nuevo Business Affiliate, donación al Butterfly Fund) | Los mismos avisos, a las mismas personas |
+| Recordatorios 30 y 15 días antes, al vencer y 3 mensuales (`Recordatorios.gs`) | Una tarea diaria hace lo mismo; cada correo queda registrado, así nunca se manda dos veces |
+| "Do Not Email" | Igual, por membresía y por persona |
+| Aniversarios (milestones) en enero: certificado, correo y reporte a Alexia (`Aniversarios.gs`) | Igual, y además **una página pública** con quienes cumplen aniversario este año |
+| Snapshot, histórico y retención (`Analytics*.gs`) | Panel de administración con los mismos números, siempre al día |
+| Hoja Logs | Bitácora de cada acción (quién, qué, cuándo) |
+| Envío desde membership@ con firma de la presidencia de Membresía y "modo prueba" | Igual: sale de membership@, misma firma, y en el staging **todo correo se desvía** a una dirección de prueba |
+
+La hoja real **no se toca** hasta la salida a producción. Las pruebas se hacen con una copia (descargada como Excel) cargada en
+la base del staging. **Esa copia nunca se sube al repositorio.**
+
+## Lo que muestra la copia (conteos, sin datos personales)
+
+- Hoja **Membership**: ~1,300 membresías (unas 150 activas). Tipos: Camp, Individual, Association y Business Affiliate.
+  Mucha información vacía: fecha de fundación en ~30 %, teléfono en ~5 %, sitio web casi nunca.
+- Hoja **Affiliates** (gratuitos): ~4,900 personas. Unas 1,000 también aparecen en Membership con el mismo correo.
+- 20 correos repetidos dentro de Membership y 6 nombres repetidos en el mismo país: son los duplicados que hay que juntar.
+- "Payment Status" es texto libre (Paid online, Paid by bank transfer, Paid to …): se convierte en una lista fija.
+- Países escritos a mano (77 distintos): se convierten a código de país, así se muestran traducidos en los 4 idiomas.
+
+## Cómo se guarda (base de datos)
+
+- **Personas**: una por correo (nombre, país, teléfono, idioma preferido, "no enviar correos", estatus de afiliado gratuito).
+- **Membresías**: el campamento, asociación, empresa o membresía individual (nombre, país, ciudad, sitio web, año de fundación).
+  Cada una tiene **contactos** (personas) y uno es el principal. Cambiar de representante = cambiar el contacto, no crear otra.
+- **Periodos**: cada alta o renovación es un periodo (inicio, vencimiento, tipo, duración) ligado a su **pago**.
+- **Pagos**: Stripe, PayPal, transferencia u otro; monto, donación al Butterfly Fund, referencia.
+- **Documentos**: certificados y facturas (con número de factura consecutivo), guardados de forma privada.
+- **Correos enviados**: bienvenida, recordatorios, aniversarios… (reemplaza las columnas "Reminder 30 Days", etc.).
+- **ICDC**: eventos y sus inscripciones (ver abajo).
+- **Roles**: quién administra (presidencia de Membresía, tesorería, comunicación) y quién representa a una asociación.
+
+## Cómo se evitan los duplicados
+
+1. **Renovar no es llenar otra vez el formulario.** El correo de recordatorio trae un enlace personal para renovar
+   *esa* membresía; también se puede renovar desde "Mi información" después de entrar con correo + código.
+2. Si alguien llena el formulario de **membresía nueva**, antes de pagar el sistema busca coincidencias (mismo correo en
+   cualquier contacto, mismo sitio web, o nombre parecido en el mismo país) y pregunta: "¿Es esta tu membresía? Renuévala aquí".
+3. Si el representante cambió y ya no tiene el correo viejo, puede pedir el cambio; la presidencia de Membresía lo aprueba
+   en el panel (no se crea una membresía nueva).
+4. En el panel hay un botón **"Juntar duplicados"** para los casos que ya existen.
+
+## Pagos
+
+- Membresías: **Stripe** (tarjeta) y **PayPal**, cobrados por la ICF. En el staging se usan los modos de prueba (no se cobra nada).
+- El pago se confirma directamente con Stripe/PayPal; solo entonces se crea el periodo, los documentos y los correos.
+- Transferencia bancaria u otros: la presidencia de Membresía la registra a mano en el panel y el sistema hace el resto.
+
+## ICDC
+
+- La administración da de alta los **eventos ICDC** (lugar, fechas, idioma, organizador, cupo, precio).
+- Cada evento elige cómo se cobra: **la ICF con Stripe o PayPal**, o **el organizador** (se muestran sus instrucciones o su enlace).
+- Las personas se inscriben en el sitio; reciben confirmación y el organizador recibe la lista.
+- Al terminar el curso, se marca quién lo completó → esas personas entran a la **Comunidad de alumni** con su correo.
+
+## Aniversarios (milestones)
+
+- Mismas reglas que hoy: Camp, Association y Business Affiliate con año de fundación; 5, 10, 15, 20, 25, 30 años y luego cada 10.
+- En enero: certificado y correo a cada uno, y reporte a Alexia (como hoy).
+- **Página pública en Membresía** con quienes cumplen aniversario este año, sean miembros vigentes o no.
+
+## Correos
+
+- Salen de **membership@icfconnect.net** con la firma actual. Se pueden escribir en los 4 idiomas, según el idioma de la persona.
+- En el staging, **todo correo** (incluidos los códigos de acceso) se desvía a la dirección de prueba de la ICF y el asunto
+  dice a quién iba dirigido. Así se puede probar con la copia de datos reales sin escribirle a nadie.
+
+## Fases
+
+1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.
+2. **Documentos y correos:** certificado, factura, logos, firma y "modo prueba".
+3. **Membresía nueva y renovación** con Stripe/PayPal de prueba, sin duplicados.
+4. **Tareas automáticas:** recordatorios, aniversarios (con su página pública) y números para el Board.
+5. **ICDC:** eventos, inscripciones, pagos y alumni.
+6. **Salida a producción:** carga de la hoja real el día del cambio, y se apagan los Apps Script.

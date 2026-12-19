@@ -60,8 +60,14 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
   - [x] Mostrar la Galería en el sitio: página con filtros y vista ampliada, y fotos que rotan en la portada
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
-## Etapa 5: Miembros, formularios y zonas privadas
-- [ ] Proyecto de Supabase con correo de la ICF
+## Etapa 5: Miembros, formularios y zonas privadas (diseño en `miembros.md`)
+- [x] Proyecto de Supabase con correo de la ICF
+- [x] Revisar la hoja de membresías (copia) y sus Apps Script; diseño para reemplazarlos (`miembros.md`)
+- [ ] Fase 1: tablas, carga de la copia de prueba sin duplicados, acceso con correo + código, "Mi información", panel de consulta
+- [ ] Fase 2: certificado, factura, logos y correos desde membership@ (en staging todo se desvía a la dirección de prueba)
+- [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
+- [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
+- [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)
 - [ ] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
 - [ ] Biblioteca para miembros con niveles según el tipo de membresía
