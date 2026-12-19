@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 18 de diciembre de 2026.
+Última actualización: 19 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -35,7 +35,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Elegir el CMS: **Sanity** (ver `cms.md`); panel configurado en el código en `/studio`
 - [x] Crear la cuenta y el proyecto de Sanity con el correo de la ICF (`8z5zhs0u`) y configurar CORS
 - [x] Conectar el panel `/studio` al proyecto
-- [x] El sitio muestra las noticias publicadas en Sanity (portada, "Últimas noticias" y página de cada noticia); si falta un idioma, se muestra en inglés con un aviso
+- [x] El sitio muestra las noticias publicadas en Sanity (portada, "Últimas noticias" con botón "Ver más" y página de cada noticia); si falta un idioma, se muestra en inglés con un aviso
 - [x] Traducción automática: botón "Traducir" en el panel con DeepL, plan gratuito (llena idiomas vacíos como borrador; ver `cms.md`)
 - [x] Crear la cuenta de DeepL API Free de la ICF y guardar `DEEPL_API_KEY` en Vercel (probado: primera noticia traducida a los 4 idiomas)
 - [ ] (Opcional, requiere aprobación del Board por costo) Usar Claude para traducir
@@ -54,7 +54,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
   - [x] Recibidas en `icf-fotos` (privado) y revisadas: 79 elegidas y optimizadas (59 para rotar), ver `galeria/LEEME.md` en ese repositorio
   - [x] Subidas al panel como fotos aprobadas (`scripts/subir-galeria.ts`), sin logos de campamentos
-  - [ ] Mostrar la Galería en el sitio (página de galería y fotos que rotan con `featured`)
+  - [x] Mostrar la Galería en el sitio: página con filtros y vista ampliada, y fotos que rotan en la portada
 - [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
 
 ## Etapa 5: Miembros, formularios y zonas privadas

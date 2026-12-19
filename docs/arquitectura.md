@@ -124,6 +124,12 @@ Reparto de datos:
 - Cada foto entra a Sanity como **"Por revisar"**; el equipo editorial la aprueba o la rechaza. Solo las aprobadas se ven.
 - Las fotos marcadas como "usar en fotos que rotan" alimentan las imágenes de distintas secciones del sitio, que cambian
   cada cierto tiempo (por ejemplo, en cada visita o cada día).
+- **Cómo está hecho (19/12/2026):** `src/sanity/gallery.ts` lee las fotos aprobadas (caché de 1 minuto, etiqueta `gallery`)
+  y arma las direcciones de imagen con el CDN de Sanity; el país se guarda como código ISO y se muestra traducido con
+  `Intl.DisplayNames`, así no hay que escribir nombres en 4 idiomas. Página: `GalleryGrid` (filtros por etiqueta y país,
+  vista ampliada con teclado). Portada: `PhotoMosaic` muestra 6 de las fotos "que rotan" y cambia una cada 4 segundos
+  (no se mueven si la persona pidió menos movimiento en su sistema).
+- Regla de la ICF: **sin logos de campamentos** impresos en las fotos (se recorta la orilla o se quita la foto).
 
 ## Mi información
 
