@@ -14,7 +14,7 @@ import { join } from "node:path";
 const API = "https://8z5zhs0u.api.sanity.io/v2026-12-01";
 const DATASET = "production";
 
-type Foto = { file: string; country: string | null; organization: string; tags: string[]; featured: boolean };
+type Foto = { file: string; country: string | null; organization: string | null; tags: string[]; featured: boolean };
 
 async function sanity(path: string, init: RequestInit = {}) {
   const token = process.env.SANITY_WRITE_TOKEN;
@@ -53,7 +53,7 @@ for (const f of fotos) {
     image: { _type: "image", asset: { _type: "reference", _ref: cache[f.file] } },
     tags: f.tags,
     ...(f.country ? { country: f.country } : {}),
-    organization: f.organization,
+    ...(f.organization ? { organization: f.organization } : {}),
     consent: true,
     featured: f.featured,
   };
@@ -63,5 +63,5 @@ for (const f of fotos) {
     body: JSON.stringify({ mutations: [{ createOrReplace: doc }] }),
   });
   done++;
-  console.log(`✓ ${done}/${fotos.length} ${f.file} ${f.organization}${f.featured ? " (rota)" : ""}`);
+  console.log(`✓ ${done}/${fotos.length} ${f.file} ${f.organization ?? f.country ?? ""}${f.featured ? " (rota)" : ""}`);
 }

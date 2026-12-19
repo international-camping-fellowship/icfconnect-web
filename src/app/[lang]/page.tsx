@@ -1,4 +1,6 @@
 import Image from "next/image";
+import PhotoMosaic from "@/components/PhotoMosaic";
+import { getGalleryPhotos } from "@/sanity/gallery";
 import Link from "next/link";
 import { sampleNews } from "@/content/sample-news";
 import NewsCard from "@/components/NewsCard";
@@ -23,7 +25,8 @@ const memberships = [
 ] as const;
 
 export default async function Home() {
-  const [locale, dict, latest] = await Promise.all([getLocale(), getDictionary(), getLatestPosts(3)]);
+  const locale = await getLocale();
+  const [dict, latest, photos] = await Promise.all([getDictionary(), getLatestPosts(3), getGalleryPhotos(locale, { featuredOnly: true })]);
   const posts = latest;
 
   const h = dict.home;
@@ -88,6 +91,22 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      {/* Fotos de la comunidad (rotan) */}
+      {photos.length > 0 && (
+        <section className="mx-auto max-w-7xl px-6 py-20">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h2 className="font-serif text-3xl text-forest-800 md:text-4xl">{dict.gallery.homeTitle}</h2>
+              <p className="mt-2 max-w-2xl text-ink/70">{dict.gallery.homeLead}</p>
+            </div>
+            <Link href={`/${locale}/news/gallery`} className="font-semibold text-forest-600 hover:text-forest-800">{dict.gallery.homeCta} →</Link>
+          </div>
+          <div className="mt-10">
+            <PhotoMosaic photos={photos} alt={dict.gallery.photo} />
+          </div>
+        </section>
+      )}
 
       {/* Campamentos miembros */}
       <section className="relative isolate overflow-hidden">

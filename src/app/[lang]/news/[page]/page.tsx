@@ -6,6 +6,8 @@ import { PortableText, type PortableTextComponents } from "next-sanity";
 import { findPage, findSection } from "@/content/site-map";
 import ContentPageView from "@/components/ContentPageView";
 import NewsCard from "@/components/NewsCard";
+import GalleryGrid from "@/components/GalleryGrid";
+import { getGalleryPhotos } from "@/sanity/gallery";
 import { getLatestPosts, getPost } from "@/sanity/news";
 import { imageUrl } from "@/sanity/client";
 import { localize } from "@/sanity/localize";
@@ -61,6 +63,16 @@ export default async function NewsPage({ params }: PageProps<"/[lang]/news/[page
   // 1) Página del mapa del sitio
   const found = findPage("news", slug);
   if (found) {
+    if (slug === "gallery") {
+      const photos = await getGalleryPhotos(locale);
+      const g = dict.gallery;
+      return (
+        <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
+          {photos.length === 0 ? <p className="text-ink/70">{g.empty}</p> : <GalleryGrid photos={photos} t={g} />}
+          <Link href={`/${locale}/news/share-photos`} className="inline-block font-semibold text-forest-600 hover:text-forest-800">{g.shareCta} →</Link>
+        </ContentPageView>
+      );
+    }
     if (slug !== "latest") return <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict} />;
     const posts = await getLatestPosts();
     return (

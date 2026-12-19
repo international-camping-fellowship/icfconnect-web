@@ -135,5 +135,33 @@
     "notTranslated": "This news item is not yet available in English; it is shown in its original language.",
     "notTranslatedTo": "This news item is not yet available in your language; it is shown in English.",
     "readMore": "Read more"
+  },
+  "gallery": {
+    "all": "All",
+    "allCountries": "All countries",
+    "tags": {
+      "camp": "Camp",
+      "waterfront": "Waterfront",
+      "nature": "Nature",
+      "activities": "Activities",
+      "staff": "Staff",
+      "icdc": "ICDC",
+      "icc": "ICC",
+      "events": "Events",
+      "training": "Training"
+    },
+    "count": "{n} photos",
+    "empty": "No photos have been published yet.",
+    "noMatch": "No photos match this filter.",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "open": "Open photo",
+    "photo": "Photo from the ICF community",
+    "credit": "Photo:",
+    "homeTitle": "Camp life around the world",
+    "homeLead": "Moments shared by ICF members — new photos every visit.",
+    "homeCta": "See the gallery",
+    "shareCta": "Are you a member? Share your photos"
   }
 }

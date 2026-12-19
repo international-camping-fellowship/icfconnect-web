@@ -135,5 +135,33 @@
     "notTranslated": "Esta noticia todavía no está disponible en inglés; se muestra en su idioma original.",
     "notTranslatedTo": "Esta noticia todavía no está traducida al español; se muestra en inglés.",
     "readMore": "Leer más"
+  },
+  "gallery": {
+    "all": "Todas",
+    "allCountries": "Todos los países",
+    "tags": {
+      "camp": "Campamento",
+      "waterfront": "Agua",
+      "nature": "Naturaleza",
+      "activities": "Actividades",
+      "staff": "Staff",
+      "icdc": "ICDC",
+      "icc": "ICC",
+      "events": "Eventos",
+      "training": "Formación"
+    },
+    "count": "{n} fotos",
+    "empty": "Todavía no se han publicado fotos.",
+    "noMatch": "Ninguna foto coincide con este filtro.",
+    "close": "Cerrar",
+    "prev": "Foto anterior",
+    "next": "Foto siguiente",
+    "open": "Abrir foto",
+    "photo": "Foto de la comunidad ICF",
+    "credit": "Foto:",
+    "homeTitle": "La vida de campamento en el mundo",
+    "homeLead": "Momentos compartidos por miembros de la ICF: fotos distintas en cada visita.",
+    "homeCta": "Ver la galería",
+    "shareCta": "¿Eres miembro? Comparte tus fotos"
   }
 }
