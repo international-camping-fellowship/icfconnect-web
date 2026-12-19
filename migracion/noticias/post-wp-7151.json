@@ -7,6 +7,12 @@
    "_type": "internationalizedArrayStringValue",
    "language": "en",
    "value": "THE 12TH INTERNATIONAL CAMPING CONGRESS IS JUST THREE MONTHS AWAY!"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "¡Faltan tres meses para el 12º Congreso Internacional de Campamentos!"
   }
  ],
  "slug": {
@@ -28,6 +34,12 @@
    "_type": "internationalizedArrayTextValue",
    "language": "en",
    "value": "The 12th International Camping Congress (ICC) will take place from October 4-8, 2023, in Tarragona, Spain. As many camping colleagues around the world are currently VERY busy with Summer Camp programs, the ICC Organizing Committee remains hard at work finalizing details for what is sure to…"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "El 12º Congreso Internacional de Campamentos (ICC) tendrá lugar del 4 al 8 de octubre de 2023 en Tarragona, España."
   }
  ],
  "body": [
@@ -398,6 +410,79 @@
       }
      ]
     },
+    {
+     "_type": "image",
+     "_key": "kkkdd6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/99-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdd7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/62-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdd8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/58-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdd9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/45-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdda",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/43-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkddb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/41-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkddc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/10-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkddd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/6-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkdde",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/2-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkddf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/07/1-out-of-100.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkkddi",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2023/07/ICC-FB-BANNER.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "es",
+   "value": [
     {
      "_type": "block",
      "_key": "kkkdb4",

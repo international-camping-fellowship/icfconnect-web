@@ -14,3 +14,18 @@
 - post-wp-12928: "Campamento Seguro" sin glosa en es.
 - Nombres chinos (Guan Feifei, Future Camp) en latín en zh (11633): poner caracteres si se conocen.
 - post-wp-10029 body|6: errata del original ("The is") traducida como "Ella es"; S6E4 → T6E4 en es.
+
+# 2025 y anteriores
+- r4 9073 (Mongolia): cargo oficial adivinado; nombres mongoles en cirílico en ru con latín entre paréntesis.
+- r4 8769: errata del original ("will had"); Tencent → 腾讯会议 en zh.
+- r4 8576: "full members" / "Annual General Meeting": verificar términos oficiales de la ICF.
+- r4 8568: Hong Kong → 中国香港 en zh.
+- Posts 7151 y 5161: eran bilingües (inglés+español); se separaron por idioma a mano (no correr --preparar encima).
+- r1 9255: el original dice ICDC en Guangzhou y 8–12 nov; otras noticias dicen Weifang (Shandong) y 9–13 nov. Se tradujo tal cual.
+- r1: nombres de premios/eventos chinos (YAA, Super Partners…) en inglés; "Chinese Mountaineering Association" traducido.
+- r7 7558/7433: género adivinado en es (Embajadora/Directora Kiky Amirullah; Formadora en 7463). 7558 traía pasajes en español (se dejaron).
+- r7 7558 body|39: SHERO con traducción entre paréntesis que no está en el original.
+- r3 9089: nombre del departamento de Uzbekistán traducido descriptivamente.
+- r3 8949: nombres chinos del congreso y "Nine Camp Views" (营地九观) adivinados; revisar contra la fuente en WeChat.
+- r5 8168: "Taller Nacional de Campamentos (TNC)" supuesto; ASOVECAMP vs ASOVENCAMP según el original.
+- r5 8306/8107: códigos de episodio en ru como "С5 Э1" (revisar).

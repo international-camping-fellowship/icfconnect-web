@@ -7,6 +7,12 @@
    "_type": "internationalizedArrayStringValue",
    "language": "en",
    "value": "News from ASOVENCAMP – Venezuela"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Noticias de ASOVENCAMP – Venezuela"
   }
  ],
  "slug": {
@@ -28,6 +34,12 @@
    "_type": "internationalizedArrayTextValue",
    "language": "en",
    "value": "After a year of uncertainty and adaptation to the new reality due to the global COVID-19 pandemic, Venezuelan Camp Association (ASOVENCAMP) and its members, assumed the challenge of opening their doors again to bring joy and magic to children who need it today more…"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Después de un año de incertidumbre y adecuación a la nueva realidad producto de la pandemia mundial del COVID-19, los campamentos miembros de la Asociación Venezolana de Campamentos (ASOVENCAMP) asumieron el reto de abrir nuevamente sus puertas para llevar alegría y magia a tantos niños…"
   }
  ],
  "body": [
@@ -153,6 +165,19 @@
        "marks": []
       }
      ]
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "es",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkkhnq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/09/ASOVENCAMP-LOGO.jpg",
+     "alt": ""
     },
     {
      "_type": "block",
