@@ -158,7 +158,7 @@
     "saving": "Guardando…",
     "result": {
       "saved": "Guardado",
-      "invalid": "Revisa los campos (el sitio web empieza con https://, el año entre 1800 y hoy).",
+      "invalid": "Revisa los campos (sitio web como www.ejemplo.org, año entre 1800 y hoy).",
       "denied": "Tu sesión terminó. Vuelve a entrar.",
       "error": "No se pudo guardar. Vuelve a intentar."
     },
@@ -249,7 +249,53 @@
     "periods": "Periodos y pagos",
     "payment": "Pago",
     "emailsSent": "Correos enviados",
-    "audit": "Bitácora"
+    "audit": "Bitácora",
+    "newMember": "Agregar miembro",
+    "newMemberLead": "Registra una membresía que se pagó fuera del sitio (transferencia, la juntó otra persona…).",
+    "membership": "Membresía",
+    "periodAndPayment": "Periodo y pago",
+    "duration": "Duración",
+    "years": "{n} año(s)",
+    "paymentMethod": "Cómo se pagó",
+    "methods": {
+      "bank_transfer": "Transferencia bancaria",
+      "collector": "Lo juntó otra persona",
+      "cash": "Efectivo",
+      "stripe": "Stripe",
+      "paypal": "PayPal",
+      "other": "Otro",
+      "none": "Sin pago (gratis o cortesía)"
+    },
+    "collectedBy": "Lo juntó",
+    "collectedByHint": "Nombre de quien mandó los pagos",
+    "amount": "Monto",
+    "currency": "Moneda",
+    "donation": "Donación al Butterfly Fund",
+    "paidAt": "Fecha de pago",
+    "paymentNote": "Nota (p. ej. referencia o lista)",
+    "addPeriod": "Registrar renovación / pago",
+    "phase2Note": "El correo de bienvenida, el certificado y la factura se mandarán solos cuando esté lista esa parte (fase 2). Por ahora, mándalos como hoy.",
+    "create": "Crear membresía",
+    "addAnother": "Puedes agregar la siguiente abajo; se conservaron los datos del pago.",
+    "duplicatesHelp": "Si es la misma, ábrela y usa “Registrar renovación / pago” en lugar de crear otra.",
+    "createAnyway": "Es otra distinta: crearla de todos modos",
+    "matchWhy": {
+      "email": "mismo correo de contacto",
+      "website": "mismo sitio web",
+      "name": "nombre parecido en el mismo país"
+    },
+    "makePrimary": "Hacer contacto principal",
+    "removeContact": "Quitar",
+    "removeConfirm": "¿Quitar este contacto de la membresía?",
+    "editContact": "Editar datos",
+    "addContact": "Agregar contacto",
+    "asPrimary": "Como contacto principal",
+    "result": {
+      "created": "Membresía creada",
+      "duplicates": "Esta podría ya existir:",
+      "email-taken": "Otra persona ya usa ese correo.",
+      "last-contact": "Una membresía necesita al menos un contacto."
+    }
   },
   "mail": {
     "loginCode": {
@@ -258,6 +304,40 @@
       "body": "Usa este código para entrar al sitio de la International Camping Fellowship:",
       "expires": "Vale por 10 minutos y se puede usar una sola vez.",
       "ignore": "Si no pediste este código, puedes ignorar este correo."
+    }
+  },
+  "tags": {
+    "segmentsTitle": "Somos",
+    "interestsTitle": "Nos interesa",
+    "segments": {
+      "summer_camp": "Campamento de verano",
+      "day_camp": "Campamento de día",
+      "school_camp": "Campamentos escolares / educación al aire libre",
+      "family_camp": "Campamento familiar",
+      "youth_org": "Organización juvenil",
+      "faith_based": "Campamento religioso",
+      "special_needs": "Campamentos para personas con discapacidad",
+      "seniors": "Adultos mayores",
+      "adventure": "Aventura / actividades al aire libre",
+      "retreat_center": "Centro de retiros o convenciones",
+      "corporate": "Empresas / integración de equipos",
+      "association": "Asociación de campamentos",
+      "supplier": "Proveedor de campamentos"
+    },
+    "interests": {
+      "exchange": "Intercambios (staff y acampantes)",
+      "training": "Capacitación",
+      "programs": "Ideas de programa",
+      "games": "Juegos",
+      "marketing": "Marketing",
+      "safety": "Seguridad y manejo de riesgos",
+      "inclusion": "Inclusión",
+      "sustainability": "Sustentabilidad",
+      "leadership": "Liderazgo",
+      "management": "Administración y finanzas",
+      "research": "Investigación",
+      "partnerships": "Alianzas internacionales",
+      "study_tours": "Visitas y viajes de estudio"
     }
   }
 }

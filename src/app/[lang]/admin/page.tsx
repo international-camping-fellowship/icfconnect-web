@@ -5,6 +5,7 @@ import PageHero from "@/components/PageHero";
 import type { Locale } from "@/i18n/config";
 import { countryName } from "@/lib/countries";
 import { KINDS, PAGE_SIZE, searchMembers, summary, type SearchParams } from "@/lib/members/admin-queries";
+import { canEditMembers } from "@/lib/members/viewer";
 import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 import { staffOnly } from "./guard";
 
@@ -43,18 +44,24 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
 
   return (
     <div className="mx-auto w-full max-w-7xl px-6 py-12">
-      <dl className="grid gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      {canEditMembers(access.viewer) && (
+        <div className="mb-6 flex justify-end">
+          <Link href={`/${locale}/admin/new`} className="rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-500">+ {t.newMember}</Link>
+        </div>
+      )}
+      <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-6">
         {[
-          [t.active, s.active],
-          ...KINDS.map((k) => [kinds[k], s.activeByKind[k]] as const),
-          [t.expiring30, s.expiring],
-        ].map(([label, n]) => (
-          <div key={label} className="rounded-2xl border border-forest-800/10 bg-white p-4">
-            <dt className="text-xs font-semibold uppercase tracking-wide text-forest-600">{label}</dt>
-            <dd className="mt-1 font-serif text-3xl text-forest-800">{n.toLocaleString(locale)}</dd>
-          </div>
+          { label: t.active, n: s.active, href: { status: "active" } },
+          ...KINDS.map((k) => ({ label: kinds[k], n: s.activeByKind[k], href: { status: "active", kind: k } })),
+          { label: t.expiring30, n: s.expiring, href: { status: "expiring" } },
+        ].map(({ label, n, href }) => (
+          <Link key={label} href={`/${locale}/admin?${new URLSearchParams(href)}`}
+            className="rounded-2xl border border-forest-800/10 bg-white p-4 hover:border-forest-600 hover:shadow-sm">
+            <span className="block text-xs font-semibold uppercase tracking-wide text-forest-600">{label}</span>
+            <span className="mt-1 block font-serif text-3xl text-forest-800">{n.toLocaleString(locale)}</span>
+          </Link>
         ))}
-      </dl>
+      </div>
       <p className="mt-3 text-sm text-ink/60">
         {t.totals.replace("{members}", s.total.toLocaleString(locale)).replace("{people}", s.people.toLocaleString(locale)).replace("{affiliates}", s.affiliates.toLocaleString(locale))}
       </p>
@@ -77,6 +84,7 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
             <option value="">{t.all}</option>
             <option value="active">{t.activeOnly}</option>
             <option value="expired">{t.expiredOnly}</option>
+            <option value="expiring">{t.expiring30}</option>
           </select>
         </label>
         <button className="rounded-full bg-forest-800 px-6 py-2.5 font-semibold text-white hover:bg-forest-700">{t.searchButton}</button>

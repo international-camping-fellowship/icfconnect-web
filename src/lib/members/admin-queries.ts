@@ -72,6 +72,12 @@ export async function searchMembers(params: SearchParams) {
   if (params.kind && (KINDS as string[]).includes(params.kind)) query = query.eq("kind", params.kind);
   if (params.status === "active") query = query.eq("active", true);
   if (params.status === "expired") query = query.eq("active", false);
+  if (params.status === "expiring") {
+    // Vigentes que vencen en los próximos 30 días, la más próxima primero.
+    const today = new Date().toISOString().slice(0, 10);
+    const in30 = new Date(Date.now() + 30 * 86_400_000).toISOString().slice(0, 10);
+    query = query.gte("expiry_date", today).lte("expiry_date", in30).order("expiry_date");
+  }
   const r = await query.order("active", { ascending: false }).order("name").range(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE - 1);
   const members = check(r) as unknown as MemberRow[];
   return { members, total: r.count ?? 0, page, people };
@@ -82,7 +88,7 @@ export async function memberDetail(id: string) {
   const db = adminDb();
   const [member, periods, emails, audit] = await Promise.all([
     db.from("member_status").select("*, member_contacts(is_primary, added_at, people(id,email,full_name,phone,country,language,do_not_email))").eq("id", id).maybeSingle(),
-    db.from("membership_periods").select("id,kind,start_date,expiry_date,duration_years,source, payments(provider,status,amount,donation_amount,currency,note,paid_at)").eq("member_id", id).order("expiry_date", { ascending: false }),
+    db.from("membership_periods").select("id,kind,start_date,expiry_date,duration_years,source, payments(provider,status,amount,donation_amount,currency,note,collected_by,paid_at)").eq("member_id", id).order("expiry_date", { ascending: false }),
     db.from("email_log").select("kind,ref,to_email,delivered_to,subject,sent_at").eq("member_id", id).order("sent_at", { ascending: false }).limit(50),
     db.from("audit_log").select("at,actor_label,action,details").eq("entity_id", id).order("at", { ascending: false }).limit(50),
   ]);
@@ -91,12 +97,12 @@ export async function memberDetail(id: string) {
   return {
     member: m as Omit<MemberRow, "member_contacts"> & {
       city: string | null; website: string | null; founding_year: number | null; phone: string | null; description: string | null;
-      in_directory: boolean; other_icf_status: string | null; start_date: string | null; legacy: { rows?: string[] } | null;
+      in_directory: boolean; other_icf_status: string | null; segments: string[]; interests: string[]; start_date: string | null; legacy: { rows?: string[] } | null;
       member_contacts: { is_primary: boolean; people: { id: string; email: string; full_name: string | null; phone: string | null; country: string | null; language: string; do_not_email: boolean } }[];
     },
     periods: check(periods) as unknown as {
       id: string; kind: MemberKind; start_date: string | null; expiry_date: string; duration_years: number | null; source: string;
-      payments: { provider: string; status: string; amount: number | null; donation_amount: number; currency: string; note: string | null; paid_at: string | null } | null;
+      payments: { provider: string; status: string; amount: number | null; donation_amount: number; currency: string; note: string | null; collected_by: string | null; paid_at: string | null } | null;
     }[],
     emails: check(emails) as { kind: string; ref: string | null; to_email: string; delivered_to: string | null; subject: string | null; sent_at: string }[],
     audit: check(audit) as { at: string; actor_label: string | null; action: string; details: unknown }[],
