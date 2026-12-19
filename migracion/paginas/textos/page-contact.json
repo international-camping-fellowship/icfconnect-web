@@ -1,0 +1,57 @@
+[
+ {
+  "id": "body|0",
+  "text": "<x i=\"0\">For General Inquiries, contact ICF Secretary:</x>",
+  "xml": true
+ },
+ {
+  "id": "body|1",
+  "text": "<x i=\"0\">1844 Ravenscliffe Road</x>",
+  "xml": true
+ },
+ {
+  "id": "body|2",
+  "text": "<x i=\"0\">Huntsville, Ontario</x>",
+  "xml": true
+ },
+ {
+  "id": "body|3",
+  "text": "<x i=\"0\">CANADA P1H 2N2</x>",
+  "xml": true
+ },
+ {
+  "id": "body|4",
+  "text": "<x i=\"0\">info@icfconnect.net</x>",
+  "xml": true
+ },
+ {
+  "id": "body|5",
+  "text": "<x i=\"0\">For Membership inquiries</x><x i=\"1\">, contact ICF Membership Registrar at </x><x i=\"2\">membership@icfconnect.net</x>",
+  "xml": true
+ },
+ {
+  "id": "body|6",
+  "text": "<x i=\"0\">To contact your </x><x i=\"1\">local ICF Ambassador</x><x i=\"2\"> please refer to the </x><x i=\"3\">Ambassador’s page</x>",
+  "xml": true
+ },
+ {
+  "id": "body|7",
+  "text": "<x i=\"0\">To submit an event or an article for </x><x i=\"1\">ICF News</x><x i=\"2\">, email Communication at </x><x i=\"3\">communications@icfconnect.net</x>",
+  "xml": true
+ },
+ {
+  "id": "body|8",
+  "text": "<x i=\"0\">Stay Connected</x>",
+  "xml": true
+ },
+ {
+  "id": "body|9",
+  "text": "<x i=\"0\">Join the ICF mailing list </x><x i=\"1\">here</x><x i=\"2\">, to receive updates and announcements. Click below to join ICF as a member!</x>",
+  "xml": true
+ },
+ {
+  "id": "body|10",
+  "text": "<x i=\"0\">JOIN ICF NOW!</x>",
+  "xml": true
+ }
+]

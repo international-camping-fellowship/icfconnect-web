@@ -1,0 +1,1270 @@
+{
+ "_id": "page-membership-join",
+ "_type": "page",
+ "path": "membership/join",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Membership types & how to join"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Tipos de membresía y cómo unirte"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Виды членства и как вступить"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "会员类型与加入方式"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Compare memberships, benefits and fees, and apply online."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Compara membresías, beneficios y cuotas, y solicita en línea."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Сравните виды членства, преимущества и взносы и подайте заявку онлайн."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "比较会员类型、权益和费用，并在线申请。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7j2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7j3",
+       "text": "How to join ICF:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7j5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7j7",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7j6",
+       "text": "Fill in the membership application form ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j8",
+       "text": "here",
+       "marks": [
+        "kkk7j7"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ja",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jb",
+       "text": "After payment (for full memberships) you will receive a message on your screen that you have successfully applied for membership.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7je",
+       "text": "In the next 7 days you will receive an email from the Membership Chair with your membership certificate.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jh",
+       "text": "Feel free to contact membership@icfconnect.net for any membership related questions!",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jn",
+       "text": "* AFFILIATE MEMBERSHIP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jp",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jq",
+       "text": "No cost (renewable every three years)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7js",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jt",
+       "text": "Regular Communication from ICF",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7jv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7jy",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7jw",
+       "text": "ICF Academy",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jx",
+       "text": ": Opportunity to freely participate in online/live virtual sessions and programs organized by the ICF Academy team. This includes Webinars, Workshops, Masterclasses and Roundtable Discussions. More info on ICF Academy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7jz",
+       "text": "here",
+       "marks": [
+        "kkk7jy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7k0",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7k2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7k3",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7k4",
+       "text": "Click to become an ICF affiliate member",
+       "marks": [
+        "kkk7k3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7k6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7k7",
+       "text": "* CAMP MEMBERSHIP /CAMP ORGANIZATION MEMBERSHIP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7k9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ka",
+       "text": "Years   ·  Fees",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7kk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kl",
+       "text": "3-Years   ·  $300 USD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7kv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kw",
+       "text": "Website link and listing for the member camp or organization",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ky",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7kz",
+       "text": "Discounts for ICF Camping Congresses (International and Regional):",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7l2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7l3",
+       "text": "Camp Organization Member – discounts apply to up to five participants from a Camp Organization Member",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7l5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7l6",
+       "text": "Camp Member – discounts apply to all participants from a Camp Member",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 2
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7l8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7l9",
+       "text": "Membership certificate",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lc",
+       "text": "Eligible to vote on ICF business (one vote)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7le",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lf",
+       "text": "Eligible to serve on ICF Board",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7li",
+       "text": "Use of ICF logo on marketing material",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ll",
+       "text": "Regular Communication from ICF",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ln",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7lq",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lo",
+       "text": "ICF Academy",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lp",
+       "text": ": Opportunity to freely participate in online/live virtual sessions and programs organized by the ICF Academy team. This includes Webinars, Workshops, Masterclasses and Roundtable Discussions. More infoon ICF Academy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7lr",
+       "text": "here",
+       "marks": [
+        "kkk7lq"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ls",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7lu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7lv",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lw",
+       "text": "Click to become an ICF member",
+       "marks": [
+        "kkk7lv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ly",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7lz",
+       "text": "* CAMP ASSOCIATION MEMBERSHIP",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7m1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7m2",
+       "text": "Years   ·  Fees",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7md",
+       "text": "3-Years   ·  $300 USD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mo",
+       "text": "Website link and listing for the member camp association",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mr",
+       "text": "Discounts for ICF Camping Congresses (International and Regional): discounts apply to up to five participants from the Camp Association Staff/Board",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mu",
+       "text": "Membership certificate",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7mx",
+       "text": "Eligible to vote on ICF business (one vote)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7mz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n0",
+       "text": "Eligible to serve on ICF Board",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7n2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n3",
+       "text": "Use of ICF logo on marketing material",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7n5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n6",
+       "text": "Regular Communication from ICF",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7n8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7n9",
+       "text": "Member of ICF Association Network",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7ne",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      },
+      {
+       "_key": "kkk7nj",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nc",
+       "text": "ICF Academy",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nd",
+       "text": ": Opportunity to freely participate in online/live virtual sessions and programs organized by the ICF Academy team. This includes Webinars, Workshops, Masterclasses and Roundtable Discussions. More info on ICF Academy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nf",
+       "text": "here",
+       "marks": [
+        "kkk7ne"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ng",
+       "text": ".\n\n",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7nk",
+       "text": "Click to become an ICF association member",
+       "marks": [
+        "kkk7nj"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7np",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nq",
+       "text": "INDIVIDUAL MEMBERSHIP (FULL MEMBERSHIP)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7nu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7nv",
+       "text": "Years   ·  Fees",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7o5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7o6",
+       "text": "3-Years   ·  $150 USD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7og",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7oh",
+       "text": "Discounts for ICF Camping Congresses (International and Regional)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7oj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ok",
+       "text": "Membership certificate",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7om",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7on",
+       "text": "Eligible to vote on ICF business (one vote)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7op",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7oq",
+       "text": "Eligible to serve on ICF Board",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7os",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ot",
+       "text": "Regular Communication from ICF",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ov",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7oy",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ow",
+       "text": "ICF Academy",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ox",
+       "text": ": Opportunity to freely participate in online/live virtual sessions and programs organized by the ICF Academy team. This includes Webinars, Workshops, Masterclasses and Roundtable Discussions. More info on ICF Academy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7oz",
+       "text": "here",
+       "marks": [
+        "kkk7oy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7p0",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7p2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7p3",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7p4",
+       "text": "Click here to become an Individual Member of ICF",
+       "marks": [
+        "kkk7p3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7p9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pa",
+       "text": "BUSINESS AFFILIATE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7pe",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pf",
+       "text": "The ICF supports, encourages and recommends our Business Affiliates to its ICF Camp Members by providing direct access to one another. Becoming a Business Affiliate opens the door to possible partnerships with member camps and organizations across the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ph",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pi",
+       "text": "Years · Fees",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7pm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pn",
+       "text": "1-Year · $250.00 USD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7pr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ps",
+       "text": "Professional profile of your company on the ICF website",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7pu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7pv",
+       "text": "Sponsorship opportunities at Conferences, Congresses and Training Events",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7px",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7py",
+       "text": "Exhibit opportunity at International Camping Congresses – with a booth(s)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7q0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7q1",
+       "text": "Exhibit opportunity at other Endorsed Educational Events",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7q3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7q4",
+       "text": "Opportunity to contribute articles and information to social media and other communication",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7q6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7q7",
+       "text": "Access to advertising space and promotion in our electronic presence",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7q9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qa",
+       "text": "Discounted rates for attendance at ICF events and conferences",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7qf",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qd",
+       "text": "ICF Academy",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qe",
+       "text": ": Opportunity to freely participate in online/live virtual sessions and programs organized by the ICF Academy team. This includes Webinars, Workshops, Masterclasses and Roundtable Discussions. More info on ICF Academy ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qg",
+       "text": "here",
+       "marks": [
+        "kkk7qf"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qh",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7qk",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ql",
+       "text": "Click here to become an ICF Business Affiliate",
+       "marks": [
+        "kkk7qk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7qs",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qr",
+       "text": "For further information please email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7qt",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk7qs"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h0ylpe5",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "subpdch",
+       "text": "Membership Links",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qv",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk7qw",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/09/ICF-MEMBERS-SEPTEMBER-2026.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7qx",
+       "text": "Click here to view the full list of current ICF members.",
+       "marks": [
+        "kkk7qw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7qz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7r1",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7r0",
+       "text": "To report corrections, please contact the ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r2",
+       "text": "Membership Chair.",
+       "marks": [
+        "kkk7r1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/membership/how-to-join/",
+  "/membership/membership-links/"
+ ]
+}

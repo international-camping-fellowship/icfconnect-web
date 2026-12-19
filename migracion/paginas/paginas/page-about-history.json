@@ -1,0 +1,2185 @@
+{
+ "_id": "page-about-history",
+ "_type": "page",
+ "path": "about/history",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "History & the butterfly"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Historia y la mariposa"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "История и бабочка"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "历史与蝴蝶标志"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "How ICF began and the story of our butterfly logo."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Cómo nació la ICF y la historia de nuestro logo de la mariposa."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Как появилась ICF и история нашего логотипа-бабочки."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "ICF的起源以及蝴蝶标志的故事。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkk31",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk33",
+       "text": "YEAR",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk34",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk38",
+       "text": "PLACE",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk39",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk3d",
+       "text": "DESCRIPTION / MEMORIES / HIGHLIGHTS",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3j",
+       "text": "1983",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk3k",
+       "text": "   ·  Canada   ·  International Camping Congress in Toronto, Canada.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk3x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk3z",
+       "text": "1983",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk40",
+       "text": "   ·  Australia   ·  Armand and Beverly Ball attend a conference of camp professionals in Victoria, Australia. The Camping Association of Victoria is founded.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4f",
+       "text": "1987",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4g",
+       "text": "   ·  USA   ·  International Camping Congress in Washington, DC. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4q",
+       "text": "“Our Fragile World”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4r",
+       "text": " Over 1800 people attend from 15 different countries. Some delegates meet and commit to forming ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4s",
+       "text": "International Camping Fellowship",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk4t",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk4x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk4z",
+       "text": "1988",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk50",
+       "text": "   ·  Canada   ·  ICF is founded at meeting at Camp Tawingo, Huntsville, Canada. Dick Chamberlain becomes the first ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5f",
+       "text": "1989",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5g",
+       "text": "   ·  Venezuela   ·  Camp directors assemble in Caracas, Venezuela to form the Venezuelan Camping Association or Asociacion Venezuelana de Campamento (AVC).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk5t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk5v",
+       "text": "1990",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk5w",
+       "text": "   ·  USA   ·  Valery Kostin attends the ACA Conference from the Soviet Union and then joins the ICF Steering Committee thus connecting the Russian camping community to ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk69",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6b",
+       "text": "1991",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk6c",
+       "text": "   ·  Belgium   ·  Steering Committee Meeting held in Belgium hosted by Jeunesse et Santé.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk6p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk6r",
+       "text": "1992",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk6s",
+       "text": "   ·  Russia   ·  Steering Committee Meeting held in Moscow and St Petersburg",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk75",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk77",
+       "text": "1993",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk78",
+       "text": "   ·  Australia   ·  Steering Committee Meeting held at and hosted by Kangaroobie.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk7l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk7n",
+       "text": "1993",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk7o",
+       "text": "   ·  Greece   ·  Steering Committee Meeting held in Athens. ICF supports the formation of Greek Camps Association.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk81",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk83",
+       "text": "1994",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk84",
+       "text": "   ·  Canada   ·  International Camping Congress in Toronto, Canada hosted by CCA, ACA and OCA – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk8e",
+       "text": "“KUMBAYAH”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk8f",
+       "text": " – ICF is identified as a sponsor.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk8l",
+       "text": "1995",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk8m",
+       "text": "   ·  USA   ·  Steering Committee Meeting in conjunction with ACA National Conference in Florida",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk8z",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk91",
+       "text": "1996",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk92",
+       "text": "   ·  Greece   ·  Steering Committee Meeting held in Athens",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9h",
+       "text": "1997",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk9i",
+       "text": "   ·  Russia   ·  International Camping Congress held in St Petersburg Russia hosted by St Petersburg Camping Association – ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk9s",
+       "text": "“Nevsky Forum”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk9t",
+       "text": ". Linda Pulliam is appointed as an international liaison to ACA Conferences.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk9x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk9z",
+       "text": "1998",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkka0",
+       "text": "   ·  Venezuela   ·  Steering Committee Meeting held in Caracas hosted by AVC in conjunction with several camp visits. Jack Pearse becomes the second ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkad",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkaf",
+       "text": "1999",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkag",
+       "text": "   ·  Japan   ·  Steering Committee Meeting held in Tokyo hosted by National Camping Association of Japan",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkat",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkav",
+       "text": "2000",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkaw",
+       "text": "   ·  Japan   ·  International Camping Congress held in Tokyo; Japan hosted by NCAJ. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkb6",
+       "text": "“Creating a New Camping Culture”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkb7",
+       "text": " Post-Congress tours extend throughout Japan and are hosted by various regional camp leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbd",
+       "text": "2001",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbe",
+       "text": "   ·  Cyprus   ·  Steering Committee Meeting held in Nicosia hosted by Cyprus sporting organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkbr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkbt",
+       "text": "2002",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkbu",
+       "text": "   ·  USA   ·  Steering Committee Meeting held in Virginia hosted by Camp Friendship",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkc7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkc9",
+       "text": "2003",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkca",
+       "text": "   ·  Australia   ·  International Camping Congress held in Melbourne hosted by Camping Association of Victoria ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkck",
+       "text": "“Beneath the Southern Cross”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkcl",
+       "text": ". Program includes Research Forum. The Asia Oceania Camping Fellowship is formed. Jenny Bowker becomes the third ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkcp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkcr",
+       "text": "2003",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkcs",
+       "text": "   ·  Greece   ·  Steering Committee Meeting held in Athens hosted by Greek Camps Association at 2nd Panhellenic Congress for camps and youth activities with the theme, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkd2",
+       "text": "“The Camping Institution into the 21st Century”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkd6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkd8",
+       "text": "2003",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkd9",
+       "text": "   ·  Bulgaria   ·  Representatives from Cyprus, Greece, Hungary, Ireland, Russia, Bulgaria, Romania, and Ukraine move to create a European Camp Association.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkdm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkdo",
+       "text": "2004",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkdp",
+       "text": "   ·  Mexico   ·  Steering Committee Meeting held in Mexico City hosted by Mexican Camping Association.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkke2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkke4",
+       "text": "2004",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkke5",
+       "text": "   ·  Mongolia   ·  1st Asia Oceania Camping Congress (AOCC).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkek",
+       "text": "2005",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkel",
+       "text": "   ·  Mexico   ·  International Camping Congress held in Mexico City ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkev",
+       "text": "“Preserve the Treasure, Enrich Young Lives”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkew",
+       "text": ". First meeting of Association Presidents and Executives (MAPE) – a forerunner of Association Network and the first International Camp Director Course is conducted (Armand Ball, Dick Chamberlain, Jack Murdock and Connie Coutellier)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkf0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkf2",
+       "text": "2006",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkf3",
+       "text": "   ·  Malaysia   ·  2nd Asia Oceania Camping Congress (AOCC).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkfg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkfi",
+       "text": "2007",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkfj",
+       "text": "   ·  Canada   ·  Steering Committee Meeting held in Quebec City hosted by ACQ",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkfw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkfy",
+       "text": "2007",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkfz",
+       "text": "   ·  Bulgaria   ·  Steering Committee Meeting held in conjunction with Russian annual conference at Camp Yamal, Kitten",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkgc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkge",
+       "text": "2008",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkgf",
+       "text": "   ·  Canada   ·  International Camping Congress held in Quebec City and hosted by ACQ. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkgp",
+       "text": "“Les couleurs de la vie”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkgq",
+       "text": " ICDC is entrusted to ICF. Valery Kostin becomes the fourth ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkgu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkgw",
+       "text": "2009",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkgx",
+       "text": "   ·  Taiwan   ·  3rd Asia Oceania Camping Congress (AOCC).\nSteering Committee Meeting held in conjunction with Asia Oceania Camping Conference in Taiwan. ICF Vision exercise begins.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkhc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkhe",
+       "text": "2010",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkhf",
+       "text": "   ·  USA   ·  Steering Committee Meeting held in conjunction with ACA National Conference (Denver)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkhs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkhu",
+       "text": "2010",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkhv",
+       "text": "   ·  Colombia   ·  Steering Committee Meeting held in Bogota",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkki8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkia",
+       "text": "2011",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkib",
+       "text": "   ·  Hong Kong   ·  International Camping Congress held in Hong Kong hosted by Camping Association of Hong Kong ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkil",
+       "text": "“Camping – Gateway to Quality Life”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkim",
+       "text": ". 4th Asia Oceania Camping Congress shared the program. ICF adopts and implements vision exercise changing membership and governance structure",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkiq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkis",
+       "text": "2012",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkit",
+       "text": "   ·  Ukraine   ·  Board Meeting held in Ukraine hosted by Artek International Children’s Centre.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkj6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkj8",
+       "text": "2012",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkj9",
+       "text": "   ·  Turkey   ·  ICC site inspection in Antalya, Turkey",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkjm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkjo",
+       "text": "2013",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkjp",
+       "text": "   ·  Australia   ·  Board Meeting held in conjunction with ACA-ORIS conference and 5th Asia Oceania Camping Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkk2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk4",
+       "text": "2014",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkk5",
+       "text": "   ·  USA   ·  Board Meeting held in conjunction with ACA National Conference",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkk",
+       "text": "2014",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkkl",
+       "text": "   ·  Turkey   ·  International Camping Congress held in Antalya hosted by the Camps Association of Turkey. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkkv",
+       "text": "“Let’s Camp for Peace”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkkw",
+       "text": ". John Jorgenson becomes the fifth ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkl0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkl2",
+       "text": "2015",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkl3",
+       "text": "   ·  Russia   ·  Board Meeting held in Russia hosted by Camp Orlyonok. Site inspection for ICC in Sochi.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkklg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkli",
+       "text": "2016",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkklj",
+       "text": "   ·  Japan   ·  Board Meeting held in Tokyo in conjunction with 6th Asia Oceania Camping Congress. AOCF dissolves to become ICF-Asia Oceania",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkklw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkly",
+       "text": "2017",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkklz",
+       "text": "   ·  Russia   ·  International Camping Congress held in Sochi hosted by Russian Camping Association. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkm9",
+       "text": "“Sharing happiness with children across the world”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkma",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkme",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkmg",
+       "text": "2018",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkmh",
+       "text": "   ·  Belgium   ·  Board Meeting held in Ghent",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkmu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkmw",
+       "text": "2019",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkmx",
+       "text": "   ·  Malaysia   ·  Board Meeting held in Kuala Lumpur in conjunction with 7th ICF Asia Oceania Congress ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkn7",
+       "text": "“Camping Sustainability – Nurturing Culture for Future Leaders”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkknb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkknd",
+       "text": "2020",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkne",
+       "text": "   ·  Online   ·  Board meetings and orientation of the new Board were held virtually. Fahrettin Gozet becomes the sixth ICF President.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkknr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkknt",
+       "text": "2021",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkknu",
+       "text": "   ·  Online   ·  Board meetings and orientation of the new Board were held virtually.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkko7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkko9",
+       "text": "2022",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkoa",
+       "text": "   ·  Tarragona, Spain   ·  The Annual in-person Board meeting takes place in Tarragona, Spain.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkon",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkop",
+       "text": "2023",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkoq",
+       "text": "   ·  Tarragona, Spain   ·  The 12th International Camping Congress was organized by ICF itself. It was held in Tarragona, Spain. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkp2",
+       "text": "“Fem Pinya- Come Together to Rise Higher”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkp3",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkp7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkp9",
+       "text": "2024",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkpa",
+       "text": "   ·  Ancaster, Ontario, Canada   ·  The Annual in-person Board meeting held in Ancaster, Ontario. The 30-year celebration since “KUMBAYAH” takes place as well.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkpn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkpp",
+       "_type": "link",
+       "href": "https://icfconnect.net/camp-resources/the-tale-of-a-butterfly/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkpo",
+       "text": "For a full description of ICF history and camp development around the world, see The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkpq",
+       "text": "Tale of a Butterfly",
+       "marks": [
+        "kkkkpp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hdofbyo",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "si5dxju",
+       "text": "ICF Butterfly Logo – History & Use",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkps",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkpt",
+       "text": "INTRODUCING OUR ICF LOGO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkpv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkpx",
+       "text": "The International Camping Fellowship logo is the universal ICF symbol, the buttterfly. From the Guidelines for Usage it is easy to see how it extends naturally from the past to the future: Our logo puts the ‘environment’ at the heart of ICF. With its green colour palette it manifests our care and love for the nature.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkpw",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/LOGO_2-e1558525388701.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkpz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkq0",
+       "text": "The butterfly, sitting on the edge of a grass, with its contemporary and elegant form is a symbol of the fragility as well as free will.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkq2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkq4",
+       "_type": "link",
+       "href": "https://icfconnect.net/membership/how-to-join/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkq3",
+       "text": "As indicated, the ICF Logo is available to all full members to incorporate and celebrate in their literature and on-line marketing. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkq5",
+       "text": "Click here",
+       "marks": [
+        "kkkkq4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkq6",
+       "text": " for more information about how to access this information as a Full ICF Member.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkq8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkq9",
+       "text": "HISTORY OF ORIGINAL LOGO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqd",
+       "text": "The theme of the Second International Camping Congress in 1987 was \"Our Fragile World\". The congress planning committee asked a group of student artists to design a logo for the congress. When the work of one of the students was presented with a map of the world on the wings of a butterfly, words could not express the feeling that swept through the room-\"Yes! This was it!\"",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkqc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/l-1-e1558525028910.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqg",
+       "text": "We all know that the life of a butterfly is very short, but this is a very special butterfly. The Butterfly logo was given to the International Camping Fellowship by the American Camp Association to represent the work of the ICF year after year. It has lived and traveled around the world for almost 25 years because it lives in the hearts of all of us. Let us keep it alive to promote peace, understanding, and fellowship in our world of camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqi",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqj",
+       "text": "\"AS THE BUTTERFLY FLIES\" SONG\n ICF BUTTERFLY SONG",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqr",
+       "text": "\"As the Butterfly Flies\" Song",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqu",
+       "text": "By James and Richard Simpson\n(Click Play button below to hear Audio)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkqy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkqz",
+       "text": "Verse 1:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkr1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkr2",
+       "text": "We come together as friends,\nWe come from near and far,\nIn nature we learn together, \nUnderneath one guiding star.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkra",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkrb",
+       "text": "Butterfly-you lead the way, \nTo a very special place, \nWhere hands are joined in peace and love, \nand there’s a smile on every face.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkrj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkrk",
+       "text": "Verse 2:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkrm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkrn",
+       "text": "Here you’ll get a warm welcome\nFrom everyone you greet;\nWhere there’s no such thing as strangers, \nOnly friends we’ve yet to meet.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkrv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkrw",
+       "text": "Where sunny blue skies beckon\nTo the wonders that wait outdoors,\nAnd you learn responsibility\nFor this fragile world is yours.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkks4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkks5",
+       "text": "Chorus:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkks7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkks8",
+       "text": "As the Butterfly flies, \nFrom the mountains to the plain, \nAs the Butterfly flies\nThrough the sun, the snow, the rain, \nLet’s celebrate how we differ\nLet’s celebrate what we share,\nLet’s show the world together \nThat together we care.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkso",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkksp",
+       "text": "Bridge:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkksr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkss",
+       "text": "Care for our fragile world, \nJust like the butterfly’s fragile wing\nLet’s care and learn from one another,\nLet’s teach the whole world to sing.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkt0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkt3",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-brand-identity-guidelines.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkt2",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkt4",
+       "text": "ICF BRAND IDENTY GUIDELINES (DOWNLOAD)",
+       "marks": [
+        "kkkkt3",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkkt1",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/pdf-icon.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "h16cn34",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "silzurf",
+       "text": "The Tale of a Butterfly",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkt8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkt9",
+       "text": "Written by Armand Ball, with Richard Chamberlain and Linda Grier Pulliam.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkktb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkktc",
+       "text": "Published by International Camping Fellowship, 2014.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkkktj",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/the-tale-of-a-butterfly.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkkktu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkktv",
+       "text": "FROM THE PREFACE:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkku3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkku4",
+       "text": "“Describing organized camping around the world is much like the blind man trying to describe the elephant; there are many different parts of this large body which do not resemble each other, except that, in the case of camping, we all utilize the outdoor experience to help individuals grow and develop into more mature persons.”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkku8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkku9",
+       "text": "“Camping Around the World” by Armand Ball for the program booklet of the Third International Camping Congress, Toronto, Ontario, Canada",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkud",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkue",
+       "text": "Collecting a history of a volunteer organization such as the International Camping Fellowship (ICF) is also similar to many persons describing the elephant. No few individuals can really tell the entire story of ICF. The leadership of ICF in this quarter of century was much more concerned about using the energy available to reach out to the world rather than in preserving a written record.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuk",
+       "text": "Chapter 1 The Beginnings – 1840 on",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkum",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkun",
+       "text": "Chapter 2 International Gatherings Begin – 1977-87",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkup",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuq",
+       "text": "Chapter 3 The Organization Emerges – 1988-90",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkus",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkut",
+       "text": "Chapter 4 The Organization Take Life – 1991-97",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuw",
+       "text": "Chapter 5 The Organization Gains International Recognition – 1998-2010",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkuy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkuz",
+       "text": "Chapter 6 An Organizational Vision Emerges – 2011-2013",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv2",
+       "text": "Chapter 7 Anticipating the Future – 2014 On",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv5",
+       "text": "Appendix",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkv7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkv8",
+       "text": "1. In Memory",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkva",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvb",
+       "text": "2. Recipients of ICF Awards",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkve",
+       "text": "3. History of International Camp Director Course",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvh",
+       "text": "4. Steering Committee and Board Members",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvk",
+       "text": "5. Governance Structure",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvn",
+       "text": "6. Meetings of Steering Committee/Board",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvq",
+       "text": "7. International Congresses",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvt",
+       "text": "8. Camp Associations Around the World",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkvv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkvx",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkvw",
+       "text": "ICF is always seeking volunteers who would like to update The Tale of a Butterfly. If you are interested, please email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkvy",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkkkvx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkw3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkw4",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2025/05/The-Tale-of-a-Butterfly.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkw5",
+       "text": "Click here to read The Tale of a Butterfly",
+       "marks": [
+        "kkkkw4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkw9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkwa",
+       "text": "© International Camping Fellowship (ICF). All rights reserved. The book \"The Tale of a Butterfly\" is provided for reading purposes only. No reproduction, copying, distribution, or modification of any part of this work is permitted without the express written consent of ICF.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/about-icf/history/",
+  "/about-icf/history/icf-butterfly-logo-history-use/",
+  "/camp-resources/the-tale-of-a-butterfly/"
+ ]
+}

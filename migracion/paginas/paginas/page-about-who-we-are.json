@@ -1,0 +1,691 @@
+{
+ "_id": "page-about-who-we-are",
+ "_type": "page",
+ "path": "about/who-we-are",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Who we are"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Quiénes somos"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Кто мы"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "我们是谁"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Our mission, objectives and the people behind ICF."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Nuestra misión, objetivos y las personas detrás de la ICF."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Наша миссия, цели и люди, стоящие за ICF."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "我们的使命、目标以及ICF背后的人们。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkkkk0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk1",
+       "text": "ICF – BRINGING TOGETHER A WORLD OF CAMP PROFESSIONALS FROM OVER 100 COUNTRIES",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkk3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk4",
+       "text": "The International Camping Fellowship is a worldwide assembly of camp professionals who share their enthusiasm, knowledge and commitment to the camp experience. ICF was founded in 1987 by camp professionals with the dream of “a better world through outdoor experience.” ICF welcomes all who foster international understanding through the organized camp experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkk6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkk7",
+       "text": "THE OBJECTIVES OF THE ICF",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkk9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkka",
+       "text": "To coordinate the exchange of news and information between individuals, camps, outdoors experiences and organizations in different countries.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkd",
+       "text": "To encourage and facilitate bilateral and multilateral exchanges.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkg",
+       "text": "To stimulate efforts to achieve international understanding and global living, leadership, and ecological action through organized camping and outdoor experience.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkki",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkj",
+       "text": "To encourage the organization of regional and national camp associations.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkl",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkm",
+       "text": "LANGUAGE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkp",
+       "text": "While the primary working language of ICF is English, ICF makes every effort to be as inclusive as possible. Anyone seeking support in another language may request it. ICF Ambassadors and members of the Communication/Translation Committee can provide assistance.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkr",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkkks",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/governance/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkt",
+       "text": "GOVERNANCE",
+       "marks": [
+        "kkkkks"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkkkv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkkkx",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/elections-nominations/form-for-appointed-positions-on-icf-board/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkkkw",
+       "text": "The ICF Board consists of a four-member elected Board guided and supported by a wider Board of 10-15 camp professionals representing a wide range of skills, geography and diversity. In each country with ICF members, there is an ambassador to assist in communication and outreach. Representatives of national and regional camp associations comprise an ICF Association Network that also works strengthen communication and outreach to their respective members. Finally, past ICF leaders as well as numerous volunteers inform and constitute the full breadth and depth of ICF. For more information on how to participate in ICF as a volunteer: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkkky",
+       "text": " Click Here",
+       "marks": [
+        "kkkkkx"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk10",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkk11",
+       "_type": "link",
+       "href": "https://icfconnect.net/membership/benefits-description/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk12",
+       "text": "MEMBERSHIP",
+       "marks": [
+        "kkkk11"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk14",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk15",
+       "text": "ICF is committed to “bringing together the world of outdoor experience”. We invite anyone involved in youth development in any part of the world to join the ICF conversation as we work to building a brighter future for all children in a more peaceful and healthier world. Membership in ICF is a simple, user-friendly process via ICF Connect membership platform. ICF Connect is designed as a gathering place for the camping community across the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk17",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkkk18",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk19",
+       "text": "PROGRAMS AND SERVICES",
+       "marks": [
+        "kkkk18"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk1c",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1d",
+       "text": "International Camping Congress",
+       "marks": [
+        "kkkk1c"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1e",
+       "text": " (ICC): In the spirit of “bringing together”, the ICF supports the creation and delivery of an ICC. These events, in locations around the world, are ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1f",
+       "text": "signature events",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1g",
+       "text": " that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1h",
+       "text": "showcase",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1i",
+       "text": " the host country and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1j",
+       "text": "celebrate",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1k",
+       "text": " the latest ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1l",
+       "text": "information",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1m",
+       "text": " within the camping industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk1p",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/international-camp-director-course/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1q",
+       "text": "International Camp Directors Course",
+       "marks": [
+        "kkkk1p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1r",
+       "text": " (ICDC): ICF provides ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1s",
+       "text": "a high quality, recognized training program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1t",
+       "text": " for experienced camp professionals to raise their knowledge and improve their professional skills. The ICDC is offered in various countries throughout each year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk1v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk1w",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk1x",
+       "text": "ICF Academy",
+       "marks": [
+        "kkkk1w"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1y",
+       "text": ": ICF has developed a series of free ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk1z",
+       "text": "online/live educational workshops",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk20",
+       "text": " designed to inform and support the international camping community. Its’s motto is: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk21",
+       "text": "The more we learn from each other the better we can support one another!",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk23",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk24",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-camp-tours/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk25",
+       "text": "ICF Camp Tours",
+       "marks": [
+        "kkkk24"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk26",
+       "text": ": In its efforts to bring together the world of outdoor experience and to provide information exchange across borders, ICF has developed a project to create and present ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk27",
+       "text": "short documentary videos of camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk28",
+       "text": " in different countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk2b",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/awards/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2c",
+       "text": "ICF Awards Program",
+       "marks": [
+        "kkkk2b"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2d",
+       "text": ": ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2e",
+       "text": "recognizes excellence",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2f",
+       "text": " within the camping community with its ICF Awards Program and Milestone Certificates.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2h",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk2i",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/bill-jenny-bowker-fund/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2j",
+       "text": "Bill & Jenny Bowker Scholarship Fund",
+       "marks": [
+        "kkkk2i"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2k",
+       "text": ": The Bill & Jenny Bowker Scholarship Fund is part of ICF’s commitment to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2l",
+       "text": "assisting emerging camp leaders",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2m",
+       "text": " and communities by supporting their participation in special training events (particularly International Camping Congress).",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2o",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkkk2p",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/research/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2q",
+       "text": "Academic Research",
+       "marks": [
+        "kkkk2p"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2r",
+       "text": " forms an underpinning and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2s",
+       "text": "validation of the role of camp education",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2t",
+       "text": " in youth development. ICF promotes and publishes research in organized camping and looks to further new research efforts – particularly across borders. The ICF Research Committee also organizes a Research Forum at major ICF events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkkk2v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkkk2w",
+       "text": "ICF Camp Friendship Program",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2x",
+       "text": ": It brings together children in camps from different countries. The program ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2y",
+       "text": "encourages virtual connections",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkkk2z",
+       "text": " of camper groups to facilitate global understanding and appreciation.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/about-icf/"
+ ]
+}

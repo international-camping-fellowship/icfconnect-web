@@ -1,0 +1,83 @@
+{
+ "_id": "page-news-your-stories",
+ "_type": "page",
+ "path": "news/your-stories",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Share your story"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Comparte tu historia"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Поделитесь историей"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "分享你的故事"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Send us news from your camp or association."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Envíanos noticias de tu campamento o asociación."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Присылайте новости вашего лагеря или ассоциации."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "向我们发送你的营地或协会的新闻。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8kv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8kw",
+       "text": "Submit an Article or Story That is Camp Related",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/news/your-stories/"
+ ]
+}

@@ -1,0 +1,888 @@
+{
+ "_id": "page-membership-premium-supporters",
+ "_type": "page",
+ "path": "membership/premium-supporters",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Premium Supporters"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Patrocinadores Premium"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Премиум-сторонники"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "高级支持者"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Organizations that make an extra commitment to ICF's mission."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Organizaciones que hacen un compromiso adicional con la misión de la ICF."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Организации, особо поддерживающие миссию ICF."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "对ICF使命做出额外承诺的组织。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8e9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ea",
+       "text": "In less than four decades ICF has grown as an organization from a dozen or so members in 10 countries to more than 5000 members/affiliates in 100 countries. Maintaining momentum and membership services is increasingly difficult and costly for ICF as a volunteer organization. Contributions through the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eb",
+       "text": "ICF Premium Supporter Program",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ec",
+       "text": " enable the ICF to work more effectively in more countries. ICF can develop camping awareness in more countries and encourage the development of national camping associations in countries where none exist. All ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ed",
+       "text": "ICF Premium Supporter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ee",
+       "text": " contributions are placed in the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ef",
+       "text": "ICF Butterfly Fund",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eg",
+       "text": " and are used at the discretion of the ICF Board of Directors for ongoing initiatives.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ei",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ej",
+       "text": "An ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ek",
+       "text": "ICF Premium Supporter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8el",
+       "text": " designation is available to any member who makes an additional contribution(s) to their membership renewal or as a separate contribution. The category of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8em",
+       "text": "ICF Premium Supporter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8en",
+       "text": " recognizes an additional level of support for ICF activity and work beyond basic membership. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eo",
+       "text": "ICF Premium Supporter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ep",
+       "text": " recognition is in place on a permanent basis for all ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8eq",
+       "text": "ICF Premium Supporters",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8er",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8et",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8eu",
+       "text": "Bronze",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ev",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ew",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ex",
+       "text": "$500 (USD) +",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ez",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8f0",
+       "text": "Silver",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8f1",
+       "text": " ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8f2",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8f3",
+       "text": "$1,000 (USD) +",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8f5",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8f6",
+       "text": "Gold",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8f7",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8f8",
+       "text": "$2,500 (USD) +",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fa",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fb",
+       "text": "Platinum",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fc",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fd",
+       "text": "$5,000 (USD) +",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ff",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fg",
+       "text": "** ICF Premium Supporters will be acknowledged at the levels above based on a cumulative contribution that may include several ICF Premium Supporter contributions",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fj",
+       "text": "Recognition",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fk",
+       "text": " as an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fl",
+       "text": "ICF Premium Supporter ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fm",
+       "text": "on the Premium Supporter section of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fn",
+       "text": "ICF website",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fo",
+       "text": " on an ongoing and permanent basis",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fr",
+       "text": "Recognition",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fs",
+       "text": " as an ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ft",
+       "text": "ICF Premium Supporter ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fu",
+       "text": "at International Camping Congresses including a Premium Supporter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fv",
+       "text": "reception",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8fx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8fy",
+       "text": "ICF Premium Supporter logo",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8fz",
+       "text": " use",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8g1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8g2",
+       "text": "Discounts",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8g3",
+       "text": " for ICF Camping Congresses",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8g5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8g6",
+       "text": "Recognition",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8g7",
+       "text": " with an ICF Premium Supporter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8g8",
+       "text": "lapel pin",
+       "marks": [
+        "strong"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ga",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gb",
+       "text": "Email membership@icfconnect.net",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ge",
+       "text": "The ICF Membership Chair will email back with the payment options.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gh",
+       "text": "Contribute a minimum of $500 USD.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gk",
+       "text": "Platinum Level",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gn",
+       "text": "Camp Future Stars · Camp / Organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gs",
+       "text": "Camp Wenonah · Camp / Organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8gw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8gx",
+       "text": "Fahri Gozet · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8h1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8h2",
+       "text": "Natalia & Marat Aliushev · Individuals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8h6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8h7",
+       "text": "YMCE Camps · Camp / Organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8he",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8hf",
+       "text": "Gold Level",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8hk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8hl",
+       "text": "Silver Level",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8hn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ho",
+       "text": "Liliana & Valery Kostin · Individuals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8hs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ht",
+       "text": "Svetlana & Taras Kononets · Individuals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8hx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8hy",
+       "text": "Yuri Karmazin · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8i8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8i9",
+       "text": "Bronze Level",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ib",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ic",
+       "text": "Bill Oakley · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ig",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ih",
+       "text": "Gonzalo Veloz · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8il",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8im",
+       "text": "International Camp Montana · Camp / Organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8iq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ir",
+       "text": "Jeff Bradshaw · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8iv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8iw",
+       "text": "Jill Dundas · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8j0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8j1",
+       "text": "John Jorgenson · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8j5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8j6",
+       "text": "Josh Lee · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8ja",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8jb",
+       "text": "Marco Reyes · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8jf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8jg",
+       "text": "Domnitckiy Sergei · Individual",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8jm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8jn",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8jo",
+       "text": "CONTACT INFO@ICFCONNECT.NET TO BECOME AN ICF PREMIUM SUPPORTER",
+       "marks": [
+        "kkk8jn"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/membership/icf-premium-supporter/",
+  "/icf_premium_supporter_application_formsaf/"
+ ]
+}

@@ -1,0 +1,1186 @@
+{
+ "_id": "page-membership-association-network",
+ "_type": "page",
+ "path": "membership/association-network",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Association Network"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Red de asociaciones"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Сеть ассоциаций"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "协会网络"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "National and regional camp associations that are ICF members."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Asociaciones nacionales y regionales de campamentos miembros de la ICF."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Национальные и региональные ассоциации лагерей — члены ICF."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "作为ICF会员的国家和地区营地协会。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkk7r4",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/shutterstock_566877226.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7r5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7r6",
+       "text": "In addition to individual and camp memberships, ICF welcomes a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r7",
+       "text": "special category of membership",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r8",
+       "text": " in the form of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7r9",
+       "text": "associations",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ra",
+       "text": ". Each national and regional associations in the ICF Association Network brings the collective strength of their own work and membership to the global community of camp professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rd",
+       "text": "ICF President maintains an open line of communication with each association president or CEO and chairs an Association Network Meeting at each International Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rg",
+       "text": "ICF has established partnerships and special agreements with some of these Camp Associations that are designed to forge alliances and leverage the strengths of all parties, add mutual value to all parties’ membership programs, and further their shared goals. Some of the key benefits are shared newsletter communication, reduced membership fees and social media promotions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ri",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7rk",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rj",
+       "text": "If your association is interested in signing a special agreement with ICF, please contact us at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rl",
+       "text": "membership@icfconnect.net",
+       "marks": [
+        "kkk7rk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7rr",
+       "text": "Current Association Network members with an ICF Partnership Agreement",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7rw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ry",
+       "text": "COUNTRY",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7rz",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7s3",
+       "text": "ORGANIZATION",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7s4",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7s8",
+       "text": "WEBSITE",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7sc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7so",
+       "_type": "link",
+       "href": "http://www.auscamps.asn.au/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7sd",
+       "text": "Australia   ·  Australian Camps Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7sp",
+       "text": "www.auscamps.asn.au",
+       "marks": [
+        "kkk7so"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7st",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7t5",
+       "_type": "link",
+       "href": "http://www.campamentosdemexico.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7su",
+       "text": "Mexico   ·  Mexican Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7t6",
+       "text": "www.campamentosdemexico.com",
+       "marks": [
+        "kkk7t5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ta",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7tm",
+       "_type": "link",
+       "href": "http://www.sdorus.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7tb",
+       "text": "Russia   ·  MOO-SDO Interregional Public Association \"Assistance to the Children’s Rest\"   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7tn",
+       "text": "www.sdorus.ru",
+       "marks": [
+        "kkk7tm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7tr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7u3",
+       "_type": "link",
+       "href": "http://www.acacamps.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ts",
+       "text": "USA   ·  American Camp Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7u4",
+       "text": "www.acacamps.org",
+       "marks": [
+        "kkk7u3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ub",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7uc",
+       "text": "List of Camp Associations Around the World",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ug",
+       "text": "COUNTRY",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7uh",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ul",
+       "text": "ORGANIZATION",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7um",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7uq",
+       "text": "WEBSITE",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7uu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7v6",
+       "_type": "link",
+       "href": "http://www.abae.org.br/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7uv",
+       "text": "Brazil   ·  Brazilian Association of Educational Camps – ABAE   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7v7",
+       "text": "www.abae.org.br",
+       "marks": [
+        "kkk7v6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7vn",
+       "_type": "link",
+       "href": "http://www.albertacamping.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vc",
+       "text": "Canada   ·  Alberta Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7vo",
+       "text": "www.albertacamping.com",
+       "marks": [
+        "kkk7vn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7vs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7w4",
+       "_type": "link",
+       "href": "http://www.campsquebec.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7vt",
+       "text": "Canada   ·  Association des Camps du Quebec   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7w5",
+       "text": "http://www.campsquebec.com",
+       "marks": [
+        "kkk7w4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7w9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7wl",
+       "_type": "link",
+       "href": "http://www.bccamping.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wa",
+       "text": "Canada   ·  British Columbia Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7wm",
+       "text": "www.bccamping.org",
+       "marks": [
+        "kkk7wl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7wq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7x2",
+       "_type": "link",
+       "href": "http://www.canspei.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7wr",
+       "text": "Canada   ·  Camping Association of Nova Scotia   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7x3",
+       "text": "www.canspei.ca",
+       "marks": [
+        "kkk7x2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7x7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7xj",
+       "_type": "link",
+       "href": "http://www.ccamping.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7x8",
+       "text": "Canada   ·  Canadian Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7xk",
+       "text": "www.ccamping.org",
+       "marks": [
+        "kkk7xj"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7xo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7y0",
+       "_type": "link",
+       "href": "http://www.mbcamping.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7xp",
+       "text": "Canada   ·  Manitoba Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7y1",
+       "text": "www.mbcamping.ca",
+       "marks": [
+        "kkk7y0"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7y5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7yh",
+       "_type": "link",
+       "href": "http://www.nbcamping.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7y6",
+       "text": "Canada   ·  New Brunswick Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yi",
+       "text": "www.nbcamping.ca",
+       "marks": [
+        "kkk7yh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ym",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7yy",
+       "_type": "link",
+       "href": "mailto:killdevil.camp@gmail.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7yn",
+       "text": "Canada   ·  Newfoundland & Labrador Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7yz",
+       "text": "killdevil.camp@gmail.com",
+       "marks": [
+        "kkk7yy"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7z3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7zf",
+       "_type": "link",
+       "href": "http://www.ontariocamps.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7z4",
+       "text": "Canada   ·  Ontario Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zg",
+       "text": "www.ontariocamps.ca",
+       "marks": [
+        "kkk7zf"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7zk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7zw",
+       "_type": "link",
+       "href": "http://www.saskcamps.ca/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7zl",
+       "text": "Canada   ·  Saskatchewan Camping Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7zx",
+       "text": "www.saskcamps.ca",
+       "marks": [
+        "kkk7zw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk801",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk80d",
+       "_type": "link",
+       "href": "https://en.cceacamps.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk802",
+       "text": "China   ·  Children’s Camp Education Alliance   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80e",
+       "text": "https://en.cceacamps.org/",
+       "marks": [
+        "kkk80d"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk80i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk80u",
+       "_type": "link",
+       "href": "http://www.facebook.com/acecapro"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk80j",
+       "text": "Colombia   ·  Asociacion Colombiana de Educacion en Campo Abierto (ACECA)   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk80v",
+       "text": "http://www.facebook.com/acecapro",
+       "marks": [
+        "kkk80u"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk80z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk81b",
+       "_type": "link",
+       "href": "http://www.tip.ge/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk810",
+       "text": "Georgia   ·  International Youth Association TIP   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81c",
+       "text": "www.tip.ge",
+       "marks": [
+        "kkk81b"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81g",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk81s",
+       "_type": "link",
+       "href": "http://www.pelk.gr/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81h",
+       "text": "Greece   ·  Greek Private Camp Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk81t",
+       "text": "www.pelk.gr",
+       "marks": [
+        "kkk81s"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk81x",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk829",
+       "_type": "link",
+       "href": "http://www.camping.org.hk/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk81y",
+       "text": "Hong Kong   ·  Camping Assn of Hong Kong   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk82a",
+       "text": "www.camping.org.hk",
+       "marks": [
+        "kkk829"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82e",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk82q",
+       "_type": "link",
+       "href": "http://www.camping.or.jp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82f",
+       "text": "Japan   ·  National Camping Association of Japan   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk82r",
+       "text": "www.camping.or.jp",
+       "marks": [
+        "kkk82q"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk82v",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk837",
+       "_type": "link",
+       "href": "http://campforpeace.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk82w",
+       "text": "Liberia   ·  Camp for Peace Liberia   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk838",
+       "text": "www.campforpeace.org",
+       "marks": [
+        "kkk837"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83c",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk83o",
+       "_type": "link",
+       "href": "http://www.myleaf.org.my/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83d",
+       "text": "Malaysia   ·  Malaysian Tropical Environmental Adventure & Fellowship Society   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk83p",
+       "text": "www.myleaf.org.my",
+       "marks": [
+        "kkk83o"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk83t",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk845",
+       "_type": "link",
+       "href": "mailto:byamba73@hotmail.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk83u",
+       "text": "Mongolia   ·  National Camping Association of Mongolia   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk846",
+       "text": "www.camp.mn",
+       "marks": [
+        "kkk845"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk84m",
+       "_type": "link",
+       "href": "mailto:anamari@campwandu.com"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84b",
+       "text": "Panama   ·  Asociacion Panamena de Campamentos   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk84n",
+       "text": "anamari@campwandu.com",
+       "marks": [
+        "kkk84m"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk84r",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk853",
+       "_type": "link",
+       "href": "http://www.procamps.ru/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk84s",
+       "text": "Russia   ·  Russian Camp Programm Association   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk854",
+       "text": "www.procamps.ru",
+       "marks": [
+        "kkk853"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk858",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk85k",
+       "_type": "link",
+       "href": "mailto:chaika.tn@mail.ru"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk859",
+       "text": "Russia   ·  St.Petersburg Camp Association “Vzroslye i Deti”   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk85l",
+       "text": "chaika.tn@mail.ru",
+       "marks": [
+        "underline",
+        "kkk85k"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk85p",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk861",
+       "_type": "link",
+       "href": "https://aneacamp.com/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk85q",
+       "text": "Spain   ·  Asociación Nacional de Empresas de Actividades y Campamentos (ANEACAMP)   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk862",
+       "text": "www.aneacamp.com/",
+       "marks": [
+        "kkk861"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk866",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk86i",
+       "_type": "link",
+       "href": "http://www.turkiyekamplardernegi.org/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk867",
+       "text": "Turkey   ·  Camps Association of Turkey   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk86j",
+       "text": "www.turkiyekamplardernegi.org",
+       "marks": [
+        "kkk86i"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk86n",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk86z",
+       "_type": "link",
+       "href": "http://www.spu.world/glavnaya"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk86o",
+       "text": "Ukraine   ·  Association of Children’s Organizers recovery, recreation and tourism “People of summer”   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk870",
+       "text": "www.spu.world/glavnaya",
+       "marks": [
+        "kkk86z"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk874",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk87g",
+       "_type": "link",
+       "href": "https://www.oromgohlar.uz/uz"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk875",
+       "text": "Uzbekistan   ·  Department for the Organization of Children’s Recreation and Health of the Republic of Uzbekistan   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk87h",
+       "text": "https://www.oromgohlar.uz/uz",
+       "marks": [
+        "kkk87g"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk87l",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk87x",
+       "_type": "link",
+       "href": "http://www.asovencamp.net/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk87m",
+       "text": "Venezuela   ·  ASOVENCAMP A.C.   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk87y",
+       "text": "www.asovencamp.net",
+       "marks": [
+        "kkk87x"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/membership/association-network/"
+ ]
+}

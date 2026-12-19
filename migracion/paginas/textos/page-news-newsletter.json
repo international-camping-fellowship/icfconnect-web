@@ -1,0 +1,37 @@
+[
+ {
+  "id": "body|0",
+  "text": "<x i=\"0\">Please complete the information below to be listed as an Affiliate and receive the ICF E-newsletter, 6-8 times a year.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|1",
+  "text": "<x i=\"0\">ICF mailing list</x>",
+  "xml": true
+ },
+ {
+  "id": "body|2",
+  "text": "<x i=\"0\">Subscribe to the ICF mailing list and stay updated with news from our global camp community.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|3",
+  "text": "<x i=\"0\">Provide your email address to subscribe. For example, abc@xyz.com. Please use a personal email, not a shared one. Your email address is only used to send you our newsletter and information about ICF. Unsubscribe anytime using the link included in every email.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|4",
+  "text": "<x i=\"0\">Scan this QR code to join our mailing list:</x>",
+  "xml": true
+ },
+ {
+  "id": "body|6",
+  "text": "<x i=\"0\">OR</x>",
+  "xml": true
+ },
+ {
+  "id": "body|7",
+  "text": "<x i=\"0\">click </x><x i=\"1\">HERE</x>",
+  "xml": true
+ }
+]

@@ -1,0 +1,875 @@
+{
+ "_id": "page-programs-bowker-fund",
+ "_type": "page",
+ "path": "programs/bowker-fund",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Bill & Jenny Bowker Scholarship Fund"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Fondo de becas Bill y Jenny Bowker"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Стипендиальный фонд Билла и Дженни Боукер"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "比尔与珍妮·鲍克奖学金"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Helping emerging camp leaders take part in ICF events."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Apoyo para que nuevos líderes de campamento participen en eventos de la ICF."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Помощь молодым лидерам лагерей в участии в событиях ICF."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "资助新兴营地领导者参加ICF活动。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "image",
+     "_key": "kkk7dc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/bill.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dh",
+       "text": "The Bill & Jenny Bowker Scholarship Fund is part of ICF’s commitment to",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dk",
+       "text": "assisting emerging camp leaders and communities by supporting their participation in special training events (particularly International Camping Congress).",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7do",
+       "text": "Since 2000 we have supported a number of different delegates to attend both international and regional congresses. These scholarship recipients have gone on to make a difference in their camping communities and assisted in the global development of camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dr",
+       "text": "We welcome your financial support of the Bill & Jenny Bowker Scholarship Fund which will enable deserving camp, youth work, and outdoor professionals to participate in the next International Camping Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7du",
+       "text": "The Bill & Jenny Bowker Scholarship Fund was established in memory of long-time friends to International Camping. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7dv",
+       "text": "It is designed to assist, whenever possible, potential Congress delegates from regions of the world without the resources and support of a formal camping association and thereby encourage the development of organized camping experiences and associations where none exist.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7dx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7dy",
+       "text": "The fund is administered by a three-person committee selected from members of the ICF Board. Bill & Jenny’s contribution to camping in their home state of Victoria, Australia and, by extension, to all of ICF is preserved in the following testimony by his friends in camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7e3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7e4",
+       "text": "Who is Bill Bowker?",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7e6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7e7",
+       "text": "Bill Bowker generously served the international camping movement and demonstrated his commitment to the principles of global peace and understanding at every level – from his home at Kangaroobie in Australia to his annual, on-going work with the Steering Committee of ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7e9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ea",
+       "text": "His early loss in a fight with cancer prompted his family and friends in camping to create a camping fund in his memory. True to his ardent wish and constant reminder when he was alive to never forget those in need, the Bill & Jenny Bowker Scholarship Fund is established to assist camping leaders – whether they be students or professionals -to attend special training events (especially International Camping Congresses) from countries and conditions where the resources do not currently exist for them to bring themselves to the world of outdoor experience. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7eb",
+       "text": "Candidates from areas of the world where ICF can assist in developing camping associations and programs are especially encouraged to apply.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7eg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7eh",
+       "text": "Who is Jenny Bowker?",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ej",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ek",
+       "text": "In the late 1970s, Jenny and Bill Bowker founded ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7el",
+       "text": "Kangaroobie",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7em",
+       "text": " on Australia’s iconic Great Ocean Road. What began as a local venture soon blossomed into a global landmark for outdoor education, welcoming generations of campers with open arms and an infectious spirit of hospitality.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7eo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ep",
+       "text": "Jenny was more than a camp director; she was a foundational pillar of the industry. As an inaugural Board member of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7eq",
+       "text": "Australian Camps Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7er",
+       "text": ", she helped shape the professional landscape of Australian camping. Her commitment, however, knew no borders. Alongside Bill, she championed the ideal of \"bringing together the world of outdoor experience,\" dedicating her life to supporting colleagues through shared resources and mentorship.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7et",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7eu",
+       "text": "Following Bill’s passing in 2000, Jenny deepened her commitment to the global stage. She joined the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ev",
+       "text": "International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7ew",
+       "text": " Board, serving as President from 2003 to 2008. Her leadership—defined by integrity and honor—earned her the prestigious Abbott Fenn Druzhba Award in 2016 and Life Membership with the ACA.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ey",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ez",
+       "text": "Yet, Jenny’s true legacy lies in her warmth. She believed every individual deserved to be seen, heard, and celebrated. To Jenny, a stranger was simply a friend she hadn’t met yet, and a friend was family. She turned the international camping community into a home, ensuring everyone in her presence felt acknowledged and profoundly loved.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f2",
+       "text": "Donate Now",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f5",
+       "text": "We welcome your financial support of the Bill & Jenny Bowker Scholarship Fund which will enable deserving camp, youth work, and outdoor professionals to participate in the next International Camping Congress. By clicking Donate button you will be redirected to secure Pay Pal online payment system. Thank you for your donation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h97navx",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s9e4q6c",
+       "text": "Criteria for Application",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7f7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7f8",
+       "text": "CRITERIA FOR THE BILL & JENNY BOWKER SCHOLARSHIP FUND",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fb",
+       "text": "Candidates must hold a current membership in ICF.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fe",
+       "text": "Candidates must be acknowledged by an organization in their home country in a field related to youth development and willing to endorse participation in the international camping event. This letter from the organization must be included with application.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fh",
+       "text": "Candidates must communicate and discuss their request for funding with their ICF Area Representative or directly with ICF headquarters, and provide a letter that verifies that discussion.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fk",
+       "text": "Candidates must provide two letters of personal character reference from professional organizations.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fn",
+       "text": "Candidates must submit a description for the Bill & Jenny Bowker Scholarship Fund Selection Committee concerning camping in their region, the significance of the international camping event and the potential for further development in their country as a result of involvement in the international camping event.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fq",
+       "text": "Candidates must provide at least partial funding knowing that they will not receive 100% funding support from ICF to attend the international camping event.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ft",
+       "text": "ICF Board members are not eligible for funding.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fw",
+       "text": "If you or someone you know is interested in applying for funding for the upcoming.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7fy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7fz",
+       "text": "Bill & Jenny Bowker Scholarship Application Forms:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7g1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7g2",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-PERSONAL-LETTER-OF-INTRODUCTION.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7g3",
+       "text": "Personal letter of introduction",
+       "marks": [
+        "kkk7g2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7g4",
+       "text": " (including dollar amount of support being requested)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7g6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7g7",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-REFERENCE-AND-SPONSORSHIP.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7g8",
+       "text": "Letter of reference from the sponsoring organization",
+       "marks": [
+        "kkk7g7"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ga",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7gb",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-PERSONAL-CHARACTER-REFERENCE-I.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gc",
+       "text": "Personal character reference letter 1",
+       "marks": [
+        "kkk7gb"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ge",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7gf",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-PERSONAL-CHARACTER-REFERENCE-II.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gg",
+       "text": "Personal character reference letter 2",
+       "marks": [
+        "kkk7gf"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gj",
+       "text": "Applications for financial support to attend International Camping Congress must be received not later than six months ahead of the date of the Congress. A decision will be made and details of that decision will be forwarded to all candidates promptly. Preference may be given to candidates from areas of the world where ICF can assist in developing camping associations and programs. Funds will be dispersed prior to the start of the Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7gm",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/bill-jenny-bowker-fund/application-forms/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gn",
+       "text": "To apply fill out this form",
+       "marks": [
+        "kkk7gm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7gt",
+       "_type": "link",
+       "href": "info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gq",
+       "text": "Send all correspondence by email to: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7gr",
+       "text": "ICF Secretary ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7gu",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk7gt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h3y46k5",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s1ft1sl",
+       "text": "Application Forms",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7gx",
+       "text": "Templates to help with the application",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7gz",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7h2",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-PERSONAL-CHARACTER-REFERENCE-I.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7h1",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7h3",
+       "text": "LETTER OF PERSONAL CHARACTER REFERENCE 1 (DOWNLOAD)",
+       "marks": [
+        "strong",
+        "kkk7h2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7h0",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/pdf-icon.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7h5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7h8",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-PERSONAL-CHARACTER-REFERENCE-II.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7h7",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7h9",
+       "text": "LETTER OF PERSONAL CHARACTER REFERENCE 2 (DOWNLOAD)",
+       "marks": [
+        "strong",
+        "kkk7h8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7h6",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/pdf-icon.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7he",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-LETTER-OF-REFERENCE-AND-SPONSORSHIP.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hd",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7hf",
+       "text": "LETTER OF REFERENCE AND SPONSORSHIP (DOWNLOAD)",
+       "marks": [
+        "strong",
+        "kkk7he"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hc",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/pdf-icon.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7hk",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/12/BILL-AND-JENNY-BOWKER-FUND-PERSONAL-LETTER-OF-INTRODUCTION.docx"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hj",
+       "text": "· ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7hl",
+       "text": "PERSONAL LETTER OF INTRO (DOWNLOAD)",
+       "marks": [
+        "strong",
+        "kkk7hk"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7hi",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/pdf-icon.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/bill-jenny-bowker-fund/",
+  "/icf-programs/bill-jenny-bowker-fund/criteria-for-application/",
+  "/icf-programs/bill-jenny-bowker-fund/application-forms/"
+ ]
+}

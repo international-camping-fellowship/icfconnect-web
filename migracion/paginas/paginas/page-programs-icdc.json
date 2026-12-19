@@ -1,0 +1,1352 @@
+{
+ "_id": "page-programs-icdc",
+ "_type": "page",
+ "path": "programs/icdc",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Camp Director Course"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Curso Internacional de Directores de Campamento"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Международный курс директоров лагерей"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "国际营地主任课程"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Recognized professional training for experienced camp leaders, offered in several countries each year."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Formación profesional reconocida para líderes de campamento con experiencia, en varios países cada año."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Признанное профессиональное обучение для опытных руководителей лагерей, ежегодно в разных странах."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "面向资深营地领导者的专业认证培训，每年在多个国家开展。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3cy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cz",
+       "text": "ICDC INFORMATIONAL VIDEO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3d3",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Picture1_1_3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3d5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3d6",
+       "_type": "link",
+       "href": "https://vimeo.com/214384769"
+      },
+      {
+       "_key": "kkk3d9",
+       "_type": "link",
+       "href": "https://vimeo.com/220025903"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3d7",
+       "text": "普通话",
+       "marks": [
+        "strong",
+        "kkk3d6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3d8",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3da",
+       "text": "Français",
+       "marks": [
+        "strong",
+        "kkk3d9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dd",
+       "text": "Next ICDCs:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3df",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dg",
+       "text": "February 2026: ICDC Mexico",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3di",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3dj",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-uruguay-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dk",
+       "text": "April, 2026: ICDC Uruguay",
+       "marks": [
+        "kkk3dj"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dm",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3dn",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/events/icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3do",
+       "text": "April 14-17, 2026: ICDC Australia",
+       "marks": [
+        "kkk3dn"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3dr",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-mongolia-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ds",
+       "text": "April 19 – 23, 2026: ICDC Mongolia",
+       "marks": [
+        "kkk3dr"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3du",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dv",
+       "text": "April/May 2026: ICDC China",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3dx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3dy",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-canada-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3dz",
+       "text": "Sept 28 to Oct 2, 2026: ICDC Canada",
+       "marks": [
+        "kkk3dy"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3e2",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3e3",
+       "text": "October/November (Pre-ICC 2026): ICDC Trainer Course China",
+       "marks": [
+        "kkk3e2"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3e6",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3e7",
+       "text": "October/November (Pre-ICC 2026): ICDC China",
+       "marks": [
+        "kkk3e6"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3e9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ea",
+       "text": "Previous ICDCs:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ec",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3ee",
+       "_type": "link",
+       "href": "https://icfconnect.net/previous-icdcs"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ed",
+       "text": "View reports and photos from previous ICDCs ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ef",
+       "text": "here",
+       "marks": [
+        "kkk3ee"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3eg",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3el",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3em",
+       "text": "ICDC COORDINATOR: CONNIE COUTELLIER, USA",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3eo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ep",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators. It is equally valuable for any experienced camp staff professional.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3er",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3es",
+       "text": "This intensive four day course addresses all aspects of Camp Management in an interactive exchange environment with other members of the camping and outdoor community and builds on skills and learning of both faculty and participants.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3eu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ev",
+       "text": "The curriculum was originally developed by a team of camp professionals in North America but has been expanded to encompass the broadest range of camping and outdoor experiences in all countries. The curriculum has been reviewed and revised over the years and, in some cases, has also been adapted to local, national or regional situations and standards, making it a valuable professional development tool for local needs and a bridge to camping at the international level.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ex",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ey",
+       "text": "All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC Trainers. Certain courses are designed to provide the most international overview of the camping profession and these courses also offer a supplementary training in developing future course instructors (ICDC Trainer)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3f0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3f1",
+       "text": "Course Goals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3f3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3f4",
+       "text": "Goal 1 – To present the basics of camp management in the core areas of the organized body of knowledge\nGoal 2 – To expand their network of peers and develop a community of professionals in a \"camp like\" atmosphere\nGoal 3 – To provide an introduction to self-directed learning and the participants’ role in their own professional development process",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fb",
+       "text": "The course curriculum includes a broad range of camp management topics.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fe",
+       "text": "Course Contents: (subject to change)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fh",
+       "text": "Vision and camp business sustainability",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fk",
+       "text": "Accommodation – fire systems and essential services",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fn",
+       "text": "Grounds management- arborists and grounds risk assessments",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fq",
+       "text": "Catering commercial kitchens standards – food handling and kitchen regulations",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ft",
+       "text": "Activities – Activity Standards (aquatic, ropes, cycle, ratios, qualifications, equipment, logging, reporting, checking, maintaining, briefing, debriefing, risk assessments, etc.)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fw",
+       "text": "Work place agreements and HR requirements",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3fy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3fz",
+       "text": "Buildings and asset standards",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3g1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3g2",
+       "text": "Manage the ins and outs",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3g4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3g5",
+       "text": "Look after the client",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3g7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3g8",
+       "text": "Participant outcomes",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ga",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gb",
+       "text": "Plus more",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ge",
+       "text": "ICDC Trainers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gh",
+       "text": "Periodically, and under the closest supervision of the ICDC Coordinator at International Camping Congresses, an ICDC Trainers Course takes place in conjunction with the ICDC course. An approved ICDC Trainer may be invited to participate in other ICDC events. In order to become an ICDC Trainer, a participant must have completed a regular ICDC in the past and complete a registration form outlining their camping background.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gj",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3gl",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gk",
+       "text": "To host an ICDC please contact us via ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3gm",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk3gl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gs",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3gt",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gu",
+       "text": "▶ Video",
+       "marks": [
+        "kkk3gt"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h26ig88",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s4gu7tn",
+       "text": "Previous ICDCs",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3gx",
+       "text": "The International Camp Directors Course (ICDC) has been developed as a professional development course for camp managers, directors and operators. It is equally valuable for any experienced camp staff professional.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3gz",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h0",
+       "text": "Previous ICDCs",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3h5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3h6",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-uruguay-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3h7",
+       "text": "ICDC Uruguay April 24-27, 2026",
+       "marks": [
+        "kkk3h6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3h9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ha",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-mongolia-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hb",
+       "text": "ICDC Mongolia April 19-23, 2026",
+       "marks": [
+        "kkk3ha"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3he",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-australia-2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hf",
+       "text": "ICDC Australia April 14-17, 2026",
+       "marks": [
+        "kkk3he"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hi",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-shandong-china-2025/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hj",
+       "text": "ICDC Shandong China November 8-12, 2025",
+       "marks": [
+        "kkk3hi"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hm",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-chengdu-china-2025/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hn",
+       "text": "ICDC Chengdu China 2025 March 24-27, 2025",
+       "marks": [
+        "kkk3hm"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hq",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-mexico-2025/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hr",
+       "text": "ICDC Mexico (Rancho San Juan) February 3-7, 2025",
+       "marks": [
+        "kkk3hq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ht",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hu",
+       "_type": "link",
+       "href": "https://www.mbcamping.ca/icdc-2024"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hv",
+       "text": "ICDC Canada (Manitoba) 21-25 Oct 2024",
+       "marks": [
+        "kkk3hu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3hx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3hy",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-guangzhou-china-2024/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3hz",
+       "text": "ICDC Guangzhou China October 2024",
+       "marks": [
+        "kkk3hy"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3i1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3i2",
+       "_type": "link",
+       "href": "https://auscamps.asn.au/events/icdc"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3i3",
+       "text": "ICDC Australia (Queensland) 2-5 June 2024",
+       "marks": [
+        "kkk3i2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3i5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3i6",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icdc-nanjing-china-2024/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3i7",
+       "text": "ICDC Nanjing, China, 20-24 April, 2024",
+       "marks": [
+        "kkk3i6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3i9",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ia",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-spain-2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ib",
+       "text": "ICDC and Train the Trainer ICDC in Spain – October 2023",
+       "marks": [
+        "kkk3ia"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3id",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ie",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-guangzhou-china-2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3if",
+       "text": "ICDC Guangzhou, China, 20-23 April, 2023",
+       "marks": [
+        "kkk3ie"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ih",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ii",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-kazan-2022/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ij",
+       "text": "ICDC Kazan, Russia, 8-12 Nov, 2022",
+       "marks": [
+        "kkk3ii"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3il",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3im",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-china-nov-2018/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3in",
+       "text": "ICDC Guangzhou, China, 1-4 November, 2018",
+       "marks": [
+        "kkk3im"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ip",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3iq",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-singapore-2015/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ir",
+       "text": "ICDC Singapore, 3-6 Dec, 2015",
+       "marks": [
+        "kkk3iq"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3it",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3iu",
+       "_type": "link",
+       "href": "https://icfconnect.net/icdc-beidaihe-china-2015/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3iv",
+       "text": "ICDC Beidaihe China 2015",
+       "marks": [
+        "kkk3iu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ix",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3iy",
+       "text": "ICDC Photos",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3j0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3j1",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-media/icf-photos/icdc-courses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3j2",
+       "text": "Photos of ICDCs here",
+       "marks": [
+        "kkk3j1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hu0oyu1",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sg8ersl",
+       "text": "International Camp Director  Trainer Course",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3j4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3j5",
+       "text": "Location:\n Selangor Darul Ehsan / Malaysia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3j9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ja",
+       "text": "Date:\n from 13th October, 2019 at 08:00\n until 17th October, 2019 at 18:00",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jh",
+       "text": "Attendance Fee:\n US$ 840",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jm",
+       "text": "Description:\n The purpose of International Camp Directors Course (ICDC) is to provide a quality training program that stimulates an exploration of successful international camp management practices that have some consistency throughout the world. All courses are approved and administered by the International Camping Fellowship (ICF) using both local and international ICDC certified trainers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jr",
+       "text": "The course is a professional development course designed for camp managers, directors and operators and other experienced camp staff professionals in administrative roles. It addresses all aspects of camp management in an interactive exchange with other members of the camping and outdoor community and builds on skills and learning of both faculty and participants. The intensive four-day course is conducted in a camp-like community experience with sessions during the day and in the evenings. Participants should be open minded and take advantage of opportunities to explore different options. Participants are expected to participate in the entire course to receive the certificate of completion.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jt",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ju",
+       "text": "Goal One – To present the basics of camp management in 17 core areas of the organized body of knowledge and adapt it to various cultures and situations",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3jx",
+       "text": "Goal Two – To expand a participant’s network of peers and to develop a community of professionals in a \"camp-like\" atmosphere",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3jz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k0",
+       "text": "Goal Three – To provide an introduction to self-directed learning and the participant’s role in their own professional development process.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3k2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k3",
+       "text": "TRAVEL & CONFIRMATION DETAILS:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3k5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k6",
+       "text": "Arrival date & time: The ICDC course will start at 2.00p.m. (with arrival & registration from 11a.m.) on Sunday October 13th and finish at 2.00p.m. on Thursday October 17th.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3k8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3k9",
+       "text": "Do not book any flights/transport at this stage. Final confirmation that the course will proceed will be provided via email on Monday September 2nd.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/international-camp-director-course/",
+  "/icf-programs/international-camp-director-course/previous-icdcs/",
+  "/international-camp-director-trainer-course/"
+ ]
+}

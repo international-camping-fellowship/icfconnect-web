@@ -1,0 +1,298 @@
+{
+ "_id": "page-programs-research",
+ "_type": "page",
+ "path": "programs/research",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Research"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Investigación"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Исследования"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "研究"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Research on camp and youth development, across borders."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Investigación sobre campamentos y desarrollo juvenil, entre países."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Исследования лагерей и развития молодёжи в разных странах."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "跨国界的营地与青少年发展研究。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk7hn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ho",
+       "text": "This ICF Research page is generated to promote existing research in organized camping and to further new research efforts internationally. Camper populations and camp settings are utilized in research projects quite regularly.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hq",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hr",
+       "text": "ICF Research Committee",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7hs",
+       "text": ":",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hv",
+       "text": "Stephen Fine",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7hx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7hy",
+       "text": "Deb Bialeschki",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7i0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7i1",
+       "text": "Masako Harigaya",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7i3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7i5",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7i4",
+       "text": "To join the ICF Research Committee or submit a research project, please email us at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7i6",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk7i5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ib",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ic",
+       "text": "Practical Use of Camp Research",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ie",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7if",
+       "text": "In consumer-oriented societies research assures product quality within the market. Parents look for products and services for their families that have been backed up by research. Governments, corporate sponsors, insurance underwriters and funding agencies all utilize research data for their decision making.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ih",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ii",
+       "text": "Findings provide camp professionals with the best and most current information on camp related issues and practices. Research results document that the camp experience can be a setting for positive youth development. Data provides verification that specific camp goals are being met.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ik",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7il",
+       "text": "Findings indicate camp experience enhances learning skills development and total educational development through camp experience.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7in",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7io",
+       "text": "Research findings demonstrate that the camp staff experience contributes to total workforce development in emerging adults.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7it",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7iu",
+       "text": "Share Your Research with the ICF Community",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7iw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk7iy",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ix",
+       "text": "Want to feature your work? If you would like to submit your research projects to be shared with ICF members and affiliates, please reach out to us at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7iz",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk7iy",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk7j0",
+       "text": ".",
+       "marks": [
+        "kkk7iy"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/research/"
+ ]
+}

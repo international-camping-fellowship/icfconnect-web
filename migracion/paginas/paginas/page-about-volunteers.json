@@ -1,0 +1,1197 @@
+{
+ "_id": "page-about-volunteers",
+ "_type": "page",
+ "path": "about/volunteers",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Volunteer with ICF"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Voluntariado"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Волонтёрство"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "成为志愿者"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Open volunteer positions and how to apply."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Puestos de voluntariado abiertos y cómo postularte."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Открытые волонтёрские позиции и как подать заявку."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "开放的志愿者职位及申请方式。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1gc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gd",
+       "text": "Volunteer Interest",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1gf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gg",
+       "text": "The history and strength of ICF is tied fundamentally to the work of dedicated volunteers who believe in the value of developing a shared network of youth professionals around the world. Each of us has our vocation or our avocation in camping programs in our home, regional or national camping communities. The ICF tries to bring together the world of outdoor experience so that that we can all develop together, learn together, grow together and improve our commitments to youth, global education and the environment.\n ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1gj",
+       "text": "needs ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1gk",
+       "text": "volunteers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1gm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gn",
+       "text": "The ICF Board and Advisory Board form the basic governance of the organization. Everyone who serves on the ICF Board and Advisory Board does so as a volunteer. In addition, real work is done by committees and sub-committees of ICF volunteers. These committees accomplish their work in various ways. In some cases, work is done locally for the benefit of all. In other cases, a working committee may be scattered around the world and communicates through virtually.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1gp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1gq",
+       "text": "ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1gr",
+       "text": "needs you",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1gs",
+       "text": " to volunteer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1gx",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/07/DSC_0066_2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "hrq67jr",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "so00rd6",
+       "text": "Volunteer Positions",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1h1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1h2",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1h3",
+       "text": "Board ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1h4",
+       "text": "structure is based upon the current By-Laws adopted by the membership of the International Camping Fellowship at a meeting in February 2018. A full copy of these By-Laws is available upon request.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1h9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ha",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hb",
+       "text": "Elected Board – E-Board (4 Positions)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hc",
+       "text": " is composed of President, Vice-President, Secretary, and Treasurer. (The Past President or President-Elect serves ex-officio) This body is responsible for the day-to-day operations of the organization (ICF) and performs all related duties. The term of service is one year at a time, but these Board members are encouraged to let their name stand to the next ICF International Camping Congress (3 years). The E-Board is part of, consults with Board and is guided by the Board as a whole.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1hh",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1hi",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hj",
+       "text": "Board Appointments (7 Positions)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hk",
+       "text": " are composed Committee Chairs and are recruited on the basis of skills set and interest.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1hp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1hq",
+       "text": "Other ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hr",
+       "text": "Board Members",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hs",
+       "text": " may consist of 3-5 Board Members (elected or appointed) and ex-officio Members (Past-President, the next Congress Chair and any other such appointments that the Board deems appropriate). To promote continuity, Board Members are encouraged to serve, if possible, from Congress to Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1hx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1hy",
+       "text": "Candidates for President, Vice-President, Treasurer, and Secretary",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1hz",
+       "text": " must be current ICF Members, and may be nominated by any other current Member. Nominees must meet the following criteria and agree to these service obligations:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1i1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1i2",
+       "text": "A minimum of three years of prior experience on the ICF Board service",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1i4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1i5",
+       "text": "Fund personal travel and expenses to one (1) ICF Board meeting annually",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1i7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1i8",
+       "text": "Ability to participate in periodic virtual meetings, as requested.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ia",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ib",
+       "text": "The ability to work and contribute in English (or through translation to English)",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1id",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ie",
+       "text": "The time and resources for meaningful Board contribution.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ij",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ik",
+       "text": "Candidates for Treasurer ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1il",
+       "text": "must also have demonstrated experience in budget management and financial oversight.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1in",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1io",
+       "text": "Candidates for Board Members",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ip",
+       "text": " are elected by ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1iq",
+       "text": "a vote of all current ICF full Memebrs",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ir",
+       "text": ". This election is conducted after the Board election and appointment of other members of the next term’s Board. The election may be conducted electronically or as part of a General Assembly of Ambassadors held in person. To ensure continuity, Board Members are encouraged to serve, if possible, from Congress to Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1it",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1iu",
+       "text": "Candidates for Area Representatives",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1iv",
+       "text": " are ICF Members who are elected, acclaimed or appointed from within each country by the ICF membership of that country. If more than one qualified nomination is submitted, then an election is conducted. If only one candidate is nominated, the candidate may be acclaimed. The ICF Board must approve any appointments. If there are no nominations from a particular country, the Board is directed to seek out suitable volunteer and recommend the name for consideration by the Board.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ix",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1iy",
+       "text": "Area Representative responsibilities include:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1j0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1j1",
+       "text": "Recruit additional ICF Members within their country.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1j3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1j4",
+       "text": "Assist in forging links amongst members, nationally and internationally, including exchange of campers, camp staff, directors.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1j6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1j7",
+       "text": "Supply news and information from the country to ICF on a regular basis.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1j9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ja",
+       "text": "Survey known information on organized camping and outdoor experience in their country.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jd",
+       "text": "Disseminate information on international camping and ICF programs and services.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jg",
+       "text": "Serve as a member of the ICF General Assembly at the next International Camping Congress",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ji",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jj",
+       "text": "Secure regional coordinators within the country when appropriate.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jm",
+       "text": "Assist in the work if the ICF in other ways as requested to do the work of ICF.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1jr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1js",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/governance/nomination-form-for-elected-position/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1jt",
+       "text": "Nomination forms",
+       "marks": [
+        "strong",
+        "kkk1js"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ju",
+       "text": " are available to any and all current Members.\n Nomination Forms must be completed and submitted in a timely fashion within prescribed time frames.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1k1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1k2",
+       "text": "If more than one nomination is received for any given ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1k3",
+       "text": "Board ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1k4",
+       "text": "position, the Election Chair ordesignate conducts an election of all qualified persons nominated, providing background information, statement of intent and photograph. Voting privileges in a Board Election and/or at an Annual Meeting are extended to all current Members. Results are posted virtually by the Elections Committee from the ICF Office.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "haqahvq",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "spcwfvm",
+       "text": "ICF Communications Volunteer Needed!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1k6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1k7",
+       "text": "The history and strength of ICF is tied fundamentally to the work of dedicated volunteers who believe in the value of developing a shared network of youth professionals around the world. Each of us has our vocation or our avocation in camping programs in our home, regional or national camping communities. The ICF tries to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1k8",
+       "text": "bring together",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1k9",
+       "text": " the world of outdoor experience so that that we can all ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ka",
+       "text": "develop together",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kb",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kc",
+       "text": "learn together",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kd",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ke",
+       "text": "grow together and improve",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kf",
+       "text": " our commitments to youth, global education and the environment.\n ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ki",
+       "text": "needs ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kj",
+       "text": "volunteers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1kl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1km",
+       "text": "At ICF we are embarking on a new communication style to our community. We want camp to remain current and relevant in a changing society. We want to hear young voices. We want to support the needs of ALL camp professionals and camp leaders. We want to be effective in ‘bringing together the world of outdoor experience’.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ko",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1kp",
+       "text": "Are you passionate about communication, social media, and creativity? Join ICF as a ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kq",
+       "text": "Communications Volunteer",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1kr",
+       "text": " and make a meaningful impact by enhancing how we share stories and updates with our community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1kw",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1kx",
+       "text": "Key Responsibilities",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1kz",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1l0",
+       "text": "Collaborate with the ICF Secretary to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1l1",
+       "text": "fill in and manage ICF’s annual social media calendar",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1l2",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1l4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1l5",
+       "text": "Post engaging content on social media three times per week",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1l6",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1l8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1l9",
+       "text": "Create and distribute the ICF monthly newsletter",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1la",
+       "text": " to keep our audience informed.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1lc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ld",
+       "text": "Bring your creativity to the table with ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1le",
+       "text": "new ideas to enrich ICF’s communication strategies",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lf",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1lh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1li",
+       "text": "Training and Support",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1lk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ll",
+       "text": "No experience with some tools? No problem! We offer training for:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ln",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1lo",
+       "text": "Editing the ICF website using ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lp",
+       "text": "WordPress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lq",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ls",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1lt",
+       "text": "Scheduling and posting content on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lu",
+       "text": "social media platforms",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lv",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1lx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ly",
+       "text": "Designing visuals and multimedia using ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1lz",
+       "text": "Canva",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1m0",
+       "text": ".",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1m2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1m3",
+       "text": "Commitment",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1m5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1m6",
+       "text": "This volunteer role runs from ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1m7",
+       "text": "March 1 to September 30",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1m8",
+       "text": ", with flexibility to discuss other options based on your availability.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ma",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1mb",
+       "text": "Why Volunteer with ICF?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1md",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1me",
+       "text": "You’ll gain valuable experience in communications, sharpen your digital marketing skills, and contribute to a vibrant international community—all while having fun!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1mg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1mj",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net?subject=ICF%20Communications%20volunteer"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1mh",
+       "text": "Interested?",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1mi",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1mk",
+       "text": "Contact us",
+       "marks": [
+        "kkk1mj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ml",
+       "text": " today at info@icfconnect.net with your resume and cover letter, to learn more and start making a difference!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1ms",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/01/volunteer-big.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "h0icfm1",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "stoz389",
+       "text": "Volunteer Application Form",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1mu",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1mv",
+       "text": "Become a Volunteer for ICF",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/about-icf/volunteers/",
+  "/about-icf/volunteers/volunteer-positions/",
+  "/about-icf/volunteers/communications-volunteer/",
+  "/about-icf/volunteers/form-for-appointed-positions-on-icf-board/"
+ ]
+}

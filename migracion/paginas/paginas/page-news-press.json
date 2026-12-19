@@ -1,0 +1,187 @@
+{
+ "_id": "page-news-press",
+ "_type": "page",
+ "path": "news/press",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Press room"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Sala de prensa"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Пресс-центр"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "新闻中心"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Resources for journalists and partners."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Recursos para periodistas y aliados."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Материалы для журналистов и партнёров."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "面向记者和合作伙伴的资料。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8l1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8l3",
+       "_type": "link",
+       "href": "https://icfconnect.net/press-room/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8l2",
+       "text": "If you are a journalist, reported, blogger or just want to post or write about camps internationally, you have found your source! Feel free to use our articles, press releases or information from any of our pages. Just remember to quote our web page: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8l4",
+       "text": "www.icfconnect.net",
+       "marks": [
+        "kkk8l3"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8l6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8l8",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/history/icf-butterfly-logo-history-use/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8l7",
+       "text": "For more information and correct use of our logo please refer to our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8l9",
+       "text": "ICF logo page",
+       "marks": [
+        "kkk8l8"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8lb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8ld",
+       "_type": "link",
+       "href": "mailto:communications@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8lc",
+       "text": "For high resolution photos please mail us at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8le",
+       "text": "communications@icfconnect.net",
+       "marks": [
+        "kkk8ld"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8lg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8li",
+       "_type": "link",
+       "href": "https://icfconnect.net/about-icf/annual-report/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8lh",
+       "text": "Please take a look at our annual report ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8lj",
+       "text": "here",
+       "marks": [
+        "kkk8li"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8lk",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/press-room/"
+ ]
+}

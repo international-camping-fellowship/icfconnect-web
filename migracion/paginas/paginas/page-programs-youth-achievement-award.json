@@ -1,0 +1,1257 @@
+{
+ "_id": "page-programs-youth-achievement-award",
+ "_type": "page",
+ "path": "programs/youth-achievement-award",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Youth Achievement Award"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Youth Achievement Award"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Youth Achievement Award"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "青年成就奖"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "A program that recognizes young people's growth through camp."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Un programa que reconoce el crecimiento de los jóvenes a través del campamento."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Программа, отмечающая развитие молодёжи через лагерь."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "表彰青少年通过营地获得成长的项目。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk72a",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72b",
+       "text": "“",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk72c",
+       "text": "Bring Camp to Life",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk72d",
+       "text": "”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk72h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/YDA-LOGO.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72m",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72n",
+       "text": "国际营地协会全人发展奖 / YOUTH ACHIEVEMENT AWARD",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72q",
+       "text": "For 40 years, ICF has served to “bring together the world of outdoor experience” for camps and camp professionals by providing opportunities to network, learn, exchange and grow. The Youth Achievement Award (a youth development program recognized and endorsed by the ICF) partners with camps, camp professionals’ associations and the communities at large to extend these opportunities to children and youth. By bringing ‘camp to life’, participants can also develop an awareness of the transferable skills that a camp education experience can provide.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72s",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72t",
+       "text": "Societal awareness of the power and value of camp education is far from what it should be. Numerous research studies have confirmed that the skills and character children acquire in well-designed camps continue to impact their lives long after the actual end of a camp experience. If society can embrace the inherent value of camp this perception, a camp experience will no longer be considered a \"discretionary choice\". It will be recognized as a staple of every child’s upbringing and a part of every child’s education. The camp movement can and should be prioritized by all stakeholders: governments, parents, communities and corporate groups.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72v",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72w",
+       "text": "YAA (Youth Achievement Award) is committed to advancing this change in perception. It demonstrates the power of camp education experiences by presenting examples of children and youth transferring and translating the skills and abilities they acquire in camps to their everyday Life. \"Bring Camp to Life\" is not just a slogan but a visible, tangible, and certified outcome.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk72y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk72z",
+       "text": "\"Bring Camp to Life\"\n YAA believes that the skills and qualities that campers gain from a high-quality camp experience can be transferred and applied to their daily lives. To this end, the YAA has a range of initiatives and actions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk733",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk734",
+       "text": "Work with partners…",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk735",
+       "text": " Work extensively with camps, schools, communities, etc. to equip them to help campers proceed though the YAA Program from camp to life and issue certificates to recognize their growth",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk737",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk738",
+       "text": "Work with counselors…",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk739",
+       "text": " Recognize counselors as a key factor in supporting camper skills development; provide systematic training to enable counselors to master specific methodologies; and assist young leaders to master and practice the Camp-to-Life concept themselves;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73c",
+       "text": "Work with campers…",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk73d",
+       "text": " Encourage participants to continue camp knowledge and skills to their daily lives and to share their stories within the YAA Program",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73g",
+       "text": "YAA Integrated Support System",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73i",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73j",
+       "text": "To fully promote the realization of this concept, YAA has developed a comprehensive operational system including:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73m",
+       "text": "Licensed Partners – Camps & Camp Organizations can become YAA partners to deliver the program;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73p",
+       "text": "Camper Recognition – Campers can track their own journey through YAA reports, mentor comments and milestone certificates that recognize their achievements;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73s",
+       "text": "Mentorship Training – YAA provides partners with a systematic methodology for providing mentorship to participants;",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73v",
+       "text": "International Exchange Camp Program–YAA works with its licensed partners around the world to co-create international exchange camps, providing campers with opportunities to visit partner camps, experience different camp cultures, and and build meaningful international connections.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk73x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk73y",
+       "text": "Regular YAA Forums and Seminars – The YAA program meets regularly as a community to optimize ideas and improve operational delivery.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk740",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk741",
+       "text": "The process of complete YAA Award certification for campers",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk743",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk744",
+       "text": "Prepare for a YAA Program:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk746",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk747",
+       "text": "YAA establishes licensing partnerships with camps and organizations that share the idea of \"Bring Camp to Life\"",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk749",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74a",
+       "text": "These partners send representatives to participate in YAA mentorship training",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74d",
+       "text": "Training includes learning specific methods to transfer and translate skills and abilities gained at camp experience to daily life.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74f",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74g",
+       "text": "Partners set up or designate activities as YAA demonstration camps.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74j",
+       "text": "Participate in YAA Program:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74m",
+       "text": "Campers participate in camp experiences at a YAA-recognized camp",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74o",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74p",
+       "text": "Campers accumulate YAA-certified participation hours",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74r",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74s",
+       "text": "Campers enroll in the YAA Program (online) and submit personal growth reports",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74v",
+       "text": "Partner mentors provide their comments and observations onto YAA the system",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk74x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk74y",
+       "text": "Partner issues the completion certificate to the campers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk750",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk751",
+       "text": "A diverse and progressive reward system",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk753",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk754",
+       "text": "YAA certificates cover a wide range of activity types and sets up various specialized recognitions. At the same time, we encourage campers to participate in more camps – The more times they participate in camp experiences, the longer their accumulated camp contact time becomes, and the more diverse the activities they engage in, the higher level of recognition they can earn.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk756",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk757",
+       "text": "Global Progress invites you to join",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk759",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75a",
+       "text": "YAA’s first stop has been in China. It has successfully completed full-process operational validation with the support of its first batch of licensed partners. During the International Camping Congress in November this year, YAA will be present to demonstrate its progress and operational achievements to global delegations. There are opportunities for more countries and regions’ camps, institutions, organizations, etc. to join.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75f",
+       "text": "Special Events associated with YAA during the congress (click to learn more and apply):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75k",
+       "text": "Pre-Congress Qilu venue & Post-Congress Greater Bay Area Venue:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75m",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk75n",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75o",
+       "text": "https://icc2026china.org/programs/congressTours",
+       "marks": [
+        "kkk75n"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75r",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75s",
+       "text": "If you are interested in this program, please feel free to contact:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75v",
+       "text": "Ruth Feng (Program Coordinator & CEO)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk75x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk75y",
+       "text": "Email: ruth.feng@youraward.org",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk760",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk761",
+       "text": "Website Link: Coming Soon",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk763",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk764",
+       "text": "Whatsapp: +86 133 0223 0223",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk766",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk767",
+       "text": "WeChat: fengxinru123",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk76c",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk76f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk76g",
+       "text": "1",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk76p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk76s",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk76t",
+       "text": "2",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk772",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/3.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk775",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk776",
+       "text": "3",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk77f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk77i",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk77j",
+       "text": "4",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk77s",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/5-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk77v",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk77w",
+       "text": "5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk785",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/6.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk788",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk789",
+       "text": "6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk78i",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/7.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk78l",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk78m",
+       "text": "7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk78v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk78y",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk78z",
+       "text": "8",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk798",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk79b",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk79c",
+       "text": "9",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk79l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/10.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk79o",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk79p",
+       "text": "10",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk79y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/11.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7a1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7a2",
+       "text": "11",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7ab",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/12.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ae",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7af",
+       "text": "12",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7ao",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/13.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ar",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7as",
+       "text": "13",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7b1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/14.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7b4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7b5",
+       "text": "14",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk7be",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/15.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7bh",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7bi",
+       "text": "15",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7bo",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7bp",
+       "text": "ICF国际营地协会全人发展奖",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7br",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7bs",
+       "text": "ICF唯一直接面向青少年的激励计划——以营地价值赋能全面发展",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7bu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7bv",
+       "text": "35年矢志不渝，国际营地协会（ICF）通过支持营地行业的专业发展，始终致力于以“户外体验将世界连接”。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7bx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7by",
+       "text": "站在过去近40年工作的基础上，ICF携手全球智囊和专家团队，正式宣布：ICF国际营地协会全人发展奖正式启动。这是一份向世界青少年、青年人以及追求终生成长的伙伴们发出的邀请，ICF将以该奖项联结全球营地与专业人士，搭建多方合作桥梁，和合作伙伴、家庭以及整个泛营地界紧密相连，共同为青少年和青年人的成长提供奖项激励。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7c0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7c1",
+       "text": "该奖项秉持“以营地力量赋能青少年全面发展”的理念和方法论，参与者不仅能收获营地教育的独特体验，更能深刻领悟并将所学的技能转化应用到生活的各个方面。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7c3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7c4",
+       "text": "ICF全人发展奖是一项激励性的成长计划，旨在引领和激发青少年和青年人，在丰富多彩的活动中探索与体会营会的精神与理念。该成长计划关联营地和日常生活的社区，同时作为向公众展示营地教育价值的一扇沟通之窗，参与到此计划中的参与者、合作伙伴、家庭等将会持续了解与认同营地文化和营地教育的重要价值。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7c6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7c7",
+       "text": "该计划面向广泛的年龄层（从六岁儿童到成年人），参与者加入该计划，开始独特的自我探索之旅。探索的背后蕴含着营地教育所倡导的技能和素养，同时我们也鼓励参与者在家庭、学校等各种成长的社区，持续追求个体成长与发展。我们鼓励参与者在体育运动到兴趣爱好，从社区服务到文化教育各领域积极探索。ICF全人发展奖不仅是一次个人的发展探索，更是个体自我心灵的觉醒，它引领着每一位参与者在营地价值下寻找并不断强大自我。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7c9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7ca",
+       "text": "ICF通过“#感谢营会”这一活动，已搜集到来自全球各地青少年和成年人的成长宣言。透过这些宣言，我们看到ICF全人发展奖蕴藏的巨大动力和能量：越来越多人正深刻认识到，并清晰得表达出，他们在营地经历中所获得的能力，同时，他们将这些能力转化迁移，应用在更广阔的生活中。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7cc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cd",
+       "text": "接下来，ICF全人发展奖首先在中国启动开展。在中国市场的领航下，我们怀抱远大愿景：将全人发展奖带到更多国家与地区，与全球的营地团体共享发展力量。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7ci",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cj",
+       "text": "更多信息",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7cl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cm",
+       "text": "Ruth Feng",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7co",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cp",
+       "text": "ICF全人发展奖协调员&首席执行官（中国）",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7cr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cs",
+       "text": "如何加入(目前仅限中国):",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7cx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7cy",
+       "text": "联系项目办公室",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7d2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7d3",
+       "text": "Ruth Feng 封歆茹",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7d5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7d6",
+       "text": "Email: ruth.feng@youraward.org",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk7d8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk7d9",
+       "text": "Wechat: fengxinru123",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/youth-achievement-award/"
+ ]
+}

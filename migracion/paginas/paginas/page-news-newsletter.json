@@ -1,0 +1,188 @@
+{
+ "_id": "page-news-newsletter",
+ "_type": "page",
+ "path": "news/newsletter",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Newsletter"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Boletín"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Рассылка"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "电子通讯"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Get ICF news in your inbox."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Recibe las noticias de la ICF en tu correo."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Получайте новости ICF по электронной почте."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "通过邮件接收ICF新闻。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8k2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8k3",
+       "text": "Please complete the information below to be listed as an Affiliate and receive the ICF E-newsletter, 6-8 times a year.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h45gxnh",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s3rzi59",
+       "text": "ICF mailing list",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8k7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8k8",
+       "text": "Subscribe to the ICF mailing list and stay updated with news from our global camp community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8kd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ke",
+       "text": "Provide your email address to subscribe. For example, abc@xyz.com. Please use a personal email, not a shared one. Your email address is only used to send you our newsletter and information about ICF. Unsubscribe anytime using the link included in every email.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8kg",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8kh",
+       "text": "Scan this QR code to join our mailing list:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk8kl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/09/Newsletter-subscription-QR-code.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8kn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8ko",
+       "text": "OR",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8kq",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk8ks",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAAh9MjvY6Io_dKfWRY7SGYXx0Dknztn3b7Dig2fobk5QVYYOwz3mZ-qM69rp6LS_Segy9tZlIXr8diwBk2o_MPk-zL0KjBlMKCX3TmjwwOAM3-KOvJ5FdBZh2HqK8uosbdtYJwr5EQgSrW85K41rqWMKusgARXGucycrXbi47_HhW91i9YZ_p9gcr4QtoTrb5BCvrtcTT4Fs"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8kr",
+       "text": "click ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8kt",
+       "text": "HERE",
+       "marks": [
+        "kkk8ks"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/news/e-newsletter-subscription/",
+  "/icf-mailing-list/"
+ ]
+}

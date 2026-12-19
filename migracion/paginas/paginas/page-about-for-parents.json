@@ -1,0 +1,436 @@
+{
+ "_id": "page-about-for-parents",
+ "_type": "page",
+ "path": "about/for-parents",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "For parents"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Para madres y padres"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Для родителей"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "致家长"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Why camp matters and how to choose one."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Por qué importan los campamentos y cómo elegir uno."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Почему лагерь важен и как его выбрать."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "营地为何重要以及如何选择营地。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1s6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1s7",
+       "text": "EDUCATION OF THE WHOLE CHILD THROUGH A CAMP EXPERIENCE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1s9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1sb",
+       "text": "Camps began in 1861 in the United States and now exist on six continents. It is estimated that there are camps in as many as 100 countries. Camps may be called by many names: Summer camp, camp education, youth development, children’s rest, outdoor education, vacation plans, or holiday schemes. They may operate during school vacation periods or in partnership with schools and educational institutions. Camps offer education for the whole child.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1sa",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Gehua4_dance_small.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1sd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1se",
+       "text": "A research study conducted by the American Camp Association in 2004 documents the value of a camp experience. Results confirmed that camps build skills necessary to prepare children to assume roles as successful adults. Parents, children, and camp staff reported growth in areas such as self-confidence, independence, making friends, exploring and learning new activities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1sg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1si",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/educating-the-whole-child-eng-.pdf"
+      },
+      {
+       "_key": "kkk1sl",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/educating-the-whole-child-chinese-.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1sh",
+       "text": "Educating the Whole Child in ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1sj",
+       "text": "English",
+       "marks": [
+        "kkk1si"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1sk",
+       "text": " and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1sm",
+       "text": "Chinese",
+       "marks": [
+        "kkk1sl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1sr",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ss",
+       "text": "LIST OF ICF CAMP & ORGANIZATION MEMBERS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1su",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1sv",
+       "_type": "link",
+       "href": "https://icfconnect.net/membership/membership-links/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1sw",
+       "text": "This list of full members of the International Camping Fellowship",
+       "marks": [
+        "kkk1sv",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1sx",
+       "text": " ",
+       "marks": [
+        "kkk1sv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1sy",
+       "text": "includes Camps and Organizations. Inquire directly to the camps to determine whether they are able to accept international children. Inclusion on this list does not imply any certification, accreditation, oversight, or approval by the International Camping Fellowship and ICF cannot assume any responsibility for arrangements made with the camps or organizations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1t0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1t2",
+       "_type": "link",
+       "href": "https://icfconnect.net/membership/association-network/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1t1",
+       "text": "This list of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1t3",
+       "text": "National Camp Associations",
+       "marks": [
+        "kkk1t2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1t4",
+       "text": " can be useful, if you are interested in camps in a particular country. The National Association will be able to provide you with a list of their member camps.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1t9",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ta",
+       "text": "#ThanksToCamp CAMPAIGN",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1td",
+       "text": "Become part of a brighter camp future by joining the international marketing campaign #ThanksToCamp. \nBy using #ThanksToCamp on your social media feeds, we will come together to give camp a voice.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1th",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ti",
+       "text": "HOW DOES THE HASHTAG #THANKSTOCAMP HELP?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1tl",
+       "text": "The path to a brighter camp future is educating families and policy makers, and generating public awareness of the important role of camps in our world today. Think of a hashtag as a “flashlight”. The more that people use #ThanksToCamp when sharing their camp stories, the more those stories light up this path.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1tp",
+       "_type": "link",
+       "href": "https://www.thankstocamp.org/"
+      },
+      {
+       "_key": "kkk1ts",
+       "_type": "link",
+       "href": "https://www.instagram.com/thankstocamp/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1to",
+       "text": "For more information and downloadable social media posts in various languages check out our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1tq",
+       "text": "website",
+       "marks": [
+        "kkk1tp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1tr",
+       "text": " and for inspiration, check out our ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1tt",
+       "text": "Instagram here",
+       "marks": [
+        "kkk1ts"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1tu",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1tw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1ty",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=nS_kRRvnrfI"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1tx",
+       "text": "We asked people from around the world to come together and share what summer camp means to them. And they did. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1tz",
+       "text": "https://www.youtube.com/watch?v=nS_kRRvnrfI",
+       "marks": [
+        "kkk1ty"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1u5",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1u6",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1u7",
+       "text": "▶ Video",
+       "marks": [
+        "kkk1u6"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1u9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ua",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ue",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1uf",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/parents/"
+ ]
+}

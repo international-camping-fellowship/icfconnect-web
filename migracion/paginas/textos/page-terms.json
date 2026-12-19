@@ -1,0 +1,152 @@
+[
+ {
+  "id": "body|0",
+  "text": "<x i=\"0\">WELCOME</x>",
+  "xml": true
+ },
+ {
+  "id": "body|1",
+  "text": "<x i=\"0\">The International Camping Fellowship (ICF) welcomes you to the ICF website. By accessing and using the Website, you agree to be bound by all the Terms of Use set forth herein. If you do not agree with these Terms of Use, your sole recourse is to leave the Website immediately.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|2",
+  "text": "<x i=\"0\">OWNERSHIP / RESTRICTIONS ON USE</x>",
+  "xml": true
+ },
+ {
+  "id": "body|3",
+  "text": "<x i=\"0\">The Website is owned and operated by the International Camping Fellowship. Any and all content, data, graphics, photographs, images, audio, video, software, trademarks, service marks, trade names and other information contained in this Website are proprietary to ICF. The Content is protected by Canadian and international copyright and trademark laws.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|4",
+  "text": "<x i=\"0\">The use of the ICF logo is subject to ICF Brand Identity Guidelines. The logo may be used only by ICF Full Camp, Organization, or Association Members. A link to files of the logo and Brand Identity Guidelines will be provided by the ICF Membership Chair upon payment of current membership fees.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|5",
+  "text": "<x i=\"0\">Except as set forth herein, you may not modify, copy, reproduce, publish, post, transmit, distribute, display, perform, create derivative works from, transfer or sell any content without the express prior written consent of ICF. You may download, print and reproduce the Content for your own informational purposes provided you agree to maintain any and all copyright or other proprietary notices contained in such Content, and that you cite the URL Source of such Content. Reproduction of multiple copies of the Content, in whole or in part, for resale or distribution is strictly prohibited except with the prior written permission of ICF. To obtain written consent for such reproduction, please contact the </x><x i=\"1\">ICF General Secretary</x><x i=\"2\">.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|6",
+  "text": "<x i=\"0\">LINKING</x>",
+  "xml": true
+ },
+ {
+  "id": "body|7",
+  "text": "<x i=\"0\">It is our goal to provide increased value to you, our visitors. Therefore, the Website might offer you links to other sites on the Internet that are owned and operated by third parties and therefore not affiliated with us. Please understand that such linked websites are independent from ICF and ICF has no control over the content of such websites. Consequently, ICF cannot be held liable and makes no warranty or representation whatsoever as to the accuracy, timeliness and/or completeness of the information contained on such websites.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|8",
+  "text": "<x i=\"0\">The links which we might place on our Website do not imply that we sponsor, endorse or are affiliated or associated with, or have been legally authorized to use any trade-mark, trade name, service mark, design, logo, symbol or other copyrighted materials displayed on or accessible through such sites.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|9",
+  "text": "<x i=\"0\">USER CONDUCT</x>",
+  "xml": true
+ },
+ {
+  "id": "body|10",
+  "text": "<x i=\"0\">As a condition of your continued access to and use of this Website and any forums contained herein you agree to abide by all applicable federal, provincial, territorial and other laws and regulations.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|11",
+  "text": "<x i=\"0\">When using this Website, you also agree not to:</x>",
+  "xml": true
+ },
+ {
+  "id": "body|12",
+  "text": "<x i=\"0\">upload, post, e-mail or otherwise transmit any material that:\n 1.1. constitutes unsolicited or unauthorized advertising, promotional materials, “junk mail,” “spam,” “chain letters,” “pyramid schemes,” or any other form of solicitation;\n 1.2. infringes any patent, trade-mark, trade secret, copyright or other proprietary or privacy rights of any party;\n 1.3. is unlawful, harmful, threatening, abusive, harassing, defamatory, vulgar, obscene, libelous, invasive of another’s privacy, hateful, racially, ethnically or otherwise objectionable; or\n 1.4. contains any form of destructive software such as a virus, worm, Trojan horse or any other harmful components or any other computer file, program or code designed to interrupt, destroy or limit the functionality of any computer software, hardware or telecommunications equipment;</x>",
+  "xml": true
+ },
+ {
+  "id": "body|13",
+  "text": "<x i=\"0\">harvest or otherwise collect or store any information (including personally identifiable information) about other users of the Website, including e-mail addresses, without the express consent of such users;</x>",
+  "xml": true
+ },
+ {
+  "id": "body|14",
+  "text": "<x i=\"0\">for the purpose of misleading others, create a false identity of the sender or the origin of a message, forge headers or otherwise manipulate identifiers in order to disguise the origin of any material transmitted through the Website;</x>",
+  "xml": true
+ },
+ {
+  "id": "body|15",
+  "text": "<x i=\"0\">impersonate any person or entity, including, but not limited to, an ICF Member or officer, or falsely state or otherwise misrepresent your affiliation with a person or entity;</x>",
+  "xml": true
+ },
+ {
+  "id": "body|16",
+  "text": "<x i=\"0\">attempt to gain unauthorized access to the Website, other computer systems or networks connected to the Website, through password mining or any other means;</x>",
+  "xml": true
+ },
+ {
+  "id": "body|17",
+  "text": "<x i=\"0\">interfere with or disrupt networks or servers connected to the Website or violate the regulations, policies or procedures of such networks; and</x>",
+  "xml": true
+ },
+ {
+  "id": "body|18",
+  "text": "<x i=\"0\">use, download or otherwise copy, or provide to any person or entity any Website users directory or other user or usage information or any portion thereof other than in the context of your use of the Website.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|19",
+  "text": "<x i=\"0\">DISCLAIMER / LIMITATION OF LIABILITY</x>",
+  "xml": true
+ },
+ {
+  "id": "body|20",
+  "text": "<x i=\"0\">Although we strive to update and keep accurate as much as possible the Content contained on the Website, errors and/or omissions may occur.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|21",
+  "text": "<x i=\"0\">Accordingly, this website, including the content and services provided herein, is being provided on an “as is” basis and without warranties of any kind, either express or implied. ICF disclaims all warranties, express or implied, including, but not limited to, implied warranties and conditions of merchantability, fitness for a particular purpose, and non-infringement. ICF does not warrant that the functions on the website will be uninterrupted, error-free or free of viruses or other harmful components.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|22",
+  "text": "<x i=\"0\">In no event shall ICF be liable for any direct, indirect, incidental, special, or consequential damages that result from or in connection with the use of, or the inability to use, the website or any content or services, even if ICF has been advised of the possibility of such damages. Applicable law may not allow the limitation or exclusion of liability for incidental or consequential damages, so the above limitation or exclusion may not apply to you.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|23",
+  "text": "<x i=\"0\">INDEMNITY</x>",
+  "xml": true
+ },
+ {
+  "id": "body|24",
+  "text": "<x i=\"0\">You agree to indemnify and hold harmless ICF, its affiliates, members, officers, and agents, from and against any and all losses, expenses, damages, claims, fines, penalties, costs and liabilities (including reasonable legal and accounting fees), resulting from your (or anyone acting under your password or user name) use of this Website, connection thereto, or any alleged violation by you of these Terms of Use. In particular, you agree to indemnify and hold harmless ICF, its affiliates, members, officers, agents, sponsors, and licensors for any injury, including but not limited to bodily harm or death, to you or any third party that may result from the use of or reliance on any Content. ICF recommends that users exercise their own skill and care with respect to the use of any Content and should obtain any expert advise they consider necessary.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|25",
+  "text": "<x i=\"0\">CHANGES AND TERMINATION</x>",
+  "xml": true
+ },
+ {
+  "id": "body|26",
+  "text": "<x i=\"0\">ICF reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part thereof) with or without notice. Further, ICF reserves the right to change these Terms of Use at any time and to notify you by posting an updated version of the Terms of Use on this Website. You are responsible for regularly reviewing the Terms of Use, including, without limitation, by checking the date of “Last Update” at the bottom of this document. Continued use of the Website after any such changes shall constitute your consent to be bound by such changes, with continued provision of the use of the Website constituting consideration from ICF to you for so being bound.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|27",
+  "text": "<x i=\"0\">NOTICE</x>",
+  "xml": true
+ },
+ {
+  "id": "body|28",
+  "text": "<x i=\"0\">Notices to you may be made via e-mail or regular mail, or in cases of changes to these Terms of Use or to the services offered by the Website, by posting notices or links to such notices on the Website itself.</x>",
+  "xml": true
+ },
+ {
+  "id": "body|29",
+  "text": "<x i=\"0\">If you have any questions or comments regarding these Terms of Use please contact the ICF </x><x i=\"1\">General Secretary</x><x i=\"2\">.</x>",
+  "xml": true
+ }
+]

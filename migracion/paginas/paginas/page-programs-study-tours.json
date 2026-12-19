@@ -1,0 +1,1344 @@
+{
+ "_id": "page-programs-study-tours",
+ "_type": "page",
+ "path": "programs/study-tours",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Camp Study Tours"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Tours de estudio de campamentos"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Учебные туры по лагерям"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "营地学习之旅"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Short documentaries that bring camps from different countries to you."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Documentales cortos que te acercan campamentos de distintos países."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Короткие фильмы о лагерях разных стран."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "带你走近各国营地的短纪录片。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4t3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4t4",
+       "text": "“Help us to Share Your Camp Story…”",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4t9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ta",
+       "text": "In its efforts to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tb",
+       "text": "bring together the world of outdoor experience",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4tc",
+       "text": " and to provide information exchange across borders, ICF has developed a project to create and present ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4td",
+       "text": "short documentary videos of camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4te",
+       "text": " in different countries. These videos are not marketing or staff training tours but behind-the scenes interviews and study tours for other camp professionals who are interested in broadening their perspective and discovering the wide scope of camping across the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4th",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tk",
+       "text": "Celebrate How we Differ…Celebrate What we Share",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tn",
+       "text": "Each camp video consists of two main parts an interview with a camp director or owner and video footage of the topics covered in the interview. The material is gathered and presented on a pre-determined template so that the final format of each video allows for an appreciation of the similarities and differences in camping across borders and across cultures. The growing catalogue of camp study tour videos allows the camp community to grasp the wide scope of camping across the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tq",
+       "text": "Some camps are small and informal; others camps are large and structured. Some offer day programs; others serve overnight stays. Every camp, however, greets campers, feeds them, provides leadership and delivers program. These common elements of all camps are captured in successive videos. Over time ICF members can appreciate our common roots, and celebrate the wide diversity of camping.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4tv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tw",
+       "text": "How to get involved",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ty",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4u1",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4tz",
+       "text": "January to June",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u0",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u2",
+       "text": "Register",
+       "marks": [
+        "kkk4u1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u3",
+       "text": " for a recording of conversations and interviews with a representative of the camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4u5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4u6",
+       "text": "July – August",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4u7",
+       "text": ": Based upon a list of topics that ICF provides, assign a staff member to capture video clips, still photos and logos of the camp.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4u9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ua",
+       "text": "September – October",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ub",
+       "text": ": Support any follow-up during the editing stage of the video.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ud",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ue",
+       "text": "October and beyond",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4uf",
+       "text": ": ICF will air Camp Study Tours to ICF community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4uk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ul",
+       "text": "Register your camp for a Study Tour",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4un",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4up",
+       "_type": "link",
+       "href": "https://forms.gle/rDTkouNWaHP9miMR7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4uo",
+       "text": "Complete this ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4uq",
+       "text": "Camp Tour Application",
+       "marks": [
+        "kkk4up",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4us",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4uu",
+       "_type": "link",
+       "href": "mailto:jjorgenson@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ut",
+       "text": "Questions? Contact ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4uv",
+       "text": "jjorgenson@icfconnect.net",
+       "marks": [
+        "kkk4uu"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4v0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4v1",
+       "text": "Help us to Share your Camp Story!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4v5",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-3.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "es",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4v7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4v8",
+       "text": "\"Cuenta la historia de tu campamento …\"",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4ve",
+       "text": "En sus esfuerzos por ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4vf",
+       "text": "reunir el mundo de la experiencia",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4vg",
+       "text": " al aire libre y proporcionar intercambio de información a través de las fronteras, la ICF ha desarrollado un proyecto para crear y presentar ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4vh",
+       "text": "videos documentales cortos de campamentos en diferentes países.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4vk",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vn",
+       "text": "Celebrar en qué nos diferenciamos… Celebrar en lo que nos parecemos…",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vq",
+       "text": "Cada video de campamento consta de dos partes principales. Estas partes se recopilan de manera consistente para que el formato final de cada video permita una comprensión clara de las similitudes y diferencias en los campamentos a través de fronteras y culturas. El creciente catálogo de videos permitirá a la comunidad comprender el amplio alcance de los campamentos en todo el mundo.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vt",
+       "text": "Algunos campamentos son pequeños e informales; otros campamentos son grandes y estructurados. Algunos ofrecen programas diurnos; otros ofrecen pernoctas. Cada campamento saluda a los campistas, les da de comer, les brinda liderazgo y ofrece programas. Son estos elementos comunes los que los videos están diseñados para capturar. Con el tiempo, los miembros de la ICF pueden esperar ver y apreciar las raíces comunes y la diversidad de los campamentos.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4vy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4vz",
+       "text": "Programación para 2021",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4w1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4w4",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4w2",
+       "text": "Junio ​​- agosto",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4w3",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4w5",
+       "text": "Primera parte",
+       "marks": [
+        "kkk4w4"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4w6",
+       "text": ": recopilación y grabación de conversaciones y entrevistas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4w8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4w9",
+       "text": "Julio – agosto",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4wa",
+       "text": ": Segunda parte: recopilación de videoclips, fotografías y logotipos sin editar y fijos.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wd",
+       "text": "Septiembre – octubre",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4we",
+       "text": ": Tercera parte – Cualquier audio de seguimiento y edición de los videos y las entrevistas.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wh",
+       "text": "Octubre – diciembre",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4wi",
+       "text": ": Transmisión de los recorridos del campamento (junto con preguntas y respuestas en vivo cuando sea posible) a los miembros de la ICF.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wn",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wo",
+       "text": "Cómo ofrecer tu campamento para un tour?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4wq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4ws",
+       "_type": "link",
+       "href": "mailto:jjorgenson@icfconnect.net"
+      },
+      {
+       "_key": "kkk4wv",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4wr",
+       "text": "Pónte en contacto con ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4wt",
+       "text": "jjorgenson@icfconnect.net",
+       "marks": [
+        "kkk4ws"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4wu",
+       "text": " o completa esta ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ww",
+       "text": "Solicitud de Tour de Campamento",
+       "marks": [
+        "kkk4wv"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4x1",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4x2",
+       "text": "¿Te gustaría ayudarnos a contar la historia de tu campamento?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4x8",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-3.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "ru",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4xc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xd",
+       "text": "«Поделись историей своего лагеря…»",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xk",
+       "text": "Стремясь объединить мир активного отдыха и обеспечить международный обмен информацией, Международное Содружество лагерей разработало проект по созданию и представлению коротких документальных видеороликов о детских лагерях в разных странах.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xn",
+       "text": "Эти видеоролики разработаны не в маркетинговых целях и не в целях подготовки персонала, а являются своего рода интервью за кулисами и ознакомительными турами для других представителей профессионального сообщества организаторов детского отдыха, которые заинтересованы в расширении своего кругозора и знакомстве с широким спектром детских лагерей по всему миру.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4xq",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xt",
+       "text": "Цените то, что нас отличает… Цените то, что нас объединяет",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xw",
+       "text": "Каждое видео о лагере состоит из двух основных частей: интервью с директором или владельцем лагеря и видеоматериала с темами, затронутыми в интервью. Материал собран и представлен по заранее определенному образцу, благодаря чему у вас появляется возможность оценить межкультурные сходства и различия детских лагерей по всему миру. Расширение каталога видеороликов об образовательных турах по детским лагерям позволит лагерному сообществу охватить широкий спектр детских лагерей по всему миру.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4xy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4xz",
+       "text": "Некоторые лагеря маленькие и неформальные, некоторые – большие и структурированные. Некоторые предлагают дневные программы, другие являются лагерями стационарного типа. В видеороликах будут отражены именно эти общие для всех лагерей составляющие. Со временем члены Международного Содружества лагерей смогут увидеть и оценить единство и многообразие детских лагерей в мире.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4y4",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4y5",
+       "text": "Как принять участие в проекте",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4y7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4ya",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4y8",
+       "text": "Январь – июнь",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4y9",
+       "text": ": ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yb",
+       "text": "регистрация",
+       "marks": [
+        "kkk4ya"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yc",
+       "text": " на запись разговоров и интервью с представителем лагеря",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ye",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yf",
+       "text": "Июль – август",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yg",
+       "text": ": назначение сотрудника для записи видеоклипов, подбора фотографий и логотипов лагеря в соответствии со списком тем, предлагаемых Международным Содружеством лагерей",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yj",
+       "text": "Сентябрь – октябрь",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yk",
+       "text": ": последующее редактирование видео материалов",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ym",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yn",
+       "text": "Октябрь и далее",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yo",
+       "text": ": показ Международным Содружеством лагерей образовательных туров по детским лагерям",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yu",
+       "text": "Зарегистрируйте ваш лагерь для участия в образовательном туре",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4yw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4yy",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4yx",
+       "text": "Заполните ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4yz",
+       "text": "заявку",
+       "marks": [
+        "kkk4yy"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4z0",
+       "text": " на участие в образовательном туре",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4z2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4z4",
+       "_type": "link",
+       "href": "mailto:jjorgenson@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4z3",
+       "text": "По всем вопросам обращайтесь: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4z5",
+       "text": "jjorgenson@icfconnect.net",
+       "marks": [
+        "kkk4z4"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4za",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zb",
+       "text": "Поделись историей своего лагеря",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4zh",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-3.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "zh",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk4zj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zk",
+       "text": "“",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zl",
+       "text": "帮助我们分享您的营地故事…”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zo",
+       "text": "在努力",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zp",
+       "text": "汇集户外体验的世界",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zq",
+       "text": "并提供跨境信息交流的过程中，ICF 开发了一个以创建和展示不同国家",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zr",
+       "text": "营地的纪录短片视频",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4zs",
+       "text": "的项目。这些视频不是针对营销或员工培训的用途，而是为有兴趣拓宽视野和探讨各地营地的广阔世界的营地专业人士所提供的幕后采访和营地学习之旅。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk4zv",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-2.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4zx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4zy",
+       "text": "庆祝我们的不同… 庆祝我们所分享的",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk500",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk501",
+       "text": "每个营地视频由两个主要部分组成，一个是对营地主任或业主的采访和采访中的主题视频片段。这些资料的收集和呈现都会在一个预先确定的模板上，以便每个视频的最终格式能允许我们了解露营在跨界和跨文化的差异和不同之处。不断增长的营地学习之旅的视频目录能让营地社群掌握在世界各地的广泛营地活动。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk503",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk504",
+       "text": "有些营地的规模很小且也是非正式的；其他营地的规模比较庞大且也有结构化。有些提供日间课程；其他人提供过夜住宿。然而，每个营地都会迎接营员，为他们提供伙食，提供领导并提供项目。所有营地的这些共同元素都记录在这些视频中。随着时间的推移，ICF 会员会更珍惜我们的共同根源，并庆祝营地的广泛多样性。",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk506",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk507",
+       "text": "如何参与",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50b",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk50d",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50c",
+       "text": "一月至六月: ",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50e",
+       "text": "注册",
+       "marks": [
+        "kkk50d"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50f",
+       "text": "访谈和营地代表采访的录相",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50h",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50i",
+       "text": "七月至八月: ",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50j",
+       "text": "根据ICF提供的主题列表，指派一名工作人员拍摄营地的视频，照片和营地徽标",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50m",
+       "text": "九月至十月:",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50n",
+       "text": " 支持视频编辑阶段的任何后续工作",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50q",
+       "text": "十月及以后:",
+       "marks": [
+        "strong",
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk50r",
+       "text": " ICF将向ICF社群播出营地学习之旅",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50w",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk50x",
+       "text": "注册您的营地学习之旅",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk50z",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk510",
+       "_type": "link",
+       "href": "https://docs.google.com/forms/d/e/1FAIpQLScAI0D-LF0YBqovdslvqi1Hd8C_8SML-Ym1vC7Fz0jJC_xHqQ/viewform"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk511",
+       "text": "完成此营地学习之旅的申请",
+       "marks": [
+        "kkk510"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk513",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk515",
+       "_type": "link",
+       "href": "mailto:jjorgenson@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk514",
+       "text": "问题？联系",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk516",
+       "text": "jjorgenson@icfconnect.net",
+       "marks": [
+        "kkk515"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk518",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk519",
+       "text": "帮助我们分享您的营地故事",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk51c",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2021/04/ICF-Camp-Tours-3.png",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/icf-camp-tours/"
+ ]
+}

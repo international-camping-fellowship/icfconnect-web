@@ -1,0 +1,3631 @@
+{
+ "_id": "page-programs-academy",
+ "_type": "page",
+ "path": "programs/academy",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "ICF Academy"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "ICF Academy"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "ICF Academy"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "ICF学院"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Free online workshops, webinars and roundtables. The more we learn from each other, the better we can support one another."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Talleres, webinars y mesas redondas en línea y gratuitos. Cuanto más aprendemos unos de otros, mejor nos apoyamos."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Бесплатные онлайн-семинары, вебинары и круглые столы. Чем больше мы учимся друг у друга, тем лучше поддерживаем друг друга."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "免费的在线工作坊、网络研讨会和圆桌讨论。我们相互学习越多，就越能彼此支持。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk3kb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kc",
+       "text": "In 2020, camps around the world were in crisis. That is when ICF developed a series of free online/live educational workshops designed to inform and support the international camping community.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kh",
+       "text": "The more we learn from each other the better we can support one another!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kk",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kl",
+       "text": "Open to your ideas!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3kn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ko",
+       "text": "ICF Academy is series of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kp",
+       "text": "free",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3kq",
+       "text": " online/live educational workshops designed to inform and support the international camping community. The more we learn from each other the better we can support one another!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ks",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3kt",
+       "text": "Each episode is different with several formats including: Webinars with facilitation from presenters, topical workshops, roundtable discussions and camp virtual tours. Please join us and spread the word!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ky",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3kz",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-programs/icf-academy/icf-academy-season-7/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3l0",
+       "text": "Click here for more information on Season 7 of ICF Academy!",
+       "marks": [
+        "kkk3kz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3l4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/12/S7E1-BANNER-FOR-WEBSITE-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3l9",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk3la",
+       "_type": "link",
+       "href": "https://youtube.com/playlist?list=PLBYn098zGD_D3aJbV4qzh4_XLceJ_0sM5&si=LQvEZ1eJhxj_d1o8"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lb",
+       "text": "Watch past episodes of ICF Academy here",
+       "marks": [
+        "kkk3la"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lg",
+       "text": "Dont’t forget to like and share!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hb21u82",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "srx19on",
+       "text": "ICF Academy Season 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lk",
+       "text": "ICF Academy Season 7",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ln",
+       "text": "To register for any of the ICF Academy episodes:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lp",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3lr",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAAJzUcYobDJqzoUsa9yYquz4en3d28C0RE_PlmAGQCoYltZGTCHruHvsSj_SpZV7WqijeUd6tHOYjNt9Y_FrVZ_YL8wQ2crFK6nJlLKSxTgbQ87BwGLJBbpF_EoZEIc-99Vr9pHYrPZE4T_gvZPo4H6G_fR--eXMIGBT7qzvJNOGxe6xeHiXY7tha1WXQt83t_rBFlgwK6E7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lq",
+       "text": "Subscribe to the ICF newsletter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ls",
+       "text": "here",
+       "marks": [
+        "kkk3lr"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3lv",
+       "text": "By subscribing to the ICF newsletter, you will be receiving the zoom link for each episode, reminders to connect, and the links to any handouts.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3lx",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3lz",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ly",
+       "text": "For other inquiries, email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3m0",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk3lz"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3m2",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3m3",
+       "text": "Schedule for Season 7:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3m5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3m6",
+       "text": "Episode",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3m7",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3m8",
+       "text": "Date",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3m9",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ma",
+       "text": "Topic",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mb",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mc",
+       "text": "Speaker(s)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3me",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3mf",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s7e1-celebrating-icc2026/"
+      },
+      {
+       "_key": "kkk3mk",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s7e1-celebrating-icc2026/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3mg",
+       "text": "S7E1",
+       "marks": [
+        "kkk3mf",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mh",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mi",
+       "text": "December 8, 2026 @8am (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mj",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ml",
+       "text": "Celebrating ICC2026",
+       "marks": [
+        "kkk3mk"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3mm",
+       "text": "  Learnings and Impressions from the Congress in China     Join us for the kickoff of Season 7 of the ICF Academy! In this high-energy, info-packed episode, we take a deep dive into the 13th International Camping Congress (ICC2026).  Whether you attended ICC2026 in person or missed out on the action, this webinar will bring you up to speed. Together, we’ll explore key takeaways, and celebrate new global connections.  · Facilitator: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3n1",
+       "text": "Gabrielle Raill",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3n2",
+       "text": "  Panelists:  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3n7",
+       "text": "Kurt Podeszwa",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3n8",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3na",
+       "text": "Irina Lotova",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nb",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nd",
+       "text": "Pablo Casas Alatriste",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ng",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nh",
+       "text": "S7E2",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ni",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nj",
+       "text": "TBA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nk",
+       "text": " ·  ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nn",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3no",
+       "text": "S7E3",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3np",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nq",
+       "text": "TBA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nr",
+       "text": " ·  ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3nu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3nv",
+       "text": "S7E4",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nw",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3nx",
+       "text": "TBA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ny",
+       "text": " ·  ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3o1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3o2",
+       "text": "S7E5",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3o3",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3o4",
+       "text": "TBA",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3o5",
+       "text": " ·  ·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hpcankq",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sybkb5x",
+       "text": "ICF Academy Season 6",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3o8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3o9",
+       "text": "To register for any of the ICF Academy episodes:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ob",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3od",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAAJzUcYobDJqzoUsa9yYquz4en3d28C0RE_PlmAGQCoYltZGTCHruHvsSj_SpZV7WqijeUd6tHOYjNt9Y_FrVZ_YL8wQ2crFK6nJlLKSxTgbQ87BwGLJBbpF_EoZEIc-99Vr9pHYrPZE4T_gvZPo4H6G_fR--eXMIGBT7qzvJNOGxe6xeHiXY7tha1WXQt83t_rBFlgwK6E7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oc",
+       "text": "Subscribe to the ICF newsletter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3oe",
+       "text": "here",
+       "marks": [
+        "kkk3od"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3og",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3oh",
+       "text": "By subscribing to the ICF newsletter, you will be receiving the zoom link for each episode, reminders to connect, and the links to any handouts.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3oj",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ol",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ok",
+       "text": "For other inquiries, email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3om",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk3ol"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3oo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3op",
+       "text": "Schedule for Season 6:",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3or",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3os",
+       "text": "Episode   ·  Date   ·  Topic   ·  Speaker(s)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3pc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3pe",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-s6e1-key-takeaways-from-the-australian-camps-association-conference/"
+      },
+      {
+       "_key": "kkk3pv",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-s6e1-key-takeaways-from-the-australian-camps-association-conference/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3pf",
+       "text": "S6E1",
+       "marks": [
+        "kkk3pe"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3pg",
+       "text": "   · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3pj",
+       "text": "October 21, 2025 @6pm (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3pl",
+       "text": "     ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3pq",
+       "text": "October 22, 2025 @9am (Melbourne)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ps",
+       "text": "  ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3pw",
+       "text": "Global Learnings: Key Takeaways from the Australian Camps Association Conference",
+       "marks": [
+        "kkk3pv"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3px",
+       "text": "     Simultaneius translation in Spanish & Mandarin provided!  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3q5",
+       "text": "Peter McDougall – CEO, Australian Camps Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3q6",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3q8",
+       "text": "Leading Forward: ACA’s Progress, Advocacy, and Vision for Camps in Australia",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3q9",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qb",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qc",
+       "text": " With almost three years as CEO of the Australian Camps Association (ACA), Peter’s presentation will highlight the key take outs from the recently completed ACA Conference, and an update on the challenges and opportunities that Australian Camps face and how ACA has been working to advocate, support and assist all ACA Members and all camps within Australia. Peter will cover topics such as Government Relations & Advocacy, National Insurance Program, Census, Accreditation, Stakeholder Engagement, ACA Strategic Plan, Resource Support plus other related topics.  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qf",
+       "text": "Dwight Hulme – Membership and Partnerships Manager, Australian Camps Association",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qg",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qi",
+       "text": "Strengthening Standards: Accreditation, Bunks, Ropes & Operational Updates Across the Camps Sector",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qj",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ql",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qm",
+       "text": "Dwight’s presentation will provide an update on a number of matters around sector standards and projects.  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qp",
+       "text": "Lizzy Pugh – Senior Manager Educational Delivery, The Outdoor Education Group",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qq",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qs",
+       "text": "The Gift of Feedback: How Leaders Build Culture Through Honest Conversations",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qt",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qv",
+       "text": "PRESENTATION OVERVIEW: ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3qw",
+       "text": "Feedback can be scary! Its connotation is overwhelmingly negative. In her presentation, Lizzy asks us to “turn that around – how can we create a space that encourages positive and constructive feedback to be delivered in a non-contrived way”.  · Facilitator: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3r0",
+       "text": "Kate Taylor",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3r1",
+       "text": "     Speakers: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3r7",
+       "text": "Peter McDougall ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3r8",
+       "text": "– CEO, Australian Camps Association, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3r9",
+       "text": "Dwight Hulme",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ra",
+       "text": " – Membership and Partnerships Manager, Australian Camps Association,",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rb",
+       "text": " Lizzy Pugh ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rc",
+       "text": "– Senior Manager Educational Delivery, The Outdoor Education Group",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ri",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3rj",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e2-staffing-solutions/"
+      },
+      {
+       "_key": "kkk3rt",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e2-staffing-solutions/"
+      },
+      {
+       "_key": "kkk3sh",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAGAszMPi2wQ5T36qvIVE6TZcQNrzbA9HQtX9pvfbZAn1b8Zz-Oyc5AZz45aOLMiFc_M9y9UQ_Babc_liuAz9oVvMNGGqxeqMcYMycCMbEvhrg9MCMKGNWAjMqotHhhMGzFzlJ1DeRzhbTq_IQKdY3NxBZZRjrEtNtuRFyvyKhEkp7DVw1KxgYiFvpSUYaAx6EoPlvI7XEWS5"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3rk",
+       "text": "S6E2",
+       "marks": [
+        "kkk3rj",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rl",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rm",
+       "text": "November 18, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rn",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rp",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rq",
+       "text": "  ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ru",
+       "text": "Staffing Solutions: A Deep Dive into 2025 Survey Results in the USA",
+       "marks": [
+        "kkk3rt"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3rv",
+       "text": "     Session description:  Join Dan Weir and Jack Schott for a focused analysis of the 2025 Staff Survey results.\n This session is designed for camp owners and directors seeking a data-driven approach to their 2026 workforce strategy. By reviewing current trends and best practices, we will provide you with the critical information needed to stabilize and strengthen your camp’s team.\n In this episode, we will provide a comprehensive look at three vital areas:\n • Hiring & Retention Trends: An objective review of the forces influencing the talent market and effective strategies for staff retention and recruitment velocity.\n • Sourcing New Staff: A structured discussion on identifying and accessing diverse talent pools to meet future staffing demands.\n • Process Optimization: Guidance on streamlining your hiring and onboarding processes to improve staff engagement and compliance from the initial application.  FOR THE SLIDES, CLICK ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3si",
+       "text": "HERE",
+       "marks": [
+        "kkk3sh"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3sj",
+       "text": "  · Facilitator: Gabrielle Raill  Speakers: Dan Weir, Jack Schott",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3sr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3ss",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e3-leading-under-pressure/"
+      },
+      {
+       "_key": "kkk3t2",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e3-leading-under-pressure/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3st",
+       "text": "S6E3",
+       "marks": [
+        "kkk3ss",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3su",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3sv",
+       "text": "January 27, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3sw",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3sy",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3sz",
+       "text": "  ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t3",
+       "text": "Leading Under Pressure: A Global Masterclass in Crisis Management",
+       "marks": [
+        "kkk3t2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t4",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t6",
+       "text": "Description:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t7",
+       "text": " How do you lead when the unexpected strikes? Join us for an exclusive look behind the curtain at how camp leaders navigate the complex \"triple threat\" of political shifts, economic instability, and natural disasters. This session features a high-level panel of global camp professionals who will share their battle-tested strategies for maintaining operational excellence during the most challenging circumstances. To conclude, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t8",
+       "text": "Tony Tan (Singapore)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3t9",
+       "text": ", ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ta",
+       "text": "Dr. Simon Sambrano (Venezuela)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tb",
+       "text": ", and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tc",
+       "text": "Carolina Fleix-Wright (Spain)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3td",
+       "text": " will lead an interactive discussion, offering personal insights into what works when the stakes are high and the path forward is unclear.  · Facilitator: Gabrielle Raill  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tj",
+       "text": "Featured Panelists",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tk",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tm",
+       "text": "Tony Tan (Singapore)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tn",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3to",
+       "text": "CEO, Innotrek Pte Ltd",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tp",
+       "text": ".  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ts",
+       "text": "Carolina Fleix-Wright (Spain)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tt",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tu",
+       "text": "Co-Owner & Director, English Summer S.A.",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tv",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tx",
+       "text": "Dr. Simon Sambrano (Venezuela)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ty",
+       "text": " ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3tz",
+       "text": "Director & Owner, Iguanas Outdoor Education.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3u2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3u3",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e4-staff-training-solutions-from-amc/"
+      },
+      {
+       "_key": "kkk3ud",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e4-staff-training-solutions-from-amc/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3u4",
+       "text": "S6E4",
+       "marks": [
+        "kkk3u3",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3u5",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3u6",
+       "text": "February 24, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3u7",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3u9",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ua",
+       "text": "  ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ue",
+       "text": "Staff Training Solutions from the Mexican Camp Association",
+       "marks": [
+        "kkk3ud"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3uf",
+       "text": "  \"The first 48 hours of staff training define the next 8 weeks of summer.\"  How do you set the tone? Daniel Casillas, Lulu Fragas, and Ana Paula Perez share the \"Mexican Way\"— using passion and intentionality to create a culture that lasts.  · Facilitator: Kate Taylor  Speakers: Daniel Casillas, Lulu Fragas, and Ana Paula Perez",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ut",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3uu",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e5-summer-camps-in-china/"
+      },
+      {
+       "_key": "kkk3v5",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e5-summer-camps-in-china/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3uv",
+       "text": "S6E5",
+       "marks": [
+        "kkk3uu",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3uw",
+       "text": " ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3uy",
+       "text": "March 17, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3uz",
+       "text": "  @8:30am ET (Toronto)  ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3v6",
+       "text": "Summer Camps in China: Current Status and Challenges in AI Era",
+       "marks": [
+        "kkk3v5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3v7",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3v9",
+       "text": "Join us for a global deep dive into one of the world’s fastest-growing camp markets.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3va",
+       "text": "  Explore the rapid evolution of China’s multi-billion dollar summer camp industry. This session tracks the market’s transformation from basic supervision to high-quality educational programming driven by shifting national policies and parent expectations.  A primary focus will be the impact of Artificial Intelligence on youth development. Speaker Robert Qian will address critical challenges, including cognitive reshaping, the risk of social skill degradation, and the urgent need to redefine \"core competitiveness\" through soft skills like leadership and complex problem-solving. Join us to learn how camp organizers are navigating these technological shifts to prepare the next generation for an AI-driven future.  · Facilitator: Gabrielle Raill  Speakers: Robert Qian",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hneyskg",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sgsndv2",
+       "text": "ICF Academy Season 5",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3vt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/02/Wics-website-banner.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3vv",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3vw",
+       "text": "To register for any of the ICF Academy episodes:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3vy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3w0",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAAJzUcYobDJqzoUsa9yYquz4en3d28C0RE_PlmAGQCoYltZGTCHruHvsSj_SpZV7WqijeUd6tHOYjNt9Y_FrVZ_YL8wQ2crFK6nJlLKSxTgbQ87BwGLJBbpF_EoZEIc-99Vr9pHYrPZE4T_gvZPo4H6G_fR--eXMIGBT7qzvJNOGxe6xeHiXY7tha1WXQt83t_rBFlgwK6E7"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3vz",
+       "text": "Subscribe to the ICF newsletter ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3w1",
+       "text": "here",
+       "marks": [
+        "kkk3w0"
+       ]
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3w3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3w4",
+       "text": "By subscribing to the ICF newsletter, you will be receiving the zoom link for each episode, reminders to connect, and the links to the handouts from each episode.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3w6",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3w7",
+       "text": "Schedule for Season 5:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3w9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3wa",
+       "text": "Episode",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wb",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wc",
+       "text": "Date",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wd",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3we",
+       "text": "Topic",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wf",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wg",
+       "text": "Speaker(s)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3wi",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3wj",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e1-stop-start-continue-summer-recap-for-2024/"
+      },
+      {
+       "_key": "kkk3ws",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e1-stop-start-continue-summer-recap-for-2024/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3wk",
+       "text": "S5E1",
+       "marks": [
+        "kkk3wj",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wl",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wm",
+       "text": "October 22, 2024",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wn",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wp",
+       "text": "@4pm ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wq",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wt",
+       "text": "Summer Recap: Start, Stop, Continue",
+       "marks": [
+        "kkk3ws",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3wu",
+       "text": "  Session description:  In this kickoff episode of Season 5, we reflect on the highlights and challenges of summer at camp. Let’s ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x0",
+       "text": "debrief the highs and lows of summer camp",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x1",
+       "text": " and how we can use those ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x2",
+       "text": "lessons to grow",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x3",
+       "text": ". Join us as we break down what worked, what didn’t, and what we’ll be taking forward using the powerful ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x4",
+       "text": "“Start, Stop, Continue”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3x5",
+       "text": " technique. Whether you are a leader looking to refine your strategies or simply curious about how to improve through reflection, this episode is packed with valuable insights. Share your summer adventures with us and get ready to dive into key leadership lessons!     · Facilitator: Kate Taylor  Participation in the discussions from ICF members & camp professionals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3xn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3xo",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e2-you-asked-we-answered/"
+      },
+      {
+       "_key": "kkk3xx",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e2-you-asked-we-answered/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3xp",
+       "text": "S5E2",
+       "marks": [
+        "kkk3xo",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xq",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xr",
+       "text": "November 26, 2024",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xs",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xu",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xv",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xy",
+       "text": "You Asked, We Answered: 5 burning questions, 16 camp pros, 80 answers",
+       "marks": [
+        "kkk3xx",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3xz",
+       "text": "  Join us for Season 5, Episode 2 of ICF Academy, where we pose ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y2",
+       "text": "five",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y3",
+       "text": " burning questions to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y4",
+       "text": "16",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y5",
+       "text": " seasoned camp professionals, uncovering ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y6",
+       "text": "80",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3y7",
+       "text": " insightful answers! This info-packed session promises a wealth of knowledge, and we encourage you to bring your own experiences to the conversation. Don’t miss this opportunity to learn, share, and grow together!  · Facilitator: Gabrielle Raill  Participation in the discussions from ICF members & camp professionals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3yg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3yh",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e3-effective-camp-staff-recruitment/"
+      },
+      {
+       "_key": "kkk3yq",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e3-effective-camp-staff-recruitment/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3yi",
+       "text": "S5E3",
+       "marks": [
+        "kkk3yh",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yj",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yk",
+       "text": "January 21, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yl",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yn",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yo",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3yr",
+       "text": "Finding the Right Fit: Effective Camp Staff Recruitment",
+       "marks": [
+        "kkk3yq",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3ys",
+       "text": "  Session description:  Recruiting the right staff is critical to delivering a safe, engaging, and memorable Camp experience. Learn how to define the ideal candidate profile, utilize recruitment tools and create an engaging hiring process that ensures the right fit for your Camp.  This session will have line interpretation in Chinese and Spanish!  Spotlight: ICDC & #ThanksToCamp  · Facilitator: Gabrielle Raill  Speaker: Tennant Kiu",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3zc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk3zd",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e4-wics-pop-up/"
+      },
+      {
+       "_key": "kkk3zm",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e4-wics-pop-up/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ze",
+       "text": "S5E4",
+       "marks": [
+        "kkk3zd",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zf",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zg",
+       "text": "February 25, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zh",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zj",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zk",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zn",
+       "text": "How to host a WICS pop-up event",
+       "marks": [
+        "kkk3zm",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3zo",
+       "text": "  Session description:  Join the ICF Academy and Women in Camp team on February 25th at 8am (Eastern) for a webinar that brings the powerful message of the Women in Camp Summit to the worldwide community of the International Camping Fellowship. Stay tuned for more information about the webinar content and how to sign up for this unique event!  · Hosts:  Gabrielle Raill  Kate Taylor",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk405",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk406",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e5-international-perspectives-on-best-practices/"
+      },
+      {
+       "_key": "kkk40f",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e5-international-perspectives-on-best-practices/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk407",
+       "text": "S5E5",
+       "marks": [
+        "strong",
+        "kkk406"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk408",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk409",
+       "text": "March 18, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40a",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40c",
+       "text": "@8:30am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40d",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40g",
+       "text": "International Perspectives on Summer Camp Best Practices: Q&A Panel",
+       "marks": [
+        "kkk40f",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40h",
+       "text": "  Session description:  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40m",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40n",
+       "text": "A great summer camp is more than just activities—it’s an experience shaped by a clear mission, strong leadership, and a commitment to youth development. Join industry experts from the ICF community as they share insights on how a camp’s purpose can influence everything from programming to marketing to staff culture. Whether you’re looking to refine your camp’s vision or gain new ideas for creating meaningful experiences, this interactive panel will provide global perspectives and actionable takeaways.  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40q",
+       "text": "We’ll explore:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40r",
+       "text": "  ✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40u",
+       "text": "Mission-Driven Camps:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40v",
+       "text": " How a clear purpose shapes programs, marketing, and overall success.  ✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk40z",
+       "text": "Authentic Marketing:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk410",
+       "text": " Strategies for communicating a camp’s deeper mission beyond just activities.  ✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk414",
+       "text": "Youth Development:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk415",
+       "text": " How meaningful programming fosters character growth and lifelong impact.  ✅ ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk419",
+       "text": "Staff Leadership & Culture:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41a",
+       "text": " Best practices for training staff to embody and pass on camp values.  · Facilitators: Ruth Feng, Gabrielle Raill  Panelists: John Jorgenson, Kate Taylor, Pablo Casas Alatriste, Dr. Simon Sambrano",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk41j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk41k",
+       "text": "S5E6 · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41m",
+       "text": "April 1, 2025",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41n",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41p",
+       "text": "@8am ET (Toronto)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41q",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41s",
+       "text": "ICF Camp Study Tours – Camps in China",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk41t",
+       "text": "  As we prepare for the 2026 International Camping Congress in China, we’re taking a special approach to our study tours. Instead of focusing on a single camp, we’ll virtually visit eight camps across China, meeting directors and exploring the breadth and scope of their programs.  This isn’t just a marketing showcase; it’s a behind-the-scenes look designed for camp professionals seeking to broaden their perspectives and understand the global camping landscape. You’ll see how leadership, philosophy, geography, and culture shape camp experiences in China.  Join us to:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk425",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk426",
+       "text": "Explore eight diverse camps across China.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk428",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk429",
+       "text": "Meet camp directors and learn about their programs.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42c",
+       "text": "Gain insights into the growing camp education movement in China.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42f",
+       "text": "Prepare for the 2026 International Camping Congress.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk424",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42h",
+       "text": "· Facilitator: Kate Taylor  Speakers:John Jorgenson, Ruth Feng",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hqevt0l",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "swmvms5",
+       "text": "past ICF Academy episodes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42q",
+       "text": "View here the list with all ICF Academy episodes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42s",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk42t",
+       "_type": "link",
+       "href": "https://youtube.com/playlist?list=PLBYn098zGD_D3aJbV4qzh4_XLceJ_0sM5&si=LQvEZ1eJhxj_d1o8"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42u",
+       "text": "Watch all episodes of ICF Academy here",
+       "marks": [
+        "kkk42t"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk42w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk42x",
+       "text": "Episode · Date · Topic · Speaker(s)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk435",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk436",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e5-summer-camps-in-china/"
+      },
+      {
+       "_key": "kkk43l",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e5-summer-camps-in-china/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk437",
+       "text": "S6E5",
+       "marks": [
+        "underline",
+        "kkk436"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk438",
+       "text": " · March 17, 2026  @8:30am ET (Toronto)        · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk43m",
+       "text": "Summer Camps in China: Current Status and Challenges in AI Era",
+       "marks": [
+        "underline",
+        "kkk43l"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk43n",
+       "text": "  Join us for a global deep dive into one of the world’s fastest-growing camp markets.  Explore the rapid evolution of China’s multi-billion dollar summer camp industry. This session tracks the market’s transformation from basic supervision to high-quality educational programming driven by shifting national policies and parent expectations.  A primary focus will be the impact of Artificial Intelligence on youth development. Speaker Robert Qian will address critical challenges, including cognitive reshaping, the risk of social skill degradation, and the urgent need to redefine “core competitiveness” through soft skills like leadership and complex problem-solving. Join us to learn how camp organizers are navigating these technological shifts to prepare the next generation for an AI-driven future.  · Facilitator: Gabrielle Raill  Speakers: Robert Q",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk44a",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk44b",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e4-staff-training-solutions-from-amc/"
+      },
+      {
+       "_key": "kkk44n",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e4-staff-training-solutions-from-amc/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk44c",
+       "text": "S6E4",
+       "marks": [
+        "underline",
+        "kkk44b"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44d",
+       "text": " · February 24, 2026  @8am ET (Toronto)     · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44o",
+       "text": "Staff Training Solutions from the Mexican Camp Association",
+       "marks": [
+        "underline",
+        "kkk44n"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk44p",
+       "text": "  “The first 48 hours of staff training define the next 8 weeks of summer.”  How do you set the tone? Daniel Casillas, Lulu Fragas, and Ana Paula Perez share the “Mexican Way”— using passion and intentionality to create a culture that lasts.  · Facilitator: Kate Taylor  Speakers: Daniel Casillas, Lulu Fragas, and Ana Paula Perez",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk456",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk457",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e3-leading-under-pressure/"
+      },
+      {
+       "_key": "kkk45g",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e3-leading-under-pressure/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk458",
+       "text": "S6E3",
+       "marks": [
+        "underline",
+        "kkk457"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk459",
+       "text": " · January 27, 2026  @8am ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk45h",
+       "text": "Leading Under Pressure: A Global Masterclass in Crisis Management",
+       "marks": [
+        "underline",
+        "kkk45g"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk45i",
+       "text": "  Description: How do you lead when the unexpected strikes? Join us for an exclusive look behind the curtain at how camp leaders navigate the complex “triple threat” of political shifts, economic instability, and natural disasters. This session features a high-level panel of global camp professionals who will share their battle-tested strategies for maintaining operational excellence during the most challenging circumstances. To conclude, Tony Tan (Singapore), Dr. Simon Sambrano (Venezuela), and Carolina Fleix-Wright (Spain) will lead an interactive discussion, offering personal insights into what works when the stakes are high and the path forward is unclear.  · Facilitator: Gabrielle Raill  Featured Panelists  Tony Tan (Singapore) ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk45u",
+       "text": "CEO, Innotrek Pte Ltd",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk45v",
+       "text": ".  Carolina Fleix-Wright (Spain) ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk45z",
+       "text": "Co-Owner & Director, English Summer S.A.",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk460",
+       "text": "  Dr. Simon Sambrano (Venezuela) ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk463",
+       "text": "Director & Owner, Iguanas Outdoor Education.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk466",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk467",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e2-staffing-solutions/"
+      },
+      {
+       "_key": "kkk46c",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s6e2-staffing-solutions/"
+      },
+      {
+       "_key": "kkk474",
+       "_type": "link",
+       "href": "https://c767698e.sibforms.com/serve/MUIFAGAszMPi2wQ5T36qvIVE6TZcQNrzbA9HQtX9pvfbZAn1b8Zz-Oyc5AZz45aOLMiFc_M9y9UQ_Babc_liuAz9oVvMNGGqxeqMcYMycCMbEvhrg9MCMKGNWAjMqotHhhMGzFzlJ1DeRzhbTq_IQKdY3NxBZZRjrEtNtuRFyvyKhEkp7DVw1KxgYiFvpSUYaAx6EoPlvI7XEWS5"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk468",
+       "text": "S6E2",
+       "marks": [
+        "underline",
+        "kkk467"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk469",
+       "text": " · November 18, 2025 @8am ET (Toronto) · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46d",
+       "text": "Staffing Solutions: A Deep Dive into 2025 Survey Results in the USA",
+       "marks": [
+        "underline",
+        "kkk46c"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk46e",
+       "text": "     Session description:  Join Dan Weir and Jack Schott for a focused analysis of the 2025 Staff Survey results.  This session is designed for camp owners and directors seeking a data-driven approach to their 2026 workforce strategy. By reviewing current trends and best practices, we will provide you with the critical information needed to stabilize and strengthen your camp’s team.  In this episode, we will provide a comprehensive look at three vital areas:  • Hiring & Retention Trends: An objective review of the forces influencing the talent market and effective strategies for staff retention and recruitment velocity.  • Sourcing New Staff: A structured discussion on identifying and accessing diverse talent pools to meet future staffing demands.  • Process Optimization: Guidance on streamlining your hiring and onboarding processes to improve staff engagement and compliance from the initial application.  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk475",
+       "text": "FOR THE SLIDES, CLICK HERE",
+       "marks": [
+        "underline",
+        "kkk474"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk476",
+       "text": "  · Facilitator: Gabrielle Raill  Speakers: Dan Weir, Jack Schott",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk482",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk483",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-s6e1-key-takeaways-from-the-australian-camps-association-conference/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk484",
+       "text": "S6E1",
+       "marks": [
+        "underline",
+        "kkk483"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk485",
+       "text": " · October 21, 2025 @6pm (Toronto)\n October 22, 2025 @9am (Melbourne) · Global Learnings: Key Takeaways from the Australian Camps Association Conference  Peter McDougall – CEO, Australian Camps Association\n Leading Forward: ACA’s Progress, Advocacy, and Vision for Camps in Australia  Dwight Hulme – Membership and Partnerships Manager, Australian Camps Association\n Strengthening Standards: Accreditation, Bunks, Ropes & Operational Updates Across the Camps Sector  Lizzy Pugh – Senior Manager Educational Delivery, The Outdoor Education Group\n The Gift of Feedback: How Leaders Build Culture Through Honest Conversations  · Facilitator: Kate Taylor\n Speakers: Peter McDougall – CEO, Australian Camps Association, Dwight Hulme – Membership and Partnerships Manager, Australian Camps Association, Lizzy Pugh – Senior Manager Educational Delivery, The Outdoor Education Group",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk48w",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk48x",
+       "text": "S5E6 · April 1, 2025 @8am ET (Toronto) · ICF Camp Study Tours – Camps in China  As we prepare for the 2026 International Camping Congress in China, we’re taking a special approach to our study tours. Instead of focusing on a single camp, we’ll virtually visit eight camps across China, meeting directors and exploring the breadth and scope of their programs.  This isn’t just a marketing showcase; it’s a behind-the-scenes look designed for camp professionals seeking to broaden their perspectives and understand the global camping landscape. You’ll see how leadership, philosophy, geography, and culture shape camp experiences in China.  Join us to:  Explore eight diverse camps across China.  Meet camp directors and learn about their programs.  Gain insights into the growing camp education movement in China.  Prepare for the 2026 International Camping Congress.  · Facilitator: Kate Taylor  Speakers:John Jorgenson, Ruth Feng",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ad",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4ae",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e5-international-perspectives-on-best-practices/"
+      },
+      {
+       "_key": "kkk4an",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e5-international-perspectives-on-best-practices/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4af",
+       "text": "S5E5",
+       "marks": [
+        "underline",
+        "kkk4ae"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ag",
+       "text": " · March 18, 2025  @8:30am ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ao",
+       "text": "International Perspectives on Summer Camp Best Practices: Q&A Panel",
+       "marks": [
+        "underline",
+        "kkk4an"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ap",
+       "text": "  Session description:  A great summer camp is more than just activities—it’s an experience shaped by a clear mission, strong leadership, and a commitment to youth development. Join industry experts from the ICF community as they share insights on how a camp’s purpose can influence everything from programming to marketing to staff culture. Whether you’re looking to refine your camp’s vision or gain new ideas for creating meaningful experiences, this interactive panel will provide global perspectives and actionable takeaways.  We’ll explore:  ✅ Mission-Driven Camps: How a clear purpose shapes programs, marketing, and overall success.  ✅ Authentic Marketing: Strategies for communicating a camp’s deeper mission beyond just activities.  ✅ Youth Development: How meaningful programming fosters character growth and lifelong impact.  ✅ Staff Leadership & Culture: Best practices for training staff to embody and pass on camp values.  · Facilitators: Ruth Feng, Gabrielle Raill  Panelists: John Jorgenson, Kate Taylor, Pablo Casas Alatriste, Dr. Simon Sambrano",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4c0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4c1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e4-wics-pop-up/"
+      },
+      {
+       "_key": "kkk4ca",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e4-wics-pop-up/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4c2",
+       "text": "S5E4",
+       "marks": [
+        "underline",
+        "kkk4c1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4c3",
+       "text": " · February 25, 2025  @8am ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4cb",
+       "text": "How to host a WICS pop-up event",
+       "marks": [
+        "underline",
+        "kkk4ca"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4cc",
+       "text": "  Session description:  Join the ICF Academy and Women in Camp team on February 25th at 8am (Eastern) for a webinar that brings the powerful message of the Women in Camp Summit to the worldwide community of the International Camping Fellowship. Stay tuned for more information about the webinar content and how to sign up for this unique event!  · Hosts:  Gabrielle Raill  Kate Taylor",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ct",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4cu",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e3-effective-camp-staff-recruitment/"
+      },
+      {
+       "_key": "kkk4d3",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e3-effective-camp-staff-recruitment/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4cv",
+       "text": "S5E3",
+       "marks": [
+        "underline",
+        "kkk4cu"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4cw",
+       "text": " · January 21, 2025  @8am ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4d4",
+       "text": "Finding the Right Fit: Effective Camp Staff Recruitment",
+       "marks": [
+        "underline",
+        "kkk4d3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4d5",
+       "text": "  Session description:  Recruiting the right staff is critical to delivering a safe, engaging, and memorable Camp experience. Learn how to define the ideal candidate profile, utilize recruitment tools and create an engaging hiring process that ensures the right fit for your Camp.  This session will have line interpretation in Chinese and Spanish!  Spotlight: ICDC & #ThanksToCamp  · Facilitator: Gabrielle Raill  Speaker: Tennant Kiu",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4dy",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4dz",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e2-you-asked-we-answered/"
+      },
+      {
+       "_key": "kkk4e8",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5e2-you-asked-we-answered/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4e0",
+       "text": "S5E2",
+       "marks": [
+        "underline",
+        "kkk4dz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4e1",
+       "text": " · November 26, 2024  @8am ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4e9",
+       "text": "You Asked, We Answered: 5 burning questions, 16 camp pros, 80 answers",
+       "marks": [
+        "underline",
+        "kkk4e8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ea",
+       "text": "  Join us for Season 5, Episode 2 of ICF Academy, where we pose ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ed",
+       "text": "five",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ee",
+       "text": " burning questions to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ef",
+       "text": "16",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4eg",
+       "text": " seasoned camp professionals, uncovering ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4eh",
+       "text": "80",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ei",
+       "text": " insightful answers! This info-packed session promises a wealth of knowledge, and we encourage you to bring your own experiences to the conversation. Don’t miss this opportunity to learn, share, and grow together!  · Facilitator: Gabrielle Raill  Participation in the discussions from ICF members & camp professionals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4er",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4es",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e1-stop-start-continue-summer-recap-for-2024/"
+      },
+      {
+       "_key": "kkk4f1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/s5-e1-stop-start-continue-summer-recap-for-2024/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4et",
+       "text": "S5E1",
+       "marks": [
+        "underline",
+        "kkk4es"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4eu",
+       "text": " · October 22, 2024  @4pm ET (Toronto)  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4f2",
+       "text": "Summer Recap: Start, Stop, Continue",
+       "marks": [
+        "underline",
+        "kkk4f1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4f3",
+       "text": "  Session description:  In this kickoff episode of Season 5, we reflect on the highlights and challenges of summer at camp. Let’s debrief the highs and lows of summer camp and how we can use those lessons to grow. Join us as we break down what worked, what didn’t, and what we’ll be taking forward using the powerful “Start, Stop, Continue” technique. Whether you are a leader looking to refine your strategies or simply curious about how to improve through reflection, this episode is packed with valuable insights. Share your summer adventures with us and get ready to dive into key leadership lessons!     · Facilitator: Kate Taylor  Participation in the discussions from ICF members & camp professionals",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4fq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4fr",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-s4-e5-camp-tour-spain/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4fs",
+       "text": "S4 E5",
+       "marks": [
+        "underline",
+        "kkk4fr"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ft",
+       "text": " · May 21, 2024  8am EST  · ICF Study Tour of English Summer (Spain)  SESSION DESCRIPTION:  Join us to meet Carolina Fleix-Wright, the co-owner and director of English Summer S.A. camp in Spain and to take a tour of camp. We will look behind the program successes and learn about all aspects of the English Summer S.A. camp operation – from history to administration, services to operations, camp operations in Spain and more. Learn how your camp can join the ICF Camp Study Tour Program and be featured in future episodes.  In the ongoing effort to build a catalog of video tours of ICF camps around the world, we visit some of the host camp(s) of ICC 2023 under the guidance of the directors and ICF Board member Carolina Fleix-Wright. English Summer operates on five sites in the region of Catalonia in Spain and uses a traditional summer camp model to enrich English teaching alongside cultural and character development  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gc",
+       "text": "Spotlight:",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gd",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gf",
+       "text": "Customer Service with Travis Allison",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4gg",
+       "text": "  · John (Jorgi) Jorgenson  Carolina Fleix Wright",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4h0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4h1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-strategies-for-recruitment-retention/"
+      },
+      {
+       "_key": "kkk4hd",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icf-academy-strategies-for-recruitment-retention/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4h2",
+       "text": "S4 E4",
+       "marks": [
+        "underline",
+        "kkk4h1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4h3",
+       "text": " · March 19, 2024     8am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4he",
+       "text": "12 Strategies for Staff Recruitment and Retention",
+       "marks": [
+        "underline",
+        "kkk4hd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4hf",
+       "text": "  We are excited to invite you to our upcoming seminar on 12 Strategies for Staff Recruitment and Retention. This event will provide valuable insights and practical tips for camps looking to enhance their recruitment and retention processes. Our speakers will share their knowledge and experiences, offering strategies that are proven to attract and retain top talent in today’s competitive market. Join us for an engaging and informative session that will help you build a strong and motivated team. Mark your calendars and reserve your spot today for this must-attend seminar.  SPOTLIGHT: ICF Awards  · Staff Recruitment: Pinar O’Connor & Luciana (Lucy) Contreras  Engage Returning Staff: Andrea Veloz & Maria Fernanda (Mafe) Diaz Rincon  Sign Up and Stick: Build Buy in With New Staff: Jay Royce Mabwe & Nika Ackenbom",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4hw",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4hx",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s4-e3-staff-training/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4hy",
+       "text": "S4 E3",
+       "marks": [
+        "underline",
+        "kkk4hx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4hz",
+       "text": " · Jan 23, 2024 · Camp Staff Training Ideas  SESSION DESCRIPTION:  Join ICF Academy for a live episode where we will be discussing various ideas for camp staff training. Our panelists will share their expertise and insights on effective training methods, creating engaging training sessions, and building a strong team culture. Whether you’re a seasoned camp director or a new staff member, you won’t want to miss this informative and interactive discussion. Tune in and get ready to take your camp staff training to the next level!           · Simón Sambrano P-G – Iguanas Outdoor Education – Venezuela  Topic: Gen Z and power transition. Evolving structures to effectively work with a new generation of leaders  Tomás López V. – Campamento Esperanza – México  Topic: I hear u, I see u, I’m here: Socioemotional management for staff at camp  Alexandra Borja & Cristian Díaz Gifra – La Granja Ability Training Center – Spain  Topic: Emotional Autonomy. La Granja Method and the 5 emotional competencies",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4j2",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4j3",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s4-e2-sustainability/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4j4",
+       "text": "S4 E2",
+       "marks": [
+        "underline",
+        "kkk4j3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4j5",
+       "text": " · Dec 12, 2023  8:00 am EST  · The Role of Camps in Green Education  SESSION DESCRIPTION:  This session provides a professional look at environmentally sustainable practices at camp. How can we walk the talk in sustainability, both in education and in practice.  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4jl",
+       "text": "Spotlight: Women In Camp (WIC)",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4jm",
+       "text": "     · Kiki Amirullah (Green Camp Bali, ICF Ambassador, Indonesia)  Joel Thompson (Island Energy, ICF Board Member, Australia)  Danny Sudman (greencamps.org)  Brendan Smith (YMCA Victoria, ICF Ambassador, Australia)  Dan Kasnick (D & D camp, Peru)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4k6",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4k7",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s4-e1-lessons-from-icc2023/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4k8",
+       "text": "S4 E1",
+       "marks": [
+        "underline",
+        "kkk4k7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4k9",
+       "text": " · Nov 21, 2023  8:00 am EST  · Let’s Talk ICC 2023!  SESSION DESCRIPTION:  Join us to celebrate the learning and fellowship of ICC 2023 in Spain!  If you missed it, here is your chance to see Congress session highlights! If you were there, here is your chance to reflect on the educational content as well as share your own insights and experiences.  This session shares the main elements from several sessions. Breakout rooms to discuss content application and networking!  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kv",
+       "text": "Spotlight: #ThanksToCamp",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4kw",
+       "text": "                 · Amanda Pardue Barrot – Pedagogical Director, American Village Camps in France  David Strickland – Executive Officer, Sport and Recreation Camps – Australia  Gwynn Powell – Clemson University – USA  Jeff Bradshaw – Founding Director/CEO Camp Wenona – Canada  Jennifer (JJ) Jupp – Sr. Director of Experience – Canada  Kiki Resky Amirullah – Camp Director of Green Camp Bali – Green School Bali – Indonesia  Luis Rivero – Staff and Project Director La Llanada Internacional – Venezuela  Oscar Bücheler de Pavía – Director & Founder of Cetia Ti Campamentos – Mexico  Thomas Appleyard – Camp Consultant – Canada  Tom Rosenberg – President/CEO American Camp Association  Vivian Zhao – Founder/CEO of Naturejoy – China",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4ma",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4nd",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/02/Paar-Lauf-Relay.pdf"
+      },
+      {
+       "_key": "kkk4nh",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2023/02/Top-Training-Tips.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4mb",
+       "text": "S3 E4 · Feb 28, 2023  8:00 am EST  · Staff Training and All Camp Games: an episode 2 in 1  SESSION DESCRIPTION: This 2 in 1 session will showcase the latest thinking about staff training (to help you review your plans and launch new ideas) and introduce you to the magic of all camp games (to build community spirit).              · Beth Allison, After 42 years in the Camp industry, Beth Allison is more passionate than ever about intentional leadership training and building solid, supportive community. She began her full-time camp career as a Co-Director in Ontario, Canada and, 10 years later, became the Executive Director of five summer camps. She has gone on to create CampHacker with her husband, Travis, became a founding member of GoCampPro, and is now an author, trainer, international speaker, and one of the hosts of Camp Code, a podcast dedicated to leadership training.  Gabrielle Raill, Gabrielle has combined her passion of group dynamics in summer camps and graphic design to educate future staff, parents and organizations about the long-term benefits of camp. As an internationally recognized speaker amongst camp professionals on leadership and training, she is also one of the founders of the Women in Camp Summit and the Thanks to Camp movement.  John (Jorgi) Jorgenson, Past ICF, OCA and CCA President, and Past Camp Tawingo director.  HANDOUTS:  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ne",
+       "text": "Paar Lauf Relay handout ",
+       "marks": [
+        "underline",
+        "kkk4nd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4nf",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4ni",
+       "text": "Top Training Tips handout ",
+       "marks": [
+        "underline",
+        "kkk4nh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4nl",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4nm",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s3-e3-icf-camp-study-tours-mexico/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4nn",
+       "text": "S3 E3",
+       "marks": [
+        "underline",
+        "kkk4nm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4no",
+       "text": " · Jan 24, 2023  8:00 pm EST  · ICF Camp Study Tours – Camp Santa Ursula in Mexico  SESSION DESCRIPTION: Join us to meet Ursula Martinez Lavin the owner and director of Camp Santa Ursula in Mexico and to take a tour of camp. We will look behind the program successes and learn about all aspects of the Camp Santa Ursula operation – from history to administration, services to operations, camp operations in Mexico and more. Learn how your camp can join the ICF Camp Study Tour Program and be featured in future episodes.  · John (Jorgi) Jorgenson, Past ICF, OCA and CCA President, and Past Camp Tawingo director.  Ursula Martinez Lavin, ICF Member, and Camp Santa Ursula owner/director.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4o7",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4o8",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s3-e2/"
+      },
+      {
+       "_key": "kkk4oh",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s3-e2/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4o9",
+       "text": "S3 E2",
+       "marks": [
+        "underline",
+        "kkk4o8"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4oa",
+       "text": " · Nov 29, 2022  8:00 am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4oi",
+       "text": "Good Happens when the World of Camp Gathers: International Camping Congress Retrospective and Preview",
+       "marks": [
+        "underline",
+        "kkk4oh"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4oj",
+       "text": "  SESSION DESCRIPTION: Join in this celebration of ICF Congress’s past and learn insider tips about ICC Spain 2023! Think of this session as the “good parts” version of the learning from past congress! We will hear from ICF Board Members about the plans in motion to rekindle the ICF community in Spain!  · ICF Board Members and Heroes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4oq",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4oz",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s3-e1-lets-talk-celebrate-and-commiserate-about-summer/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4or",
+       "text": "S3 E1",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4os",
+       "text": " · Oct 25, 2022  8:00 am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4p0",
+       "text": "Let’s Talk: Celebrate and Commiserate about Summer",
+       "marks": [
+        "underline",
+        "kkk4oz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4p1",
+       "text": "  SESSION DESCRIPTION: Let’s talk about last summer. Join in a discussion facilitated by Ruby Compton to explore the successes and challenges of summer 2022. We will share in breakout rooms about campers, staff, program, marketing and more, then join back together to hear reports from the room hosts. Thanks to camp we can celebrate and learn.  · Ruby Compton has worked over ten years in the outdoor industry in summer camp and environmental education. She has special interests in work cultures, staff training and development, productivity, and systems and processes. She works as the Chief Exploration Officer for her company Ruby Outdoors, which focuses on helping busy professionals be more present and confident outside. Ruby presents at conferences around the world and is one of the hosts of the staff training podcast Camp Code. As an active volunteer for the American Camp Association, she serves as a Standards Instructor and Visitor. She is also a member of the Southeastern Fall Conference Committee and a proud member of WNC EPIC.  our worldwide camp community",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4pl",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/icf-camp-study-tours/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pd",
+       "text": "S2 E4 · Mar 22  8:00 am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4pm",
+       "text": "ICF Camp Study Tours – Delphicamp in Greece",
+       "marks": [
+        "underline",
+        "kkk4pl"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4pn",
+       "text": " · John (Jorgi) Jorgenson, Past ICF, OCA and CCA President,and Camp Tawingo director.  Alexia Sideri, ICF Board Member, and Delphicamp owner/director.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4pu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4q3",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-academy/marketing-the-camp-experience/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4pv",
+       "text": "S2 E3 · Feb 22  8:00 pm EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4q4",
+       "text": "Sharing the Story of Camp: Marketing the Experience",
+       "marks": [
+        "underline",
+        "kkk4q3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4q5",
+       "text": " · Travis Allison hates mushy fruit but loves jam. It’s not just fruit that Travis thinks about in great detail. His creative and conscientious persona has made him a keynote speaker at camp conferences across the US, Canada, and Russia. Travis knows his mission: to help organizations create spaces where children and young adults can be truly noticed and appreciated.  Tuğberk Hasanoğlu is an experienced digital marketing consultant and has been working with businesses across EMEA and APAC at Google for 6 years. He is currently an automation product lead for small and mid-sized business sales teams in APAC. Prior to his current role, he worked with advertisers from retail, finance, branding and education verticals to help them achieve their business objectives with Google marketing solutions. He was a camper and coach at Future Stars where he grew up during teenage years. He still uses his leadership and problem solving learnings from camp to solve business challenges at work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4qd",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-surprise-session-report/"
+      },
+      {
+       "_key": "kkk4qm",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-surprise-session-report/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qe",
+       "text": "S2 E2",
+       "marks": [
+        "underline",
+        "kkk4qd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qf",
+       "text": " · Jan 18  8:00 am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qn",
+       "text": "Innovation at Camp",
+       "marks": [
+        "underline",
+        "kkk4qm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qo",
+       "text": " · John Rice is the Director of Impact at Great Work Inc. where he endeavors to create progressive change in the youth development industry. As a ‘pollinator of ideas’, John passionately works to create environments that foster relationship building, creativity, transformational moments in ways that empower youth with assets for life-long success. In his spare time, John can be found exploring the outdoors with his dog Loki, trying out a new hobby, or supporting events at local businesses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4qr",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk4qs",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s2-e1-collaborating-with-gen-z-report/"
+      },
+      {
+       "_key": "kkk4r1",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-academy-s2-e1-collaborating-with-gen-z-report/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4qt",
+       "text": "S2 E1",
+       "marks": [
+        "underline",
+        "kkk4qs"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4qu",
+       "text": " · Dec 14  8:00 am EST  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4r2",
+       "text": "Collaborating with Gen Z",
+       "marks": [
+        "underline",
+        "kkk4r1"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk4r3",
+       "text": " · Dr. Lauren Duffy, Associate Professor and Undergraduate Coordinator for Clemson University Department of Parks, Recreation and Tourism Management.  Ville Majanen, CEO of e-ville, based in Finland, will share workplace observations of what works and what does not work with generation Z employees.  Dr. Marina Kulachenko is an Associate Professor of the Department of Psychology and Pedagogy at Oryol State University, Russia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4re",
+       "text": "S1 E4 · Mar 30  8:00 am EST  · Build a resilient staff team · Dr. Gwynn Powell and guests",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4rq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4rr",
+       "text": "S1 E3 · Mar 16  8:00 pm EST  · Building a trusting team in 2021 · Michelle Cummings M.S.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4s3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4s4",
+       "text": "S1 E2 · Mar 02  8:00 pm EST  · Top Ten Interactive Exercises to Help Campers (& Staff) Have Fun, Connect & Build Trust · Mark Collard",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk4sg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk4sh",
+       "text": "S1 E1 · Feb 16  8:00 am EST  · Industry leaders talk about camps around the world for 2021 · Tom Rosenberg  Pablo Casas  Hardy Wang  Carolina Fleix",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/icf-academy/",
+  "/icf-programs/icf-academy/icf-academy-season-7/",
+  "/icf-programs/icf-academy/icf-academy-season-6/",
+  "/icf-programs/icf-academy/icf-academy-season-5/",
+  "/icf-programs/icf-academy/past-icf-academy-episodes/"
+ ]
+}

@@ -1,0 +1,1137 @@
+{
+ "_id": "page-about-annual-report",
+ "_type": "page",
+ "path": "about/annual-report",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Annual report"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Informe anual"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Годовой отчёт"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "年度报告"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "What ICF achieved each year."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Lo que la ICF logró cada año."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Чего ICF достигла за год."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "ICF每年的成果。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1n3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1n5",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/05/ICF-Annual-Report-2025-FINAL.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1n4",
+       "text": "ICF Annual Report 2025 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1n6",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1n5"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1n8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1na",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/05/ICF-Annual-Report-2024-FINAL.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1n9",
+       "text": "ICF Annual Report 2024 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nb",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1na"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1nd",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1nf",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/05/ICF-Annual-Report-2023-FINAL.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1ne",
+       "text": "ICF Annual Report 2023 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ng",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1nf"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ni",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1nk",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/11/Annual-Report-2019-v2.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1nj",
+       "text": "ICF Annual Report 2019 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nl",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1nk"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1nn",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1np",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1no",
+       "text": "ICF Annual Report 2018 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nq",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1np"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ns",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1nu",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2017.pdf"
+      },
+      {
+       "_key": "kkk1nx",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/annual-report-2017-russian.pdf"
+      },
+      {
+       "_key": "kkk1o0",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/annual-report-2017-in-mongolian.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1nt",
+       "text": "ICF Annual Report 2017 – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nv",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1nu"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nw",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ny",
+       "text": "RUS",
+       "marks": [
+        "strong",
+        "kkk1nx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1nz",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1o1",
+       "text": "MONG",
+       "marks": [
+        "strong",
+        "kkk1o0"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1o3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1o7",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2016.pdf"
+      },
+      {
+       "_key": "kkk1oa",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/annual-report-2016-spanish.pdf"
+      },
+      {
+       "_key": "kkk1od",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/annual-report-2016-russian.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1o4",
+       "text": "ICF Annual Report 2016 ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1o5",
+       "text": "–",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1o6",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1o8",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1o7"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1o9",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ob",
+       "text": "SPAN",
+       "marks": [
+        "strong",
+        "kkk1oa"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1oc",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1oe",
+       "text": "RUS",
+       "marks": [
+        "strong",
+        "kkk1od"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1oh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1oj",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/2016-icf-profit-and-loss-statement---correction.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1oi",
+       "text": "2016 ICF Profit and Loss Statement – Correction – ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ok",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1oj"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1om",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1oq",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015-eng.pdf"
+      },
+      {
+       "_key": "kkk1ot",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015-rus.pdf"
+      },
+      {
+       "_key": "kkk1ow",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015-spanish.pdf"
+      },
+      {
+       "_key": "kkk1oz",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-japanese-translation.pdf"
+      },
+      {
+       "_key": "kkk1p2",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015-greek.pdf"
+      },
+      {
+       "_key": "kkk1p5",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015---mongolian.pdf"
+      },
+      {
+       "_key": "kkk1p8",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2015---chinese.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1on",
+       "text": "ICF Annual Report 2015",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1oo",
+       "text": " –",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1op",
+       "text": " ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1or",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1oq"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1os",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ou",
+       "text": "RUS",
+       "marks": [
+        "strong",
+        "kkk1ot"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ov",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ox",
+       "text": "SPAN",
+       "marks": [
+        "strong",
+        "kkk1ow"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1oy",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p0",
+       "text": "JAP",
+       "marks": [
+        "strong",
+        "kkk1oz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p1",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p3",
+       "text": "GR/ελλ",
+       "marks": [
+        "strong",
+        "kkk1p2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p4",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p6",
+       "text": "MONG",
+       "marks": [
+        "strong",
+        "kkk1p5"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p7",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1p9",
+       "text": "CHIN",
+       "marks": [
+        "strong",
+        "kkk1p8"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1pb",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1pd",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2020/11/Annual-Report-2014-FINAL_compressed.pdf"
+      },
+      {
+       "_key": "kkk1pg",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2014---russian.pdf"
+      },
+      {
+       "_key": "kkk1pj",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/annual-report-2014-greek.pdf"
+      },
+      {
+       "_key": "kkk1pm",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2014---mongolian.pdf"
+      },
+      {
+       "_key": "kkk1pp",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2014---chinese.pdf"
+      },
+      {
+       "_key": "kkk1ps",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2014---japanese.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1pc",
+       "text": "ICF Annual Report 2014 ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pe",
+       "text": " ENG",
+       "marks": [
+        "strong",
+        "kkk1pd"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pf",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ph",
+       "text": "RUS",
+       "marks": [
+        "strong",
+        "kkk1pg"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pi",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pk",
+       "text": "GR/ελλ",
+       "marks": [
+        "strong",
+        "kkk1pj"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pl",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pn",
+       "text": "MONG",
+       "marks": [
+        "strong",
+        "kkk1pm"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1po",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pq",
+       "text": "CHIN",
+       "marks": [
+        "strong",
+        "kkk1pp"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pr",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pt",
+       "text": "JAP",
+       "marks": [
+        "strong",
+        "kkk1ps"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1pv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1px",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2021/01/Annual-Report-2013-English.pdf"
+      },
+      {
+       "_key": "kkk1q0",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2013---japanese.pdf"
+      },
+      {
+       "_key": "kkk1q3",
+       "_type": "link",
+       "href": "http://www.campingfellowship.org/upload/file/icf-annual-report-2013---chinese.pdf"
+      },
+      {
+       "_key": "kkk1q6",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2013---russian.pdf"
+      },
+      {
+       "_key": "kkk1q9",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-annual-report-2013---mongolian.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1pw",
+       "text": "ICF Annual Report 2013 ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1py",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1px"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1pz",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q1",
+       "text": "JAP",
+       "marks": [
+        "strong",
+        "kkk1q0"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q2",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q4",
+       "text": "CHIN",
+       "marks": [
+        "strong",
+        "kkk1q3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q5",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q7",
+       "text": "RUS",
+       "marks": [
+        "strong",
+        "kkk1q6"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1q8",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qa",
+       "text": "MONG",
+       "marks": [
+        "strong",
+        "kkk1q9"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1qc",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1qe",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-2012-annual-report.pdf"
+      },
+      {
+       "_key": "kkk1qh",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-2012-annual-report-japanese.pdf"
+      },
+      {
+       "_key": "kkk1qk",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/icf-2012-annual-report-greek.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qd",
+       "text": "ICF Annual Report 2012 ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qf",
+       "text": "ENG",
+       "marks": [
+        "strong",
+        "kkk1qe"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qg",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qi",
+       "text": "JAP",
+       "marks": [
+        "strong",
+        "kkk1qh"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qj",
+       "text": " / ",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ql",
+       "text": "GR/ελλ",
+       "marks": [
+        "strong",
+        "kkk1qk"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1n2",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qn",
+       "text": "·",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1qq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/04/ICF-Annual-Report-2025-COVER-PAGE.png",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1qs",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Thank-You-message2_edited-1-1.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1qt",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qu",
+       "text": "The ICF would like to thank the following volunteers who wrote the above translations for the ICF Annual Report:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1qw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1qx",
+       "text": "TRANSLATION",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qy",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1qz",
+       "text": "NAME",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1r1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1r2",
+       "text": "Russian · Valeriy Dolgikh (2017)\nAlexey Andreev (2015-2016)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1r8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1r9",
+       "text": "Spanish · Simon Sambrano (2015-2016)\nYusmaris Díaz (2016)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rg",
+       "text": "Japanese · Tatsua Kanayama (2015)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rl",
+       "text": "Greek · Alexandra Petli (2015)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rq",
+       "text": "Mongolian · Odnoo Binderiya (2015)\nByamba Chultem (2015, 2017)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1rw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1rx",
+       "text": "Chinese · Lisa Yu (2015)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1s1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1s3",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1s2",
+       "text": "To volunteer for translation purposes please email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1s4",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk1s3"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/about-icf/annual-report/"
+ ]
+}

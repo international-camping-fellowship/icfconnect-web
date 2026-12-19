@@ -1,0 +1,161 @@
+{
+ "_id": "page-privacy",
+ "_type": "page",
+ "path": "privacy",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "Privacy statement"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Aviso de privacidad"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Политика конфиденциальности"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "隐私声明"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "How ICF handles your personal information."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Cómo maneja la ICF tu información personal."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Как ICF обращается с вашими персональными данными."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "ICF如何处理你的个人信息。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk8nu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8nx",
+       "_type": "link",
+       "href": "mailto:membership@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8nv",
+       "text": "The International Camping Fellowship (ICF)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8nw",
+       "text": " is committed to protecting the privacy of our members, donors, and affiliates, and supports a general policy of openness about how we collect, use and disclose personal information. ICF collects personal data electronically (name, organization name, email address, and website) in order to facilitate communication between members and to provide you with newsletters and emails, announcements of upcoming events and opportunities, as well as networking among members and affiliates. ICF maintains a database of member and affiliate information which is used only for ICF purposes. ICF does not disclose personal information to individuals, organizations or corporations outside of ICF, except those providing services or conducting authorized research. In no case will the data be sold to any other business or organization. If you wish to remove your personal information from the database at any time, please email the ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8ny",
+       "text": "Membership Chair",
+       "marks": [
+        "kkk8nx"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8nz",
+       "text": ". ICF makes all reasonable efforts to ensure that personal information collected from you is protected against loss and unauthorized access. You can help us maintain the accuracy of your personal information, by notifying us of any changes to this information. You may contact ICF to request correction or update of your personal information via the Membership Chair.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8o1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk8o3",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8o2",
+       "text": "In the event that you have any questions about ICF’s Privacy Statement, you may contact the ICF ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8o4",
+       "text": "General Secretary ",
+       "marks": [
+        "kkk8o3"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk8o5",
+       "text": "at:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk8o7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk8o8",
+       "text": "1844 Ravenscliffe Road\n Huntsville, ON P1H 2N2\n Canada1-705-789-5612",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/privacy-statement/"
+ ]
+}

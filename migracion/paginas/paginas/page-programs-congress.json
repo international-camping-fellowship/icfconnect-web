@@ -1,0 +1,4093 @@
+{
+ "_id": "page-programs-congress",
+ "_type": "page",
+ "path": "programs/congress",
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "language": "en",
+   "value": "International Camping Congress"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "language": "es",
+   "value": "Congreso Internacional de Campamentos"
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayStringValue",
+   "language": "ru",
+   "value": "Международный конгресс лагерей"
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayStringValue",
+   "language": "zh",
+   "value": "国际营地大会"
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "language": "en",
+   "value": "Our signature gathering, held every three years in a different country. Next: Querétaro, Mexico, 2029."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "language": "es",
+   "value": "Nuestro encuentro principal, cada tres años en un país distinto. Próximo: Querétaro, México, 2029."
+  },
+  {
+   "_key": "ru",
+   "_type": "internationalizedArrayTextValue",
+   "language": "ru",
+   "value": "Наше главное событие — раз в три года в новой стране. Следующий: Керетаро, Мексика, 2029."
+  },
+  {
+   "_key": "zh",
+   "_type": "internationalizedArrayTextValue",
+   "language": "zh",
+   "value": "我们的标志性盛会，每三年在不同国家举办。下一届：2029年墨西哥克雷塔罗。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayBlockContentValue",
+   "language": "en",
+   "value": [
+    {
+     "_type": "block",
+     "_key": "kkk1uj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1uk",
+       "text": "In the spirit of “bringing together”, the ICF supports the creation and delivery of an ICC. These events, in locations around the world, are ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ul",
+       "text": "signature events",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1um",
+       "text": " that ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1un",
+       "text": "showcase",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1uo",
+       "text": " the host country and ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1up",
+       "text": "celebrate",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1uq",
+       "text": " the latest ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1ur",
+       "text": "information",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1us",
+       "text": " within the camping industry.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ux",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk1uz",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-congresses/why-host-an-icf-event/"
+      },
+      {
+       "_key": "kkk1v2",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1uy",
+       "text": "Interested in hosting the next ICC? ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1v0",
+       "text": "Check this out",
+       "marks": [
+        "kkk1uz"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1v1",
+       "text": " and email ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1v3",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk1v2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1v8",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1v9",
+       "text": "Next ICC:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vc",
+       "text": "International Camping Fellowship Announces Querétaro, Mexico as Host for the 14th International Camping Congress (ICC2029)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1ve",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vf",
+       "text": "CHONGLI, CHINA — November 9, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vg",
+       "text": " — The International Camping Fellowship (ICF) is proud to announce that the vibrant city of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vh",
+       "text": "Querétaro, Mexico",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vi",
+       "text": ", will host the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vj",
+       "text": "14th International Camping Congress (ICC2029)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vk",
+       "text": " in November 2029. The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vl",
+       "text": "Asociación Mexicana de Campamentos (AMC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1vm",
+       "text": " will serve as the official host and organizer for this premier global gathering of outdoor education and camp professionals.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1vq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2029-MEXICO.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1vx",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1vy",
+       "text": "Previous ICCs",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk1w0",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk1w2",
+       "_type": "link",
+       "href": "https://icfconnect.net/icf-programs/icf-congresses/congresses/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk1w1",
+       "text": "Curious where the previous ICCs have taken place? You may find the list of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1w3",
+       "text": "all ICCs here",
+       "marks": [
+        "kkk1w2"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk1w4",
+       "text": "!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1w9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-150.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1wn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1x1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-8.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1xf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-103.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1xt",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-109.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1y7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-117.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1yl",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-95.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1yz",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-98.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1zd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-8-102.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk1zr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-18.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk205",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-17.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk20j",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-33.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk20x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-36.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk21b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-20.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk21p",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-37.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk223",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-40.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk22h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-52.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk22v",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-60.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk239",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-56.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk23n",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-63.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk241",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-76.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk24f",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-82.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk24t",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-81.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk257",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2026/11/ICC2026-NOV-9-87.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk25l",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.39.50_1f7b6254.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk25y",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.39.47_cfe8b2a9.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk261",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk262",
+       "text": "ICC2023 Translator",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk26b",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.39.47_2a18ab7f.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk26o",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.38.27_f00b0375.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk271",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.37.02_98bb3559.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk27e",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.37.01_bbd21796.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk27r",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-24-στις-10.35.27_59e870c4.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk284",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-06-στις-22.03.30_9ee13b24.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk28h",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-06-στις-09.18.44_10010225.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk28u",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-05-στις-16.45.39_b2b2e633.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk297",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/Αρχείο-εικόνας-WhatsApp-2023-10-05-στις-16.45.39_6abd5bd1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk29k",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/GROUP-PHOTO-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk29x",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/392881610_750297717130981_6615953930267527655_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2aa",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/391678838_10159247689261851_2680670507488694869_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2an",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/387864352_10159240661546851_3156646694353617771_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2b0",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/387821709_701476875352011_1416644405179835411_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2bd",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/387742339_701475412018824_4400343020527958679_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2bq",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/387332754_811432897393674_5471586050596136305_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2c3",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/386463507_1078593010213831_4342514783672747377_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2cg",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/386355143_10160854263879471_2126462546150967628_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ct",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/386255316_797223095737596_2607398698695332102_n.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2d6",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023111-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2dj",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202388-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2dw",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202386.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2e9",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202382.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2em",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202328.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ez",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202318.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2fc",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202319.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2fp",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202325.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2g2",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202329.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2gf",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202330.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2gs",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202335.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2h5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202347.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2hi",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202353.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2hv",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202354.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2i8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202355.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2il",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202373.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2iy",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202379.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2jb",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202380.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2jo",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202387.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2k1",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202388.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ke",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202391.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2kr",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202393.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2l4",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC202396.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2lh",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023105.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2lu",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023107.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2m7",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023159.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2mk",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023111.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2mx",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023118.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2na",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023132.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2nn",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2023/11/ICC2023134.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "hxxfpfn",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s7ddfiq",
+       "text": "ICC2026 INFORMATION",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2o7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2o8",
+       "text": "ICC2026 Congress dates: November 6-10, 2026.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2oa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ob",
+       "text": "It is advised to arrive on November 6, 2026, at Beijing Airport. Transport from the airport to Thaiwoo resort will be provided by the Congress organizers at a rate of US$30 each way.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2od",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2of",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/membership/icf-online-membership-application-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2oe",
+       "text": "Before registering for the Congress, it is advised to renew your ICF membership here: ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2og",
+       "text": "https://www.icfconnect.net/membership/icf-online-membership-application-form/",
+       "marks": [
+        "kkk2of"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2oi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2oj",
+       "text": "You may register yourself, purchase the Gala dinner tickets, and the airport transfer fee ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ok",
+       "text": "in one go",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ol",
+       "text": ". To register any other accompanying persons, you may come back to the registration page and start the registration process ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2om",
+       "text": "separately",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2on",
+       "text": " for each person.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2op",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2oq",
+       "text": "If participants bring their family members to the congress, they will need to pay the same fee as the participants, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2or",
+       "text": "only if they attend the entire congress.",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ow",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk2ox",
+       "_type": "link",
+       "href": "https://icc2026china.org"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2oy",
+       "text": "To visit the Congress website ICC2026 in China click here",
+       "marks": [
+        "kkk2ox"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2p0",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2p1",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/09/Travel-Tips-for-China.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2p2",
+       "text": "Travel tips for China",
+       "marks": [
+        "kkk2p1"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2p4",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2p5",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/09/Travel-Tips-for-China-ESP.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2p6",
+       "text": "Consejos de viaje para China ICC 2026",
+       "marks": [
+        "kkk2p5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2p8",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk2p9",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/training"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pa",
+       "text": "ICDC and Trainer ICDC information here",
+       "marks": [
+        "kkk2p9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pc",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk2pd",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026-post-congress-program-gba-regional-event/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pe",
+       "text": "Greater Bay Area excursion information here",
+       "marks": [
+        "kkk2pd"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pg",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk2ph",
+       "_type": "link",
+       "href": "https://icc2026china.org/programs/congressTours"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pi",
+       "text": "Qilu event information here",
+       "marks": [
+        "kkk2ph"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pk",
+     "style": "h2",
+     "markDefs": [
+      {
+       "_key": "kkk2pl",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc-2026-global-speakers/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pm",
+       "text": "List of speakers and topics here",
+       "marks": [
+        "kkk2pl"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2po",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pp",
+       "text": "As we prepare to welcome you to Thaiwoo, we would like to share two key draft resources to help you plan your journey:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2pu",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2pv",
+       "_type": "link",
+       "href": "https://6zxg4sbfcg.page.coze.site/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pw",
+       "text": "Conference Program Schedule (DRAFT)",
+       "marks": [
+        "kkk2pv",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2py",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2pz",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2q1",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2q2",
+       "_type": "link",
+       "href": "https://6zxg4sbfcg.page.coze.site/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2q3",
+       "text": "https://6zxg4sbfcg.page.coze.site/",
+       "marks": [
+        "kkk2q2"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2q5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2q6",
+       "text": "Take an early look at our scheduled sessions and events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2q8",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2q9",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/10/ICC2026-Three-Day-Runaway-draft.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qa",
+       "text": "DRAFT PDF HERE",
+       "marks": [
+        "kkk2q9"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qh",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2qi",
+       "_type": "link",
+       "href": "https://txqcmvfkqh.page.coze.site/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qj",
+       "text": "Pre-Departure Checklist (DRAFT)",
+       "marks": [
+        "kkk2qi",
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ql",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qm",
+       "text": ":",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qo",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2qp",
+       "_type": "link",
+       "href": "https://txqcmvfkqh.page.coze.site/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qq",
+       "text": "https://txqcmvfkqh.page.coze.site/",
+       "marks": [
+        "kkk2qp"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qt",
+       "text": "Review essential preparation steps prior to your travel.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2qv",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2qw",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/wp-content/uploads/2026/10/ICC2026-Pre-Departure-Guide.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2qx",
+       "text": "PDF VERSION HERE",
+       "marks": [
+        "kkk2qw"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2r1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2r2",
+       "text": "Please note: Both documents are currently ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2r3",
+       "text": "draft versions",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2r4",
+       "text": ". Edits and refinements will be made leading up to the congress.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2r8",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2024/05/ICC-2026-WEBSITE-BANNER-2_page-0001.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ra",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2rb",
+       "text": "Accommodation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2rd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2re",
+       "text": "All participants are assumed to share a double room in a four-star hotel with one other person for accommodation. When submitting the registration information, you can fill in the name of your roommate.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2rg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2rh",
+       "text": "If you need to stay in a room alone, you will need to pay an extra room charge of $280 (RMB 2000). The available room types are king-size bed room or double room.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2rj",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2rk",
+       "text": "University student delegates will be arranged in premium four-star youth hostels (with 4-bed or 8-bed rooms).",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2rm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2rn",
+       "text": "For families traveling with children, the hotel offers an extra bed service at an additional charge.",
+       "marks": []
+      }
+     ],
+     "listItem": "number",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2rp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2rq",
+       "text": "Below is a sample of the four-star hotel room.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ru",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-star-hotel-room-1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2ry",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/4-star-hotel-room-2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2s0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2s1",
+       "text": "This is the premium youth hostel.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk2s5",
+     "_wpSrc": "https://www.icfconnect.net/wp-content/uploads/2025/10/youth-hostl.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2s7",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2s8",
+       "text": "Special Benefits",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sa",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sb",
+       "text": "Super Early Bird Ticket",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sc",
+       "text": ": Priority seating in the first three rows of the main venue, 20% discount on pre-conference training courses, and 20% discount on entertainment consumption for the ticket holder and their family within Thaiwoo Town.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2se",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sf",
+       "text": "Early Bird Special Ticket",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sg",
+       "text": ": Priority seating in the first 3 to 10 rows of the main venue, 15% discount on pre-conference training courses, and 15% discount on entertainment consumption for the ticket holder and their family within Thaiwoo Town.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2si",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sj",
+       "text": "Regular Early Bird Ticket",
+       "marks": [
+        "underline"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sk",
+       "text": ": 10% discount on pre-conference training courses, and 10% discount on entertainment consumption for the ticket holder and their family within Taiwoo Town.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sn",
+       "text": "ICC 2026 registration fees",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2sp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2sq",
+       "text": "ICC2026 Delegate fee(s)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sr",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ss",
+       "text": "What is included",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2st",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2su",
+       "text": "Super Early Bird",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sv",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sx",
+       "text": "(up to Nov 30 2025)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2sy",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t0",
+       "text": "Early Bird Special",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t1",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t3",
+       "text": "(Dec 1 2025 to Feb 10, 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t4",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t6",
+       "text": "Regular Early Bird",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t7",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2t9",
+       "text": "(Feb 11 to May 10, 2026)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ta",
+       "text": "  · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2tc",
+       "text": "Regular",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2td",
+       "text": "  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2tf",
+       "text": "(May 11 to Sep 10, 2026)",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ti",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2tj",
+       "text": "ICF Member  or Family member of ICF member  (discounts apply to up to five participants from a Camp Member)  · Full Congress Access; 4 nights of accommodation (4star-hotel, breakfast included), 3 lunches (buffet) during the Congress; shuttle service within the congress venue     · US$ 610 · US$ 710 · US$ 800 · US$ 900",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2u6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2u7",
+       "text": "Non ICF Member  or Family member of non-ICF member  · Full Congress Access; 4 nights of accommodation (4-star-hotel, breakfast included), 3 lunches (buffet) during the Congress; shuttle service within the congress venue · US$ 720 · US$ 820 · US$ 920 · US$ 1050",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2un",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2uo",
+       "text": "Student rate  (under 25 years) *only 500 seats available  · Full Congress Access; 4 nights of accommodation (breakfast not included, youth hotel multi-bed dormitory bed); 3 lunches (buffet) during the congress; shuttle service within the congress venue · US$ 360 · US$ 360 · US$ 360 · US$ 360",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2v4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2v5",
+       "text": "Family Member – no Congress · 4 nights of accommodation (4-star-hotel, breakfast included); shuttle service within the congress venue · US$ 250 · US$ 250 · US$ 250 · US$ 250",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vk",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vl",
+       "text": "Extras",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vm",
+       "text": " · ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2vn",
+       "text": "Price",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vq",
+       "text": "Gala Dinner and program  (Nov 9 2026)  · US$ 140",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2vy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2vz",
+       "text": "Transportation from the airport to the Congress on the 6th of November 2026 · US$ 30",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2w5",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2w6",
+       "text": "Transportation from Congress to the airport on the 10th of November 2026 · US$ 30",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wc",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wd",
+       "text": "The tickets are transferable. This means they may be reassigned to a colleague, friend, or another suitable participant, with the attendee information updated through the Organizing Committee.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wf",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wg",
+       "text": "Refund and cancellation policy for the Congress fee and Gala dinner:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wi",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wj",
+       "text": "Refund requests made on or before December 31, 2025 will be subject to a 10% cancellation fee.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wl",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wm",
+       "text": "Refund requests made on or before February 28, 2026 will be subject to a 20% cancellation fee.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wo",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wp",
+       "text": "Refund requests made on or before May 10, 2026 will be subject to a 30% cancellation fee.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wr",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ws",
+       "text": "Refund requests made between May 11, 2026 and October 20, 2026 will be subject to a 50% cancellation fee.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wu",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wv",
+       "text": "Refund requests made on or after October 21, 2026 will not be eligible for a refund.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2wx",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2wy",
+       "text": "No-shows are not refundable.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2x0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2x1",
+       "text": "PHONE CANCELLATIONS ARE NOT ACCEPTED.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2x3",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2x5",
+       "_type": "link",
+       "href": "mailto:info@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2x4",
+       "text": "Written copy of the cancellation is required and can be emailed to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2x6",
+       "text": "info@icfconnect.net",
+       "marks": [
+        "kkk2x5"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2x8",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2x9",
+       "text": "All minors must be accompanied by their parent or legal guardian at all times.",
+       "marks": [
+        "em"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xb",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xc",
+       "text": "Online registration closes on ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2xd",
+       "text": "September 10, 2026",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2xe",
+       "text": ".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xg",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2xh",
+       "_type": "link",
+       "href": "https://www.icfconnect.net/icc2026-registration-form/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xi",
+       "text": "REGISTER FOR ICC2026 HERE",
+       "marks": [
+        "kkk2xh"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hlg0nyc",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "syvuye3",
+       "text": "Why Host an ICF Event?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xm",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xn",
+       "text": "BENEFITS TO THE HOST COUNTRY OF AN ICC",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xq",
+       "text": "The benefits vary from region to region depending upon the state of the camping community at the time of the Congress. Some of the observable benefits to date have been:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xs",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xt",
+       "text": "Financial gain for the host association and sponsors",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xw",
+       "text": "Mobilization of the host association and camping community",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2xy",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2xz",
+       "text": "Enhanced profile for camping in the host region",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2y1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2y2",
+       "text": "Increased tourism",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2y4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2y5",
+       "text": "Increased awareness of camping in the region by the rest of the international community",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2y7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2y8",
+       "text": "Exchanges and program development within and from the host region.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ya",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk2yb",
+       "_type": "link",
+       "href": "https://icfconnect.net/wp-content/uploads/2019/06/sponsored-events.pdf"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2yc",
+       "text": "Sponsored Events",
+       "marks": [
+        "kkk2yb"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2ye",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2yf",
+       "text": "For associations or organizations requesting educational endorsement, ICF participation or presenters, or partnerships.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2yk",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk2yn",
+       "_type": "link",
+       "href": "mailto:icf@icfconnect.net"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2yl",
+       "text": "For your questions please contact us",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ym",
+       "text": " via ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2yo",
+       "text": "icf@icfconnect.net",
+       "marks": [
+        "kkk2yn"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h5vxoul",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sajnthe",
+       "text": "Previous ICF Congresses",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2yq",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2yr",
+       "text": "The ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2ys",
+       "text": "International Camping Fellowship",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2yt",
+       "text": " encourages the creation and running of ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2yu",
+       "text": "International Camping Congresses(ICC)",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2yw",
+       "text": " in locations around the world on an approximate time frame of one every three years.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2yy",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2yz",
+       "text": "PURPOSE OF AN ICC",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2z1",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2z2",
+       "text": "To provide a venue and opportunity for camp professionals, students, friends and retirees in camping to meet, network, discuss and exchange views.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2z4",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2z5",
+       "text": "To provide education in current trends and training on camping practices, of interest to an international audience, and applicable in all regions.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2z7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2z8",
+       "text": "To enable the host country, through its local association and organizing committee, to present camping, camping practices and local culture that are of interest to visiting delegates and delegations.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2za",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zb",
+       "text": "To raise the profile of camping, generally, and in the host country, in particular, by presenting camping in the best light to both the media and the general public.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zd",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2ze",
+       "text": "INTERNATIONAL CAMPING CONGRESSES",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zi",
+       "text": "NAME",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2zj",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2zn",
+       "text": "WHERE",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2zo",
+       "text": "   ·  ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk2zs",
+       "text": "WHEN",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk2zw",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk2zy",
+       "text": "1st ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk301",
+       "text": "   ·  Toronto, Canada   ·  February 1983",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30g",
+       "text": "2nd ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30j",
+       "text": "   ·  Washington, USA ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30o",
+       "text": "“Our Fragile World”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk30p",
+       "text": "   ·  February 1987",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk30x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk30z",
+       "text": "3rd ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk312",
+       "text": "   ·  Toronto, Canada ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk317",
+       "text": "“KUMBAYAH”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk318",
+       "text": "   ·  March 1994",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk31g",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk31i",
+       "text": "4th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31l",
+       "text": "   ·  St Petersburg, Russia ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31q",
+       "text": "“",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31r",
+       "text": "Nevsky Forum”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk31s",
+       "text": "   ·  September 1997",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk320",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk322",
+       "text": "5th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk325",
+       "text": "   ·  Tokyo, Japan ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32a",
+       "text": "“Creating a New Camping Culture”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32b",
+       "text": "   ·  October 2000",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk32j",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk32l",
+       "text": "6th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32o",
+       "text": "   ·  Melbourne, Australia ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32t",
+       "text": "“Beneath the Southern Cross”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk32u",
+       "text": "   ·  January 2003",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk332",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk334",
+       "text": "7th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk337",
+       "text": "   ·  Mexico City, Mexico ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33c",
+       "text": "“Preserve the Treasure, Enrich Young Lives”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33d",
+       "text": "   ·  October 2005",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk33l",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk33n",
+       "text": "8th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33q",
+       "text": "   ·  Quebec City, Canada ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33v",
+       "text": "“Les couleurs de la vie”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk33w",
+       "text": "   ·  October 2008",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk344",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk346",
+       "text": "9th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk349",
+       "text": "   ·  Hong Kong ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk34e",
+       "text": "“Camping – Gateway to Quality Life”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk34f",
+       "text": "   ·  October 2011",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk34n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk34p",
+       "text": "10th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk34s",
+       "text": "   ·  Antalya, Turkey ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk34x",
+       "text": "“Let’s Camp for Peace”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk34y",
+       "text": "   ·  October 2014",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk356",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk358",
+       "text": "11th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35b",
+       "text": "   ·  Sochi, Russia ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35g",
+       "text": "“Sharing happiness with children across the world”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35h",
+       "text": "   ·  October 2017",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk35p",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk35r",
+       "text": "12th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35u",
+       "text": "   ·  Tarragona, Spain ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk35z",
+       "text": "“Fem Pinya – Come Together to Rise Higher”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk360",
+       "text": "   ·  October 2023",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk368",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36a",
+       "text": "13th ICF Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36d",
+       "text": "   ·  Thaiwoo, China ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36i",
+       "text": "“Global Campfire: Sharing Wisdom, Sparking Futures”",
+       "marks": [
+        "strong",
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk36j",
+       "text": "   ·  November 2026",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "h3pe2h4",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "skb2xe5",
+       "text": "ICC 2017 Russia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36v",
+       "text": "SAVE THE DATES!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk36x",
+     "style": "h3",
+     "markDefs": [
+      {
+       "_key": "kkk36y",
+       "_type": "link",
+       "href": "http://icc2017.ru/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk36z",
+       "text": "Sochi, October 9 – 13, 2017",
+       "marks": [
+        "kkk36y"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk371",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk374",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=1Fx74RIMdzw"
+      },
+      {
+       "_key": "kkk377",
+       "_type": "link",
+       "href": "https://www.youtube.com/watch?v=yU30FfnW478"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk373",
+       "text": "The following English text is drawn from the ICC 2017 video now available at the following links: ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk375",
+       "text": "English",
+       "marks": [
+        "em",
+        "kkk374"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk376",
+       "text": " / ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk378",
+       "text": "Russian",
+       "marks": [
+        "em",
+        "kkk377"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk372",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Logo_White_on_Blue_small_1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37a",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37b",
+       "text": "Japan, Australia, Mexico, China, Canada… International Camping Congress geography is diverse and bridges many countries and cultures. Every three years the International Camping Fellowship, the world-wide organization initiates a new forum for professional development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37d",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37e",
+       "text": "The 10th anniversary Congress was conducted in Antalya, in Turkey in 2014. It brought together camping professionals from more than 30 countries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk37j",
+       "_type": "link",
+       "href": "http://icc2017.ru/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37k",
+       "text": "The ICF Board announced the next Congress will be held in Russia in 2017",
+       "marks": [
+        "kkk37j"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk37l",
+       "text": ". The National Camp Association of Russia would become a hosting organization of the Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37o",
+       "text": "Surrounded by 13 seas and border from East to West with 18 countries, Russia is a multi-national country located both in Europe and in Asia. Russia is enriching the world heritage through its outstanding culture, magnificent theatre, music, architecture, language and authentic traditions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37r",
+       "text": "The population of Russia is more than 146 million people. Among them there are over 27 million children and teenagers aged up to 18.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk37t",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk37u",
+       "text": "Russia has developed a unique system of outdoor camping education and recreation for children and youth. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk37v",
+       "text": "There are over 53 thousand diverse summer camps",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk37w",
+       "text": " and educational centers. ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk37x",
+       "text": "More than 7 million children",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk37y",
+       "text": " attend Russian camps year-round.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk380",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk381",
+       "text": "Sochi has been announced to be the hosting city of the 11th International Camping Congress.",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk385",
+       "text": " It was the capital of the 22nd Winter Olympic and of the 11th Winter Paralympic Games. Sochi boasts a location in the heart of the South Russia. With high quality infrastructure the city provides perfect facilities for the international events.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38b",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38c",
+       "text": "The Radisson Blu Resort and Congress Centre Sochi is looking forward to seeing Congress participants. It is the world class hotel located on the shores of Russian Riviera, in the Olympic Park, in walking distance from the yacht marina, Olympic facilities and Formula one track. The hotel is just a 15 minute drive from the international airport and the railway station. The Congress participants are welcome to enjoy the comfortable suites as well as Congress Hall Center.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38e",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38f",
+       "text": "“Sharing happiness with children across the world!”",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk38g",
+       "text": " is the motto of the 11th Congress. The wooden bird of happiness, the dove, is the official Congress symbol. It used to be a home protection as well as a favorite toy of children in ancient Russia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38k",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38l",
+       "text": "The Congress Program outlines discussion panels on innovative educational strategies, program planning, fundraising and marketing, staff recruitment and professional development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38n",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38o",
+       "text": "The Congress participants are welcome to the greatest cultural attractions of Russia. They can visit Moscow and Saint-Petersburg. They are also encouraged to see the sights of Sochi, the Southern capital of Russia. The Congress participants are most welcome to attend Sochi’s amusement parks and the fields of the most Northern tea in the planet.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38r",
+       "text": "They will observe unique Olympic facilities which were constructed in 2014. Generous Krasnodar region is looking forward to seeing you here!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "huqx830",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sh55ryl",
+       "text": "ICC 2014 Turkey",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk38t",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/463839_356412537728990_208546375_o_1.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38u",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38v",
+       "text": "INTERNATIONAL CAMPING CONGRESS 2014 – ANTALYA, TURKEY!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk38x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk38y",
+       "text": "The 10th International Camping Congress (ICC) was held in Turkey, 23-27 October 2014!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk390",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk392",
+       "_type": "link",
+       "href": "http://icc2014turkey.org/index.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk391",
+       "text": "Take a look at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk393",
+       "text": "ICC 2014 website",
+       "marks": [
+        "kkk392"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk394",
+       "text": ". There is some TERRIFIC information about this exciting event posted on the ICC 2014 website.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk396",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk397",
+       "text": "Pre- and Post-Congress events included opportunities to tour the rich cultural heritage of Turkey as well as participate in specialized and specific training and business opportunities that are unique to International Camping Congresses.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk399",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39a",
+       "text": "Prior to the International Camping Conference in Antalya, Turkey, there took place an International Camp Directors Course. The ICDC course and the trainer courses are provided by ICF and hosted by the Camps Association of Turkey.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39c",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39d",
+       "text": "The Congress itself took place at a beautiful resort located on the magical shores of the Mediterranean Sea.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "himw6an",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "szscm7y",
+       "text": "ICC 2011 Hong Kong",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39f",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39g",
+       "text": "314 DELEGATES FROM 20 COUNTRIES ALL OVER THE WORLD ATTENDED THE ICC HONG KONG 2011!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39i",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_key": "kkk39m",
+       "_type": "link",
+       "href": "http://zh-hk.facebook.com/media/albums/?id=100003116514463"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39j",
+       "text": "To view ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39k",
+       "text": "photo albums",
+       "marks": [
+        "em",
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39l",
+       "text": " of ICC Hong Kong 2011, please visit ",
+       "marks": [
+        "em"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk39n",
+       "text": "ICC Hong Kong Facebook Page",
+       "marks": [
+        "em",
+        "kkk39m"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39q",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39s",
+       "text": "Our dear international friends and camping supporters,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk39r",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Adsz-2_3.png",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39u",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39v",
+       "text": "I am so indebted to the support and attendance of the delegates who spared their precious time to the ICC Hong Kong 2011. I am proud to be part of the Congress which not only proved to be a milestone for International Camping Fellowship and definitely an extremely important step forward for the camping history in Hong Kong. I am proud to see the big success which couldn’t be possible without the united effort from supporters all over the world.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk39x",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk39y",
+       "text": "I have to thank the International Camping Fellowship for conferring Hong Kong to host such an important and gigantic event. Thanks also should be extended to Asia Oceania Camping Fellowship for their trust and confidence to Hong Kong. After all, Hong Kong not only received much hard work and busy schedule, not only accepted so much excellent friendship and appreciation, but to bring the camping people in Hong Kong together so closely and closely.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3a0",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3a1",
+       "text": "We have also taken the opportunity to publicize the event to every corner of the service sector and government officials locally. We also let people in Hong Kong to understand camping as an important gateway to quality life, for the benefit of personal leisure, relaxation and leisure, for the benefit of personal growth, training and learning, as well as for caring, loving and preserving our mother nature!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3a3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3a4",
+       "text": "I am sure, based on the success of ICC Hong Kong 2011, the Camping Association of Hong Kong, China will grow stronger and stronger, the camping personnel in Hong Kong will be much more active to participate and to serve in the international camping arena.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3a6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3a7",
+       "text": "Once again, my sincere and heartfelt thanks for the kind support to ICC Hong Kong 2011. Let’s keep the momentum to work out the best possible quality camping service in the coming days!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3a9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3aa",
+       "text": "Pui-wing LAI – Chairman – Camping Association of Hong Kong, China",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ac",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ad",
+       "text": "Dear ICC and AOCC participants, camp delegates, friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3af",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ag",
+       "text": "Thank you so much for joining the Congress. Your contribution and devotion to camping movement have been the greatest support to us.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ai",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3aj",
+       "text": "I would like to express our gratitude to the Keynote Speakers, Presenters, ICC Steering Committee, AOCC Steering Committee, Camp Associations and Country leaders, for their valuable inputs to ensure success of the Congress.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3al",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3am",
+       "text": "Wish you all enjoyed the programs as well as your stay in Hong Kong. It is the pleasure of our congress staff and volunteers to make sure you had an enjoyable and memorable time.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ao",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ap",
+       "text": "The congress work will be completed soon, however, the camping movement will continue. Let us participate and support the coming 5th AOCC 2013 in Australia and 10th ICC 2014 in Turkey!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ar",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3as",
+       "text": "Let us keep on!",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3au",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3av",
+       "text": "With heartfelt thanks and all the best wishes,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ax",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ay",
+       "text": "Anthony Po, On behalf of the Organizing Committee – International Camping Congress Hong Kong 2011",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hkvj1x1",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "s3xs3qj",
+       "text": "ICC 2008 Canada",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b0",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3b1",
+       "text": "LETTER FROM VALERY KOSTIN, CHAIR, INTERNATIONAL CAMPING FELLOWSHIP STEERING COMMITTEE",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b3",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3b5",
+       "text": "Dear Friends,",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3b4",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Champlain_ICC2008.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3b7",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3b8",
+       "text": "The 8th International Camping Congress has become history. About 600 participants from more than 20 countries returned home with a strong belief in the camping movement. We applaud the ICC Steering Committee, Association des camps du Québec and the Canadian Camping Association for the titanic job they did to arrange this historic Congress on such a high professional level. On behalf of the ICF Steering Committee, I would like to express our deepest gratitude to all the Canadian and international participants for their efforts to make this event unforgettable. Merci beaucoup and thank you very much!",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ba",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bb",
+       "text": "During the four days of the Congress and pre- and post-camp tours, we were united even more. Workshops and panel discussions, general sessions and friendly talks helped us to understand that we can find solutions, that we can solve our problems, and that we can survive if we are together. Remember the phrase from one of our speakers? \"Impossible — it is only a word!\" With such a great team of Congress attendees we can make it possible! We will make it possible to open new camps and to make the old ones better. We will make it possible to bring more campers to the camps. We will give them a chance to spend great sessions in the camps in all over the world in a healthy outdoor environment.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bd",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3be",
+       "text": "Twenty years ago no one would have believed that we would have 20 national camping associations. Twenty years ago, we had only begun international exchanges with camp professionals, camp staff and campers. Since that time we have increased that number and now count thousand and thousand of participants. Camps open the borders between countries and the camp experience helps us to better understand each other.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bg",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bh",
+       "text": "Valery Kostin – Chair, International Camping Fellowship Steering Committee",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "hadcg2x",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "se17s4q",
+       "text": "ICC 2005 Mexico",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bj",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bk",
+       "text": "THE 7TH INTERNATIONAL CAMPING CONGRESS IN MEXICO",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3bm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bo",
+       "text": "From the moment of arrival until the closing banquet, the 250 delegates attending the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bp",
+       "text": "7th International Camping Congress",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bq",
+       "text": " in Mexico City, October 12-16 were immersed in Latin culture – the fiesta with mariachis, games and wonderful food, the elaborate costumes and music of the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3br",
+       "text": "National Folkloric Ballet",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bs",
+       "text": ", the luncheon at the ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bt",
+       "text": "15th century Hacienda Pipiol",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bu",
+       "text": ", the Counselors Taller (workshop) at ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bv",
+       "text": "Xochitla",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3bw",
+       "text": ", an outdoor conference center, and the unparalleled Mexican hospitality throughout the Congress. Participants from every continent shared their expertise through educational workshops and research sessions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3bn",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/Mexico_Delegates.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3by",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3bz",
+       "text": "An all-Congress field trip to ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3c0",
+       "text": "Valle de Bravo",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "kkk3c1",
+       "text": " found small groups touring camps, hiking over a volcano, horseback riding, creating native crafts, or visiting villages and haciendas before gathering at Pipiol for lunch and an inspiring keynote address by Peg Smith, CEO of the American Camp Association. Delegates from seventeen countries shared typical camp performances, highlighted by lovely Mongolian melodies, Japanese in Kimonos, Greek dancers and energetic Venezuelan singers.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3c3",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3c4",
+       "text": "Congress Notes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3c6",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3c7",
+       "text": "\"The whole week was all about sharing and learning about other countries’ camp practices as well as appreciating the beauty of a unique country. Among the sessions I attended was \"Building International Bridges with Sensitivity and a Song\" presented by Larry Swenson. It was an excellent example of how in such an informal setting a summer camp, it is possible to promote such important ideas as respect and understanding of people who might look, dress or think differently. By celebrating our differences we will make our future generations more perceptive and accepting. Camp is definitely the best place to build these \"international bridges\".",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3c9",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ca",
+       "text": "Marina Lukanina, Russia",
+       "marks": [
+        "strong"
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "htzpkuc",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "sjeirap",
+       "text": "ICC 2003 Australia",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cc",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cd",
+       "text": "THE 6TH INTERNATIONAL CAMPING CONGRESS",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cf",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cg",
+       "text": "On the beautiful campus of LaTrobe University, Bundoora, the 6th International Camping Congress convened on January 5, 2003. With a traditional Aborigine welcome of eucalyptus leaves distributed by Ian Hunter, the Congress began, with over 300 participants from twelve countries. The opening ceremony included welcomes from Don MacDowall, Congress Chair; Tom Slater, Program Chair; Mantha Christou, ICF VIce Chair; and Bill Oakley, Social Chair, along with the introduction of the original song, \"As the Butterfly Flies\", composed and performed by 15-year-old James Simpson.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3ci",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cj",
+       "text": "Participants attended the following theme sessions- \"It’s the Vision Thing: It’s Easy Being Green\" by Grame Baxterq; \"Spreading the Magic-Building Community\" by Digby Hannah; \"Young Aussies Camping in the Outdoors: Culture and Meanings\" by John Quay.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "image",
+     "_key": "kkk3cl",
+     "_wpSrc": "https://icfconnect.net/wp-content/uploads/2019/05/aus_logo_2.jpg",
+     "alt": ""
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cm",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cn",
+       "text": "In the middle of the conference all conference delegates moved to Latrobe University’s country campus at Bendigo. Latrobe – Bendigo hosts Victoria’s premier Outdoor Education degree and whilst at Bendigo delegates participated in a forum on the latest research being conducted into camping and outdoor education. The trip from Melbourne to Bendigo gave delegates the chance to participate in many travelling workshops. Exciting tour choices, which included Paddle the Murray River with Bird watching, Goulburn River Paddle, Landcare and the Environment, Canyon and Gorges, or Caves, Koalas and Wineries.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cp",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cq",
+       "text": "The closing Ceremony was highlighted by slides of the Congress, one last rendition of \"As the Butterfly Flies\", and words of appreciation and gifts from the delegations to their wonderful, attentive hosts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cs",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3ct",
+       "text": "2002 Druzba Award",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "kkk3cv",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "kkk3cw",
+       "text": "The 2002 Abbott Fenn Druzhba Award was presented posthumously to Bill Bowker at the International Camping Congress in Melbourne, Australia. The award was accepted by Bill’s wife, Jenny, and daughter, Kezia. As a founding member of the International Camping Fellowship in 1987, Bill continued his active involvement in international programs throughout his lifetime, with particular interest in developing programs for Africa and India. Bill’s beloved Kangaroobie Camp in Princetown, Victoria, Australia, remains his legacy, and it continues to foster global understanding through camping. His enthusiasm, ability to communicate across cultural boundaries, and belief in camping as a vehicle for global understanding has made a significant contribution to the camping world.",
+       "marks": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "oldUrls": [
+  "/icf-programs/icf-congresses/",
+  "/icf-programs/icf-congresses/icc2026-information/",
+  "/icf-programs/icf-congresses/why-host-an-icf-event/",
+  "/icf-programs/icf-congresses/congresses/",
+  "/icf-programs/icf-congresses/congresses/2017-icf-congress/",
+  "/icf-programs/icf-congresses/congresses/2014-icf-congress/",
+  "/icf-programs/icf-congresses/congresses/2011-icf-congress/",
+  "/icf-programs/icf-congresses/congresses/2008-icf-congress/",
+  "/icf-programs/icf-congresses/congresses/2005-icf-congress/",
+  "/icf-programs/icf-congresses/congresses/2003-icf-congress/"
+ ]
+}
