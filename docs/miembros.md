@@ -65,8 +65,8 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
    siguen siendo los mismos.
 2. **Una persona nueva pide ser el contacto** ("Soy el nuevo responsable de Kin Camp"). El sistema le pide confirmar su
    correo con un código y manda un correo a los contactos registrados con dos botones: **Autorizar** o **No autorizar**.
-3. **Si autorizan**, la persona nueva queda como contacto principal; el contacto anterior se quita o se queda como
-   contacto adicional, según lo elija quien autoriza.
+3. **Si autorizan**, la persona nueva queda como contacto principal y **el contacto anterior deja de serlo** (no lo decide
+   él). Recibe un correo que lo invita a seguir conectado con la ICF con su propia membresía Individual o como Affiliate (gratis).
 4. **Si no autorizan, no responden en 7 días o ya no tienen acceso a ese correo**, la solicitud pasa al panel de la
    presidencia de Membresía, que verifica por otro medio (sitio web, teléfono, correo con el dominio del campamento) y decide.
 5. **Siempre se avisa** al contacto anterior cuando hay un cambio ("si no fuiste tú, avísanos"), y queda en la bitácora.
