@@ -11,9 +11,12 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",
     "@sanity/image-url": "^2.2.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.1",
     "deepl-node": "^2.1.0",
     "next": "16.5.3",
     "next-sanity": "^13.5.2",
+    "nodemailer": "^10.6.8",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sanity": "^7.1.0",
@@ -24,6 +27,7 @@
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
