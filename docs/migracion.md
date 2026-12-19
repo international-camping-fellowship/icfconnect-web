@@ -7,7 +7,7 @@ No toca el sitio actual: solo lee su API pública. El sitio nuevo sigue sin publ
 
 | Contenido | Cantidad | Estado |
 |---|---|---|
-| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ 2026 traducido y subido (52) · ⏳ 2025 y anteriores (182) de Sanity para subirlas |
+| Noticias marcadas "migrar" en el inventario | 234 (≈900,000 caracteres por idioma, ≈2,300 imágenes) | ✅ Conversión lista y revisada · ✅ Las 234 traducidas a es/ru/zh y subidas a Sanity (19 dic 2026) |
 | Noticias "archivar" / "revisar" | 10 | Esperan la decisión del comité |
 | Páginas | 87 "migrar" | ⏳ Después de las noticias: se agrupan según `src/content/site-map.ts` (`oldUrls`) |
 
@@ -71,3 +71,12 @@ foto; se recorta la orilla y, si no se puede, se quita la foto. Para subir:
 - Plan Free de Sanity: 10,000 documentos; cada imagen subida cuenta como uno. Noticias + imágenes ≈ 2,550.
 - Una noticia (post-wp-8357) tiene 199 fotos; otras 14 tienen más de 30. Se suben todas; si el conteo preocupa,
   se pueden dejar solo las primeras de cada galería.
+
+## Noticias bilingües
+
+Tres noticias tenían el texto en dos idiomas en el mismo artículo y se separaron a mano (no volver a correr `--preparar` sobre ellas):
+- `post-wp-7151` y `post-wp-5161`: inglés + español → en y es separados.
+- `post-wp-5177` y `post-wp-3899`: inglés + chino original del autor → en y zh separados; zh usa el texto chino original, es y ru se tradujeron del inglés.
+- `post-wp-10347` (Uruguay) también se reestructuró a mano.
+
+Imágenes de WordPress dañadas o que en realidad eran PDF se omiten al subir (el script avisa con ⚠).

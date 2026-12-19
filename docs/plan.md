@@ -44,11 +44,12 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 ## Etapa 4: Migración del contenido (empezada en paralelo; ver `migracion.md`)
 - [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
 - [x] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
-- [ ] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
+- [x] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
   - [x] 2026: 52 noticias traducidas, revisadas y subidas al panel (se ven en el staging)
-  - [ ] 2025 y anteriores: 182 noticias
+  - [x] 2025 y anteriores: 182 noticias traducidas, revisadas y subidas (dudas para revisión nativa en `migracion/notas-revision.md` de la rama `migracion-traducciones`)
+- [ ] Revisión nativa de ru y zh de las noticias (ver `notas-revision.md`)
 - [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
-- [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress
+- [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress (dos banners eran PDF y no se pasaron como imagen: `2025/04/Mongolia-national-meeting-banner.pdf` y `2025/12/camp-caucus-banner.pdf`)
 - [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
 - [ ] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción
 - [ ] Fotos de la ICF (ZIP de ≈900 MB): recibirlas en un repositorio **privado**, elegir y subir a la Galería del panel
