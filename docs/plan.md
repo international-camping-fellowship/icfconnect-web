@@ -67,7 +67,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Logos con ™ y guía de marca 2026 (quién puede usar el logo y con qué frases; ver `diseno.md`)
 - [ ] **Board:** aprobar la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
 - [x] Fase 1: tablas (migraciones 0001 y 0002 aplicadas), carga de la copia de prueba, acceso con correo + código, "Mi información", panel de consulta (19/12/2026)
-- [ ] Dar los roles del panel (tabla `roles`) a las personas que lo van a usar (decisión de la ICF; ver `miembros.md`)
+- [x] Rol del panel: `membership` para membership@icfconnect.net (19/12/2026; ver `miembros.md`)
 - [ ] Probar en el staging el acceso con un correo real de la copia (el código llega a la dirección de prueba)
 - [ ] Lista de posibles duplicados para que la ICF los limpie en la hoja (archivo, nunca en el repositorio)
 - [ ] Mi información: subir logo o foto de la ficha (almacenamiento privado de Supabase)

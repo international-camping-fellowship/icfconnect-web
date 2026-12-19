@@ -111,8 +111,8 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 - Al cargar, el contacto principal de cada membresía es el del periodo que vence más tarde; "Do Not Email" se pasa
   también a la persona. El importador conserva los roles del panel al reiniciar.
 - Acceso, "Mi información" y panel de consulta funcionando (ver `arquitectura.md`, "Acceso a zonas privadas").
-- **Roles del panel:** la tabla `roles` está vacía; nadie puede abrir `/admin` hasta que la ICF decida quién lo usa.
-  Para darle un rol a alguien (por ejemplo `admin` o `membership`), una persona técnica corre en Supabase:
+- **Roles del panel:** `membership@icfconnect.net` tiene el rol `membership` (19/12/2026, decisión de la ICF); con ese
+  correo se entra a `/admin`. En el staging su código llega a la dirección de prueba. Para darle un rol a alguien (por ejemplo `admin` o `membership`), una persona técnica corre en Supabase:
   `insert into roles (person_id, role) select id, 'membership' from people where email = 'CORREO';`
   (si el correo no está en `people`, primero se agrega la persona).
 
