@@ -9,11 +9,8 @@ export default function Footer({ locale, dict }: { locale: Locale; dict: Diction
     <footer className="mt-auto bg-forest-900 text-white/80">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-[1.3fr_repeat(5,1fr)]">
         <div>
-          <span className="relative inline-block">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/icf-logo-white.svg" alt="ICF – International Camping Fellowship" className="h-16 w-auto" />
-            <span aria-hidden className="absolute -right-2 top-[64%] text-[8px] font-semibold leading-none text-white">™</span>
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/icf-logo-white.svg" alt="ICF – International Camping Fellowship" className="h-16 w-auto" />
           <p className="mt-1 text-sm text-leaf-400">{dict.site.tagline}</p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed">{dict.footer.about}</p>
           <p className="mt-6 text-sm">

@@ -49,7 +49,13 @@ Están definidos en `src/app/globals.css`.
   `icf-logo-color.svg`, `icf-mark-color.svg` (solo "icf"), `icf-logo-black.svg`, `icf-mark-black.svg`,
   `icf-logo-white.svg` (para fondos oscuros) e `icf-logo.png` (el que usa el encabezado). El ícono del sitio es la mariposa
   recortada del logo vectorial.
-- El **™** se agrega junto al logo en el encabezado y el pie (no está dentro de los archivos originales).
+- El **™** viene **dentro** de los archivos (edición 2026 de la guía de marca): arriba a la derecha, alineado con las
+  mayúsculas, hecho con la T y la M de la propia tipografía del logo. No se agrega aparte en el código.
+- **Guía de marca 2026** ("brand identity guidelines", revised edition): la guía de 2011 con ™ en todos los logos correctos y
+  4 páginas nuevas: propiedad de la marca, quién puede usar el logo (solo miembros activos de Camp, Association, Individual
+  y Business Affiliates; los Affiliates gratuitos no), frases permitidas ("Member of ICF") y prohibidas ("Accredited by"),
+  y condiciones de uso. Pendiente de aprobación del Board. El PDF y el paquete de logos se entregan a los miembros desde
+  el área de miembros (etapa 5), no desde el repositorio.
 - **Fotos:** de la biblioteca de medios del sitio actual (`public/images/`). La ICF confirmó que se pueden usar
   y puede aportar muchas más.
 
