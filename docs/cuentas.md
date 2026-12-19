@@ -11,7 +11,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 | App de Claude en GitHub | Que Claude trabaje en el repositorio | Instalada en la organización | — | ✅ Instalada |
 | Vercel | Hosting y staging (plan Hobby, gratis) | Cuenta "ICF Connect", correo de la ICF | 1 (Hobby no permite más) | ✅ Proyecto `icfconnect-web` publicado en https://icfconnect-web.vercel.app |
 | DeepL (API Free) | Traducción automática en el panel (botón "Traducir"), 500,000 caracteres al mes gratis | — (correo de la ICF) | — | ✅ Creada; llave en Vercel como `DEEPL_API_KEY` |
-| Sanity: llave `migracion-claude` | Permiso de escritura temporal para la migración (en el entorno de Claude, nunca en el repositorio) | Proyecto `8z5zhs0u` | — | ✅ Activa (se usa también para migrar las páginas); **borrarla al terminar la migración** |
+| Sanity: llave `migracion-claude` | Permiso de escritura temporal para la migración (en el entorno de Claude, nunca en el repositorio) | Proyecto `8z5zhs0u` | — | 🗑️ Borrada el 19/12/2026 al terminar la migración de noticias y páginas (si hace falta otra vez, se crea una nueva) |
 | Supabase | Base de miembros y acceso | — | — | ⏳ Por crear (etapa 5) |
 | Sanity | Panel editorial (CMS) | Proyecto "ICF Connect" (`8z5zhs0u`), correo de la ICF | 1 (falta un segundo administrador) | ✅ Creado. Prueba Growth de 30 días; pasa solo a Free sin tarjeta |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |

@@ -43,7 +43,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 
 ## Etapa 4: Migración del contenido (empezada en paralelo; ver `migracion.md`)
 - [x] Script de migración de noticias (`scripts/migrar-noticias.ts`): 234 noticias convertidas y revisadas
-- [x] Llave de escritura de Sanity en el entorno de Claude (temporal; se borra al terminar)
+- [x] Llave de escritura de Sanity en el entorno de Claude (temporal; borrada el 19/12/2026)
 - [x] Subir las 234 noticias con traducción a es / ru / zh (traduce Claude en la sesión, de la más reciente a la más antigua)
   - [x] 2026: 52 noticias traducidas, revisadas y subidas al panel (se ven en el staging)
   - [x] 2025 y anteriores: 182 noticias traducidas, revisadas y subidas (dudas para revisión nativa en `migracion/notas-revision.md` de la rama `migracion-traducciones`)
