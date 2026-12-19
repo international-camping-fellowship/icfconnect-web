@@ -97,6 +97,10 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 - Salen de **membership@icfconnect.net** con la firma actual. Se pueden escribir en los 4 idiomas, según el idioma de la persona.
 - En el staging, **todo correo** (incluidos los códigos de acceso) se desvía a la dirección de prueba de la ICF y el asunto
   dice a quién iba dirigido. Así se puede probar con la copia de datos reales sin escribirle a nadie.
+- Cómo funciona: `src/lib/mail.ts` envía por el SMTP de Google Workspace con una contraseña de aplicación de membership@
+  (variables `SMTP_USER`, `SMTP_PASSWORD` en Vercel). Si `SITE_IS_PRODUCTION` no es `true`, todo va a `MAIL_REDIRECT_TO`;
+  si esa variable falta, **no se manda nada**.
+- Para revisar la configuración sin ver secretos: abrir `/api/estado` en el sitio (solo dice sí/no y si Gmail y Supabase responden).
 
 ## Fases
 

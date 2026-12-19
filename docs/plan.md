@@ -62,6 +62,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 
 ## Etapa 5: Miembros, formularios y zonas privadas (diseño en `miembros.md`)
 - [x] Proyecto de Supabase con correo de la ICF
+- [x] Llaves de Supabase y correo de membership@ (contraseña de aplicación) en Vercel; desvío de prueba a la dirección de la ICF; revisado con `/api/estado` (19/12/2026)
 - [x] Revisar la hoja de membresías (copia) y sus Apps Script; diseño para reemplazarlos (`miembros.md`)
 - [ ] Fase 1: tablas, carga de la copia de prueba sin duplicados, acceso con correo + código, "Mi información", panel de consulta
 - [ ] Fase 2: certificado, factura, logos y correos desde membership@ (en staging todo se desvía a la dirección de prueba)

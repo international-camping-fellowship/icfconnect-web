@@ -13,6 +13,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 | DeepL (API Free) | Traducción automática en el panel (botón "Traducir"), 500,000 caracteres al mes gratis | — (correo de la ICF) | — | ✅ Creada; llave en Vercel como `DEEPL_API_KEY` |
 | Sanity: llave `migracion-claude` | Permiso de escritura temporal para la migración (en el entorno de Claude, nunca en el repositorio) | Proyecto `8z5zhs0u` | — | 🗑️ Borrada el 19/12/2026 al terminar la migración de noticias y páginas (si hace falta otra vez, se crea una nueva) |
 | Supabase | Base de miembros y acceso | Organización "International Camping Fellowship", proyecto `icfconnect` (plan Free), correo de la ICF | 1 (falta un segundo administrador) | ✅ Creado el 19/12/2026 |
+| Google Workspace (membership@) | Envío de correos del sitio | Contraseña de aplicación "icfconnect-web" de membership@, guardada solo en Vercel (`SMTP_PASSWORD`) | — | ✅ Creada el 19/12/2026 (si se revoca, el sitio deja de mandar correos) |
 | Sanity | Panel editorial (CMS) | Proyecto "ICF Connect" (`8z5zhs0u`), correo de la ICF | 1 (falta un segundo administrador) | ✅ Creado. Prueba Growth de 30 días; pasa solo a Free sin tarjeta |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |
 | Hetzner | DNS de `icfconnect.net` | — | — | ✅ Con acceso |
