@@ -53,6 +53,25 @@ la base del staging. **Esa copia nunca se sube al repositorio.**
 3. Si el representante cambió y ya no tiene el correo viejo, puede pedir el cambio; la presidencia de Membresía lo aprueba
    en el panel (no se crea una membresía nueva).
 4. En el panel hay un botón **"Juntar duplicados"** para los casos que ya existen.
+5. Antes de la migración final, la ICF limpia los duplicados que ya hay en la hoja con una lista que prepara Claude
+   (mismo correo, mismo nombre y país, o nombre parecido en el mismo país). La lista tiene datos personales: se entrega
+   como archivo y nunca se sube al repositorio.
+
+## Cambio de representante (decidido el 19/12/2026)
+
+Cambiar quién representa una membresía es delicado: quien queda como contacto puede ver y cambiar sus datos. Por eso:
+
+1. **Renovar no cambia a nadie.** Cualquiera puede pagar la renovación con el enlace de esa membresía; los contactos
+   siguen siendo los mismos.
+2. **Una persona nueva pide ser el contacto** ("Soy el nuevo responsable de Kin Camp"). El sistema le pide confirmar su
+   correo con un código y manda un correo a los contactos registrados con dos botones: **Autorizar** o **No autorizar**.
+3. **Si autorizan**, la persona nueva queda como contacto principal; el contacto anterior se quita o se queda como
+   contacto adicional, según lo elija quien autoriza.
+4. **Si no autorizan, no responden en 7 días o ya no tienen acceso a ese correo**, la solicitud pasa al panel de la
+   presidencia de Membresía, que verifica por otro medio (sitio web, teléfono, correo con el dominio del campamento) y decide.
+5. **Siempre se avisa** al contacto anterior cuando hay un cambio ("si no fuiste tú, avísanos"), y queda en la bitácora.
+6. Un contacto vigente puede agregar o quitar otros contactos de su membresía; los demás contactos reciben aviso.
+7. Cambiar el **propio** correo pide confirmar el correo nuevo con un código (evita errores de dedo).
 
 ## Pagos
 
