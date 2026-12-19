@@ -134,7 +134,8 @@
     "back": "All news",
     "notTranslated": "This news item is not yet available in English; it is shown in its original language.",
     "notTranslatedTo": "This news item is not yet available in your language; it is shown in English.",
-    "readMore": "Read more"
+    "readMore": "Read more",
+    "more": "Show more news"
   },
   "gallery": {
     "all": "All",

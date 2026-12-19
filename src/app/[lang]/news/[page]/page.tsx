@@ -7,6 +7,7 @@ import { findPage, findSection } from "@/content/site-map";
 import ContentPageView from "@/components/ContentPageView";
 import NewsCard from "@/components/NewsCard";
 import GalleryGrid from "@/components/GalleryGrid";
+import ShowMore from "@/components/ShowMore";
 import { getGalleryPhotos } from "@/sanity/gallery";
 import { getLatestPosts, getPost } from "@/sanity/news";
 import { imageUrl } from "@/sanity/client";
@@ -74,15 +75,15 @@ export default async function NewsPage({ params }: PageProps<"/[lang]/news/[page
       );
     }
     if (slug !== "latest") return <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict} />;
-    const posts = await getLatestPosts();
+    const posts = await getLatestPosts(1000);
     return (
       <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
         {posts.length === 0 ? (
           <p className="text-ink/70">{dict.news.empty}</p>
         ) : (
-          <div className="grid gap-6 sm:grid-cols-2">
+          <ShowMore className="grid gap-6 sm:grid-cols-2" label={dict.news.more}>
             {posts.map((p) => <NewsCard key={p._id} post={p} locale={locale} />)}
-          </div>
+          </ShowMore>
         )}
       </ContentPageView>
     );

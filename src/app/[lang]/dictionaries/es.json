@@ -134,7 +134,8 @@
     "back": "Todas las noticias",
     "notTranslated": "Esta noticia todavía no está disponible en inglés; se muestra en su idioma original.",
     "notTranslatedTo": "Esta noticia todavía no está traducida al español; se muestra en inglés.",
-    "readMore": "Leer más"
+    "readMore": "Leer más",
+    "more": "Ver más noticias"
   },
   "gallery": {
     "all": "Todas",
