@@ -5,6 +5,15 @@ import { imageUrl } from "@/sanity/client";
 // Cómo se ve el contenido escrito en el panel (noticias y páginas).
 const components: PortableTextComponents = {
   types: {
+    imageGrid: ({ value }) => (
+      <div className="my-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        {(value.images as { _key: string; alt?: string; asset: unknown }[]).map((img) => (
+          <a key={img._key} href={imageUrl(img as never).width(2000).url()} target="_blank" rel="noopener" className="block overflow-hidden rounded-xl bg-sand-100">
+            <Image src={imageUrl(img as never).width(600).height(450).url()} alt={img.alt ?? ""} width={600} height={450} className="aspect-[4/3] h-auto w-full object-cover transition hover:scale-105" />
+          </a>
+        ))}
+      </div>
+    ),
     image: ({ value }) =>
       value?.asset ? (
         <Image src={imageUrl(value).width(1400).url()} alt={value.alt ?? ""} width={1400} height={788} className="my-8 h-auto w-full rounded-2xl" />
@@ -27,6 +36,23 @@ const components: PortableTextComponents = {
   },
 };
 
+// Tres o más fotos seguidas se muestran como cuadrícula (en lugar de una debajo de otra).
+function groupImages(value: PortableTextBlock[]): PortableTextBlock[] {
+  const out: PortableTextBlock[] = [];
+  let run: PortableTextBlock[] = [];
+  const close = () => {
+    if (run.length >= 3) out.push({ _type: "imageGrid", _key: `grid-${run[0]._key}`, images: run } as unknown as PortableTextBlock);
+    else out.push(...run);
+    run = [];
+  };
+  for (const b of value) {
+    if (b._type === "image") run.push(b);
+    else { close(); out.push(b); }
+  }
+  close();
+  return out;
+}
+
 export default function RichText({ value }: { value: PortableTextBlock[] }) {
-  return <PortableText value={value} components={components} />;
+  return <PortableText value={groupImages(value)} components={components} />;
 }
