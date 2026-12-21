@@ -123,6 +123,19 @@ Esto además confirma que el correo registrado funciona.
 Nota: responder "no eres miembro" permite saber si un correo está en la base. Para la ICF es aceptable; está documentado
 por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará un código").
 
+### Documentos y correos de membresía (fase 2, 21/12/2026)
+
+- **PDF en el servidor con `pdf-lib`**, no con Google Docs: el sitio no depende de la cuenta de Drive de nadie y no
+  necesita permisos de Google. Se copió el diseño de las plantillas (medidas en puntos). Letra Noto Sans y Noto Sans SC
+  (incrustadas solo con las letras usadas) porque hay nombres en chino y ruso.
+- **Archivos privados en Supabase Storage (bucket `private`)**, no en `public/` ni en el repositorio: firmas, sello y la
+  guía aún sin aprobar no deben ser públicos. Se leen con la llave secreta y se guardan en memoria mientras el servidor vive.
+- **Textos de correo en la base (`email_templates`, `settings`)** y no en los diccionarios: los cambia membership desde
+  el panel sin tocar código, y cada cambio queda en la bitácora. Formato tipo texto (párrafos, `**negritas**`,
+  `{{campo}}`) para personas no técnicas; el HTML se arma en `src/lib/members/mail-texts.ts`, escapando los datos.
+- **Excel con `exceljs`** para los reportes (`/admin/reports/download`), en inglés.
+- **Pruebas:** fuera de producción `sendMail` desvía todo a `MAIL_REDIRECT_TO`, también los avisos al tesorero.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

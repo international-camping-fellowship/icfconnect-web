@@ -44,11 +44,15 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
 
   return (
     <div className="mx-auto w-full max-w-7xl px-6 py-12">
-      {canEditMembers(access.viewer) && (
-        <div className="mb-6 flex justify-end">
-          <Link href={`/${locale}/admin/new`} className="rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-500">+ {t.newMember}</Link>
-        </div>
-      )}
+      <div className="mb-6 flex flex-wrap items-center justify-end gap-3">
+        <Link href={`/${locale}/admin/reports`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.reports.title}</Link>
+        {canEditMembers(access.viewer) && (
+          <>
+            <Link href={`/${locale}/admin/emails`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.texts.title}</Link>
+            <Link href={`/${locale}/admin/new`} className="rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-500">+ {t.newMember}</Link>
+          </>
+        )}
+      </div>
       <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-6">
         {[
           { label: t.active, n: s.active, href: { status: "active" } },

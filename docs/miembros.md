@@ -129,12 +129,38 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   venció); vence en la misma fecha N años después, como en la hoja.
 - **Editar** en la ficha: datos de la membresía (incluido tipo y "no enviar correos") y de cada contacto; agregar,
   quitar o hacer principal a un contacto. Todo queda en la bitácora con quién lo hizo, el antes y el después.
-- **Pendiente (fase 2):** al crear o renovar, mandar solos el correo de bienvenida, el certificado y la factura.
-  Mientras tanto se mandan como hoy.
+- **Paquete de bienvenida (fase 2, 21/12/2026):** al crear o renovar, con la casilla marcada, se manda al contacto
+  principal un correo con certificado, factura, los 12 logos con ™ (PNG y SVG para web) y la guía de marca en inglés y
+  en el idioma del contacto. Ver "Fase 2" abajo.
 - **"Somos" e "Intereses"** reemplazan en pantalla a "Other ICF Status" (que solo usaban 10 membresías; el dato se
   conserva en la base). Cada membresía elige de dos listas (`src/lib/members/tags.ts`, nombres en los diccionarios).
   Son una **propuesta** para que la ICF la ajuste; después servirán para filtrar el directorio.
 - El sitio web se puede escribir sin `https://` (p. ej. `www.kincamp.com`); el sistema lo agrega.
+
+## Fase 2: documentos, correos y reportes (21/12/2026)
+
+- **Igual que el Apps Script** (`Applications.gs`): mismos textos por tipo de membresía, mismo agradecimiento por
+  donación y mismos avisos internos. Novedades: texto propio para **renovación**, fondo **Bill & Jenny Bowker
+  Scholarship Fund** (columna `payments.bowker_amount`; `donation_amount` es el Butterfly Fund; `amount` es la cuota sin
+  donaciones), y el aviso de donación va al tesorero **uno por fondo**.
+- **Certificado y factura** se generan en PDF en el servidor (`src/lib/members/documents.ts`) con el diseño de las
+  plantillas de Google Docs, el logo con ™ y letra Noto Sans (Noto Sans SC si el nombre está en chino). La factura lleva
+  número correlativo por año (`2026-0001`). Se guardan en el almacenamiento privado (`documents/<miembro>/…`) y se
+  descargan desde la ficha. "Volver a mandar" reusa el mismo certificado y la misma factura, sin repetir avisos.
+- **Archivos privados** (bucket `private` de Supabase, se suben con `scripts/subir-archivos.ts`): `kit/guide/` (guía
+  2026 partida por idioma y comprimida de 15 MB a 1.5 MB cada una: las páginas de dibujos van como imagen a 150 ppp),
+  `kit/logos/` (logos web, PNG de 2000 px optimizados), `templates/` (fondo del certificado, sello, firmas de la
+  presidenta de membresía y del tesorero) y `fonts/`. No van al repositorio porque es público. El correo pesa unos 5 MB.
+- **Los logos para imprenta** (EPS, PDF vectorial) no se mandan: pesan demasiado. La guía dice que se piden a
+  membership@.
+- **Textos y ajustes editables** en `/admin/emails` (roles admin y membership): tablas `email_templates` y `settings`.
+  Formato sin HTML: línea vacía = párrafo, `**negritas**`, `{{campo}}`. Ajustes: firma, a quién van los avisos de
+  donación y de Business Affiliate, y los datos de la factura (dirección, número fiscal, quién firma). Los datos de
+  personas se cargaron desde la sesión de Claude, no en la migración.
+- **Reportes** en `/admin/reports` (todos los roles del panel): pagos de membresía y donaciones entre dos fechas, en
+  Excel y en inglés, con totales.
+- **Formulario del panel:** una "i" explica cada fondo al pasar el ratón; bajo el correo se avisa que con él se entra al
+  sitio. El formulario público (fase 3) debe llevar lo mismo.
 
 ## Fases
 

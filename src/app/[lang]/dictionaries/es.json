@@ -177,7 +177,8 @@
     "contactsNote": "Pronto podrás cambiar aquí quién representa esta membresía. Por ahora, escribe a membership@icfconnect.net.",
     "yourAccess": "Tu acceso",
     "noActive": "Sin membresía vigente",
-    "affiliateSince": "Affiliate desde"
+    "affiliateSince": "Affiliate desde",
+    "emailLoginHint": "Con este correo se entra al sitio de la ICF, así que debe poder recibir mensajes."
   },
   "news": {
     "empty": "Todavía no se han publicado noticias.",
@@ -268,13 +269,12 @@
     },
     "collectedBy": "Lo juntó",
     "collectedByHint": "Nombre de quien mandó los pagos",
-    "amount": "Monto",
+    "amount": "Cuota de membresía (sin donaciones)",
     "currency": "Moneda",
     "donation": "Donación al Butterfly Fund",
     "paidAt": "Fecha de pago",
     "paymentNote": "Nota (p. ej. referencia o lista)",
     "addPeriod": "Registrar renovación / pago",
-    "phase2Note": "El correo de bienvenida, el certificado y la factura se mandarán solos cuando esté lista esa parte (fase 2). Por ahora, mándalos como hoy.",
     "create": "Crear membresía",
     "addAnother": "Puedes agregar la siguiente abajo; se conservaron los datos del pago.",
     "duplicatesHelp": "Si es la misma, ábrela y usa “Registrar renovación / pago” en lugar de crear otra.",
@@ -295,6 +295,83 @@
       "duplicates": "Esta podría ya existir:",
       "email-taken": "Otra persona ya usa ese correo.",
       "last-contact": "Una membresía necesita al menos un contacto."
+    },
+    "donationBowker": "Donación al Bill & Jenny Bowker Scholarship Fund",
+    "sendPackage": "Mandar el correo de bienvenida con certificado, factura, logos y guía de marca",
+    "sendPackageHint": "Va al contacto principal. Los avisos de donación van al tesorero. En el sitio de prueba, todo correo va a la dirección de prueba.",
+    "package": {
+      "sent": "Correo con certificado, factura, logos y guía enviado a {to}.",
+      "noContact": "Guardado, pero no se mandó correo: esta membresía no tiene contacto.",
+      "doNotEmail": "Guardado, pero no se mandó correo: está marcado “No enviar correos”. El certificado y la factura están en la ficha de la membresía.",
+      "failed": "Guardado, pero el correo no se pudo mandar. Prueba “Volver a mandar” desde la ficha de la membresía",
+      "resend": "Volver a mandar",
+      "resendConfirm": "¿Mandar otra vez el correo de bienvenida con el mismo certificado y la misma factura?",
+      "documents": "Documentos",
+      "invoice": "Factura",
+      "certificate": "Certificado"
+    },
+    "texts": {
+      "title": "Textos de correo",
+      "lead": "Lo que el sitio manda a los miembros y quién recibe los avisos internos.",
+      "howTo": "Cómo escribir los textos",
+      "rules": [
+        "Deja una línea vacía para empezar un párrafo nuevo.",
+        "Pon el texto entre **dobles asteriscos** para que salga en negritas.",
+        "Las palabras entre {{llaves dobles}} se cambian por los datos del miembro. Déjalas tal cual.",
+        "Los correos se mandan en inglés. La firma se agrega al final de cada correo."
+      ],
+      "messages": "Mensajes",
+      "subject": "Asunto",
+      "body": "Texto",
+      "fields": "Campos que puedes usar:",
+      "names": {
+        "welcome_camp": "Bienvenida – Campamento",
+        "welcome_association": "Bienvenida – Asociación",
+        "welcome_individual": "Bienvenida – Individual",
+        "welcome_business": "Bienvenida – Business Affiliate",
+        "welcome_affiliate": "Bienvenida – Afiliado gratuito",
+        "renewal": "Renovación",
+        "thanks_butterfly": "Agradecimiento por donar al Butterfly Fund",
+        "thanks_bowker": "Agradecimiento por donar al fondo Bowker",
+        "notice_donation": "Aviso: donación recibida",
+        "notice_business": "Aviso: nuevo Business Affiliate"
+      },
+      "when": {
+        "welcome_camp": "membresía nueva de campamento",
+        "welcome_association": "membresía nueva de asociación",
+        "welcome_individual": "membresía individual nueva",
+        "welcome_business": "Business Affiliate nuevo",
+        "welcome_affiliate": "registro gratuito (cuando esté el formulario nuevo)",
+        "renewal": "cualquier renovación",
+        "thanks_butterfly": "se agrega donde está {{donation_thanks}}",
+        "thanks_bowker": "se agrega donde está {{donation_thanks}}",
+        "notice_donation": "al tesorero, uno por fondo",
+        "notice_business": "al tesorero y a quienes estén abajo"
+      },
+      "settingsTitle": "Firma y avisos",
+      "settings": {
+        "signature": "Firma",
+        "notify_donations": "Los avisos de donación van a",
+        "notify_business": "Los avisos de Business Affiliate nuevo van a",
+        "invoice_from": "Factura: “Payment received by”",
+        "invoice_signer": "Factura: firmada por"
+      },
+      "settingHints": {
+        "signature": "Un dato por línea. La primera es el nombre (en negritas). Los correos, las páginas web y “WhatsApp +…” se vuelven enlaces.",
+        "notify_donations": "Uno o más correos, separados por comas.",
+        "notify_business": "Uno o más correos, separados por comas.",
+        "invoice_from": "Nombre, dirección y número fiscal de la ICF, uno por línea.",
+        "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia."
+      }
+    },
+    "reports": {
+      "title": "Reportes",
+      "lead": "Descarga en Excel los pagos de membresía y las donaciones entre dos fechas.",
+      "from": "Desde",
+      "to": "Hasta",
+      "payments": "Pagos de membresía",
+      "donations": "Donaciones",
+      "note": "Por fecha de pago, incluidos los dos días. El archivo va en inglés, con totales al final."
     }
   },
   "mail": {
@@ -339,5 +416,9 @@
       "partnerships": "Alianzas internacionales",
       "study_tours": "Visitas y viajes de estudio"
     }
+  },
+  "funds": {
+    "butterfly": "Fondo general de la ICF: el Board lo usa para iniciativas en curso que fortalecen a la comunidad mundial de campamentos.",
+    "bowker": "Ayuda a que nuevos líderes de campamento participen en eventos de la ICF."
   }
 }

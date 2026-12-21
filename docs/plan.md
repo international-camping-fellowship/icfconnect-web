@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 19 de diciembre de 2026.
+Última actualización: 21 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -74,7 +74,11 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Probar en el staging el acceso con un correo real de la copia (el código llega a la dirección de prueba)
 - [ ] Lista de posibles duplicados para que la ICF los limpie en la hoja (archivo, nunca en el repositorio)
 - [ ] Mi información: subir logo o foto de la ficha (almacenamiento privado de Supabase)
-- [ ] Fase 2: certificado, factura, logos y correos desde membership@ (en staging todo se desvía a la dirección de prueba)
+- [x] Fase 2 en el panel: certificado, factura, logos ™, guía de marca y correo de bienvenida o renovación desde membership@; avisos al tesorero por donaciones (Butterfly y Bowker) y por Business Affiliate nuevo; textos editables en `/admin/emails`; reportes en Excel por fechas (21/12/2026)
+- [ ] ICF: revisar los textos de los correos y la explicación de cada fondo (la "i" del formulario)
+- [ ] Probar en el staging un alta real del panel (todo llega a la dirección de prueba)
+- [ ] Formulario público (fase 3): poner la "i" de los fondos y el aviso de que el correo sirve para entrar
+- [ ] Cuando el Board apruebe la guía 2026: cambiar en la carpeta LOGOS de Drive (la que usa hoy el Apps Script) los logos de 2011 sin ™ por los nuevos
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
