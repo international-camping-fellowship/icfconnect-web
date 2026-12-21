@@ -46,4 +46,8 @@ En **el mismo cambio** en que haces algo, actualiza la documentación afectada, 
 - `docs/cuentas.md`: cada cuenta o servicio que se crea, cambia de dueño o se da de baja.
 - `docs/arquitectura.md`: cada decisión técnica nueva o cambiada, con el porqué.
 - `README.md`: si cambia el estado general del proyecto.
-Al terminar, dile a la persona en una línea qué documentos actualizaste.
+- **ICF Systems Handbook** (documento de la ICF en Claude, en inglés: https://claude.ai/artifact/BosqE5UUqjuPdeuwuhjngB):
+  es donde la ICF ve cómo está armado todo y dónde vive cada cosa. Actualiza su sección "The new website" y su tabla de
+  accesos cuando cambie una pieza del sitio, una cuenta, un servicio o una llave (solo nombres de llaves, nunca valores).
+  Se edita con las herramientas de Claude Docs; si la sesión no las tiene, avisa a la persona qué hay que cambiar.
+Al terminar, dile a la persona en una línea qué documentos actualizaste (incluido el Handbook).
