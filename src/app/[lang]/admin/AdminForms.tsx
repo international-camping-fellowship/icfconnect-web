@@ -1,0 +1,255 @@
+"use client";
+
+import Link from "next/link";
+import { useFormAction } from "@/components/members/useFormAction";
+import { localeNames, locales, type Locale } from "@/i18n/config";
+import { CountrySelect, MemberFields, SaveStatus, fieldClass, labelClass, type Country, type MemberValues } from "@/components/members/MemberFields";
+import type { Dictionary } from "../dictionaries";
+import { adminAddContact, adminAddPeriod, adminContactOp, adminCreateMember, adminSaveContact, adminSaveMember, type AdminState } from "./actions";
+
+const KINDS = ["camp", "association", "business", "individual"] as const;
+const METHODS = ["bank_transfer", "collector", "cash", "stripe", "paypal", "other", "none"] as const;
+const button = "rounded-full bg-forest-800 px-6 py-3 font-semibold text-white hover:bg-forest-700 disabled:opacity-60";
+const small = "rounded-full border border-forest-800/20 px-3 py-1 text-xs font-semibold text-forest-800 hover:bg-sand-50";
+
+function KindSelect({ value, dict }: { value?: string; dict: Dictionary }) {
+  return (
+    <label className="block">
+      <span className={labelClass}>{dict.admin.kind}</span>
+      <select name="kind" defaultValue={value ?? "camp"} className={fieldClass}>
+        {KINDS.map((k) => <option key={k} value={k}>{dict.account.kinds[k]}</option>)}
+      </select>
+    </label>
+  );
+}
+
+function LanguageSelect({ value, dict, name = "language" }: { value?: string; dict: Dictionary; name?: string }) {
+  return (
+    <label className="block">
+      <span className={labelClass}>{dict.account.language}</span>
+      <select name={name} defaultValue={value ?? "en"} className={fieldClass}>
+        {locales.map((l) => <option key={l} value={l}>{localeNames[l]}</option>)}
+      </select>
+    </label>
+  );
+}
+
+// ---------- Datos de la membresía ----------
+export function AdminMemberForm({ id, m, kind, doNotEmail, countries, dict }: {
+  id: string; m: MemberValues; kind: string; doNotEmail: boolean; countries: Country[]; dict: Dictionary;
+}) {
+  const [state, action, pending] = useFormAction<AdminState>(adminSaveMember, {});
+  return (
+    <form onSubmit={action} className="grid gap-5 md:grid-cols-2">
+      <input type="hidden" name="member_id" value={id} />
+      <KindSelect value={kind} dict={dict} />
+      <label className="flex items-center gap-3 self-end pb-3">
+        <input type="checkbox" name="do_not_email" defaultChecked={doNotEmail} className="h-5 w-5 accent-forest-600" />
+        <span className="text-sm text-forest-800">{dict.admin.doNotEmail}</span>
+      </label>
+      <MemberFields m={m} listed countries={countries} dict={dict} />
+      <div className="flex items-center gap-4 md:col-span-2">
+        <button disabled={pending} className={button}>{dict.account.save}</button>
+        <SaveStatus {...state} pending={pending} dict={dict} />
+      </div>
+    </form>
+  );
+}
+
+// ---------- Contactos ----------
+export type Contact = {
+  id: string; email: string; full_name: string | null; phone: string | null; country: string | null; language: string;
+  do_not_email: boolean; is_primary: boolean;
+};
+
+export function ContactEditor({ memberId, c, canRemove, countries, dict }: {
+  memberId: string; c: Contact; canRemove: boolean; countries: Country[]; dict: Dictionary;
+}) {
+  const t = dict.admin;
+  const [state, action, pending] = useFormAction<AdminState>(adminSaveContact, {});
+  return (
+    <div className="rounded-xl bg-sand-50 p-4">
+      <div className="flex flex-wrap items-center gap-2">
+        <p className="font-medium text-forest-800">{c.full_name ?? c.email}</p>
+        {c.is_primary ? (
+          <span className="rounded-full bg-mint-200 px-2 py-0.5 text-xs">{dict.account.primary}</span>
+        ) : (
+          <form action={adminContactOp}>
+            <input type="hidden" name="member_id" value={memberId} /><input type="hidden" name="person_id" value={c.id} />
+            <button name="op" value="primary" className={small}>{t.makePrimary}</button>
+          </form>
+        )}
+        {canRemove && (
+          <form action={adminContactOp} onSubmit={(e) => { if (!confirm(t.removeConfirm)) e.preventDefault(); }}>
+            <input type="hidden" name="member_id" value={memberId} /><input type="hidden" name="person_id" value={c.id} />
+            <button name="op" value="remove" className={`${small} text-red-700`}>{t.removeContact}</button>
+          </form>
+        )}
+      </div>
+      <details className="mt-2">
+        <summary className="cursor-pointer text-sm text-forest-600 underline underline-offset-2">{t.editContact}</summary>
+        <form onSubmit={action} className="mt-3 grid gap-3 md:grid-cols-2">
+          <input type="hidden" name="member_id" value={memberId} /><input type="hidden" name="person_id" value={c.id} />
+          <label className="block"><span className={labelClass}>{dict.account.fullName}</span>
+            <input name="full_name" defaultValue={c.full_name ?? ""} maxLength={120} className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{dict.account.email}</span>
+            <input name="email" type="email" required defaultValue={c.email} className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{dict.account.phone}</span>
+            <input name="phone" defaultValue={c.phone ?? ""} maxLength={40} className={fieldClass} /></label>
+          <CountrySelect value={c.country} countries={countries} label={dict.account.country} />
+          <LanguageSelect value={c.language} dict={dict} />
+          <label className="flex items-center gap-3 self-end pb-3">
+            <input type="checkbox" name="do_not_email" defaultChecked={c.do_not_email} className="h-5 w-5 accent-forest-600" />
+            <span className="text-sm text-forest-800">{t.doNotEmail}</span>
+          </label>
+          <div className="flex items-center gap-4 md:col-span-2">
+            <button disabled={pending} className={button}>{dict.account.save}</button>
+            <SaveStatus {...state} pending={pending} dict={dict} />
+          </div>
+        </form>
+      </details>
+    </div>
+  );
+}
+
+export function AddContactForm({ memberId, dict }: { memberId: string; dict: Dictionary }) {
+  const t = dict.admin;
+  const [state, action, pending] = useFormAction<AdminState>(adminAddContact, {});
+  return (
+    <details className="mt-4">
+      <summary className="cursor-pointer text-sm font-semibold text-forest-600 underline underline-offset-2">{t.addContact}</summary>
+      <form onSubmit={action} className="mt-3 grid gap-3 md:grid-cols-2">
+        <input type="hidden" name="member_id" value={memberId} />
+        <label className="block"><span className={labelClass}>{dict.account.email}</span>
+          <input name="email" type="email" required className={fieldClass} /></label>
+        <label className="block"><span className={labelClass}>{dict.account.fullName}</span>
+          <input name="full_name" maxLength={120} className={fieldClass} /></label>
+        <LanguageSelect dict={dict} />
+        <label className="flex items-center gap-3 self-end pb-3">
+          <input type="checkbox" name="is_primary" className="h-5 w-5 accent-forest-600" />
+          <span className="text-sm text-forest-800">{t.asPrimary}</span>
+        </label>
+        <div className="flex items-center gap-4 md:col-span-2">
+          <button disabled={pending} className={button}>{t.addContact}</button>
+          <SaveStatus {...state} pending={pending} dict={dict} />
+        </div>
+      </form>
+    </details>
+  );
+}
+
+// ---------- Periodo y pago ----------
+function PeriodFields({ dict, keep, defaultStart }: { dict: Dictionary; keep?: Record<string, string>; defaultStart: string }) {
+  const t = dict.admin;
+  return (
+    <>
+      <label className="block"><span className={labelClass}>{t.start}</span>
+        <input name="start_date" type="date" required defaultValue={keep?.start_date || defaultStart} className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.duration}</span>
+        <select name="duration_years" defaultValue={keep?.duration_years || "1"} className={fieldClass}>
+          {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{t.years.replace("{n}", String(n))}</option>)}
+        </select></label>
+      <label className="block"><span className={labelClass}>{t.paymentMethod}</span>
+        <select name="method" defaultValue={keep?.method || "bank_transfer"} className={fieldClass}>
+          {METHODS.map((m) => <option key={m} value={m}>{t.methods[m]}</option>)}
+        </select></label>
+      <label className="block"><span className={labelClass}>{t.collectedBy}</span>
+        <input name="collected_by" defaultValue={keep?.collected_by ?? ""} maxLength={120} placeholder={t.collectedByHint} className={fieldClass} /></label>
+      <div className="grid grid-cols-[1fr_100px] gap-3">
+        <label className="block"><span className={labelClass}>{t.amount}</span>
+          <input name="amount" inputMode="decimal" className={fieldClass} /></label>
+        <label className="block"><span className={labelClass}>{t.currency}</span>
+          <input name="currency" defaultValue={keep?.currency || "USD"} maxLength={3} className={`${fieldClass} uppercase`} /></label>
+      </div>
+      <label className="block"><span className={labelClass}>{t.donation}</span>
+        <input name="donation_amount" inputMode="decimal" className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.paidAt}</span>
+        <input name="paid_at" type="date" defaultValue={keep?.paid_at ?? ""} className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.paymentNote}</span>
+        <input name="note" defaultValue={keep?.note ?? ""} maxLength={300} className={fieldClass} /></label>
+    </>
+  );
+}
+
+export function AddPeriodForm({ memberId, kind, defaultStart, dict }: { memberId: string; kind: string; defaultStart: string; dict: Dictionary }) {
+  const [state, action, pending] = useFormAction<AdminState>(adminAddPeriod, {});
+  return (
+    <form onSubmit={action} className="grid gap-4 md:grid-cols-2">
+      <input type="hidden" name="member_id" value={memberId} />
+      <KindSelect value={kind} dict={dict} />
+      <PeriodFields dict={dict} defaultStart={defaultStart} />
+      <p className="text-xs text-ink/60 md:col-span-2">{dict.admin.phase2Note}</p>
+      <div className="flex items-center gap-4 md:col-span-2">
+        <button disabled={pending} className={button}>{dict.admin.addPeriod}</button>
+        <SaveStatus {...state} pending={pending} dict={dict} />
+      </div>
+    </form>
+  );
+}
+
+// ---------- Alta nueva ----------
+export function NewMemberForm({ countries, dict, locale, today }: { countries: Country[]; dict: Dictionary; locale: Locale; today: string }) {
+  const t = dict.admin;
+  const [state, action, pending] = useFormAction<AdminState>(adminCreateMember, {});
+  const keep = state.keep;
+  return (
+    <form onSubmit={action} key={state.status === "created" ? state.at : "form"} className="space-y-8">
+      {state.status === "created" && (
+        <p role="status" className="rounded-xl bg-leaf-200 px-4 py-3 text-sm text-forest-900">
+          {t.result.created}: <Link href={`/${locale}/admin/member?id=${state.createdId}`} className="font-semibold underline">{state.createdName}</Link>. {t.addAnother}
+        </p>
+      )}
+      <section className="rounded-2xl border border-forest-800/10 bg-white p-6">
+        <h2 className="font-serif text-xl text-forest-800">{t.membership}</h2>
+        <div className="mt-4 grid gap-5 md:grid-cols-2">
+          <KindSelect value={keep?.kind} dict={dict} />
+          <div />
+          <MemberFields m={{ in_directory: true }} listed countries={countries} dict={dict} />
+        </div>
+      </section>
+      <section className="rounded-2xl border border-forest-800/10 bg-white p-6">
+        <h2 className="font-serif text-xl text-forest-800">{dict.account.primary}</h2>
+        <div className="mt-4 grid gap-5 md:grid-cols-2">
+          <label className="block"><span className={labelClass}>{dict.account.email}</span>
+            <input name="contact_email" type="email" required className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{dict.account.fullName}</span>
+            <input name="contact_name" maxLength={120} className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{dict.account.phone}</span>
+            <input name="contact_phone" maxLength={40} className={fieldClass} /></label>
+          <LanguageSelect value={keep?.language} dict={dict} />
+        </div>
+      </section>
+      <section className="rounded-2xl border border-forest-800/10 bg-white p-6">
+        <h2 className="font-serif text-xl text-forest-800">{t.periodAndPayment}</h2>
+        <div className="mt-4 grid gap-5 md:grid-cols-2">
+          <PeriodFields dict={dict} keep={keep} defaultStart={today} />
+        </div>
+        <p className="mt-4 text-xs text-ink/60">{t.phase2Note}</p>
+      </section>
+
+      {state.status === "duplicates" && (
+        <div role="alert" className="rounded-2xl border border-sun-300 bg-sun-300/30 p-6 text-sm text-forest-900">
+          <p className="font-semibold">{t.result.duplicates}</p>
+          <ul className="mt-3 space-y-1">
+            {state.matches?.map((m) => (
+              <li key={m.id}>
+                <Link href={`/${locale}/admin/member?id=${m.id}`} target="_blank" className="font-medium underline">{m.name}</Link>
+                {" "}· {dict.account.kinds[m.kind as keyof Dictionary["account"]["kinds"]]} · {m.country ?? "—"} · {t.expiry} {m.expiry_date ?? "—"} · <em>{t.matchWhy[m.why as keyof Dictionary["admin"]["matchWhy"]]}</em>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3">{t.duplicatesHelp}</p>
+          <label className="mt-3 flex items-center gap-3">
+            <input type="checkbox" name="confirm" className="h-5 w-5 accent-forest-600" />
+            <span>{t.createAnyway}</span>
+          </label>
+        </div>
+      )}
+
+      <div className="flex items-center gap-4">
+        <button disabled={pending} className={button}>{t.create}</button>
+        {state.status !== "created" && state.status !== "duplicates" && <SaveStatus {...state} pending={pending} dict={dict} />}
+      </div>
+    </form>
+  );
+}

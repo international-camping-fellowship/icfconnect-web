@@ -158,7 +158,7 @@
     "saving": "Saving…",
     "result": {
       "saved": "Saved",
-      "invalid": "Please check the fields (website must start with https://, year between 1800 and today).",
+      "invalid": "Please check the fields (website like www.example.org, year between 1800 and today).",
       "denied": "Your session has expired. Please sign in again.",
       "error": "We couldn't save. Please try again."
     },
@@ -249,7 +249,53 @@
     "periods": "Periods and payments",
     "payment": "Payment",
     "emailsSent": "Emails sent",
-    "audit": "Activity log"
+    "audit": "Activity log",
+    "newMember": "Add member",
+    "newMemberLead": "Register a membership that was paid outside the website (bank transfer, collected by someone else…).",
+    "membership": "Membership",
+    "periodAndPayment": "Period and payment",
+    "duration": "Duration",
+    "years": "{n} year(s)",
+    "paymentMethod": "How it was paid",
+    "methods": {
+      "bank_transfer": "Bank transfer",
+      "collector": "Collected by someone else",
+      "cash": "Cash",
+      "stripe": "Stripe",
+      "paypal": "PayPal",
+      "other": "Other",
+      "none": "No payment (free or courtesy)"
+    },
+    "collectedBy": "Collected by",
+    "collectedByHint": "Name of the person who sent the payments",
+    "amount": "Amount",
+    "currency": "Currency",
+    "donation": "Butterfly Fund donation",
+    "paidAt": "Payment date",
+    "paymentNote": "Note (e.g. reference or batch)",
+    "addPeriod": "Register renewal / payment",
+    "phase2Note": "The welcome email, certificate and invoice will be sent automatically once that part is ready (phase 2). For now, send them as you do today.",
+    "create": "Create membership",
+    "addAnother": "You can add the next one below; payment details were kept.",
+    "duplicatesHelp": "If it is the same one, open it and use “Register renewal / payment” instead of creating a new one.",
+    "createAnyway": "It's a different one: create it anyway",
+    "matchWhy": {
+      "email": "same contact email",
+      "website": "same website",
+      "name": "similar name in the same country"
+    },
+    "makePrimary": "Make main contact",
+    "removeContact": "Remove",
+    "removeConfirm": "Remove this contact from the membership?",
+    "editContact": "Edit details",
+    "addContact": "Add contact",
+    "asPrimary": "Make main contact",
+    "result": {
+      "created": "Membership created",
+      "duplicates": "This might already exist:",
+      "email-taken": "Another person already uses that email.",
+      "last-contact": "A membership needs at least one contact."
+    }
   },
   "mail": {
     "loginCode": {
@@ -258,6 +304,40 @@
       "body": "Use this code to sign in to the International Camping Fellowship website:",
       "expires": "It is valid for 10 minutes and can be used only once.",
       "ignore": "If you didn't ask for this code, you can ignore this email."
+    }
+  },
+  "tags": {
+    "segmentsTitle": "We are",
+    "interestsTitle": "Interested in",
+    "segments": {
+      "summer_camp": "Summer camp",
+      "day_camp": "Day camp",
+      "school_camp": "School camps / outdoor education",
+      "family_camp": "Family camp",
+      "youth_org": "Youth organization",
+      "faith_based": "Faith-based camp",
+      "special_needs": "Camps for people with disabilities",
+      "seniors": "Seniors / older adults",
+      "adventure": "Adventure / outdoor activities",
+      "retreat_center": "Retreat or conference center",
+      "corporate": "Companies / team building",
+      "association": "Camp association",
+      "supplier": "Supplier to camps"
+    },
+    "interests": {
+      "exchange": "Exchanges (staff and campers)",
+      "training": "Training",
+      "programs": "Program ideas",
+      "games": "Games",
+      "marketing": "Marketing",
+      "safety": "Safety and risk management",
+      "inclusion": "Inclusion",
+      "sustainability": "Sustainability",
+      "leadership": "Leadership",
+      "management": "Camp management and finance",
+      "research": "Research",
+      "partnerships": "International partnerships",
+      "study_tours": "Study tours and visits"
     }
   }
 }

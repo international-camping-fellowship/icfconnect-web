@@ -33,6 +33,8 @@ export type MyMembership = {
   phone: string | null;
   description: string | null;
   in_directory: boolean;
+  segments: string[];
+  interests: string[];
   start_date: string | null;
   expiry_date: string | null;
   active: boolean | null;
@@ -83,7 +85,7 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
   const db = adminDb();
   const [contacts, roles, reps, alumni] = await Promise.all([
     db.from("member_contacts")
-      .select("is_primary, member_status(id,kind,name,country,city,website,founding_year,phone,description,in_directory,start_date,expiry_date,active, member_contacts(is_primary, people(full_name,email)))")
+      .select("is_primary, member_status(id,kind,name,country,city,website,founding_year,phone,description,in_directory,segments,interests,start_date,expiry_date,active, member_contacts(is_primary, people(full_name,email)))")
       .eq("person_id", person.id),
     db.from("roles").select("role").eq("person_id", person.id),
     db.from("association_reps").select("member_id").eq("person_id", person.id),
@@ -122,3 +124,7 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
 });
 
 export const isStaff = (v: Viewer | null) => Boolean(v?.roles.some((r) => ADMIN_ROLES.includes(r)));
+
+/** Quién puede dar de alta y editar membresías en el panel (los demás roles solo consultan). */
+export const EDIT_ROLES: Role[] = ["admin", "membership"];
+export const canEditMembers = (v: Viewer | null) => Boolean(v?.roles.some((r) => EDIT_ROLES.includes(r)));

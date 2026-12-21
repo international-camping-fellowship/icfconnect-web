@@ -69,6 +69,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] **Board:** aprobación final de la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
 - [x] Fase 1: tablas (migraciones 0001 y 0002 aplicadas), carga de la copia de prueba, acceso con correo + código, "Mi información", panel de consulta (19/12/2026)
 - [x] Rol del panel: `membership` para membership@icfconnect.net (19/12/2026; ver `miembros.md`)
+- [x] Panel: agregar miembros (pagos por transferencia o que junta otra persona), renovar, editar, contactos, "vencen pronto" (19/12/2026)
+- [ ] ICF: revisar las listas de "Somos" e "Intereses" (`miembros.md`, "Panel de membresías")
 - [ ] Probar en el staging el acceso con un correo real de la copia (el código llega a la dirección de prueba)
 - [ ] Lista de posibles duplicados para que la ICF los limpie en la hoja (archivo, nunca en el repositorio)
 - [ ] Mi información: subir logo o foto de la ficha (almacenamiento privado de Supabase)

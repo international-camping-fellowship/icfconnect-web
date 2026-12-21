@@ -116,6 +116,26 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   `insert into roles (person_id, role) select id, 'membership' from people where email = 'CORREO';`
   (si el correo no está en `people`, primero se agrega la persona).
 
+## Panel de membresías (19/12/2026)
+
+- Lo ven todos los roles; **solo `admin` y `membership` pueden agregar y editar** (los demás solo consultan).
+- **Cifras con enlace:** cada cifra abre la lista correspondiente; "Vencen en 30 días" muestra quiénes, el más próximo primero.
+- **Agregar miembro** (`/admin/new`): para pagos hechos fuera del sitio (transferencia, efectivo, o que **juntó otra
+  persona**, como los grupos de Rusia o China). Se escribe el tipo, los datos, el contacto principal, la fecha de inicio,
+  la duración y el pago. Antes de crear, el sistema busca si ya existe (mismo correo de contacto, mismo sitio web o nombre
+  parecido en el mismo país) y ofrece abrirla para **renovarla** en lugar de duplicarla. Después de crear, el formulario
+  queda listo para la siguiente y conserva los datos del pago (útil cuando llega una lista).
+- **Registrar renovación / pago** en la ficha: el nuevo periodo empieza el día en que vence el actual (o hoy, si ya
+  venció); vence en la misma fecha N años después, como en la hoja.
+- **Editar** en la ficha: datos de la membresía (incluido tipo y "no enviar correos") y de cada contacto; agregar,
+  quitar o hacer principal a un contacto. Todo queda en la bitácora con quién lo hizo, el antes y el después.
+- **Pendiente (fase 2):** al crear o renovar, mandar solos el correo de bienvenida, el certificado y la factura.
+  Mientras tanto se mandan como hoy.
+- **"Somos" e "Intereses"** reemplazan en pantalla a "Other ICF Status" (que solo usaban 10 membresías; el dato se
+  conserva en la base). Cada membresía elige de dos listas (`src/lib/members/tags.ts`, nombres en los diccionarios).
+  Son una **propuesta** para que la ICF la ajuste; después servirán para filtrar el directorio.
+- El sitio web se puede escribir sin `https://` (p. ej. `www.kincamp.com`); el sistema lo agrega.
+
 ## Fases
 
 1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.

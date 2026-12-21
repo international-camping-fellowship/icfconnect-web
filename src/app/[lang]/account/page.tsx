@@ -52,7 +52,7 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
   return (
     <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_340px]">
       <div className="space-y-10">
-        <PersonForm person={viewer.person} countries={countries} t={a} />
+        <PersonForm person={viewer.person} countries={countries} dict={dict} />
 
         {viewer.memberships.map((m) => (
           <section key={m.id} className="rounded-2xl border border-forest-800/10 bg-white p-8">
@@ -66,7 +66,7 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
               </span>
             </div>
             {!m.active && <p className="mt-4 rounded-xl bg-sun-300/40 px-4 py-3 text-sm text-forest-900">{a.renewSoon}</p>}
-            <MemberForm m={m} countries={countries} t={a} />
+            <MemberForm m={m} countries={countries} dict={dict} />
             <div className="mt-8 border-t border-forest-800/10 pt-6">
               <p className="text-sm font-semibold text-forest-800">{a.contacts}</p>
               <ul className="mt-2 space-y-1 text-sm text-ink/80">

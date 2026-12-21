@@ -112,6 +112,11 @@ Esto además confirma que el correo registrado funciona.
   instante y queda en `audit_log` con antes y después) y `/admin` (panel de consulta, solo lectura, para quien tenga un
   rol en la tabla `roles`; ficha de cada membresía en `/admin/member?id=…`). Con Cache Components, lo que depende de la
   sesión va dentro de `<Suspense>` y `getViewer` llama a `io()`.
+- Edición en el panel (`src/app/[lang]/admin/actions.ts`): solo roles `admin` y `membership` (`canEditMembers`). Las
+  reglas de los campos están en un solo lugar (`src/lib/members/fields.ts`) para "Mi información" y el panel.
+- Los formularios usan `useFormAction` (`src/components/members/`) en vez de `<form action>`: React vacía los campos
+  después de cada envío, y así no se pierde lo escrito si hay un error o una posible duplicada.
+- Pagos que junta otra persona: `provider = 'collector'` y `collected_by` (migración `0003_panel.sql`).
 - La ficha del panel usa `?id=` en vez de una carpeta `[id]`: con una ruta dinámica, el selector de idioma del
   encabezado impedía compilar.
 

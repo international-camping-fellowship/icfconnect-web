@@ -6,6 +6,9 @@ import PageHero from "@/components/PageHero";
 import type { Locale } from "@/i18n/config";
 import { countryName } from "@/lib/countries";
 import { memberDetail } from "@/lib/members/admin-queries";
+import { canEditMembers } from "@/lib/members/viewer";
+import { countryOptions } from "@/lib/countries";
+import { AddContactForm, AddPeriodForm, AdminMemberForm, ContactEditor } from "../AdminForms";
 import { getDictionary, getLocale, type Dictionary } from "../../dictionaries";
 import { staffOnly } from "../guard";
 
@@ -41,6 +44,11 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
   const data = await memberDetail(await id);
   if (!data) notFound();
   const { member: m, periods, emails, audit } = data;
+  const editable = canEditMembers(access.viewer);
+  const countries = editable ? countryOptions(locale) : [];
+  // Un periodo nuevo empieza el día en que vence el actual (como en la hoja); si ya venció, hoy.
+  const today = new Date().toISOString().slice(0, 10);
+  const nextStart = m.active && m.expiry_date ? m.expiry_date : today;
   const t = dict.admin;
   const a = dict.account;
   const rows: [string, React.ReactNode][] = [
@@ -50,7 +58,8 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
     [a.website, m.website ? <a href={m.website} className="text-forest-600 underline" rel="noreferrer" target="_blank">{m.website}</a> : "—"],
     [a.phone, m.phone ?? "—"],
     [a.foundingYear, m.founding_year ?? "—"],
-    [t.otherStatus, m.other_icf_status ?? "—"],
+    [dict.tags.segmentsTitle, m.segments.map((x) => dict.tags.segments[x as keyof Dictionary["tags"]["segments"]] ?? x).join(", ") || "—"],
+    [dict.tags.interestsTitle, m.interests.map((x) => dict.tags.interests[x as keyof Dictionary["tags"]["interests"]] ?? x).join(", ") || "—"],
     [t.inDirectory, m.in_directory ? "✓" : "—"],
     [t.doNotEmail, m.do_not_email ? "✓" : "—"],
     [a.description, m.description ?? "—"],
@@ -66,11 +75,24 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
       />
       <div className="mx-auto grid w-full max-w-7xl gap-6 px-6 py-12 lg:grid-cols-2">
         <Box title={t.details}>
+          {editable ? (
+            <AdminMemberForm id={m.id} kind={m.kind} doNotEmail={m.do_not_email} countries={countries} dict={dict} m={m} />
+          ) : (
           <dl className="grid grid-cols-[160px_1fr] gap-x-4 gap-y-2">
             {rows.map(([k, v]) => (<Fragment key={k}><dt className="text-ink/60">{k}</dt><dd className="whitespace-pre-line text-ink">{v}</dd></Fragment>))}
           </dl>
+          )}
+          {editable && m.legacy?.rows?.length ? <p className="mt-4 text-xs text-ink/60">{t.legacyRows}: {m.legacy.rows.join(", ")}</p> : null}
         </Box>
         <Box title={a.contacts}>
+          {editable ? (
+            <div className="space-y-3">
+              {m.member_contacts.map(({ is_primary, people: p }) => (
+                <ContactEditor key={p.id} memberId={m.id} c={{ ...p, is_primary }} canRemove={m.member_contacts.length > 1} countries={countries} dict={dict} />
+              ))}
+              <AddContactForm memberId={m.id} dict={dict} />
+            </div>
+          ) : (
           <ul className="space-y-3">
             {m.member_contacts.map(({ is_primary, people: p }) => (
               <li key={p.id} className="rounded-xl bg-sand-50 p-3">
@@ -80,6 +102,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
               </li>
             ))}
           </ul>
+          )}
         </Box>
         <Box title={t.periods}>
           <table className="w-full text-left">
@@ -90,11 +113,22 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
                   <td className="py-2">{fmt(p.start_date, locale)}</td>
                   <td>{fmt(p.expiry_date, locale)}{p.duration_years ? ` (${p.duration_years})` : ""}</td>
                   <td>{a.kinds[p.kind]}</td>
-                  <td>{p.payments ? `${p.payments.note ?? p.payments.provider}${p.payments.amount ? ` · ${p.payments.amount} ${p.payments.currency}` : ""}` : "—"}</td>
+                  <td>{p.payments ? [
+                    p.payments.provider === "legacy" ? null : t.methods[p.payments.provider as keyof Dictionary["admin"]["methods"]] ?? p.payments.provider,
+                    p.payments.collected_by, p.payments.note,
+                    p.payments.amount != null ? `${p.payments.amount} ${p.payments.currency}` : null,
+                    p.payments.donation_amount ? `+${p.payments.donation_amount} Butterfly Fund` : null,
+                  ].filter(Boolean).join(" · ") : "—"}</td>
                 </tr>
               ))}
             </tbody>
           </table>
+          {editable && (
+            <details className="mt-6 border-t border-forest-800/10 pt-4">
+              <summary className="cursor-pointer font-semibold text-forest-600 underline underline-offset-2">{t.addPeriod}</summary>
+              <div className="mt-4"><AddPeriodForm memberId={m.id} kind={m.kind} defaultStart={nextStart} dict={dict} /></div>
+            </details>
+          )}
         </Box>
         <Box title={t.emailsSent}>
           {emails.length === 0 ? <p className="text-ink/60">—</p> : (

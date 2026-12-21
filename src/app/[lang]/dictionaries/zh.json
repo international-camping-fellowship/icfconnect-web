@@ -158,7 +158,7 @@
     "saving": "正在保存…",
     "result": {
       "saved": "已保存",
-      "invalid": "请检查填写内容（网址以 https:// 开头，年份在 1800 年至今之间）。",
+      "invalid": "请检查填写内容（网址如 www.example.org，年份在 1800 年至今之间）。",
       "denied": "登录已过期，请重新登录。",
       "error": "保存失败，请重试。"
     },
@@ -249,7 +249,53 @@
     "periods": "会员期与付款",
     "payment": "付款",
     "emailsSent": "已发送邮件",
-    "audit": "操作记录"
+    "audit": "操作记录",
+    "newMember": "添加会员",
+    "newMemberLead": "登记在网站之外付款的会员（银行转账、由他人代收等）。",
+    "membership": "会员资格",
+    "periodAndPayment": "会员期与付款",
+    "duration": "期限",
+    "years": "{n} 年",
+    "paymentMethod": "付款方式",
+    "methods": {
+      "bank_transfer": "银行转账",
+      "collector": "由他人代收",
+      "cash": "现金",
+      "stripe": "Stripe",
+      "paypal": "PayPal",
+      "other": "其他",
+      "none": "免费 / 无需付款"
+    },
+    "collectedBy": "代收人",
+    "collectedByHint": "汇总付款者姓名",
+    "amount": "金额",
+    "currency": "币种",
+    "donation": "蝴蝶基金捐款",
+    "paidAt": "付款日期",
+    "paymentNote": "备注（如参考号或批次）",
+    "addPeriod": "登记续费 / 付款",
+    "phase2Note": "欢迎邮件、证书和发票将在该功能完成后自动发送（第 2 阶段）。目前请按现有方式发送。",
+    "create": "创建会员",
+    "addAnother": "可在下方继续添加；付款信息已保留。",
+    "duplicatesHelp": "如果是同一会员，请打开并使用“登记续费 / 付款”，不要新建。",
+    "createAnyway": "这是不同的会员：仍然创建",
+    "matchWhy": {
+      "email": "相同联系邮箱",
+      "website": "相同网站",
+      "name": "同一国家名称相似"
+    },
+    "makePrimary": "设为主要联系人",
+    "removeContact": "移除",
+    "removeConfirm": "从此会员中移除该联系人？",
+    "editContact": "编辑信息",
+    "addContact": "添加联系人",
+    "asPrimary": "设为主要联系人",
+    "result": {
+      "created": "会员已创建",
+      "duplicates": "可能已存在：",
+      "email-taken": "该邮箱已被他人使用。",
+      "last-contact": "会员至少需要一位联系人。"
+    }
   },
   "mail": {
     "loginCode": {
@@ -258,6 +304,40 @@
       "body": "请使用以下验证码登录 International Camping Fellowship 网站：",
       "expires": "验证码 10 分钟内有效，且只能使用一次。",
       "ignore": "如果您没有申请此验证码，请忽略本邮件。"
+    }
+  },
+  "tags": {
+    "segmentsTitle": "我们是",
+    "interestsTitle": "我们感兴趣的",
+    "segments": {
+      "summer_camp": "夏令营",
+      "day_camp": "日间营地",
+      "school_camp": "学校营地 / 户外教育",
+      "family_camp": "家庭营地",
+      "youth_org": "青少年组织",
+      "faith_based": "宗教背景营地",
+      "special_needs": "残障人士营地",
+      "seniors": "长者营地",
+      "adventure": "探险 / 户外活动",
+      "retreat_center": "度假或会议中心",
+      "corporate": "企业 / 团队建设",
+      "association": "营地协会",
+      "supplier": "营地供应商"
+    },
+    "interests": {
+      "exchange": "交流（工作人员与营员）",
+      "training": "培训",
+      "programs": "活动项目创意",
+      "games": "游戏",
+      "marketing": "市场营销",
+      "safety": "安全与风险管理",
+      "inclusion": "包容性",
+      "sustainability": "可持续发展",
+      "leadership": "领导力",
+      "management": "营地管理与财务",
+      "research": "研究",
+      "partnerships": "国际合作",
+      "study_tours": "考察与参访"
     }
   }
 }
