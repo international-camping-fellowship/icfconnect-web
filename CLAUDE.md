@@ -51,3 +51,10 @@ En **el mismo cambio** en que haces algo, actualiza la documentación afectada, 
   accesos cuando cambie una pieza del sitio, una cuenta, un servicio o una llave (solo nombres de llaves, nunca valores).
   Se edita con las herramientas de Claude Docs; si la sesión no las tiene, avisa a la persona qué hay que cambiar.
 Al terminar, dile a la persona en una línea qué documentos actualizaste (incluido el Handbook).
+
+## Publicar cambios (decidido por Pablo el 21/12/2026)
+
+Claude publica sus cambios en el sitio de prueba sin pedirle a nadie que dé clic: trabaja en su rama, abre el pull
+request y lo une a `main` cuando `npm run lint` y `npm run build` pasan. Vercel publica `main` en
+icfconnect-web.vercel.app en unos minutos. **Esto vale mientras `main` sea solo el sitio de prueba:** cuando `main`
+publique icfconnect.net (etapa 7), hay que confirmar con Pablo antes de unir.
