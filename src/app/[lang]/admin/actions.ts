@@ -8,9 +8,11 @@ import { canEditMembers, getViewer, type Viewer } from "@/lib/members/viewer";
 import { logAction } from "@/lib/members/login-code";
 import { changes, countryField, expiryFrom, formObject, memberFields, optionalText } from "@/lib/members/fields";
 import { KINDS } from "@/lib/members/admin-queries";
+import { sendMembershipPackage, type PackageResult } from "@/lib/members/welcome";
+import { emails, SETTING_KEYS, TEMPLATE_KEYS } from "@/lib/members/mail-texts";
 
 // Acciones del panel de membresías: solo para los roles admin y membership. Todo queda en la bitácora (audit_log).
-// Fase 2 (pendiente): al registrar un alta o renovación se mandarán bienvenida, certificado y factura.
+// Al registrar un alta o renovación se manda el paquete (certificado, factura, logos, guía) si se deja marcada la casilla.
 
 export type AdminState = {
   status?: "saved" | "created" | "invalid" | "denied" | "error" | "email-taken" | "duplicates" | "last-contact";
@@ -19,6 +21,7 @@ export type AdminState = {
   createdId?: string;
   createdName?: string;
   keep?: Record<string, string>;
+  mail?: PackageResult;
 };
 
 const now = () => Date.now();
@@ -50,6 +53,8 @@ const periodFields = z.object({
   method: z.enum(["bank_transfer", "collector", "cash", "stripe", "paypal", "other", "none"]),
   amount: z.string().trim().transform((v) => (v === "" ? null : Number(v.replace(",", ".")))).refine((v) => v === null || (v >= 0 && v < 100000)),
   donation_amount: z.string().trim().transform((v) => (v === "" ? 0 : Number(v.replace(",", ".")))).refine((v) => v >= 0 && v < 100000),
+  bowker_amount: z.string().trim().default("").transform((v) => (v === "" ? 0 : Number(v.replace(",", ".")))).refine((v) => v >= 0 && v < 100000),
+  send_package: z.string().optional().transform((v) => v === "on"),
   currency: z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/).default("USD"),
   collected_by: optionalText(120),
   note: optionalText(300),
@@ -58,12 +63,13 @@ const periodFields = z.object({
 type Period = z.infer<typeof periodFields>;
 
 /** Crea el pago (si hubo) y el periodo. Devuelve el id del periodo. */
-async function createPeriod(memberId: string, kind: string, p: Period): Promise<string> {
+async function createPeriod(memberId: string, kind: string, p: Period, source: "admin" | "renewal"): Promise<string> {
   const db = adminDb();
   let paymentId: string | null = null;
   if (p.method !== "none") {
     const { data, error } = await db.from("payments").insert({
       purpose: "membership", provider: p.method, status: "paid", amount: p.amount, donation_amount: p.donation_amount,
+      bowker_amount: p.bowker_amount,
       currency: p.currency, collected_by: p.method === "collector" ? p.collected_by : null, note: p.note,
       paid_at: p.paid_at ?? new Date().toISOString(),
     }).select("id").single();
@@ -72,7 +78,7 @@ async function createPeriod(memberId: string, kind: string, p: Period): Promise<
   }
   const { data, error } = await db.from("membership_periods").insert({
     member_id: memberId, kind, start_date: p.start_date, expiry_date: expiryFrom(p.start_date, p.duration_years),
-    duration_years: p.duration_years, source: "admin", payment_id: paymentId,
+    duration_years: p.duration_years, source, payment_id: paymentId,
   }).select("id").single();
   if (error) throw new Error(error.message);
   return data.id;
@@ -191,14 +197,15 @@ export async function adminAddPeriod(_: AdminState, form: FormData): Promise<Adm
   const kind = String(form.get("kind") ?? "");
   if (!parsed.success || !(KINDS as string[]).includes(kind)) return { status: "invalid", at: now() };
   try {
-    const periodId = await createPeriod(memberId, kind, parsed.data);
+    const periodId = await createPeriod(memberId, kind, parsed.data, "renewal");
     await logAction(actor(v), "admin_add_period", "members", memberId, { period: periodId, ...parsed.data });
+    const mail = parsed.data.send_package ? await sendMembershipPackage(periodId, { renewal: true }) : undefined;
+    refresh();
+    return { status: "saved", at: now(), mail };
   } catch (e) {
     console.error("adminAddPeriod", e);
     return { status: "error", at: now() };
   }
-  refresh();
-  return { status: "saved", at: now() };
 }
 
 const norm = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9а-яё\u4e00-\u9fff]+/g, " ").trim();
@@ -256,14 +263,67 @@ export async function adminCreateMember(_: AdminState, form: FormData): Promise<
     const personId = await personFor(contact.data);
     const { error: e2 } = await db.from("member_contacts").insert({ member_id: created.id, person_id: personId, is_primary: true });
     if (e2) throw new Error(e2.message);
-    const periodId = await createPeriod(created.id, member.data.kind, period.data);
+    const periodId = await createPeriod(created.id, member.data.kind, period.data, "admin");
     await logAction(actor(v), "admin_create_member", "members", created.id,
       { name: member.data.name, contact: contact.data.email, period: periodId, ...period.data });
+    const mail = period.data.send_package ? await sendMembershipPackage(periodId, { renewal: false }) : undefined;
     refresh();
-    return { status: "created", at: now(), createdId: created.id, createdName: member.data.name, keep };
+    return { status: "created", at: now(), createdId: created.id, createdName: member.data.name, keep, mail };
   } catch (e) {
     console.error("adminCreateMember", e);
     if (createdId) await db.from("members").delete().eq("id", createdId); // no dejar un alta a medias
     return { status: "error", at: now(), keep };
   }
+}
+
+/** Vuelve a mandar el paquete de un periodo (sin repetir avisos al tesorero ni crear otra factura). */
+export async function adminResendPackage(_: AdminState, form: FormData): Promise<AdminState> {
+  const v = await editor();
+  if (!v) return { status: "denied", at: now() };
+  const periodId = String(form.get("period_id") ?? "");
+  const memberId = String(form.get("member_id") ?? "");
+  const { data: periods } = await adminDb().from("membership_periods").select("id").eq("member_id", memberId)
+    .order("start_date", { ascending: true });
+  const index = (periods ?? []).findIndex((p) => p.id === periodId);
+  if (index < 0) return { status: "error", at: now() };
+  const mail = await sendMembershipPackage(periodId, { renewal: index > 0, resend: true });
+  await logAction(actor(v), "admin_resend_package", "members", memberId, { period: periodId, result: mail.status });
+  refresh();
+  return { status: "saved", at: now(), mail };
+}
+
+// ---------- Textos de correo y ajustes (/admin/emails) ----------
+export async function adminSaveTemplate(_: AdminState, form: FormData): Promise<AdminState> {
+  const v = await editor();
+  if (!v) return { status: "denied", at: now() };
+  const key = String(form.get("key") ?? "");
+  const parsed = z.object({
+    subject: z.string().trim().max(200).optional(),
+    body: z.string().trim().min(1).max(10000),
+  }).safeParse(Object.fromEntries(form));
+  if (!(TEMPLATE_KEYS as readonly string[]).includes(key) || !parsed.success) return { status: "invalid", at: now() };
+  const db = adminDb();
+  const { data: before } = await db.from("email_templates").select("subject, body").eq("key", key).single();
+  const update = { subject: parsed.data.subject ?? before?.subject ?? null, body: parsed.data.body.replace(/\r\n/g, "\n") };
+  const { error } = await db.from("email_templates").update({ ...update, updated_at: new Date().toISOString(), updated_by: v.person.id }).eq("key", key);
+  if (error) return { status: "error", at: now() };
+  await logAction(actor(v), "admin_update_email_text", "email_templates", undefined, { key, before, after: update });
+  refresh();
+  return { status: "saved", at: now() };
+}
+
+export async function adminSaveSetting(_: AdminState, form: FormData): Promise<AdminState> {
+  const v = await editor();
+  if (!v) return { status: "denied", at: now() };
+  const key = String(form.get("key") ?? "");
+  const value = String(form.get("value") ?? "").replace(/\r\n/g, "\n").trim();
+  if (!(SETTING_KEYS as readonly string[]).includes(key) || value.length > 2000) return { status: "invalid", at: now() };
+  if (key.startsWith("notify_") && value && !emails(value).length) return { status: "invalid", at: now() };
+  const db = adminDb();
+  const { data: before } = await db.from("settings").select("value").eq("key", key).maybeSingle();
+  const { error } = await db.from("settings").upsert({ key, value, updated_at: new Date().toISOString(), updated_by: v.person.id });
+  if (error) return { status: "error", at: now() };
+  await logAction(actor(v), "admin_update_setting", "settings", undefined, { key, before: before?.value ?? null, after: value });
+  refresh();
+  return { status: "saved", at: now() };
 }

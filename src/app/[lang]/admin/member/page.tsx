@@ -8,7 +8,7 @@ import { countryName } from "@/lib/countries";
 import { memberDetail } from "@/lib/members/admin-queries";
 import { canEditMembers } from "@/lib/members/viewer";
 import { countryOptions } from "@/lib/countries";
-import { AddContactForm, AddPeriodForm, AdminMemberForm, ContactEditor } from "../AdminForms";
+import { AddContactForm, AddPeriodForm, AdminMemberForm, ContactEditor, ResendPackage } from "../AdminForms";
 import { getDictionary, getLocale, type Dictionary } from "../../dictionaries";
 import { staffOnly } from "../guard";
 
@@ -43,7 +43,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
   if ("blocked" in access) return access.blocked;
   const data = await memberDetail(await id);
   if (!data) notFound();
-  const { member: m, periods, emails, audit } = data;
+  const { member: m, periods, emails, audit, documents } = data;
   const editable = canEditMembers(access.viewer);
   const countries = editable ? countryOptions(locale) : [];
   // Un periodo nuevo empieza el día en que vence el actual (como en la hoja); si ya venció, hoy.
@@ -106,7 +106,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
         </Box>
         <Box title={t.periods}>
           <table className="w-full text-left">
-            <thead className="text-forest-800"><tr><th className="py-1">{t.start}</th><th>{t.expiry}</th><th>{t.kind}</th><th>{t.payment}</th></tr></thead>
+            <thead className="text-forest-800"><tr><th className="py-1">{t.start}</th><th>{t.expiry}</th><th>{t.kind}</th><th>{t.payment}</th><th>{t.package.documents}</th></tr></thead>
             <tbody>
               {periods.map((p) => (
                 <tr key={p.id} className="border-t border-forest-800/10">
@@ -118,7 +118,16 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
                     p.payments.collected_by, p.payments.note,
                     p.payments.amount != null ? `${p.payments.amount} ${p.payments.currency}` : null,
                     p.payments.donation_amount ? `+${p.payments.donation_amount} Butterfly Fund` : null,
+                    p.payments.bowker_amount ? `+${p.payments.bowker_amount} Bowker Fund` : null,
                   ].filter(Boolean).join(" · ") : "—"}</td>
+                  <td>
+                    {documents.filter((d) => d.period_id === p.id).map((d) => (
+                      <a key={d.id} href={`/${locale}/admin/document?id=${d.id}`} className="mr-3 whitespace-nowrap text-forest-600 underline">
+                        {d.kind === "invoice" ? `${t.package.invoice} ${d.year}-${String(d.number).padStart(4, "0")}` : t.package.certificate}
+                      </a>
+                    ))}
+                    {editable && p.source !== "import" && <ResendPackage memberId={m.id} periodId={p.id} dict={dict} />}
+                  </td>
                 </tr>
               ))}
             </tbody>

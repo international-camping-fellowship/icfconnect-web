@@ -86,11 +86,12 @@ export async function searchMembers(params: SearchParams) {
 export async function memberDetail(id: string) {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const db = adminDb();
-  const [member, periods, emails, audit] = await Promise.all([
+  const [member, periods, emails, audit, documents] = await Promise.all([
     db.from("member_status").select("*, member_contacts(is_primary, added_at, people(id,email,full_name,phone,country,language,do_not_email))").eq("id", id).maybeSingle(),
-    db.from("membership_periods").select("id,kind,start_date,expiry_date,duration_years,source, payments(provider,status,amount,donation_amount,currency,note,collected_by,paid_at)").eq("member_id", id).order("expiry_date", { ascending: false }),
+    db.from("membership_periods").select("id,kind,start_date,expiry_date,duration_years,source, payments(provider,status,amount,donation_amount,bowker_amount,currency,note,collected_by,paid_at)").eq("member_id", id).order("expiry_date", { ascending: false }),
     db.from("email_log").select("kind,ref,to_email,delivered_to,subject,sent_at").eq("member_id", id).order("sent_at", { ascending: false }).limit(50),
     db.from("audit_log").select("at,actor_label,action,details").eq("entity_id", id).order("at", { ascending: false }).limit(50),
+    db.from("documents").select("id,kind,period_id,number,year,created_at").eq("member_id", id).order("created_at", { ascending: false }),
   ]);
   const m = check(member);
   if (!m) return null;
@@ -102,9 +103,10 @@ export async function memberDetail(id: string) {
     },
     periods: check(periods) as unknown as {
       id: string; kind: MemberKind; start_date: string | null; expiry_date: string; duration_years: number | null; source: string;
-      payments: { provider: string; status: string; amount: number | null; donation_amount: number; currency: string; note: string | null; collected_by: string | null; paid_at: string | null } | null;
+      payments: { provider: string; status: string; amount: number | null; donation_amount: number; bowker_amount: number; currency: string; note: string | null; collected_by: string | null; paid_at: string | null } | null;
     }[],
     emails: check(emails) as { kind: string; ref: string | null; to_email: string; delivered_to: string | null; subject: string | null; sent_at: string }[],
     audit: check(audit) as { at: string; actor_label: string | null; action: string; details: unknown }[],
+    documents: check(documents) as { id: string; kind: string; period_id: string | null; number: number | null; year: number | null; created_at: string }[],
   };
 }

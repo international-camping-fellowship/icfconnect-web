@@ -177,7 +177,8 @@
     "contactsNote": "Changing who represents this membership will be possible here soon. For now, write to membership@icfconnect.net.",
     "yourAccess": "Your access",
     "noActive": "No active membership",
-    "affiliateSince": "Affiliate since"
+    "affiliateSince": "Affiliate since",
+    "emailLoginHint": "This email is used to sign in to the ICF website, so it must be able to receive messages."
   },
   "news": {
     "empty": "No news has been published yet.",
@@ -268,13 +269,12 @@
     },
     "collectedBy": "Collected by",
     "collectedByHint": "Name of the person who sent the payments",
-    "amount": "Amount",
+    "amount": "Membership fee (without donations)",
     "currency": "Currency",
     "donation": "Butterfly Fund donation",
     "paidAt": "Payment date",
     "paymentNote": "Note (e.g. reference or batch)",
     "addPeriod": "Register renewal / payment",
-    "phase2Note": "The welcome email, certificate and invoice will be sent automatically once that part is ready (phase 2). For now, send them as you do today.",
     "create": "Create membership",
     "addAnother": "You can add the next one below; payment details were kept.",
     "duplicatesHelp": "If it is the same one, open it and use “Register renewal / payment” instead of creating a new one.",
@@ -295,6 +295,83 @@
       "duplicates": "This might already exist:",
       "email-taken": "Another person already uses that email.",
       "last-contact": "A membership needs at least one contact."
+    },
+    "donationBowker": "Bill & Jenny Bowker Scholarship Fund donation",
+    "sendPackage": "Send the welcome email with certificate, invoice, logos and brand guide",
+    "sendPackageHint": "It goes to the main contact. Donation notices go to the treasurer. On the test site, every email goes to the test address.",
+    "package": {
+      "sent": "Email with certificate, invoice, logos and guide sent to {to}.",
+      "noContact": "Saved, but no email was sent: this membership has no contact.",
+      "doNotEmail": "Saved, but no email was sent: marked “Do not email”. The certificate and invoice are in the membership page.",
+      "failed": "Saved, but the email could not be sent. Try “Send again” from the membership page",
+      "resend": "Send again",
+      "resendConfirm": "Send the welcome email again with the same certificate and invoice?",
+      "documents": "Documents",
+      "invoice": "Invoice",
+      "certificate": "Certificate"
+    },
+    "texts": {
+      "title": "Email texts",
+      "lead": "What the website sends to members, and who receives the internal notices.",
+      "howTo": "How to write the texts",
+      "rules": [
+        "Leave an empty line to start a new paragraph.",
+        "Put text between **double asterisks** to make it bold.",
+        "Words in {{double braces}} are replaced by the member's details. Keep them exactly as written.",
+        "Emails are sent in English. The signature is added at the end of every email."
+      ],
+      "messages": "Messages",
+      "subject": "Subject",
+      "body": "Text",
+      "fields": "Fields you can use:",
+      "names": {
+        "welcome_camp": "Welcome – Camp",
+        "welcome_association": "Welcome – Association",
+        "welcome_individual": "Welcome – Individual",
+        "welcome_business": "Welcome – Business Affiliate",
+        "welcome_affiliate": "Welcome – free Affiliate",
+        "renewal": "Renewal",
+        "thanks_butterfly": "Thanks for a Butterfly Fund donation",
+        "thanks_bowker": "Thanks for a Bowker Fund donation",
+        "notice_donation": "Notice: donation received",
+        "notice_business": "Notice: new Business Affiliate"
+      },
+      "when": {
+        "welcome_camp": "new Camp membership",
+        "welcome_association": "new Association membership",
+        "welcome_individual": "new Individual membership",
+        "welcome_business": "new Business Affiliate",
+        "welcome_affiliate": "free registration (when the new form is ready)",
+        "renewal": "any renewal",
+        "thanks_butterfly": "added where {{donation_thanks}} is",
+        "thanks_bowker": "added where {{donation_thanks}} is",
+        "notice_donation": "to the treasurer, one per fund",
+        "notice_business": "to the treasurer and the people listed below"
+      },
+      "settingsTitle": "Signature and notices",
+      "settings": {
+        "signature": "Signature",
+        "notify_donations": "Donation notices go to",
+        "notify_business": "New Business Affiliate notices go to",
+        "invoice_from": "Invoice: “Payment received by”",
+        "invoice_signer": "Invoice: signed by"
+      },
+      "settingHints": {
+        "signature": "One item per line. The first line is the name (in bold). Emails, web addresses and “WhatsApp +…” become links.",
+        "notify_donations": "One or more emails, separated by commas.",
+        "notify_business": "One or more emails, separated by commas.",
+        "invoice_from": "ICF's name, address and tax number, one per line.",
+        "invoice_signer": "Name and role, one per line. The signature image stays the same."
+      }
+    },
+    "reports": {
+      "title": "Reports",
+      "lead": "Download membership payments and donations between two dates, in Excel.",
+      "from": "From",
+      "to": "To",
+      "payments": "Membership payments",
+      "donations": "Donations",
+      "note": "By payment date, both days included. The file is in English, with totals at the end."
     }
   },
   "mail": {
@@ -339,5 +416,9 @@
       "partnerships": "International partnerships",
       "study_tours": "Study tours and visits"
     }
+  },
+  "funds": {
+    "butterfly": "ICF's general fund: the Board uses it for ongoing initiatives that strengthen the worldwide camping community.",
+    "bowker": "Helps emerging camp leaders take part in ICF events."
   }
 }

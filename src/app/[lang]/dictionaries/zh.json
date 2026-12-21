@@ -177,7 +177,8 @@
     "contactsNote": "即将支持在此更换会员代表。目前请写信至 membership@icfconnect.net。",
     "yourAccess": "您的权限",
     "noActive": "无有效会员资格",
-    "affiliateSince": "Affiliate 会员起始："
+    "affiliateSince": "Affiliate 会员起始：",
+    "emailLoginHint": "此邮箱用于登录ICF网站，因此必须能够正常接收邮件。"
   },
   "news": {
     "empty": "暂无新闻。",
@@ -268,13 +269,12 @@
     },
     "collectedBy": "代收人",
     "collectedByHint": "汇总付款者姓名",
-    "amount": "金额",
+    "amount": "会费（不含捐款）",
     "currency": "币种",
     "donation": "蝴蝶基金捐款",
     "paidAt": "付款日期",
     "paymentNote": "备注（如参考号或批次）",
     "addPeriod": "登记续费 / 付款",
-    "phase2Note": "欢迎邮件、证书和发票将在该功能完成后自动发送（第 2 阶段）。目前请按现有方式发送。",
     "create": "创建会员",
     "addAnother": "可在下方继续添加；付款信息已保留。",
     "duplicatesHelp": "如果是同一会员，请打开并使用“登记续费 / 付款”，不要新建。",
@@ -295,6 +295,83 @@
       "duplicates": "可能已存在：",
       "email-taken": "该邮箱已被他人使用。",
       "last-contact": "会员至少需要一位联系人。"
+    },
+    "donationBowker": "Bill & Jenny Bowker奖学金捐款",
+    "sendPackage": "发送欢迎邮件，附会员证书、发票、标志和品牌指南",
+    "sendPackageHint": "发送给主要联系人。捐款通知发送给财务主管。在测试网站上，所有邮件都会发到测试地址。",
+    "package": {
+      "sent": "已向 {to} 发送含证书、发票、标志和指南的邮件。",
+      "noContact": "已保存，但未发送邮件：此会员没有联系人。",
+      "doNotEmail": "已保存，但未发送邮件：已标记为“不发送邮件”。证书和发票可在会员页面查看。",
+      "failed": "已保存，但邮件发送失败。请在会员页面点击“重新发送”",
+      "resend": "重新发送",
+      "resendConfirm": "使用相同的证书和发票重新发送欢迎邮件？",
+      "documents": "文件",
+      "invoice": "发票",
+      "certificate": "证书"
+    },
+    "texts": {
+      "title": "邮件文本",
+      "lead": "网站发给会员的内容，以及内部通知的接收人。",
+      "howTo": "如何编写文本",
+      "rules": [
+        "空一行即开始新段落。",
+        "将文字放在 **双星号** 之间即可加粗。",
+        "{{双花括号}} 中的词会替换为会员信息，请保持原样。",
+        "邮件以英文发送。每封邮件末尾会自动加上签名。"
+      ],
+      "messages": "邮件",
+      "subject": "主题",
+      "body": "正文",
+      "fields": "可用字段：",
+      "names": {
+        "welcome_camp": "欢迎 – 营地",
+        "welcome_association": "欢迎 – 协会",
+        "welcome_individual": "欢迎 – 个人",
+        "welcome_business": "欢迎 – 企业会员",
+        "welcome_affiliate": "欢迎 – 免费关联会员",
+        "renewal": "续费",
+        "thanks_butterfly": "感谢捐助蝴蝶基金",
+        "thanks_bowker": "感谢捐助鲍克基金",
+        "notice_donation": "通知：收到捐款",
+        "notice_business": "通知：新企业会员"
+      },
+      "when": {
+        "welcome_camp": "新的营地会员",
+        "welcome_association": "新的协会会员",
+        "welcome_individual": "新的个人会员",
+        "welcome_business": "新的企业会员",
+        "welcome_affiliate": "免费注册（新表格上线后）",
+        "renewal": "所有续费",
+        "thanks_butterfly": "插入在 {{donation_thanks}} 的位置",
+        "thanks_bowker": "插入在 {{donation_thanks}} 的位置",
+        "notice_donation": "发给财务主管，每个基金一封",
+        "notice_business": "发给财务主管及下方列出的人"
+      },
+      "settingsTitle": "签名和通知",
+      "settings": {
+        "signature": "签名",
+        "notify_donations": "捐款通知发送至",
+        "notify_business": "新企业会员通知发送至",
+        "invoice_from": "发票：“Payment received by”",
+        "invoice_signer": "发票：签署人"
+      },
+      "settingHints": {
+        "signature": "每行一项。第一行是姓名（加粗）。邮箱、网址和“WhatsApp +…”会变成链接。",
+        "notify_donations": "一个或多个邮箱，用逗号分隔。",
+        "notify_business": "一个或多个邮箱，用逗号分隔。",
+        "invoice_from": "ICF的名称、地址和税号，每行一项。",
+        "invoice_signer": "姓名和职务，每行一项。签名图片不变。"
+      }
+    },
+    "reports": {
+      "title": "报表",
+      "lead": "以Excel下载两个日期之间的会费和捐款。",
+      "from": "从",
+      "to": "到",
+      "payments": "会费",
+      "donations": "捐款",
+      "note": "按付款日期，含首尾两天。文件为英文，末尾有合计。"
     }
   },
   "mail": {
@@ -339,5 +416,9 @@
       "partnerships": "国际合作",
       "study_tours": "考察与参访"
     }
+  },
+  "funds": {
+    "butterfly": "ICF的综合基金：理事会将其用于加强全球营地社群的各项持续性项目。",
+    "bowker": "资助新兴营地领导者参加ICF活动。"
   }
 }
