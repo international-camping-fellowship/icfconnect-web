@@ -28,7 +28,7 @@ export default function ContentPageView({
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-6">
           {page.access && <AccessNotice access={page.access} locale={locale} dict={dict} />}
-          {children ?? <CmsContent path={`${section.slug}/${page.slug}`} oldUrls={page.oldUrls} locale={locale} dict={dict} />}
+          {children ?? <CmsContent path={`${section.slug}/${page.slug}`} locale={locale} dict={dict} />}
         </div>
         <aside>
           <p className="text-sm font-semibold uppercase tracking-wider text-forest-600">{dict.page.inThisSection}</p>

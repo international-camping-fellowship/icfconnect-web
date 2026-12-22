@@ -78,12 +78,13 @@ export function MemberFields({ m, listed, countries, dict }: { m: MemberValues; 
           </label>
           <TagPicker name="segments" title={dict.tags.segmentsTitle} options={SEGMENTS} labels={dict.tags.segments} selected={m.segments ?? []} />
           <TagPicker name="interests" title={dict.tags.interestsTitle} options={INTERESTS} labels={dict.tags.interests} selected={m.interests ?? []} />
-          <label className="flex items-center gap-3 md:col-span-2">
-            <input type="checkbox" name="in_directory" defaultChecked={m.in_directory ?? true} className="h-5 w-5 accent-forest-600" />
-            <span className="text-sm text-forest-800">{t.inDirectory}</span>
-          </label>
         </>
       )}
+      {/* Todas las membresías pueden salir en la Lista de miembros (solo nombre, país y fechas) */}
+      <label className="flex items-center gap-3 md:col-span-2">
+        <input type="checkbox" name="in_directory" defaultChecked={m.in_directory ?? true} className="h-5 w-5 accent-forest-600" />
+        <span className="text-sm text-forest-800">{t.inDirectory}</span>
+      </label>
     </>
   );
 }

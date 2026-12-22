@@ -2,7 +2,6 @@ import Image from "next/image";
 import PhotoMosaic from "@/components/PhotoMosaic";
 import { getGalleryPhotos } from "@/sanity/gallery";
 import Link from "next/link";
-import { sampleNews } from "@/content/sample-news";
 import NewsCard from "@/components/NewsCard";
 import { getLatestPosts } from "@/sanity/news";
 import { findSection } from "@/content/site-map";
@@ -31,7 +30,6 @@ export default async function Home() {
 
   const h = dict.home;
   const programs = findSection("programs")!;
-  const dateFmt = new Intl.DateTimeFormat(locale, { dateStyle: "long" });
 
   return (
     <>
@@ -108,7 +106,7 @@ export default async function Home() {
         </section>
       )}
 
-      {/* Campamentos miembros */}
+      {/* Lista de miembros */}
       <section className="relative isolate overflow-hidden">
         <Image src="/images/canoa.webp" alt="" fill sizes="100vw" className="-z-10 object-cover object-[50%_70%]" />
         <div className="absolute inset-0 -z-10 bg-forest-950/55" />
@@ -117,7 +115,7 @@ export default async function Home() {
             <h2 className="font-serif text-3xl text-white md:text-4xl">{h.findTitle}</h2>
             <p className="mt-2 text-lg text-white/85">{h.findBody}</p>
           </div>
-          <Link href={`/${locale}/member-camps`} className="inline-flex items-center gap-2 rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">
+          <Link href={`/${locale}/member-list`} className="inline-flex items-center gap-2 rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">
             <PinIcon /> {h.findCta}
           </Link>
         </div>
@@ -164,26 +162,11 @@ export default async function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="font-serif text-3xl text-forest-800 md:text-4xl">{h.newsTitle}</h2>
-              <p className="mt-2 text-sm text-ink/60">{h.newsNote}</p>
             </div>
             <Link href={`/${locale}/news/latest`} className="font-semibold text-forest-600 hover:text-forest-800">{h.newsAll} →</Link>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {posts.map((p) => <NewsCard key={p._id} post={p} locale={locale} />)}
-            {/* TEMPORAL: mientras no haya 3 noticias en Sanity, se completa con noticias del sitio actual. */}
-            {sampleNews.slice(0, Math.max(0, 3 - posts.length)).map((n) => (
-              <a key={n.url} href={n.url} rel="noopener" className="group overflow-hidden rounded-2xl bg-white ring-1 ring-forest-800/5 transition hover:shadow-lg">
-                <div className="relative aspect-[16/9]">
-                  <Image src={n.image} alt="" fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
-                </div>
-                <div className="p-5">
-                  <time dateTime={n.date} className="text-xs font-medium uppercase tracking-wider text-forest-600">
-                    {dateFmt.format(new Date(n.date + "T12:00:00Z"))}
-                  </time>
-                  <h3 lang="en" className="mt-2 font-serif text-lg leading-snug text-forest-800 group-hover:underline">{n.title}</h3>
-                </div>
-              </a>
-            ))}
           </div>
         </div>
       </section>

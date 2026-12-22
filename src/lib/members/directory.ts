@@ -2,11 +2,11 @@ import "server-only";
 import { adminDb } from "@/lib/supabase/admin";
 import type { MemberKind } from "./viewer";
 
-// Directorio público "Campamentos miembros": en vivo desde la base de membresías (función member_directory, migración 0006).
+// Directorio público "Member List": en vivo desde la base de membresías (función member_directory, migración 0006).
 // Solo organizaciones que aceptan salir en el directorio; solo nombre, país, si está vigente y fecha de vencimiento.
-// Las membresías individuales y los Affiliates son personas: no salen en una página pública.
+// Incluye membresías individuales (decidido por Pablo, 22/12/2026); los Affiliates no salen.
 
-export const DIRECTORY_KINDS = ["camp", "association", "business"] as const satisfies MemberKind[];
+export const DIRECTORY_KINDS = ["camp", "association", "individual", "business"] as const satisfies MemberKind[];
 export type DirectoryKind = (typeof DIRECTORY_KINDS)[number];
 export const DIRECTORY_PAGE = 50;
 

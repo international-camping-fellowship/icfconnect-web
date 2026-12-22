@@ -194,10 +194,10 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   vencidos el 30/12/2025. Se agregaron a la hoja como "vencidos" para mandarles una invitación; nunca fueron socios.
   No cuentan como vencidas en el panel (tienen su propio filtro), ni en el directorio, ni en las fotos trimestrales.
   Al registrarles un periodo dejan de ser prospectos. `importar-membresias.py` los vuelve a marcar (`mark_prospects()`).
-- **"Campamentos miembros"** (`/member-camps`, `src/lib/members/directory.ts`): en vivo desde la base. Pestañas por tipo
-  (campamentos, asociaciones, Business Affiliates), nombre, país y casilla "incluir vencidas". Solo muestra nombre, país,
-  si está vigente y la fecha de término; solo membresías que aceptan salir en el directorio. Las individuales y los
-  Affiliates no salen: son personas, y la página es pública (se buscan en el panel).
+- **"Member List" / "Lista de miembros"** (`/member-list`, `src/lib/members/directory.ts`): en vivo desde la base.
+  Pestañas por tipo (campamentos, asociaciones, individuales, Business Affiliates), nombre, país y casilla "incluir
+  vencidas". Solo muestra nombre, país, si está vigente y la fecha de término; solo membresías con la casilla "Mostrar
+  en la Lista de miembros" (todas los tipos la tienen). Los Affiliates no salen: no son una membresía (Pablo, 22/12/2026).
 
 ## Fases
 

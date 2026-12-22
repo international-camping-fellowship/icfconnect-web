@@ -88,7 +88,11 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Los ~745 registros sin fecha de inicio que vencieron el 30/12/2025 son **prospectos** (nunca fueron socios; venían de una base vieja para invitarlos): marcados con `members.prospect`, fuera de "vencidas", del directorio y de los reportes (23/12/2026)
 - [x] "Campamentos miembros" en vivo: buscar por nombre, tipo y país; vigentes o también vencidas, con su fecha de término (23/12/2026)
 - [x] "Reports" del panel se llama ahora "Payment reports" / "Reportes de pagos" (23/12/2026)
-- [ ] Enlaces al sitio viejo dentro del contenido del CMS: inventario hecho (23/12/2026; 154 se cambian solos, 79 archivos a copiar, 28 por decidir). Falta: decisiones de la ICF y una llave de escritura de Sanity para aplicarlos (`migracion.md`)
+- [x] Ningún enlace al sitio viejo (23/12/2026): en el CMS, las páginas apuntan al sitio nuevo, 68 archivos (PDF, videos) se copiaron a Sanity y se quitaron los enlaces a formularios del ICC, eventos viejos y 10 archivos que ya no existían. El aviso "se está renovando" ya no enlaza al sitio viejo
+- [x] "Member List" / "Lista de miembros" (antes "Campamentos miembros", `/member-camps` redirige): incluye membresías individuales; los Affiliates no (23/12/2026)
+- [ ] Al lanzar (etapa 7): redirigir las direcciones viejas de icfconnect.net (páginas: `oldUrls` del mapa del sitio; noticias: `oldUrl` en Sanity) a las nuevas, para enlaces de otros sitios y Google
+- [ ] Formularios propios: alta y renovación de membresía (fase 3), inscripción al ICDC, nominaciones (premios y Board). El ICC ya no se inscribe con la ICF
+- [ ] Guía de marca 2011 (sin ™) enlazada en Historia: decidir si se queda como documento histórico
 - [ ] Avisar qué correos rebotan (buzón de membership@) y listar esos miembros, del que venció más recientemente al más viejo
 - [ ] Mandar a los contactos extra las noticias de la ICF (cuando exista el boletín) y decidir si reciben copia de los recordatorios
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
