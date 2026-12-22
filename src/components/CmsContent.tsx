@@ -6,11 +6,11 @@ import { getCmsPage } from "@/sanity/pages";
 import { localize } from "@/sanity/localize";
 
 // Contenido de una página escrito en el panel (Páginas → "Dónde va" = path).
-// Si todavía no existe, muestra el aviso "se está renovando" con enlaces al sitio viejo.
-export default async function CmsContent({ path, oldUrls, locale, dict }: { path: string; oldUrls: string[]; locale: Locale; dict: Dictionary }) {
+// Si todavía no existe, muestra el aviso "se está renovando".
+export default async function CmsContent({ path, locale, dict }: { path: string; locale: Locale; dict: Dictionary }) {
   const page = await getCmsPage(path);
   const content = localize(page?.body, locale);
-  if (!content.value?.length) return <div className="max-w-3xl"><OldContentNotice dict={dict} oldUrls={oldUrls} /></div>;
+  if (!content.value?.length) return <div className="max-w-3xl"><OldContentNotice dict={dict} /></div>;
   return (
     <div className="max-w-3xl">
       {content.fallback && (
@@ -19,7 +19,7 @@ export default async function CmsContent({ path, oldUrls, locale, dict }: { path
         </p>
       )}
       <div lang={content.lang} className="text-lg text-ink/85 [&>*:first-child]:mt-0">
-        <RichText value={content.value} />
+        <RichText value={content.value} locale={locale} />
       </div>
     </div>
   );

@@ -1,9 +1,15 @@
 import Image from "next/image";
 import { PortableText, type PortableTextBlock, type PortableTextComponents } from "next-sanity";
 import { imageUrl } from "@/sanity/client";
+import { locales, type Locale } from "@/i18n/config";
+
+// Enlaces internos escritos en el panel como "/news/algo" o "/membership/join": se abren en el idioma de la página.
+const isLocalized = (href: string) => locales.some((l) => href === `/${l}` || href.startsWith(`/${l}/`));
+export const localHref = (href: string | undefined, locale: Locale) =>
+  href && href.startsWith("/") && !href.startsWith("//") && !isLocalized(href) ? `/${locale}${href === "/" ? "" : href}` : href;
 
 // Cómo se ve el contenido escrito en el panel (noticias y páginas).
-const components: PortableTextComponents = {
+const components = (locale: Locale): PortableTextComponents => ({
   types: {
     imageGrid: ({ value }) => (
       <div className="my-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -27,14 +33,14 @@ const components: PortableTextComponents = {
   },
   marks: {
     link: ({ value, children }) => (
-      <a href={value?.href} className="font-medium text-forest-600 underline hover:text-forest-800" rel="noopener">{children}</a>
+      <a href={localHref(value?.href, locale)} className="font-medium text-forest-600 underline hover:text-forest-800" rel="noopener">{children}</a>
     ),
   },
   list: {
     bullet: ({ children }) => <ul className="mt-5 list-disc space-y-1 pl-6">{children}</ul>,
     number: ({ children }) => <ol className="mt-5 list-decimal space-y-1 pl-6">{children}</ol>,
   },
-};
+});
 
 // Tres o más fotos seguidas se muestran como cuadrícula (en lugar de una debajo de otra).
 function groupImages(value: PortableTextBlock[]): PortableTextBlock[] {
@@ -53,6 +59,6 @@ function groupImages(value: PortableTextBlock[]): PortableTextBlock[] {
   return out;
 }
 
-export default function RichText({ value }: { value: PortableTextBlock[] }) {
-  return <PortableText value={groupImages(value)} components={components} />;
+export default function RichText({ value, locale }: { value: PortableTextBlock[]; locale: Locale }) {
+  return <PortableText value={groupImages(value)} components={components(locale)} />;
 }

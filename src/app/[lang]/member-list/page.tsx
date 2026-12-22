@@ -10,20 +10,20 @@ import { DIRECTORY_KINDS, DIRECTORY_PAGE, directoryCountries, searchDirectory } 
 import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return { title: findSection("member-camps")!.title[await getLocale()] };
+  return { title: findSection("member-list")!.title[await getLocale()] };
 }
 
 type Params = { q?: string; kind?: string; country?: string; expired?: string; page?: string };
 
 // Directorio de miembros, en vivo desde la base de membresías (src/lib/members/directory.ts).
 // Por omisión muestra solo las membresías vigentes; con la casilla también las vencidas y cuándo vencieron.
-export default async function MemberCampsPage({ searchParams }: PageProps<"/[lang]/member-camps">) {
+export default async function MemberCampsPage({ searchParams }: PageProps<"/[lang]/member-list">) {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
-  const section = findSection("member-camps")!;
+  const section = findSection("member-list")!;
   return (
     <>
       <PageHero
-        crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/member-camps`, label: section.title[locale] }]}
+        crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/member-list`, label: section.title[locale] }]}
         title={section.title[locale]}
         summary={section.summary[locale]}
         badges={<PageBadges page={section} dict={dict} dark />}
@@ -51,10 +51,10 @@ async function Directory({ locale, dict, searchParams }: { locale: Locale; dict:
   const href = (change: Partial<Params>) => {
     const next = { q: params.q ?? "", kind, country: params.country ?? "", expired: expired ? "1" : "", page: "", ...change };
     const qs = new URLSearchParams(Object.entries(next).filter(([, v]) => v) as [string, string][]);
-    return `/${locale}/member-camps${qs.size ? `?${qs}` : ""}`;
+    return `/${locale}/member-list${qs.size ? `?${qs}` : ""}`;
   };
   const field = "mt-1 w-full rounded-xl border border-forest-800/20 bg-white px-4 py-3";
-  const kindLabel: Record<string, string> = { "": t.allTypes, camp: dict.account.kinds.camp, association: dict.account.kinds.association, business: dict.account.kinds.business };
+  const kindLabel: Record<string, string> = { "": t.allTypes, ...dict.account.kinds };
 
   return (
     <div className="mx-auto w-full max-w-7xl px-6 py-12">

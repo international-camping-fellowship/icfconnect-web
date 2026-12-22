@@ -57,7 +57,7 @@ Se entra desde el botón **Acceso** con el correo registrado y un código de un 
 
 Marcadas en el sitio con "Se actualiza sola con la base de miembros":
 
-- **Campamentos miembros** (`/member-camps`): los campamentos miembros, por país (aparecer en el directorio es un beneficio de la membresía de campamento).
+- **Lista de miembros / Member List** (`/member-list`): campamentos, asociaciones, individuales y Business Affiliates, en vivo, vigentes o también vencidas.
 - **Red de asociaciones**: lista de asociaciones miembro.
 - **Empresas afiliadas** y **Patrocinadores Premium**: perfiles a partir de la base de membresías.
 - **Premios**: lista de premiados por año.

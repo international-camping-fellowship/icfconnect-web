@@ -108,7 +108,7 @@ export default async function NewsPage({ params }: PageProps<"/[lang]/news/[page
         )}
         {content.value && (
           <div lang={content.lang} className="max-w-3xl text-lg text-ink/85">
-            <RichText value={content.value} />
+            <RichText value={content.value} locale={locale} />
           </div>
         )}
         <Link href={`/${locale}/news/latest`} className="mt-12 inline-block font-semibold text-forest-600 hover:text-forest-800">← {dict.news.back}</Link>

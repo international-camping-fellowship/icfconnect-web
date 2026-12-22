@@ -49,7 +49,7 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
             </div>
           </>
         ) : (
-          <CmsContent path={section.slug} oldUrls={section.oldUrls} locale={locale} dict={dict} />
+          <CmsContent path={section.slug} locale={locale} dict={dict} />
         )}
       </div>
     </>

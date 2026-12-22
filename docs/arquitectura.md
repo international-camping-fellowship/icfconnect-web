@@ -59,7 +59,7 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
 - `src/app/[lang]/news/[page]/`: dentro de "Noticias" atiende tanto las páginas del mapa del sitio (latest, gallery…) como
   cada noticia de Sanity por su dirección (`/es/news/<direccion>`). Las demás secciones usan `[section]/[page]`;
   ambas comparten `src/components/ContentPageView.tsx`.
-- Páginas propias: `src/app/[lang]/member-camps/` (directorio de campamentos miembros; `/find-a-camp` redirige ahí) y `src/app/[lang]/sign-in/` (acceso).
+- Páginas propias: `src/app/[lang]/member-list/` (Lista de miembros; `/find-a-camp` y `/member-camps` redirigen ahí) y `src/app/[lang]/sign-in/` (acceso).
 - Estos textos viven en el código mientras se elige el CMS; luego el contenido editorial pasará al CMS.
 
 ## Herramientas de apoyo
@@ -151,8 +151,9 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 
 - Lo arma una función de la base (`member_directory`) que devuelve solo nombre, país, vigencia y vencimiento: la
   página pública nunca recibe correos ni contactos, aunque se use la llave secreta en el servidor.
-- Solo organizaciones (campamentos, asociaciones, Business Affiliates). Personas (individuales y Affiliates) quedan
-  fuera por privacidad.
+- Organizaciones y membresías individuales (migración 0007); los Affiliates no salen.
+- Enlaces internos en el CMS: se escriben como `/membership/join` (sin idioma) y `RichText` les pone el idioma de la
+  página. El campo de enlace del panel acepta direcciones que empiezan con `/`.
 
 ## Formularios
 

@@ -37,9 +37,9 @@ export async function saveMember(_: SaveState, form: FormData): Promise<SaveStat
   const raw = formObject(form);
   const parsed = memberFields.safeParse(raw);
   if (!parsed.success) return { status: "invalid", at: Date.now() };
-  // Las membresías individuales no salen en el directorio: no tienen descripción, etiquetas ni casilla del directorio.
+  // Las membresías individuales salen en la lista solo con nombre, país y fechas: no tienen descripción ni etiquetas.
   const data = membership.kind === "individual"
-    ? { ...parsed.data, description: membership.description, in_directory: membership.in_directory,
+    ? { ...parsed.data, description: membership.description,
         segments: membership.segments, interests: membership.interests }
     : parsed.data;
   const diff = changes(membership, data);
