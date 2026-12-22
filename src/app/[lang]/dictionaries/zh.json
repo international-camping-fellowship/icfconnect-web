@@ -122,14 +122,24 @@
   "findCamp": {
     "countryLabel": "国家",
     "allCountries": "所有国家",
-    "exampleNote": "设计预览：名录将根据会员数据库自动显示真实的ICF会员营地。",
-    "exampleCamp": "示例营地",
-    "visit": "访问网站",
     "listTitle": "没有找到你的营地？",
     "listBody": "营地会员将作为会员权益列入名录。",
     "listCta": "成为营地会员",
-    "cityNote": "按国家搜索。如果新的会员表格收集城市信息，我们可以增加按城市筛选。",
-    "disclaimer": "每个营地自行创建和更新其信息，并对其内容全权负责。列入本名录并不意味着International Camping Fellowship对该营地、其项目或信息承担任何责任。"
+    "disclaimer": "每个营地自行创建和更新其信息，并对其内容全权负责。列入本名录并不意味着International Camping Fellowship对该营地、其项目或信息承担任何责任。",
+    "typeLabel": "会员类型",
+    "allTypes": "全部",
+    "nameLabel": "名称",
+    "namePlaceholder": "营地或机构",
+    "includeExpired": "包括已过期会员",
+    "search": "搜索",
+    "results": "共 {n} 条结果",
+    "name": "名称",
+    "status": "会员状态",
+    "ends": "到期日",
+    "current": "有效会员",
+    "expired": "已过期",
+    "none": "没有结果。请尝试其他名称或国家，或包括已过期会员。",
+    "privacy": "此列表显示营地、协会和 Business Affiliates。为保护隐私，不列出个人会员和 Affiliates。"
   },
   "account": {
     "title": "我的信息",
@@ -378,7 +388,7 @@
       }
     },
     "reports": {
-      "title": "报表",
+      "title": "付款报表",
       "lead": "以Excel下载两个日期之间的会费和捐款。",
       "from": "从",
       "to": "到",
@@ -451,7 +461,10 @@
       "founded": "建立年份",
       "active": "有效",
       "inactive": "无效"
-    }
+    },
+    "prospects": "从未入会（潜在会员）",
+    "prospect": "潜在会员",
+    "prospectLong": "从未入会：来自旧数据库的邀请对象"
   },
   "mail": {
     "loginCode": {

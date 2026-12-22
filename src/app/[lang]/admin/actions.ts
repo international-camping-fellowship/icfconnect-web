@@ -83,6 +83,7 @@ async function createPeriod(memberId: string, kind: string, p: Period, source: "
     duration_years: p.duration_years, source, payment_id: paymentId,
   }).select("id").single();
   if (error) throw new Error(error.message);
+  await db.from("members").update({ prospect: false }).eq("id", memberId).eq("prospect", true); // ya es socio
   return data.id;
 }
 

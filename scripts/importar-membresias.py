@@ -251,6 +251,7 @@ def main():
     if saved_roles:
         print(f"  roles conservados: {len(saved_roles)}")
     # Las fotos trimestrales usan los identificadores de los miembros: se rehacen con los datos recién cargados.
+    sql("select mark_prospects()")  # los que nunca fueron socios (ver migración 0006)
     sql("select backfill_membership_snapshots()")
     sql("insert into audit_log (actor_label, action, details) values ('importación', 'import', "
         f"'{json.dumps({'archivo': os.path.basename(sys.argv[1]), 'personas': len(people), 'membresias': len(members), 'periodos': len(periods)})}')")

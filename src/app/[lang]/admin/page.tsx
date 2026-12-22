@@ -96,6 +96,7 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
             <option value="expired">{t.expiredOnly}</option>
             <option value="expiring">{t.expiring30}</option>
             <option value="expiring90">{t.expiring90}</option>
+            <option value="prospect">{t.prospects}</option>
           </select>
         </label>
         <label>
@@ -152,7 +153,8 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
                     <td className="p-3">{kinds[m.kind]}</td>
                     <td className="p-3">{countryName(m.country, locale)}</td>
                     <td className="p-3">
-                      <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${m.active ? "bg-leaf-200" : "bg-sun-300"} text-forest-900`}>{fmt(m.expiry_date, locale)}</span>
+                      {m.prospect ? <span className="rounded-full bg-sand-100 px-2 py-0.5 text-xs text-ink/70">{t.prospect}</span>
+                        : <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${m.active ? "bg-leaf-200" : "bg-sun-300"} text-forest-900`}>{fmt(m.expiry_date, locale)}</span>}
                     </td>
                     <td className="p-3">{primary ? `${primary.people.full_name ?? ""} ${primary.people.email}` : "—"}</td>
                   </tr>
