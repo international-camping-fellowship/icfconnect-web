@@ -122,14 +122,24 @@
   "findCamp": {
     "countryLabel": "Country",
     "allCountries": "All countries",
-    "exampleNote": "Design preview: the directory will list real ICF member camps automatically from our membership database.",
-    "exampleCamp": "Example camp",
-    "visit": "Visit website",
     "listTitle": "Is your camp missing?",
     "listBody": "Camp members are listed in the directory as part of their membership.",
     "listCta": "Become a camp member",
-    "cityNote": "Search is by country. If the new membership form collects the city, we can add a city filter.",
-    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information."
+    "disclaimer": "Each camp creates and updates its own listing and is solely responsible for its information. Appearing in this directory does not make the International Camping Fellowship responsible for the camp, its programs or its information.",
+    "typeLabel": "Membership type",
+    "allTypes": "All",
+    "nameLabel": "Name",
+    "namePlaceholder": "Camp or organization",
+    "includeExpired": "Include expired memberships",
+    "search": "Search",
+    "results": "{n} results",
+    "name": "Name",
+    "status": "Membership",
+    "ends": "Membership ends / ended",
+    "current": "Current member",
+    "expired": "Expired",
+    "none": "No results. Try another name or country, or include expired memberships.",
+    "privacy": "This list shows camps, associations and Business Affiliates. Individual members and Affiliates are not listed, to protect their privacy."
   },
   "account": {
     "title": "My information",
@@ -378,7 +388,7 @@
       }
     },
     "reports": {
-      "title": "Reports",
+      "title": "Payment reports",
       "lead": "Download membership payments and donations between two dates, in Excel.",
       "from": "From",
       "to": "To",
@@ -451,7 +461,10 @@
       "founded": "Founded",
       "active": "Active",
       "inactive": "Not active"
-    }
+    },
+    "prospects": "Never members (prospects)",
+    "prospect": "Prospect",
+    "prospectLong": "Never a member: invited from an older database"
   },
   "mail": {
     "loginCode": {

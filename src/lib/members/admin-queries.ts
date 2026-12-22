@@ -40,7 +40,7 @@ export type SearchParams = { q?: string; kind?: string; status?: string; country
 
 export type MemberRow = {
   id: string; kind: MemberKind; name: string; country: string | null; expiry_date: string | null; active: boolean | null;
-  do_not_email: boolean;
+  do_not_email: boolean; prospect: boolean;
   member_contacts: { is_primary: boolean; people: { email: string; full_name: string | null } }[];
 };
 export type PersonRow = {
@@ -67,11 +67,12 @@ export async function searchMembers(params: SearchParams) {
     memberIds = people.flatMap((p) => p.member_contacts.map((c) => c.member_id));
   }
   let query = db.from("member_status")
-    .select("id,kind,name,country,expiry_date,active,do_not_email, member_contacts(is_primary, people(email,full_name))", { count: "exact" });
+    .select("id,kind,name,country,expiry_date,active,do_not_email,prospect, member_contacts(is_primary, people(email,full_name))", { count: "exact" });
   if (q) query = query.or(`name.ilike.*${q}*${memberIds.length ? `,id.in.(${memberIds.slice(0, 200).join(",")})` : ""}`);
   if (params.kind && (KINDS as string[]).includes(params.kind)) query = query.eq("kind", params.kind);
   if (params.status === "active") query = query.eq("active", true);
-  if (params.status === "expired") query = query.eq("active", false);
+  if (params.status === "expired") query = query.eq("active", false).eq("prospect", false);
+  if (params.status === "prospect") query = query.eq("prospect", true);
   if (params.country && /^[A-Z]{2}$/.test(params.country)) query = query.eq("country", params.country);
   if (params.status === "expiring" || params.status === "expiring90") {
     // Vigentes que vencen en los próximos 30 (o 90) días, la más próxima primero.

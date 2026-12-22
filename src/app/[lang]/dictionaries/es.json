@@ -122,14 +122,24 @@
   "findCamp": {
     "countryLabel": "País",
     "allCountries": "Todos los países",
-    "exampleNote": "Vista previa del diseño: el directorio mostrará automáticamente los campamentos miembros reales a partir de nuestra base de membresías.",
-    "exampleCamp": "Campamento de ejemplo",
-    "visit": "Visitar sitio web",
     "listTitle": "¿No aparece tu campamento?",
     "listBody": "Los campamentos miembros aparecen en el directorio como parte de su membresía.",
     "listCta": "Hazte campamento miembro",
-    "cityNote": "La búsqueda es por país. Si el nuevo formulario de membresía pide la ciudad, podremos agregar un filtro por ciudad.",
-    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información."
+    "disclaimer": "Cada campamento crea y actualiza su propia ficha y es el único responsable de su información. Aparecer en este directorio no hace a la International Camping Fellowship responsable del campamento, de sus programas ni de su información.",
+    "typeLabel": "Tipo de membresía",
+    "allTypes": "Todos",
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Campamento u organización",
+    "includeExpired": "Incluir membresías vencidas",
+    "search": "Buscar",
+    "results": "{n} resultados",
+    "name": "Nombre",
+    "status": "Membresía",
+    "ends": "Termina / terminó",
+    "current": "Miembro vigente",
+    "expired": "Vencida",
+    "none": "Sin resultados. Prueba otro nombre o país, o incluye las membresías vencidas.",
+    "privacy": "Esta lista muestra campamentos, asociaciones y Business Affiliates. Los miembros individuales y los Affiliates no aparecen, para proteger su privacidad."
   },
   "account": {
     "title": "Mi información",
@@ -378,7 +388,7 @@
       }
     },
     "reports": {
-      "title": "Reportes",
+      "title": "Reportes de pagos",
       "lead": "Descarga en Excel los pagos de membresía y las donaciones entre dos fechas.",
       "from": "Desde",
       "to": "Hasta",
@@ -451,7 +461,10 @@
       "founded": "Fundado",
       "active": "Vigente",
       "inactive": "No vigente"
-    }
+    },
+    "prospects": "Nunca fueron socios (prospectos)",
+    "prospect": "Prospecto",
+    "prospectLong": "Nunca fue socio: se le invitó desde una base más vieja"
   },
   "mail": {
     "loginCode": {

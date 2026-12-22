@@ -147,6 +147,13 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - **Gráficas en HTML/CSS** (sin librería): barras con su número escrito al lado; "ahora" en verde `forest-600` (validado
   para contraste y daltonismo) y "antes" en gris de contexto; trimestres aproximados con rayado.
 
+### Directorio público de miembros (23/12/2026)
+
+- Lo arma una función de la base (`member_directory`) que devuelve solo nombre, país, vigencia y vencimiento: la
+  página pública nunca recibe correos ni contactos, aunque se use la llave secreta en el servidor.
+- Solo organizaciones (campamentos, asociaciones, Business Affiliates). Personas (individuales y Affiliates) quedan
+  fuera por privacidad.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

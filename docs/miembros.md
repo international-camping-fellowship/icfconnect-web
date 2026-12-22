@@ -188,6 +188,17 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 - **Aniversarios en vivo** (`/admin/milestones?year=`): 5, 10, 15, 20, 25, 30 años de fundación y luego cada 10.
 - **Panel:** filtro por país y "vencen en 90 días".
 
+## Prospectos y directorio público (23/12/2026)
+
+- **Prospectos** (`members.prospect`, migración 0006): ~745 registros de una base más vieja, sin fecha de inicio y todos
+  vencidos el 30/12/2025. Se agregaron a la hoja como "vencidos" para mandarles una invitación; nunca fueron socios.
+  No cuentan como vencidas en el panel (tienen su propio filtro), ni en el directorio, ni en las fotos trimestrales.
+  Al registrarles un periodo dejan de ser prospectos. `importar-membresias.py` los vuelve a marcar (`mark_prospects()`).
+- **"Campamentos miembros"** (`/member-camps`, `src/lib/members/directory.ts`): en vivo desde la base. Pestañas por tipo
+  (campamentos, asociaciones, Business Affiliates), nombre, país y casilla "incluir vencidas". Solo muestra nombre, país,
+  si está vigente y la fecha de término; solo membresías que aceptan salir en el directorio. Las individuales y los
+  Affiliates no salen: son personas, y la página es pública (se buscan en el panel).
+
 ## Fases
 
 1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.

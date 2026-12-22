@@ -71,7 +71,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
       <PageHero
         crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/admin`, label: t.title }, { href: `/${locale}/admin/member?id=${m.id}`, label: m.name }]}
         title={m.name}
-        summary={`${a.kinds[m.kind]} · ${m.active ? `${a.activeUntil} ${fmt(m.expiry_date, locale)}` : `${a.expiredOn} ${fmt(m.expiry_date, locale)}`}`}
+        summary={`${a.kinds[m.kind]} · ${m.prospect ? t.prospectLong : m.active ? `${a.activeUntil} ${fmt(m.expiry_date, locale)}` : `${a.expiredOn} ${fmt(m.expiry_date, locale)}`}`}
       />
       <div className="mx-auto grid w-full max-w-7xl gap-6 px-6 py-12 lg:grid-cols-2">
         <Box title={t.details}>

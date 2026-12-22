@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 22 de diciembre de 2026.
+Última actualización: 23 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -85,7 +85,11 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Contactos extra: el titular agrega hasta 3 que reciben noticias; solo el titular entra a la zona de miembros (22/12/2026)
 - [x] Foto trimestral automática de la membresía y "Reporte para el Board" (`/admin/board`) comparando trimestres (22/12/2026)
 - [x] Aniversarios en vivo (`/admin/milestones`) y filtro por país y "vencen en 90 días" en el panel (22/12/2026)
-- [ ] ICF: ¿qué son los 742 campamentos sin fecha de inicio que vencieron todos el 30/12/2025 en la hoja? (afecta los trimestres reconstruidos)
+- [x] Los ~745 registros sin fecha de inicio que vencieron el 30/12/2025 son **prospectos** (nunca fueron socios; venían de una base vieja para invitarlos): marcados con `members.prospect`, fuera de "vencidas", del directorio y de los reportes (23/12/2026)
+- [x] "Campamentos miembros" en vivo: buscar por nombre, tipo y país; vigentes o también vencidas, con su fecha de término (23/12/2026)
+- [x] "Reports" del panel se llama ahora "Payment reports" / "Reportes de pagos" (23/12/2026)
+- [ ] Enlaces al sitio viejo dentro del contenido del CMS: inventario hecho (23/12/2026; 154 se cambian solos, 79 archivos a copiar, 28 por decidir). Falta: decisiones de la ICF y una llave de escritura de Sanity para aplicarlos (`migracion.md`)
+- [ ] Avisar qué correos rebotan (buzón de membership@) y listar esos miembros, del que venció más recientemente al más viejo
 - [ ] Mandar a los contactos extra las noticias de la ICF (cuando exista el boletín) y decidir si reciben copia de los recordatorios
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
