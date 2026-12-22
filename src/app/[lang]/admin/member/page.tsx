@@ -8,7 +8,7 @@ import { countryName } from "@/lib/countries";
 import { memberDetail } from "@/lib/members/admin-queries";
 import { canEditMembers } from "@/lib/members/viewer";
 import { countryOptions } from "@/lib/countries";
-import { AddContactForm, AddPeriodForm, AdminMemberForm, ContactEditor, ResendPackage } from "../AdminForms";
+import { AddContactForm, AddPeriodForm, AdminMemberForm, ContactEditor, DeleteMember, ResendPackage } from "../AdminForms";
 import { getDictionary, getLocale, type Dictionary } from "../../dictionaries";
 import { staffOnly } from "../guard";
 
@@ -90,7 +90,8 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
               {m.member_contacts.map(({ is_primary, people: p }) => (
                 <ContactEditor key={p.id} memberId={m.id} c={{ ...p, is_primary }} canRemove={m.member_contacts.length > 1} countries={countries} dict={dict} />
               ))}
-              <AddContactForm memberId={m.id} dict={dict} />
+              <p className="text-xs text-ink/60">{t.extraContactsHint}</p>
+              <AddContactForm memberId={m.id} full={m.member_contacts.length >= 4} dict={dict} />
             </div>
           ) : (
           <ul className="space-y-3">
@@ -162,6 +163,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
             )}
           </Box>
         </div>
+        {editable && <div className="lg:col-span-2"><DeleteMember memberId={m.id} name={m.name} locale={locale} dict={dict} /></div>}
         <p className="lg:col-span-2"><Link href={`/${locale}/admin`} className="text-forest-600 underline">← {t.title}</Link></p>
       </div>
     </>

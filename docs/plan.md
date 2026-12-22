@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 21 de diciembre de 2026.
+Última actualización: 22 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -66,7 +66,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Revisar la hoja de membresías (copia) y sus Apps Script; diseño para reemplazarlos (`miembros.md`)
 - [x] Logos con ™ y guía de marca 2026 (quién puede usar el logo y con qué frases; ver `diseno.md`)
 - [x] Board: primeros cambios a la guía (Member Emeritus y Premium Supporters, "Our brand identity", "Usage by membership type", excepción con confirmación por escrito)
-- [ ] **Board:** aprobación final de la guía de marca 2026 (la fecha de aprobación va en su última página nueva)
+- [x] **Board:** aprobación final de la guía de marca 2026 (avisado por Pablo el 22/12/2026)
+- [ ] Confirmar que la guía que se manda por correo es la versión final aprobada (con la fecha de aprobación en su última página); si cambió, volver a subirla
 - [x] Fase 1: tablas (migraciones 0001 y 0002 aplicadas), carga de la copia de prueba, acceso con correo + código, "Mi información", panel de consulta (19/12/2026)
 - [x] Rol del panel: `membership` para membership@icfconnect.net (19/12/2026; ver `miembros.md`)
 - [x] Panel: agregar miembros (pagos por transferencia o que junta otra persona), renovar, editar, contactos, "vencen pronto" (19/12/2026)
@@ -78,7 +79,14 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] ICF: revisar los textos de los correos y la explicación de cada fondo (la "i" del formulario)
 - [ ] Probar en el staging un alta real del panel (todo llega a la dirección de prueba)
 - [ ] Formulario público (fase 3): poner la "i" de los fondos y el aviso de que el correo sirve para entrar
-- [ ] Cuando el Board apruebe la guía 2026: cambiar en la carpeta LOGOS de Drive (la que usa hoy el Apps Script) los logos de 2011 sin ™ por los nuevos
+- [ ] Guía aprobada: cambiar en la carpeta LOGOS de Drive (la que usa hoy el Apps Script) los logos de 2011 sin ™ por los nuevos (lo hace la ICF; Claude no ve esa unidad compartida)
+- [x] Aviso a membership@ en cada alta o renovación del panel, aunque no se mande el paquete (22/12/2026)
+- [x] Borrar membresías desde el panel (pruebas y duplicados), con copia en la bitácora (22/12/2026)
+- [x] Contactos extra: el titular agrega hasta 3 que reciben noticias; solo el titular entra a la zona de miembros (22/12/2026)
+- [x] Foto trimestral automática de la membresía y "Reporte para el Board" (`/admin/board`) comparando trimestres (22/12/2026)
+- [x] Aniversarios en vivo (`/admin/milestones`) y filtro por país y "vencen en 90 días" en el panel (22/12/2026)
+- [ ] ICF: ¿qué son los 742 campamentos sin fecha de inicio que vencieron todos el 30/12/2025 en la hoja? (afecta los trimestres reconstruidos)
+- [ ] Mandar a los contactos extra las noticias de la ICF (cuando exista el boletín) y decidir si reciben copia de los recordatorios
 - [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni

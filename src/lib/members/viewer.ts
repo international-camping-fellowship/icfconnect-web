@@ -39,16 +39,19 @@ export type MyMembership = {
   expiry_date: string | null;
   active: boolean | null;
   is_primary: boolean;
-  contacts: { full_name: string | null; email: string; is_primary: boolean }[];
+  contacts: { id: string; full_name: string | null; email: string; is_primary: boolean }[];
 };
 
 export type Viewer = {
   email: string;
   person: Person;
+  /** Membresías donde es el contacto principal (titular): solo el titular entra a la zona de miembros. */
   memberships: MyMembership[];
+  /** Membresías donde es contacto extra: recibe noticias de la ICF, sin acceso ni edición. */
+  contactOf: { id: string; name: string; active: boolean | null }[];
   roles: Role[];
   groups: {
-    /** Miembro vigente: affiliate o contacto de una membresía vigente. */
+    /** Miembro vigente: affiliate o contacto principal (titular) de una membresía vigente. */
     member: boolean;
     memberKinds: (MemberKind | "affiliate")[];
     icdcAlumni: boolean;
@@ -85,7 +88,7 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
   const db = adminDb();
   const [contacts, roles, reps, alumni] = await Promise.all([
     db.from("member_contacts")
-      .select("is_primary, member_status(id,kind,name,country,city,website,founding_year,phone,description,in_directory,segments,interests,start_date,expiry_date,active, member_contacts(is_primary, people(full_name,email)))")
+      .select("is_primary, member_status(id,kind,name,country,city,website,founding_year,phone,description,in_directory,segments,interests,start_date,expiry_date,active, member_contacts(is_primary, people(id,full_name,email)))")
       .eq("person_id", person.id),
     db.from("roles").select("role").eq("person_id", person.id),
     db.from("association_reps").select("member_id").eq("person_id", person.id),
@@ -94,10 +97,12 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
   for (const r of [contacts, roles, reps, alumni]) if (r.error) throw new Error(r.error.message);
 
   type Row = { is_primary: boolean; member_status: Omit<MyMembership, "is_primary" | "contacts"> & {
-    member_contacts: { is_primary: boolean; people: { full_name: string | null; email: string } }[];
+    member_contacts: { is_primary: boolean; people: { id: string; full_name: string | null; email: string } }[];
   } };
-  const memberships: MyMembership[] = ((contacts.data ?? []) as unknown as Row[])
-    .filter((r) => r.member_status)
+  const rows = ((contacts.data ?? []) as unknown as Row[]).filter((r) => r.member_status);
+  const contactOf = rows.filter((r) => !r.is_primary)
+    .map(({ member_status: m }) => ({ id: m.id, name: m.name, active: m.active }));
+  const memberships: MyMembership[] = rows.filter((r) => r.is_primary)
     .map(({ is_primary, member_status: { member_contacts, ...m } }) => ({
       ...m,
       is_primary,
@@ -113,6 +118,7 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
     email,
     person,
     memberships,
+    contactOf,
     roles: (roles.data ?? []).map((r) => r.role as Role),
     groups: {
       member: memberKinds.length > 0,

@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import type { Locale } from "@/i18n/config";
 import { countryName } from "@/lib/countries";
-import { KINDS, PAGE_SIZE, searchMembers, summary, type SearchParams } from "@/lib/members/admin-queries";
+import { KINDS, PAGE_SIZE, memberCountries, searchMembers, summary, type SearchParams } from "@/lib/members/admin-queries";
 import { canEditMembers } from "@/lib/members/viewer";
 import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 import { staffOnly } from "./guard";
@@ -36,15 +36,21 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
   const t = dict.admin;
   const kinds = dict.account.kinds;
   const params = await searchParams;
-  const [s, found] = await Promise.all([summary(), searchMembers(params)]);
+  const [s, found, countryCodes] = await Promise.all([summary(), searchMembers(params), memberCountries()]);
+  const countries = countryCodes.map((c) => ({ code: c, name: countryName(c, locale) })).sort((a, b) => a.name.localeCompare(b.name, locale));
   const pages = Math.ceil(found.total / PAGE_SIZE);
   const link = (page: number) =>
-    `/${locale}/admin?${new URLSearchParams({ ...params, page: String(page) } as Record<string, string>)}`;
+    `/${locale}/admin?${new URLSearchParams({ ...params, deleted: "", page: String(page) } as Record<string, string>)}`;
   const field = "rounded-xl border border-forest-800/20 bg-white px-4 py-2";
 
   return (
     <div className="mx-auto w-full max-w-7xl px-6 py-12">
+      {params.deleted && (
+        <p role="status" className="mb-6 rounded-xl bg-mint-200 px-4 py-3 text-sm text-forest-900">{t.remove.done.replace("{name}", params.deleted)}</p>
+      )}
       <div className="mb-6 flex flex-wrap items-center justify-end gap-3">
+        <Link href={`/${locale}/admin/board`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.board.title}</Link>
+        <Link href={`/${locale}/admin/milestones`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.milestones.title}</Link>
         <Link href={`/${locale}/admin/reports`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.reports.title}</Link>
         {canEditMembers(access.viewer) && (
           <>
@@ -89,6 +95,14 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
             <option value="active">{t.activeOnly}</option>
             <option value="expired">{t.expiredOnly}</option>
             <option value="expiring">{t.expiring30}</option>
+            <option value="expiring90">{t.expiring90}</option>
+          </select>
+        </label>
+        <label>
+          <span className="text-sm font-medium text-forest-800">{dict.account.country}</span>
+          <select name="country" defaultValue={params.country ?? ""} className={`${field} mt-1 block max-w-56`}>
+            <option value="">{t.all}</option>
+            {countries.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
           </select>
         </label>
         <button className="rounded-full bg-forest-800 px-6 py-2.5 font-semibold text-white hover:bg-forest-700">{t.searchButton}</button>

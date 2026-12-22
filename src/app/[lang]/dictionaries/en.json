@@ -160,7 +160,8 @@
       "saved": "Saved",
       "invalid": "Please check the fields (website like www.example.org, year between 1800 and today).",
       "denied": "Your session has expired. Please sign in again.",
-      "error": "We couldn't save. Please try again."
+      "error": "We couldn't save. Please try again.",
+      "too-many": "You already have the maximum number of extra contacts."
     },
     "kinds": {
       "camp": "Camp",
@@ -178,7 +179,14 @@
     "yourAccess": "Your access",
     "noActive": "No active membership",
     "affiliateSince": "Affiliate since",
-    "emailLoginHint": "This email is used to sign in to the ICF website, so it must be able to receive messages."
+    "emailLoginHint": "This email is used to sign in to the ICF website, so it must be able to receive messages.",
+    "extraContacts": "Extra contacts",
+    "extraContactsLead": "Up to {max} more people who will receive ICF news. Only you, as the main contact, can sign in to the members' area and see its files.",
+    "addExtra": "Add contact",
+    "removeExtra": "Remove",
+    "removeExtraConfirm": "Remove this contact? They will stop receiving ICF news for this membership.",
+    "extraOf": "You are an extra contact of:",
+    "extraOfNote": "You will receive ICF news. The main contact manages the membership and is the only one with access to the members' area."
   },
   "news": {
     "empty": "No news has been published yet.",
@@ -294,11 +302,12 @@
       "created": "Membership created",
       "duplicates": "This might already exist:",
       "email-taken": "Another person already uses that email.",
-      "last-contact": "A membership needs at least one contact."
+      "last-contact": "A membership needs at least one contact.",
+      "too-many": "This membership already has the maximum number of contacts."
     },
     "donationBowker": "Bill & Jenny Bowker Scholarship Fund donation",
     "sendPackage": "Send the welcome email with certificate, invoice, logos and brand guide",
-    "sendPackageHint": "It goes to the main contact. Donation notices go to the treasurer. On the test site, every email goes to the test address.",
+    "sendPackageHint": "It goes to the main contact. Membership is always notified; donation notices go to the treasurer. On the test site, every email goes to the test address.",
     "package": {
       "sent": "Email with certificate, invoice, logos and guide sent to {to}.",
       "noContact": "Saved, but no email was sent: this membership has no contact.",
@@ -334,7 +343,8 @@
         "thanks_butterfly": "Thanks for a Butterfly Fund donation",
         "thanks_bowker": "Thanks for a Bowker Fund donation",
         "notice_donation": "Notice: donation received",
-        "notice_business": "Notice: new Business Affiliate"
+        "notice_business": "Notice: new Business Affiliate",
+        "notice_membership": "Notice: new membership or renewal"
       },
       "when": {
         "welcome_camp": "new Camp membership",
@@ -346,7 +356,8 @@
         "thanks_butterfly": "added where {{donation_thanks}} is",
         "thanks_bowker": "added where {{donation_thanks}} is",
         "notice_donation": "to the treasurer, one per fund",
-        "notice_business": "to the treasurer and the people listed below"
+        "notice_business": "to the treasurer and the people listed below",
+        "notice_membership": "to membership, every time one is registered"
       },
       "settingsTitle": "Signature and notices",
       "settings": {
@@ -354,14 +365,16 @@
         "notify_donations": "Donation notices go to",
         "notify_business": "New Business Affiliate notices go to",
         "invoice_from": "Invoice: “Payment received by”",
-        "invoice_signer": "Invoice: signed by"
+        "invoice_signer": "Invoice: signed by",
+        "notify_membership": "New memberships and renewals are notified to"
       },
       "settingHints": {
         "signature": "One item per line. The first line is the name (in bold). Emails, web addresses and “WhatsApp +…” become links.",
         "notify_donations": "One or more emails, separated by commas.",
         "notify_business": "One or more emails, separated by commas.",
         "invoice_from": "ICF's name, address and tax number, one per line.",
-        "invoice_signer": "Name and role, one per line. The signature image stays the same."
+        "invoice_signer": "Name and role, one per line. The signature image stays the same.",
+        "notify_membership": "One or more emails, separated by commas."
       }
     },
     "reports": {
@@ -372,6 +385,72 @@
       "payments": "Membership payments",
       "donations": "Donations",
       "note": "By payment date, both days included. The file is in English, with totals at the end."
+    },
+    "contactsFull": "This membership already has a main contact and 3 extra contacts (the maximum).",
+    "extraContactsHint": "Only the main contact signs in to the members' area. Extra contacts (up to 3) only receive ICF news.",
+    "expiring90": "Expiring in 90 days",
+    "remove": {
+      "title": "Delete this membership",
+      "explain": "Use this only for tests or duplicates. It deletes the membership, its periods, payments, certificates, invoices and emails sent. Contacts who have no other membership, role or Affiliate status are deleted too. A full copy stays in the log. Invoice numbers are never reused. This cannot be undone.",
+      "typeName": "To confirm, type the name: {name}",
+      "button": "Delete permanently",
+      "wrongName": "The name does not match.",
+      "error": "It could not be deleted. Please try again.",
+      "done": "“{name}” was deleted."
+    },
+    "board": {
+      "title": "Board report",
+      "lead": "Membership now, or at the end of a quarter, compared with another quarter. Live: nothing to export.",
+      "compare": "Show",
+      "against": "Compared with",
+      "show": "Compare",
+      "print": "Print or save as PDF",
+      "now": "Now",
+      "vs": "compared with",
+      "quarterOf": "Q{q} {year}",
+      "quarterShort": "Q{q}",
+      "approximate": "Quarters marked with * were rebuilt from the old spreadsheet, which only keeps each member's latest period. Treat them as approximate. From now on a snapshot is saved automatically on the first day of every quarter.",
+      "same": "no change",
+      "before": "before",
+      "change": "Change",
+      "activeMembers": "Active memberships",
+      "countries": "Countries",
+      "joined": "New or returning",
+      "joinedHint": "{n} of them had been members before",
+      "left": "Did not renew",
+      "leftHint": "Active before, expired now",
+      "renewed": "Renewed",
+      "renewedHint": "Active in both, with a later expiry date",
+      "due90": "Due to renew (90 days)",
+      "due30": "{n} within 30 days",
+      "newAffiliates": "New Affiliates",
+      "newAffiliatesHint": "Free sign-ups in the period",
+      "byType": "Active memberships by type",
+      "topCountries": "Main countries of each membership type",
+      "history": "How membership has changed",
+      "historyHint": "Active memberships (without Affiliates) at the end of each saved quarter.",
+      "historyApprox": "Striped: rebuilt from the old spreadsheet (approximate)",
+      "money": "Payments registered between the two dates",
+      "noMoney": "No payments registered in this period.",
+      "moneyNote": "Only payments registered on the new website. Payments still recorded in the Google Sheet are not included.",
+      "currency": "Currency",
+      "fees": "Membership fees",
+      "payments": "Payments",
+      "returning": "Returning",
+      "isNew": "New",
+      "noSnapshots": "There are no saved quarters yet.",
+      "footnote": "Counts are memberships (camps, associations, Business Affiliates and individuals). Affiliates are free and are counted apart. Deleted memberships are not counted."
+    },
+    "milestones": {
+      "title": "Anniversaries",
+      "lead": "Camps, associations and Business Affiliates celebrating years since they were founded, live.",
+      "rules": "Same rules as today: 5, 10, 15, 20, 25 and 30 years, then every 10. Active or not, as long as they have a founding year.",
+      "count": "{n} anniversaries · {active} active",
+      "none": "No anniversaries this year.",
+      "years": "{n} years",
+      "founded": "Founded",
+      "active": "Active",
+      "inactive": "Not active"
     }
   },
   "mail": {

@@ -160,7 +160,8 @@
       "saved": "Guardado",
       "invalid": "Revisa los campos (sitio web como www.ejemplo.org, año entre 1800 y hoy).",
       "denied": "Tu sesión terminó. Vuelve a entrar.",
-      "error": "No se pudo guardar. Vuelve a intentar."
+      "error": "No se pudo guardar. Vuelve a intentar.",
+      "too-many": "Ya tienes el máximo de contactos extra."
     },
     "kinds": {
       "camp": "Campamento",
@@ -178,7 +179,14 @@
     "yourAccess": "Tu acceso",
     "noActive": "Sin membresía vigente",
     "affiliateSince": "Affiliate desde",
-    "emailLoginHint": "Con este correo se entra al sitio de la ICF, así que debe poder recibir mensajes."
+    "emailLoginHint": "Con este correo se entra al sitio de la ICF, así que debe poder recibir mensajes.",
+    "extraContacts": "Contactos extra",
+    "extraContactsLead": "Hasta {max} personas más que recibirán las noticias de la ICF. Solo tú, como contacto principal, puedes entrar a la zona de miembros y ver sus archivos.",
+    "addExtra": "Agregar contacto",
+    "removeExtra": "Quitar",
+    "removeExtraConfirm": "¿Quitar este contacto? Dejará de recibir las noticias de la ICF por esta membresía.",
+    "extraOf": "Eres contacto extra de:",
+    "extraOfNote": "Recibirás las noticias de la ICF. El contacto principal administra la membresía y es el único con acceso a la zona de miembros."
   },
   "news": {
     "empty": "Todavía no se han publicado noticias.",
@@ -294,11 +302,12 @@
       "created": "Membresía creada",
       "duplicates": "Esta podría ya existir:",
       "email-taken": "Otra persona ya usa ese correo.",
-      "last-contact": "Una membresía necesita al menos un contacto."
+      "last-contact": "Una membresía necesita al menos un contacto.",
+      "too-many": "Esta membresía ya tiene el máximo de contactos."
     },
     "donationBowker": "Donación al Bill & Jenny Bowker Scholarship Fund",
     "sendPackage": "Mandar el correo de bienvenida con certificado, factura, logos y guía de marca",
-    "sendPackageHint": "Va al contacto principal. Los avisos de donación van al tesorero. En el sitio de prueba, todo correo va a la dirección de prueba.",
+    "sendPackageHint": "Va al contacto principal. Siempre se avisa a membership; los avisos de donación van al tesorero. En el sitio de prueba, todo correo va a la dirección de prueba.",
     "package": {
       "sent": "Correo con certificado, factura, logos y guía enviado a {to}.",
       "noContact": "Guardado, pero no se mandó correo: esta membresía no tiene contacto.",
@@ -334,7 +343,8 @@
         "thanks_butterfly": "Agradecimiento por donar al Butterfly Fund",
         "thanks_bowker": "Agradecimiento por donar al fondo Bowker",
         "notice_donation": "Aviso: donación recibida",
-        "notice_business": "Aviso: nuevo Business Affiliate"
+        "notice_business": "Aviso: nuevo Business Affiliate",
+        "notice_membership": "Aviso: membresía nueva o renovación"
       },
       "when": {
         "welcome_camp": "membresía nueva de campamento",
@@ -346,7 +356,8 @@
         "thanks_butterfly": "se agrega donde está {{donation_thanks}}",
         "thanks_bowker": "se agrega donde está {{donation_thanks}}",
         "notice_donation": "al tesorero, uno por fondo",
-        "notice_business": "al tesorero y a quienes estén abajo"
+        "notice_business": "al tesorero y a quienes estén abajo",
+        "notice_membership": "a membership, cada vez que se registra una"
       },
       "settingsTitle": "Firma y avisos",
       "settings": {
@@ -354,14 +365,16 @@
         "notify_donations": "Los avisos de donación van a",
         "notify_business": "Los avisos de Business Affiliate nuevo van a",
         "invoice_from": "Factura: “Payment received by”",
-        "invoice_signer": "Factura: firmada por"
+        "invoice_signer": "Factura: firmada por",
+        "notify_membership": "Los avisos de altas y renovaciones van a"
       },
       "settingHints": {
         "signature": "Un dato por línea. La primera es el nombre (en negritas). Los correos, las páginas web y “WhatsApp +…” se vuelven enlaces.",
         "notify_donations": "Uno o más correos, separados por comas.",
         "notify_business": "Uno o más correos, separados por comas.",
         "invoice_from": "Nombre, dirección y número fiscal de la ICF, uno por línea.",
-        "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia."
+        "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia.",
+        "notify_membership": "Uno o más correos, separados por comas."
       }
     },
     "reports": {
@@ -372,6 +385,72 @@
       "payments": "Pagos de membresía",
       "donations": "Donaciones",
       "note": "Por fecha de pago, incluidos los dos días. El archivo va en inglés, con totales al final."
+    },
+    "contactsFull": "Esta membresía ya tiene contacto principal y 3 contactos extra (el máximo).",
+    "extraContactsHint": "Solo el contacto principal entra a la zona de miembros. Los contactos extra (hasta 3) solo reciben noticias de la ICF.",
+    "expiring90": "Vencen en 90 días",
+    "remove": {
+      "title": "Borrar esta membresía",
+      "explain": "Úsalo solo para pruebas o duplicados. Borra la membresía, sus periodos, pagos, certificados, facturas y correos enviados. También se borran los contactos que no tengan otra membresía, rol ni estatus de Affiliate. Queda una copia completa en la bitácora. Los números de factura no se vuelven a usar. No se puede deshacer.",
+      "typeName": "Para confirmar, escribe el nombre: {name}",
+      "button": "Borrar definitivamente",
+      "wrongName": "El nombre no coincide.",
+      "error": "No se pudo borrar. Vuelve a intentar.",
+      "done": "Se borró “{name}”."
+    },
+    "board": {
+      "title": "Reporte para el Board",
+      "lead": "La membresía de hoy, o al cierre de un trimestre, comparada con otro trimestre. En vivo: no hay que exportar nada.",
+      "compare": "Mostrar",
+      "against": "Comparado con",
+      "show": "Comparar",
+      "print": "Imprimir o guardar en PDF",
+      "now": "Hoy",
+      "vs": "comparado con",
+      "quarterOf": "T{q} {year}",
+      "quarterShort": "T{q}",
+      "approximate": "Los trimestres con * se reconstruyeron con la hoja vieja, que solo guarda el último periodo de cada miembro. Tómalos como aproximados. Desde ahora se guarda una foto automática el primer día de cada trimestre.",
+      "same": "sin cambio",
+      "before": "antes",
+      "change": "Cambio",
+      "activeMembers": "Membresías vigentes",
+      "countries": "Países",
+      "joined": "Nuevas o que regresaron",
+      "joinedHint": "{n} ya habían sido miembros antes",
+      "left": "No renovaron",
+      "leftHint": "Vigentes antes, vencidas ahora",
+      "renewed": "Renovaron",
+      "renewedHint": "Vigentes en ambas, con nueva fecha de vencimiento",
+      "due90": "Por renovar (90 días)",
+      "due30": "{n} en los próximos 30 días",
+      "newAffiliates": "Affiliates nuevos",
+      "newAffiliatesHint": "Registros gratuitos del periodo",
+      "byType": "Membresías vigentes por tipo",
+      "topCountries": "Principales países de cada membresía",
+      "history": "Cómo ha cambiado la membresía",
+      "historyHint": "Membresías vigentes (sin Affiliates) al cierre de cada trimestre guardado.",
+      "historyApprox": "Rayado: reconstruido con la hoja vieja (aproximado)",
+      "money": "Pagos registrados entre las dos fechas",
+      "noMoney": "No hay pagos registrados en este periodo.",
+      "moneyNote": "Solo los pagos registrados en el sitio nuevo. No incluye los que todavía se anotan en la hoja de Google.",
+      "currency": "Moneda",
+      "fees": "Cuotas",
+      "payments": "Pagos",
+      "returning": "Regresó",
+      "isNew": "Nueva",
+      "noSnapshots": "Todavía no hay trimestres guardados.",
+      "footnote": "Se cuentan membresías (campamentos, asociaciones, Business Affiliates e individuales). Los Affiliates son gratuitos y se cuentan aparte. Las membresías borradas no se cuentan."
+    },
+    "milestones": {
+      "title": "Aniversarios",
+      "lead": "Campamentos, asociaciones y Business Affiliates que cumplen años de fundados, en vivo.",
+      "rules": "Mismas reglas que hoy: 5, 10, 15, 20, 25 y 30 años, y luego cada 10. Vigentes o no, siempre que tengan año de fundación.",
+      "count": "{n} aniversarios · {active} vigentes",
+      "none": "No hay aniversarios este año.",
+      "years": "{n} años",
+      "founded": "Fundado",
+      "active": "Vigente",
+      "inactive": "No vigente"
     }
   },
   "mail": {

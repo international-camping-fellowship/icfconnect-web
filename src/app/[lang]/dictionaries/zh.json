@@ -160,7 +160,8 @@
       "saved": "已保存",
       "invalid": "请检查填写内容（网址如 www.example.org，年份在 1800 年至今之间）。",
       "denied": "登录已过期，请重新登录。",
-      "error": "保存失败，请重试。"
+      "error": "保存失败，请重试。",
+      "too-many": "其他联系人已达上限。"
     },
     "kinds": {
       "camp": "营地",
@@ -178,7 +179,14 @@
     "yourAccess": "您的权限",
     "noActive": "无有效会员资格",
     "affiliateSince": "Affiliate 会员起始：",
-    "emailLoginHint": "此邮箱用于登录ICF网站，因此必须能够正常接收邮件。"
+    "emailLoginHint": "此邮箱用于登录ICF网站，因此必须能够正常接收邮件。",
+    "extraContacts": "其他联系人",
+    "extraContactsLead": "最多可再添加 {max} 位联系人接收 ICF 的消息。只有您作为主要联系人可以登录会员专区并查看其中的文件。",
+    "addExtra": "添加联系人",
+    "removeExtra": "移除",
+    "removeExtraConfirm": "要移除此联系人吗？对方将不再通过此会员资格接收 ICF 的消息。",
+    "extraOf": "您是以下会员的其他联系人：",
+    "extraOfNote": "您会收到 ICF 的消息。会员资格由主要联系人管理，只有主要联系人可以进入会员专区。"
   },
   "news": {
     "empty": "暂无新闻。",
@@ -294,11 +302,12 @@
       "created": "会员已创建",
       "duplicates": "可能已存在：",
       "email-taken": "该邮箱已被他人使用。",
-      "last-contact": "会员至少需要一位联系人。"
+      "last-contact": "会员至少需要一位联系人。",
+      "too-many": "此会员的联系人已达上限。"
     },
     "donationBowker": "Bill & Jenny Bowker奖学金捐款",
     "sendPackage": "发送欢迎邮件，附会员证书、发票、标志和品牌指南",
-    "sendPackageHint": "发送给主要联系人。捐款通知发送给财务主管。在测试网站上，所有邮件都会发到测试地址。",
+    "sendPackageHint": "发送给主要联系人。每次都会通知 membership；捐款通知发给财务。测试网站上所有邮件都发到测试地址。",
     "package": {
       "sent": "已向 {to} 发送含证书、发票、标志和指南的邮件。",
       "noContact": "已保存，但未发送邮件：此会员没有联系人。",
@@ -334,7 +343,8 @@
         "thanks_butterfly": "感谢捐助蝴蝶基金",
         "thanks_bowker": "感谢捐助鲍克基金",
         "notice_donation": "通知：收到捐款",
-        "notice_business": "通知：新企业会员"
+        "notice_business": "通知：新企业会员",
+        "notice_membership": "通知：新会员或续费"
       },
       "when": {
         "welcome_camp": "新的营地会员",
@@ -346,7 +356,8 @@
         "thanks_butterfly": "插入在 {{donation_thanks}} 的位置",
         "thanks_bowker": "插入在 {{donation_thanks}} 的位置",
         "notice_donation": "发给财务主管，每个基金一封",
-        "notice_business": "发给财务主管及下方列出的人"
+        "notice_business": "发给财务主管及下方列出的人",
+        "notice_membership": "每次登记时发给 membership"
       },
       "settingsTitle": "签名和通知",
       "settings": {
@@ -354,14 +365,16 @@
         "notify_donations": "捐款通知发送至",
         "notify_business": "新企业会员通知发送至",
         "invoice_from": "发票：“Payment received by”",
-        "invoice_signer": "发票：签署人"
+        "invoice_signer": "发票：签署人",
+        "notify_membership": "新会员和续费通知发给"
       },
       "settingHints": {
         "signature": "每行一项。第一行是姓名（加粗）。邮箱、网址和“WhatsApp +…”会变成链接。",
         "notify_donations": "一个或多个邮箱，用逗号分隔。",
         "notify_business": "一个或多个邮箱，用逗号分隔。",
         "invoice_from": "ICF的名称、地址和税号，每行一项。",
-        "invoice_signer": "姓名和职务，每行一项。签名图片不变。"
+        "invoice_signer": "姓名和职务，每行一项。签名图片不变。",
+        "notify_membership": "一个或多个邮箱，用逗号分隔。"
       }
     },
     "reports": {
@@ -372,6 +385,72 @@
       "payments": "会费",
       "donations": "捐款",
       "note": "按付款日期，含首尾两天。文件为英文，末尾有合计。"
+    },
+    "contactsFull": "此会员已有一位主要联系人和 3 位其他联系人（上限）。",
+    "extraContactsHint": "只有主要联系人可以进入会员专区。其他联系人（最多 3 位）只接收 ICF 的消息。",
+    "expiring90": "90 天内到期",
+    "remove": {
+      "title": "删除此会员",
+      "explain": "仅用于测试或重复记录。将删除此会员及其期间、付款、证书、发票和已发邮件；没有其他会员资格、角色或 Affiliate 身份的联系人也会被删除。完整副本保留在日志中。发票编号不会被重复使用。此操作无法撤销。",
+      "typeName": "请输入名称以确认：{name}",
+      "button": "永久删除",
+      "wrongName": "名称不一致。",
+      "error": "无法删除，请重试。",
+      "done": "已删除“{name}”。"
+    },
+    "board": {
+      "title": "理事会报告",
+      "lead": "当前或某季度末的会员情况，与另一季度对比。实时数据，无需导出。",
+      "compare": "显示",
+      "against": "对比",
+      "show": "对比",
+      "print": "打印或保存为 PDF",
+      "now": "当前",
+      "vs": "对比",
+      "quarterOf": "{year} 年第 {q} 季度",
+      "quarterShort": "Q{q}",
+      "approximate": "带 * 的季度是根据旧表格重建的（旧表格只保留每位会员最近一个期间），仅供参考。今后每季度第一天会自动保存一次快照。",
+      "same": "无变化",
+      "before": "之前",
+      "change": "变化",
+      "activeMembers": "有效会员",
+      "countries": "国家",
+      "joined": "新加入或回归",
+      "joinedHint": "其中 {n} 位以前是会员",
+      "left": "未续费",
+      "leftHint": "之前有效，现已到期",
+      "renewed": "已续费",
+      "renewedHint": "两次均有效，到期日已延后",
+      "due90": "90 天内待续费",
+      "due30": "30 天内 {n} 位",
+      "newAffiliates": "新 Affiliates",
+      "newAffiliatesHint": "期间内的免费注册",
+      "byType": "按类型统计的有效会员",
+      "topCountries": "各会员类型的主要国家",
+      "history": "会员变化趋势",
+      "historyHint": "每个已保存季度末的有效会员（不含 Affiliates）。",
+      "historyApprox": "斜纹：根据旧表格重建（近似）",
+      "money": "两个日期之间登记的付款",
+      "noMoney": "此期间没有登记的付款。",
+      "moneyNote": "仅包括新网站登记的付款，不包括仍记录在 Google 表格中的付款。",
+      "currency": "币种",
+      "fees": "会费",
+      "payments": "付款笔数",
+      "returning": "回归",
+      "isNew": "新",
+      "noSnapshots": "尚无已保存的季度。",
+      "footnote": "统计的是会员资格（营地、协会、Business Affiliates 和个人）。Affiliates 为免费会员，单独统计。已删除的会员不计入。"
+    },
+    "milestones": {
+      "title": "周年纪念",
+      "lead": "实时显示迎来建立周年的营地、协会和 Business Affiliates。",
+      "rules": "规则不变：5、10、15、20、25、30 年，之后每 10 年一次。无论是否有效，只要有建立年份。",
+      "count": "{n} 个周年 · {active} 个有效",
+      "none": "今年没有周年纪念。",
+      "years": "{n} 周年",
+      "founded": "建立年份",
+      "active": "有效",
+      "inactive": "无效"
     }
   },
   "mail": {

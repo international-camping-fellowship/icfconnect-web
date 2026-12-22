@@ -136,6 +136,17 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - **Excel con `exceljs`** para los reportes (`/admin/reports/download`), en inglés.
 - **Pruebas:** fuera de producción `sendMail` desvía todo a `MAIL_REDIRECT_TO`, también los avisos al tesorero.
 
+### Reporte trimestral y fotos de la membresía (22/12/2026)
+
+- **Foto guardada cada trimestre** y no solo cálculo con los periodos: el tipo y el país de una membresía pueden cambiar
+  y una membresía se puede borrar; la foto conserva cómo estaba ese día. La toma `pg_cron` dentro de Supabase (no
+  depende de Vercel ni de que alguien entre). La tabla no tiene llave hacia `members` para que la foto no cambie.
+- **Los cálculos del reporte van en una función de la base** (`membership_compare`, devuelve JSON): PostgREST corta las
+  respuestas en 1,000 filas y hay más de 4,700 Affiliates. Por lo mismo, las listas del panel usan funciones
+  (`snapshot_dates`, `member_countries`). Todas sin permiso para `anon` ni `authenticated`.
+- **Gráficas en HTML/CSS** (sin librería): barras con su número escrito al lado; "ahora" en verde `forest-600` (validado
+  para contraste y daltonismo) y "antes" en gris de contexto; trimestres aproximados con rayado.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)
