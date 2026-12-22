@@ -13,7 +13,7 @@ haciendo **todo lo que hoy hacen los scripts**, pero de forma directa y sin dupl
 | Alta y renovación son el mismo formulario → si cambia el correo o el nombre, **se duplica** | Renovar se hace **desde la membresía existente** (ver "Cómo se evitan los duplicados") |
 | Certificado + factura (Google Docs → PDF) + logos adjuntos | Certificado y factura en PDF generados por el sitio, guardados en la base y adjuntos al correo de bienvenida, con los logos y la guía de uso |
 | Avisos internos (nuevo Business Affiliate, donación al Butterfly Fund) | Los mismos avisos, a las mismas personas |
-| Recordatorios 30 y 15 días antes, al vencer y 3 mensuales (`Recordatorios.gs`) | Una tarea diaria hace lo mismo; cada correo queda registrado, así nunca se manda dos veces |
+| Recordatorios 30, 15 y 1 día antes de vencer, y aviso de vencimiento 3 veces (una al mes durante 3 meses) (`Recordatorios.gs`; siguen saliendo de ahí hasta la fase 4) | Una tarea diaria hace lo mismo; cada correo queda registrado, así nunca se manda dos veces |
 | "Do Not Email" | Igual, por membresía y por persona |
 | Aniversarios (milestones) en enero: certificado, correo y reporte a Alexia (`Aniversarios.gs`) | Igual, y además **una página pública** con quienes cumplen aniversario este año |
 | Snapshot, histórico y retención (`Analytics*.gs`) | Panel de administración con los mismos números, siempre al día |
@@ -37,6 +37,8 @@ la base del staging. **Esa copia nunca se sube al repositorio.**
 - **Personas**: una por correo (nombre, país, teléfono, idioma preferido, "no enviar correos", estatus de afiliado gratuito).
 - **Membresías**: el campamento, asociación, empresa o membresía individual (nombre, país, ciudad, sitio web, año de fundación).
   Cada una tiene **contactos** (personas) y uno es el principal. Cambiar de representante = cambiar el contacto, no crear otra.
+  **Solo el contacto principal (titular) entra a la zona de miembros y ve sus archivos** (decidido el 22/12/2026). Además
+  puede haber hasta **3 contactos extra**, que solo reciben noticias de la ICF.
 - **Periodos**: cada alta o renovación es un periodo (inicio, vencimiento, tipo, duración) ligado a su **pago**.
 - **Pagos**: Stripe, PayPal, transferencia u otro; monto, donación al Butterfly Fund, referencia.
 - **Documentos**: certificados y facturas (con número de factura consecutivo), guardados de forma privada.
@@ -70,7 +72,7 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 4. **Si no autorizan, no responden en 7 días o ya no tienen acceso a ese correo**, la solicitud pasa al panel de la
    presidencia de Membresía, que verifica por otro medio (sitio web, teléfono, correo con el dominio del campamento) y decide.
 5. **Siempre se avisa** al contacto anterior cuando hay un cambio ("si no fuiste tú, avísanos"), y queda en la bitácora.
-6. Un contacto vigente puede agregar o quitar otros contactos de su membresía; los demás contactos reciben aviso.
+6. El titular agrega o quita sus contactos extra (hasta 3) en "Mi información". Los contactos extra no tienen acceso.
 7. Cambiar el **propio** correo pide confirmar el correo nuevo con un código (evita errores de dedo).
 
 ## Pagos
@@ -161,6 +163,30 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   Excel y en inglés, con totales.
 - **Formulario del panel:** una "i" explica cada fondo al pasar el ratón; bajo el correo se avisa que con él se entra al
   sitio. El formulario público (fase 3) debe llevar lo mismo.
+
+## Fase 2b: avisos, borrar, contactos extra y reporte para el Board (22/12/2026)
+
+- **Aviso a membership@** (ajuste `notify_membership`, texto `notice_membership`) en cada alta o renovación del panel,
+  aunque la casilla del paquete esté desmarcada: quién, tipo, fechas, pago, quién lo registró y si se mandó el paquete.
+  Los avisos internos ahora salen de `sendNotices` (`src/lib/members/welcome.ts`), aparte del correo al miembro.
+- **Borrar** (`src/lib/members/delete.ts`, abajo en la ficha, solo admin y membership): hay que escribir el nombre.
+  Borra la membresía, periodos, pagos, certificados, facturas, correos enviados y su lugar en las fotos trimestrales, y
+  las personas que solo eran contacto de ella. Antes guarda en la bitácora una copia completa. Las facturas ahora se
+  numeran con un contador por año (`invoice_counters`): un número usado no se repite aunque se borre.
+- **Contactos extra:** `getViewer` solo da acceso por las membresías donde la persona es principal; las demás salen en
+  "Mi información" como "Eres contacto extra de…". El titular agrega hasta 3 (`addExtraContact`); el panel respeta el
+  mismo límite. Los 5 contactos no principales que venían de la hoja dejaron de tener acceso.
+- **Fotos trimestrales** (`membership_snapshots`, migración 0005): `pg_cron` toma una el día 1 de enero, abril, julio
+  y octubre con fecha del último día del trimestre anterior. Guarda quién estaba vigente, con su tipo y país de ese día.
+  Los 8 trimestres anteriores se **reconstruyeron** con la hoja (marcados como aproximados): la hoja solo guarda el
+  último periodo de cada miembro, y se ignoran los periodos sin fecha de inicio (742 campamentos que vencieron todos el
+  30/12/2025). `scripts/importar-membresias.py` borra y reconstruye las fotos al recargar la hoja.
+- **Reporte para el Board** (`/admin/board`, todos los roles del panel): hoy o cualquier trimestre guardado contra otro.
+  Totales y cambio por tipo, Affiliates, países, principales países de cada tipo, altas (nuevas o que regresaron), las
+  que no renovaron, las que renovaron, las que vencen en 90 días, pagos del periodo y la evolución trimestre a trimestre.
+  Se puede imprimir o guardar en PDF. Todo se calcula en la base (`membership_compare`).
+- **Aniversarios en vivo** (`/admin/milestones?year=`): 5, 10, 15, 20, 25, 30 años de fundación y luego cada 10.
+- **Panel:** filtro por país y "vencen en 90 días".
 
 ## Fases
 

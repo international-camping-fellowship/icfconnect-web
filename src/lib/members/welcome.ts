@@ -7,7 +7,8 @@ import { FILES, kitAttachments, saveDocument, storageFile, type Attachment } fro
 import { emails, fill, settings, signatureHtml, templates, toHtml, type TemplateKey } from "./mail-texts";
 
 // Paquete de bienvenida o renovación (lo que hacía Applications.gs): certificado, factura, logos con ™ y guía de marca,
-// por correo desde membership@. Además, avisos al tesorero por donaciones y por cada Business Affiliate nuevo.
+// por correo desde membership@. Aparte (sendNotices): avisos a membership@, al tesorero por donaciones y por cada
+// Business Affiliate nuevo.
 // Fuera de producción, sendMail desvía todo a la dirección de prueba.
 
 export const TYPE_LABEL: Record<string, string> = {
@@ -45,38 +46,46 @@ export type PackageResult =
   | { status: "skipped"; reason: "do-not-email" | "no-contact" }
   | { status: "failed"; message: string };
 
-/** Arma y manda el paquete de un periodo. `renewal`: usa el texto de renovación. `resend`: no repite los avisos. */
+/** Datos de un periodo para los correos: miembro, contacto principal, pago, donaciones y los {{campos}}. */
+async function periodContext(periodId: string) {
+  const db = adminDb();
+  const { data: period, error } = await db.from("membership_periods")
+    .select("id, member_id, kind, start_date, expiry_date, duration_years, payment_id, members(name, country, do_not_email)")
+    .eq("id", periodId).single();
+  if (error || !period) throw new Error(error?.message ?? "periodo no encontrado");
+  const member = period.members as unknown as { name: string; country: string | null; do_not_email: boolean };
+  const { data: contacts } = await db.from("member_contacts")
+    .select("is_primary, people(id, email, full_name, language, do_not_email)").eq("member_id", period.member_id);
+  const contact = (contacts ?? []).sort((a, b) => Number(b.is_primary) - Number(a.is_primary))[0]?.people as unknown as
+    { id: string; email: string; full_name: string | null; language: string; do_not_email: boolean } | undefined;
+  const payment = period.payment_id
+    ? ((await db.from("payments").select("*").eq("id", period.payment_id).single()).data as Payment | null)
+    : null;
+
+  const [texts, conf] = await Promise.all([templates(), settings()]);
+  const country = countryName(member.country, "en");
+  const start = ddmmyyyy(period.start_date);
+  const expiry = ddmmyyyy(period.expiry_date);
+  const years = String(period.duration_years ?? "");
+  const type = TYPE_LABEL[period.kind] ?? period.kind;
+  const currency = payment?.currency ?? "USD";
+  const donations = [
+    { fund: FUNDS.butterfly, key: "thanks_butterfly" as const, amount: Number(payment?.donation_amount ?? 0) },
+    { fund: FUNDS.bowker, key: "thanks_bowker" as const, amount: Number(payment?.bowker_amount ?? 0) },
+  ].filter((d) => d.amount > 0);
+  const values: Record<string, string> = {
+    contact_name: contact?.full_name || member.name, contact_email: contact?.email ?? "", member_name: member.name, country,
+    years, start_date: start, expiry_date: expiry, membership: type,
+  };
+  return { period, member, contact, payment, texts, conf, country, start, expiry, years, type, currency, donations, values };
+}
+
+/** Arma y manda el paquete de un periodo al contacto principal. `renewal`: usa el texto de renovación. */
 export async function sendMembershipPackage(periodId: string, opts: { renewal: boolean; resend?: boolean }): Promise<PackageResult> {
   const db = adminDb();
   try {
-    const { data: period, error } = await db.from("membership_periods")
-      .select("id, member_id, kind, start_date, expiry_date, duration_years, payment_id, members(name, country, do_not_email)")
-      .eq("id", periodId).single();
-    if (error || !period) throw new Error(error?.message ?? "periodo no encontrado");
-    const member = period.members as unknown as { name: string; country: string | null; do_not_email: boolean };
-    const { data: contacts } = await db.from("member_contacts")
-      .select("is_primary, people(id, email, full_name, language, do_not_email)").eq("member_id", period.member_id);
-    const contact = (contacts ?? []).sort((a, b) => Number(b.is_primary) - Number(a.is_primary))[0]?.people as unknown as
-      { id: string; email: string; full_name: string | null; language: string; do_not_email: boolean } | undefined;
-    const payment = period.payment_id
-      ? ((await db.from("payments").select("*").eq("id", period.payment_id).single()).data as Payment | null)
-      : null;
-
-    const [texts, conf] = await Promise.all([templates(), settings()]);
-    const country = countryName(member.country, "en");
-    const start = ddmmyyyy(period.start_date);
-    const expiry = ddmmyyyy(period.expiry_date);
-    const years = String(period.duration_years ?? "");
-    const type = TYPE_LABEL[period.kind] ?? period.kind;
-    const currency = payment?.currency ?? "USD";
-    const donations = [
-      { fund: FUNDS.butterfly, key: "thanks_butterfly" as const, amount: Number(payment?.donation_amount ?? 0) },
-      { fund: FUNDS.bowker, key: "thanks_bowker" as const, amount: Number(payment?.bowker_amount ?? 0) },
-    ].filter((d) => d.amount > 0);
-    const values: Record<string, string> = {
-      contact_name: contact?.full_name || member.name, contact_email: contact?.email ?? "", member_name: member.name, country,
-      years, start_date: start, expiry_date: expiry, membership: type,
-    };
+    const { period, member, contact, payment, texts, conf, country, start, expiry, years, type, currency, donations, values } =
+      await periodContext(periodId);
 
     // Documentos: el certificado siempre; la factura si hubo pago.
     const attachments: Attachment[] = [];
@@ -90,19 +99,6 @@ export async function sendMembershipPackage(periodId: string, opts: { renewal: b
     if (payment && total > 0) {
       const invoice = await invoiceFor(period, payment, { member, contact, country, type, start, expiry, years, fee, total, donations, conf, resend: opts.resend });
       attachments.push({ filename: `ICF Invoice ${invoice.number} ${member.name}.pdf`, content: Buffer.from(invoice.pdf), contentType: "application/pdf" });
-    }
-
-    // Avisos internos (no se repiten al reenviar).
-    if (!opts.resend) {
-      for (const d of donations) {
-        await notice(texts.notice_donation, emails(conf.notify_donations), period.member_id, {
-          ...values, fund: d.fund, amount: money(d.amount, currency), payment: payment ? paidWith(payment) : "",
-          paid_at: ddmmyyyy(payment?.paid_at),
-        }, conf.signature);
-      }
-      if (period.kind === "business" && !opts.renewal) {
-        await notice(texts.notice_business, emails(conf.notify_business), period.member_id, values, conf.signature);
-      }
     }
 
     if (!contact) return { status: "skipped", reason: "no-contact" };
@@ -126,6 +122,39 @@ ${signatureHtml(conf.signature ?? "", "icf-logo")}</div>`;
   } catch (e) {
     console.error("sendMembershipPackage", e);
     return { status: "failed", message: e instanceof Error ? e.message : String(e) };
+  }
+}
+
+const PACKAGE_TEXT: Record<string, string> = {
+  sent: "sent", skipped: "not sent (the member asked for no emails, or has no contact)", failed: "FAILED – please send it from the panel",
+};
+
+/**
+ * Avisos internos de un alta o renovación (salen aunque no se mande el paquete al miembro):
+ * a membership@ siempre, al tesorero por cada fondo con donación y, si es un Business Affiliate nuevo, al tesorero y a Alexia.
+ */
+export async function sendNotices(periodId: string, opts: { renewal: boolean; by: string; packageResult?: PackageResult }) {
+  try {
+    const { period, payment, texts, conf, currency, donations, values } = await periodContext(periodId);
+    const fee = Number(payment?.amount ?? 0);
+    const amounts = [fee > 0 ? `${money(fee, currency)} membership` : null, ...donations.map((d) => `${money(d.amount, currency)} ${d.fund}`)]
+      .filter(Boolean).join(" + ");
+    const summary = payment ? `${amounts || "No amount entered"} · ${paidWith(payment)}` : "No payment registered";
+    await notice(texts.notice_membership, emails(conf.notify_membership), period.member_id, {
+      ...values, event: opts.renewal ? "Renewal" : "New membership", payment_summary: summary, by: opts.by,
+      package: opts.packageResult ? PACKAGE_TEXT[opts.packageResult.status] : "not sent (box unchecked)",
+    }, conf.signature);
+    for (const d of donations) {
+      await notice(texts.notice_donation, emails(conf.notify_donations), period.member_id, {
+        ...values, fund: d.fund, amount: money(d.amount, currency), payment: payment ? paidWith(payment) : "",
+        paid_at: ddmmyyyy(payment?.paid_at),
+      }, conf.signature);
+    }
+    if (period.kind === "business" && !opts.renewal) {
+      await notice(texts.notice_business, emails(conf.notify_business), period.member_id, values, conf.signature);
+    }
+  } catch (e) {
+    console.error("sendNotices", e); // un aviso que falla no detiene el alta
   }
 }
 
@@ -154,18 +183,15 @@ async function invoiceFor(period: { id: string; member_id: string }, payment: Pa
     await saveDocument(`documents/${period.member_id}/invoice-${existing.year}-${existing.number}.pdf`, pdf);
     return { pdf, number: `${existing.year}-${String(existing.number).padStart(4, "0")}` };
   }
-  for (let attempt = 0; attempt < 4; attempt++) {
-    const { data: last } = await db.from("documents").select("number").eq("kind", "invoice").eq("year", year)
-      .order("number", { ascending: false }).limit(1).maybeSingle();
-    const number = (last?.number ?? 0) + 1;
-    const path = `documents/${period.member_id}/invoice-${year}-${number}.pdf`;
-    const { error } = await db.from("documents").insert({ kind: "invoice", member_id: period.member_id, period_id: period.id, number, year, storage_path: path });
-    if (error) continue; // otro proceso tomó ese número
-    const pdf = await make(number, year);
-    await saveDocument(path, pdf);
-    return { pdf, number: `${year}-${String(number).padStart(4, "0")}` };
-  }
-  throw new Error("No se pudo asignar número de factura");
+  // Contador por año en la base: un número usado nunca se repite, aunque después se borre la membresía.
+  const { data: number, error: counterError } = await db.rpc("next_invoice_number", { y: year });
+  if (counterError || typeof number !== "number") throw new Error(counterError?.message ?? "No se pudo asignar número de factura");
+  const path = `documents/${period.member_id}/invoice-${year}-${number}.pdf`;
+  const { error } = await db.from("documents").insert({ kind: "invoice", member_id: period.member_id, period_id: period.id, number, year, storage_path: path });
+  if (error) throw new Error(error.message);
+  const pdf = await make(number, year);
+  await saveDocument(path, pdf);
+  return { pdf, number: `${year}-${String(number).padStart(4, "0")}` };
 }
 
 async function notice(t: { subject: string | null; body: string } | undefined, to: string[], memberId: string,

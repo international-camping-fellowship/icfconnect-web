@@ -6,7 +6,7 @@ import { localeNames, locales, type Locale } from "@/i18n/config";
 import { CountrySelect, MemberFields, SaveStatus, fieldClass, labelClass, type Country, type MemberValues } from "@/components/members/MemberFields";
 import type { Dictionary } from "../dictionaries";
 import { InfoTip } from "@/components/members/InfoTip";
-import { adminAddContact, adminAddPeriod, adminContactOp, adminCreateMember, adminResendPackage, adminSaveContact, adminSaveMember, type AdminState } from "./actions";
+import { adminAddContact, adminAddPeriod, adminContactOp, adminCreateMember, adminDeleteMember, adminResendPackage, adminSaveContact, adminSaveMember, type AdminState } from "./actions";
 
 const KINDS = ["camp", "association", "business", "individual"] as const;
 const METHODS = ["bank_transfer", "collector", "cash", "stripe", "paypal", "other", "none"] as const;
@@ -132,9 +132,10 @@ export function ContactEditor({ memberId, c, canRemove, countries, dict }: {
   );
 }
 
-export function AddContactForm({ memberId, dict }: { memberId: string; dict: Dictionary }) {
+export function AddContactForm({ memberId, full, dict }: { memberId: string; full: boolean; dict: Dictionary }) {
   const t = dict.admin;
   const [state, action, pending] = useFormAction<AdminState>(adminAddContact, {});
+  if (full || state.status === "too-many") return <p className="mt-4 text-sm text-ink/60">{t.contactsFull}</p>;
   return (
     <details className="mt-4">
       <summary className="cursor-pointer text-sm font-semibold text-forest-600 underline underline-offset-2">{t.addContact}</summary>
@@ -289,5 +290,31 @@ export function ResendPackage({ memberId, periodId, dict }: { memberId: string; 
       <button disabled={pending} className={small}>{pending ? dict.account.saving : dict.admin.package.resend}</button>
       <MailResult mail={state.mail} dict={dict} />
     </form>
+  );
+}
+
+/** Borrar la membresía: hay que escribir su nombre para confirmar. */
+export function DeleteMember({ memberId, name, locale, dict }: { memberId: string; name: string; locale: Locale; dict: Dictionary }) {
+  const t = dict.admin.remove;
+  const [state, action, pending] = useFormAction<AdminState>(adminDeleteMember, {});
+  return (
+    <details className="rounded-2xl border border-red-700/30 bg-white p-6">
+      <summary className="cursor-pointer font-semibold text-red-800">{t.title}</summary>
+      <form onSubmit={action} className="mt-4 space-y-3 text-sm">
+        <input type="hidden" name="member_id" value={memberId} /><input type="hidden" name="locale" value={locale} />
+        <p className="text-ink/80">{t.explain}</p>
+        <label className="block">
+          <span className={labelClass}>{t.typeName.replace("{name}", name)}</span>
+          <input name="confirm_name" required autoComplete="off" className={fieldClass} />
+        </label>
+        <div className="flex items-center gap-4">
+          <button disabled={pending} className="rounded-full bg-red-800 px-6 py-3 font-semibold text-white hover:bg-red-700 disabled:opacity-60">
+            {pending ? dict.account.saving : t.button}
+          </button>
+          {state.status === "invalid" && <span role="status" className="text-red-800">{t.wrongName}</span>}
+          {state.status === "error" && <span role="status" className="text-red-800">{t.error}</span>}
+        </div>
+      </form>
+    </details>
   );
 }

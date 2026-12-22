@@ -8,7 +8,8 @@ import { getViewer, isStaff } from "@/lib/members/viewer";
 import { countryOptions } from "@/lib/countries";
 import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 import { signOutAction } from "../sign-in/actions";
-import { MemberForm, PersonForm } from "./AccountForms";
+import { ExtraContacts, MemberForm, PersonForm } from "./AccountForms";
+import { MAX_EXTRA_CONTACTS } from "@/lib/members/delete";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await getDictionary()).account.title };
@@ -67,20 +68,18 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
             </div>
             {!m.active && <p className="mt-4 rounded-xl bg-sun-300/40 px-4 py-3 text-sm text-forest-900">{a.renewSoon}</p>}
             <MemberForm m={m} countries={countries} dict={dict} />
-            <div className="mt-8 border-t border-forest-800/10 pt-6">
-              <p className="text-sm font-semibold text-forest-800">{a.contacts}</p>
-              <ul className="mt-2 space-y-1 text-sm text-ink/80">
-                {m.contacts.map((c) => (
-                  <li key={c.email}>
-                    {c.full_name ?? "—"} · {c.email}
-                    {c.is_primary && <span className="ml-2 rounded-full bg-mint-200 px-2 py-0.5 text-xs text-forest-900">{a.primary}</span>}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-3 text-xs text-ink/60">{a.contactsNote}</p>
-            </div>
+            <ExtraContacts m={m} max={MAX_EXTRA_CONTACTS} dict={dict} />
+            <p className="mt-3 text-xs text-ink/60">{a.contactsNote}</p>
           </section>
         ))}
+
+        {viewer.contactOf.length > 0 && (
+          <div className="rounded-2xl border border-forest-800/10 bg-white p-6 text-sm text-ink/80">
+            <p className="font-semibold text-forest-800">{a.extraOf}</p>
+            <ul className="mt-2 list-disc pl-5">{viewer.contactOf.map((c) => <li key={c.id}>{c.name}</li>)}</ul>
+            <p className="mt-3 text-xs text-ink/60">{a.extraOfNote}</p>
+          </div>
+        )}
 
         {viewer.memberships.length > 0 && (
           <div>

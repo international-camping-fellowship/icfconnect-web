@@ -5,7 +5,7 @@ import { localeNames, locales } from "@/i18n/config";
 import type { Person, MyMembership } from "@/lib/members/viewer";
 import { CountrySelect, MemberFields, SaveStatus, fieldClass, labelClass, type Country } from "@/components/members/MemberFields";
 import type { Dictionary } from "../dictionaries";
-import { saveMember, savePerson, type SaveState } from "./actions";
+import { addExtraContact, removeExtraContact, saveMember, savePerson, type SaveState } from "./actions";
 
 const button = "rounded-full bg-forest-800 px-6 py-3 font-semibold text-white hover:bg-forest-700 disabled:opacity-60";
 
@@ -56,5 +56,46 @@ export function MemberForm({ m, countries, dict }: { m: MyMembership; countries:
         <SaveStatus {...state} pending={pending} dict={dict} />
       </div>
     </form>
+  );
+}
+
+/** Contactos extra de una membresía: el titular agrega hasta 3; reciben noticias de la ICF, sin acceso a la zona de miembros. */
+export function ExtraContacts({ m, max, dict }: { m: MyMembership; max: number; dict: Dictionary }) {
+  const t = dict.account;
+  const [state, action, pending] = useFormAction(addExtraContact, {} as SaveState);
+  const extras = m.contacts.filter((c) => !c.is_primary);
+  return (
+    <div className="mt-8 border-t border-forest-800/10 pt-6">
+      <p className="text-sm font-semibold text-forest-800">{t.extraContacts}</p>
+      <p className="mt-1 text-xs text-ink/60">{t.extraContactsLead.replace("{max}", String(max))}</p>
+      <ul className="mt-3 space-y-2 text-sm text-ink/80">
+        {extras.map((c) => (
+          <li key={c.id} className="flex flex-wrap items-center gap-3">
+            <span>{c.full_name ?? "—"} · {c.email}</span>
+            <form action={removeExtraContact} onSubmit={(e) => { if (!confirm(t.removeExtraConfirm)) e.preventDefault(); }}>
+              <input type="hidden" name="member_id" value={m.id} /><input type="hidden" name="person_id" value={c.id} />
+              <button className="text-xs text-red-800 underline underline-offset-2">{t.removeExtra}</button>
+            </form>
+          </li>
+        ))}
+      </ul>
+      {extras.length < max && (
+        <form onSubmit={action} className="mt-4 grid gap-3 md:grid-cols-[1fr_1fr_auto]">
+          <input type="hidden" name="member_id" value={m.id} />
+          <label className="block"><span className={labelClass}>{t.email}</span>
+            <input name="email" type="email" required className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{t.fullName}</span>
+            <input name="full_name" maxLength={120} className={fieldClass} /></label>
+          <label className="block"><span className={labelClass}>{t.language}</span>
+            <select name="language" defaultValue="en" className={fieldClass}>
+              {locales.map((l) => <option key={l} value={l}>{localeNames[l]}</option>)}
+            </select></label>
+          <div className="flex items-center gap-4 md:col-span-3">
+            <button disabled={pending} className={button}>{t.addExtra}</button>
+            <SaveStatus {...state} pending={pending} dict={dict} />
+          </div>
+        </form>
+      )}
+    </div>
   );
 }

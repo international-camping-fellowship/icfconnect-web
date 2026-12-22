@@ -232,7 +232,7 @@ def main():
     saved_roles = sql("select p.email, p.full_name, r.role from roles r join people p on p.id = r.person_id")
     print("Borrando datos anteriores…")
     sql("truncate audit_log, email_log, documents, membership_periods, payments, member_contacts, contact_change_requests, "
-        "association_reps, icdc_registrations, roles, members, people restart identity cascade")
+        "association_reps, icdc_registrations, roles, members, people, membership_snapshots, invoice_counters restart identity cascade")
     print("Cargando…")
     insert("people", list(people.values()))
     insert("members", list(members.values()))
@@ -250,6 +250,8 @@ def main():
         sql(f"insert into roles (person_id, role) values ('{people[e]['id']}', '{r['role']}') on conflict do nothing")
     if saved_roles:
         print(f"  roles conservados: {len(saved_roles)}")
+    # Las fotos trimestrales usan los identificadores de los miembros: se rehacen con los datos recién cargados.
+    sql("select backfill_membership_snapshots()")
     sql("insert into audit_log (actor_label, action, details) values ('importación', 'import', "
         f"'{json.dumps({'archivo': os.path.basename(sys.argv[1]), 'personas': len(people), 'membresias': len(members), 'periodos': len(periods)})}')")
     print(f"Listo. Filas sin correo: {stats['sin_correo']}. Países sin código: {sorted(stats['sin_pais']) or 'ninguno'}")

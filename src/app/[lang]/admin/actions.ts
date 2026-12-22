@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
 import { z } from "zod";
 import { locales } from "@/i18n/config";
 import { adminDb } from "@/lib/supabase/admin";
@@ -8,14 +9,15 @@ import { canEditMembers, getViewer, type Viewer } from "@/lib/members/viewer";
 import { logAction } from "@/lib/members/login-code";
 import { changes, countryField, expiryFrom, formObject, memberFields, optionalText } from "@/lib/members/fields";
 import { KINDS } from "@/lib/members/admin-queries";
-import { sendMembershipPackage, type PackageResult } from "@/lib/members/welcome";
+import { sendMembershipPackage, sendNotices, type PackageResult } from "@/lib/members/welcome";
+import { deleteMember, MAX_EXTRA_CONTACTS } from "@/lib/members/delete";
 import { emails, SETTING_KEYS, TEMPLATE_KEYS } from "@/lib/members/mail-texts";
 
 // Acciones del panel de membresías: solo para los roles admin y membership. Todo queda en la bitácora (audit_log).
 // Al registrar un alta o renovación se manda el paquete (certificado, factura, logos, guía) si se deja marcada la casilla.
 
 export type AdminState = {
-  status?: "saved" | "created" | "invalid" | "denied" | "error" | "email-taken" | "duplicates" | "last-contact";
+  status?: "saved" | "created" | "invalid" | "denied" | "error" | "email-taken" | "duplicates" | "last-contact" | "too-many";
   at?: number;
   matches?: { id: string; name: string; kind: string; country: string | null; expiry_date: string | null; why: string }[];
   createdId?: string;
@@ -152,6 +154,10 @@ export async function adminAddContact(_: AdminState, form: FormData): Promise<Ad
   try {
     const personId = await personFor(parsed.data);
     const primary = form.get("is_primary") === "on";
+    // Además del contacto principal, hasta 3 contactos extra (reciben noticias de la ICF; no entran a la zona de miembros).
+    const { data: current } = await db.from("member_contacts").select("person_id").eq("member_id", memberId);
+    const others = (current ?? []).filter((c) => c.person_id !== personId).length;
+    if (others >= 1 + MAX_EXTRA_CONTACTS) return { status: "too-many", at: now() };
     if (primary) await db.from("member_contacts").update({ is_primary: false }).eq("member_id", memberId);
     const { error } = await db.from("member_contacts").upsert({ member_id: memberId, person_id: personId, is_primary: primary });
     if (error) throw new Error(error.message);
@@ -200,6 +206,7 @@ export async function adminAddPeriod(_: AdminState, form: FormData): Promise<Adm
     const periodId = await createPeriod(memberId, kind, parsed.data, "renewal");
     await logAction(actor(v), "admin_add_period", "members", memberId, { period: periodId, ...parsed.data });
     const mail = parsed.data.send_package ? await sendMembershipPackage(periodId, { renewal: true }) : undefined;
+    await sendNotices(periodId, { renewal: true, by: v.email, packageResult: mail });
     refresh();
     return { status: "saved", at: now(), mail };
   } catch (e) {
@@ -267,6 +274,7 @@ export async function adminCreateMember(_: AdminState, form: FormData): Promise<
     await logAction(actor(v), "admin_create_member", "members", created.id,
       { name: member.data.name, contact: contact.data.email, period: periodId, ...period.data });
     const mail = period.data.send_package ? await sendMembershipPackage(periodId, { renewal: false }) : undefined;
+    await sendNotices(periodId, { renewal: false, by: v.email, packageResult: mail });
     refresh();
     return { status: "created", at: now(), createdId: created.id, createdName: member.data.name, keep, mail };
   } catch (e) {
@@ -326,4 +334,24 @@ export async function adminSaveSetting(_: AdminState, form: FormData): Promise<A
   await logAction(actor(v), "admin_update_setting", "settings", undefined, { key, before: before?.value ?? null, after: value });
   refresh();
   return { status: "saved", at: now() };
+}
+
+// ---------- Borrar una membresía (p. ej. una de prueba o un duplicado) ----------
+export async function adminDeleteMember(_: AdminState, form: FormData): Promise<AdminState> {
+  const v = await editor();
+  if (!v) return { status: "denied", at: now() };
+  const memberId = String(form.get("member_id") ?? "");
+  const locale = (locales as readonly string[]).includes(String(form.get("locale"))) ? String(form.get("locale")) : "en";
+  const { data: member } = await adminDb().from("members").select("name").eq("id", memberId).maybeSingle();
+  // Para confirmar hay que escribir el nombre tal cual (sin importar mayúsculas ni espacios de más).
+  const typed = String(form.get("confirm_name") ?? "").trim().toLowerCase().replace(/\s+/g, " ");
+  if (!member || typed !== member.name.trim().toLowerCase().replace(/\s+/g, " ")) return { status: "invalid", at: now() };
+  try {
+    await deleteMember(memberId, actor(v));
+  } catch (e) {
+    console.error("adminDeleteMember", e);
+    return { status: "error", at: now() };
+  }
+  refresh();
+  redirect(`/${locale}/admin?deleted=${encodeURIComponent(member.name)}`);
 }

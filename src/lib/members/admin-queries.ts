@@ -36,7 +36,7 @@ export async function summary() {
   };
 }
 
-export type SearchParams = { q?: string; kind?: string; status?: string; page?: string };
+export type SearchParams = { q?: string; kind?: string; status?: string; country?: string; page?: string; deleted?: string };
 
 export type MemberRow = {
   id: string; kind: MemberKind; name: string; country: string | null; expiry_date: string | null; active: boolean | null;
@@ -72,11 +72,13 @@ export async function searchMembers(params: SearchParams) {
   if (params.kind && (KINDS as string[]).includes(params.kind)) query = query.eq("kind", params.kind);
   if (params.status === "active") query = query.eq("active", true);
   if (params.status === "expired") query = query.eq("active", false);
-  if (params.status === "expiring") {
-    // Vigentes que vencen en los próximos 30 días, la más próxima primero.
+  if (params.country && /^[A-Z]{2}$/.test(params.country)) query = query.eq("country", params.country);
+  if (params.status === "expiring" || params.status === "expiring90") {
+    // Vigentes que vencen en los próximos 30 (o 90) días, la más próxima primero.
+    const days = params.status === "expiring" ? 30 : 90;
     const today = new Date().toISOString().slice(0, 10);
-    const in30 = new Date(Date.now() + 30 * 86_400_000).toISOString().slice(0, 10);
-    query = query.gte("expiry_date", today).lte("expiry_date", in30).order("expiry_date");
+    const until = new Date(Date.now() + days * 86_400_000).toISOString().slice(0, 10);
+    query = query.gte("expiry_date", today).lte("expiry_date", until).order("expiry_date");
   }
   const r = await query.order("active", { ascending: false }).order("name").range(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE - 1);
   const members = check(r) as unknown as MemberRow[];
@@ -109,4 +111,56 @@ export async function memberDetail(id: string) {
     audit: check(audit) as { at: string; actor_label: string | null; action: string; details: unknown }[],
     documents: check(documents) as { id: string; kind: string; period_id: string | null; number: number | null; year: number | null; created_at: string }[],
   };
+}
+
+/** Países que tienen al menos una membresía (para el filtro del panel). */
+export async function memberCountries(): Promise<string[]> {
+  return (check(await adminDb().rpc("member_countries")) as { country: string }[]).map((r) => r.country);
+}
+
+// ---------- Aniversarios (milestones) ----------
+/** 5, 10, 15, 20, 25, 30 años y después cada 10, como el Apps Script de aniversarios. */
+export const isMilestone = (years: number) => years > 0 && (years <= 30 ? years % 5 === 0 : years % 10 === 0);
+
+export type MilestoneRow = {
+  id: string; kind: MemberKind; name: string; country: string | null; founding_year: number; expiry_date: string | null;
+  active: boolean | null; years: number;
+};
+
+/** Campamentos, asociaciones y Business Affiliates que cumplen aniversario de fundación en `year` (vigentes o no). */
+export async function milestones(year: number): Promise<MilestoneRow[]> {
+  const rows = check(await adminDb().from("member_status")
+    .select("id,kind,name,country,founding_year,expiry_date,active")
+    .in("kind", ["camp", "association", "business"]).not("founding_year", "is", null).lt("founding_year", year)
+    .limit(5000)) as Omit<MilestoneRow, "years">[];
+  return rows.map((r) => ({ ...r, years: year - r.founding_year }))
+    .filter((r) => isMilestone(r.years))
+    .sort((a, b) => b.years - a.years || Number(b.active) - Number(a.active) || a.name.localeCompare(b.name));
+}
+
+// ---------- Reporte trimestral para el Board ----------
+export type Compare = {
+  cur: string; prev: string; approximate: { cur: boolean; prev: boolean };
+  by_kind: Record<MemberKind | "affiliate", { cur: number; prev: number }>;
+  countries: Record<MemberKind | "affiliate", { country: string | null; cur: number; prev: number }[]>;
+  country_count: { cur: number; prev: number };
+  joined: { id: string; name: string; kind: MemberKind; country: string | null; returning: boolean }[];
+  left: { id: string; name: string; kind: MemberKind; country: string | null; expiry: string }[];
+  due: { id: string; name: string; kind: MemberKind; country: string | null; expiry: string }[];
+  renewed: number; changed_kind: number; affiliates_new: number;
+  money: { currency: string; fees: number; butterfly: number; bowker: number; payments: number }[];
+  history: { date: string; approximate: boolean; members: number; affiliates: number }[];
+};
+
+/** Fechas de las fotos guardadas (la más reciente primero). */
+export async function snapshotDates(): Promise<{ date: string; approximate: boolean }[]> {
+  return (check(await adminDb().rpc("snapshot_dates")) as { taken_on: string; approximate: boolean }[])
+    .map((r) => ({ date: r.taken_on, approximate: r.approximate }));
+}
+
+/** Compara la foto `cur` (null = ahora) con la foto `prev`. */
+export async function compare(cur: string | null, prev: string): Promise<Compare> {
+  const { data, error } = await adminDb().rpc("membership_compare", { cur, prev });
+  if (error) throw new Error(error.message);
+  return data as Compare;
 }
