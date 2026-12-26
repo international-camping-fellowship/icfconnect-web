@@ -2,6 +2,9 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { siteMap, findPage } from "@/content/site-map";
 import ContentPageView from "@/components/ContentPageView";
+import { Suspense } from "react";
+import CmsContent from "@/components/CmsContent";
+import JoinSection from "@/components/join/JoinSection";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 // Todas las combinaciones sección/página del mapa del sitio (generadas "de abajo hacia arriba").
@@ -18,10 +21,21 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[section]/
   return found ? { title: found.page.title[await getLocale()] } : {};
 }
 
-export default async function ContentPage({ params }: PageProps<"/[lang]/[section]/[page]">) {
+export default async function ContentPage({ params, searchParams }: PageProps<"/[lang]/[section]/[page]">) {
   const { section: sectionSlug, page: pageSlug } = await params;
   const found = findPage(sectionSlug, pageSlug);
   if (!found) notFound();
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
+  // "How to join": arriba el formulario único de alta y renovación; abajo el contenido del panel (beneficios y cuotas).
+  if (sectionSlug === "membership" && pageSlug === "join") {
+    return (
+      <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
+        <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+          <JoinSection locale={locale} dict={dict} searchParams={searchParams} />
+        </Suspense>
+        <CmsContent path="membership/join" locale={locale} dict={dict} />
+      </ContentPageView>
+    );
+  }
   return <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict} />;
 }

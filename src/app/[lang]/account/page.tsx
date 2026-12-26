@@ -54,6 +54,9 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
     <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_340px]">
       <div className="space-y-10">
         <PersonForm person={viewer.person} countries={countries} dict={dict} />
+        <p>
+          <Link href={`/${locale}/membership/join#apply`} className="text-sm font-semibold text-forest-600 underline underline-offset-4">{dict.join.accountNew}</Link>
+        </p>
 
         {viewer.memberships.map((m) => (
           <section key={m.id} className="rounded-2xl border border-forest-800/10 bg-white p-8">
@@ -67,6 +70,9 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
               </span>
             </div>
             {!m.active && <p className="mt-4 rounded-xl bg-sun-300/40 px-4 py-3 text-sm text-forest-900">{a.renewSoon}</p>}
+            <p className="mt-4">
+              <Link href={`/${locale}/membership/join?renew=${m.id}#apply`} className="inline-block rounded-full bg-leaf-400 px-5 py-2.5 text-sm font-semibold text-forest-900 hover:bg-leaf-200">{dict.join.renew} {m.name}</Link>
+            </p>
             <MemberForm m={m} countries={countries} dict={dict} />
             <ExtraContacts m={m} max={MAX_EXTRA_CONTACTS} dict={dict} />
             <p className="mt-3 text-xs text-ink/60">{a.contactsNote}</p>

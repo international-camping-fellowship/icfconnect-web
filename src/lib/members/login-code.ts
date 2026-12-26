@@ -69,7 +69,7 @@ export async function requestLoginCode(rawEmail: string, locale: Locale): Promis
   return "sent";
 }
 
-export async function logAction(actor: { id: string; email: string } | null, action: string, entity?: string,
+export async function logAction(actor: { id: string | null; email: string } | null, action: string, entity?: string,
   entityId?: string, details?: Record<string, unknown>) {
   await adminDb().from("audit_log").insert({
     actor_id: actor?.id ?? null, actor_label: actor?.email ?? "sistema", action, entity, entity_id: entityId, details,

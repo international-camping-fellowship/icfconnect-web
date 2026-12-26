@@ -7,10 +7,11 @@ import { adminDb } from "@/lib/supabase/admin";
 export const TEMPLATE_KEYS = [
   "welcome_camp", "welcome_association", "welcome_individual", "welcome_business", "welcome_affiliate", "renewal",
   "thanks_butterfly", "thanks_bowker", "notice_membership", "notice_donation", "notice_business",
+  "application_received", "notice_application",
 ] as const;
 export type TemplateKey = (typeof TEMPLATE_KEYS)[number];
 
-export const SETTING_KEYS = ["signature", "notify_membership", "notify_donations", "notify_business", "invoice_from", "invoice_signer"] as const;
+export const SETTING_KEYS = ["signature", "payment_instructions", "notify_membership", "notify_donations", "notify_business", "invoice_from", "invoice_signer"] as const;
 export type SettingKey = (typeof SETTING_KEYS)[number];
 
 /** Los {{campos}} que entiende cada texto (se muestran en el panel como ayuda). */
@@ -27,6 +28,8 @@ export const FIELDS: Record<TemplateKey, string[]> = {
     "expiry_date", "payment_summary", "by", "package"],
   notice_donation: ["fund", "member_name", "contact_name", "contact_email", "amount", "payment", "paid_at"],
   notice_business: ["contact_name", "member_name", "contact_email", "country", "start_date"],
+  application_received: ["contact_name", "member_name", "membership", "years", "total", "payment_instructions"],
+  notice_application: ["event", "member_name", "membership", "years", "country", "contact_name", "contact_email", "total", "method"],
 };
 
 export type Template = { key: TemplateKey; subject: string | null; body: string; updated_at: string | null };

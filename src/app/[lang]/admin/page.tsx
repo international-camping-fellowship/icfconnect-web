@@ -49,6 +49,7 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
         <p role="status" className="mb-6 rounded-xl bg-mint-200 px-4 py-3 text-sm text-forest-900">{t.remove.done.replace("{name}", params.deleted)}</p>
       )}
       <div className="mb-6 flex flex-wrap items-center justify-end gap-3">
+        <Link href={`/${locale}/admin/applications`} className="rounded-full bg-leaf-400 px-5 py-3 font-semibold text-forest-900 hover:bg-leaf-200">{t.applications.title}</Link>
         <Link href={`/${locale}/admin/board`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.board.title}</Link>
         <Link href={`/${locale}/admin/milestones`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.milestones.title}</Link>
         <Link href={`/${locale}/admin/reports`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.reports.title}</Link>

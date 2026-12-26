@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 23 de diciembre de 2026.
+Última actualización: 26 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -92,10 +92,12 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] "Member List" / "Lista de miembros" (antes "Campamentos miembros", `/member-camps` redirige): incluye membresías individuales; los Affiliates no (23/12/2026)
 - [ ] Al lanzar (etapa 7): redirigir las direcciones viejas de icfconnect.net (páginas: `oldUrls` del mapa del sitio; noticias: `oldUrl` en Sanity) a las nuevas, para enlaces de otros sitios y Google
 - [ ] Formularios propios: alta y renovación de membresía (fase 3), inscripción al ICDC, nominaciones (premios y Board). El ICC ya no se inscribe con la ICF
-- [ ] Guía de marca 2011 (sin ™) enlazada en Historia: decidir si se queda como documento histórico
 - [ ] Avisar qué correos rebotan (buzón de membership@) y listar esos miembros, del que venció más recientemente al más viejo
 - [ ] Mandar a los contactos extra las noticias de la ICF (cuando exista el boletín) y decidir si reciben copia de los recordatorios
-- [ ] Fase 3: membresía nueva y renovación con Stripe/PayPal de prueba
+- [x] Fase 3: formulario único de alta y renovación, solicitudes y confirmación de pago en el panel; renovar antes de tiempo no acorta la membresía (26/12/2026)
+- [x] Guía de marca 2026 publicada (PDF en Sanity, 4 idiomas) en Historia, "How to join" y Membresía (26/12/2026)
+- [ ] Fase 3: pagos con Stripe y PayPal (falta que la ICF consiga las llaves de prueba)
+- [ ] ICF: escribir en `/admin/emails` las instrucciones de pago (datos bancarios) que recibe el solicitante
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)

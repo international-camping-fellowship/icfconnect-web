@@ -5,6 +5,7 @@ import { siteMap, findSection } from "@/content/site-map";
 import PageHero from "@/components/PageHero";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
+import { BRAND_GUIDE } from "@/content/brand";
 import { getDictionary, getLocale } from "../dictionaries";
 
 export function generateStaticParams() {
@@ -29,6 +30,16 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
         summary={section.summary[locale]}
       />
       <div className="mx-auto w-full max-w-7xl px-6 py-14">
+        {section.slug === "membership" && (
+          <div className="mb-10 flex flex-wrap items-center justify-between gap-6 rounded-2xl bg-forest-800 p-8 text-white">
+            <div>
+              <p className="font-serif text-2xl">{dict.join.ctaTitle}</p>
+              <p className="mt-1 text-white/80">{dict.join.ctaBody}</p>
+              <a href={BRAND_GUIDE[locale]} target="_blank" rel="noopener" className="mt-3 inline-block text-sm text-leaf-200 underline underline-offset-4">{dict.join.guide}</a>
+            </div>
+            <Link href={`/${locale}/membership/join#apply`} className="rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">{dict.join.ctaButton}</Link>
+          </div>
+        )}
         {section.children.length > 0 ? (
           <>
             <h2 className="sr-only">{dict.page.inThisSection}</h2>

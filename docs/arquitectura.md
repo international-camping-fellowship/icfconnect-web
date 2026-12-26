@@ -155,6 +155,15 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - Enlaces internos en el CMS: se escriben como `/membership/join` (sin idioma) y `RichText` les pone el idioma de la
   página. El campo de enlace del panel acepta direcciones que empiezan con `/`.
 
+### Solicitudes de membresía (26/12/2026)
+
+- El formulario público no crea membresías: guarda una **solicitud** que se completa al confirmarse el pago. Así una
+  membresía nunca existe sin pago, y Stripe/PayPal (cuando lleguen) solo tienen que llamar a `completeApplication`.
+- Al completar, la solicitud se "reserva" primero (`status` pendiente → completada en una sola operación) para que dos
+  confirmaciones al mismo tiempo no creen dos membresías; si algo falla, vuelve a quedar pendiente.
+- Un correo que ya es de la ICF necesita su código antes de renovar o cambiar datos; uno nuevo no (menos clics). Hay
+  un campo trampa para robots y un límite de 5 solicitudes por correo por hora.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)
