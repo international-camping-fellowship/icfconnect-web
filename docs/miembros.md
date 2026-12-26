@@ -199,11 +199,28 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
   vencidas". Solo muestra nombre, país, si está vigente y la fecha de término; solo membresías con la casilla "Mostrar
   en la Lista de miembros" (todas los tipos la tienen). Los Affiliates no salen: no son una membresía (Pablo, 22/12/2026).
 
+## Fase 3: formulario único de alta y renovación (26/12/2026)
+
+- **Un solo camino** (`/membership/join`, arriba de "How to join"; también desde Membresía y desde "Mi información"):
+  elegir el tipo (o "Renovar X"), poner el correo y enviar. Quien ya es de la ICF recibe un código para entrar
+  (así se ven sus membresías y sus datos ya llenos); quien es nuevo sigue sin código.
+- **Fecha al renovar antes de tiempo:** el periodo nuevo empieza el día en que vence el actual (no se "roban" meses);
+  si ya venció, empieza el día en que se confirma el pago. Es la misma regla del panel (`renewalStart`, `periods.ts`).
+- **Solicitudes** (`membership_applications`, migración 0008): el formulario guarda una solicitud y manda al solicitante
+  las instrucciones de pago (ajuste "payment_instructions" en `/admin/emails`) y un aviso a membership@.
+  En `/admin/applications` membership confirma el pago: se crea o renueva la membresía y salen el paquete y los avisos.
+  Avisa si una solicitud nueva se parece a un miembro que ya existe.
+- **Affiliates:** gratis, quedan registrados al momento, con su correo de bienvenida y aviso a membership@.
+- **Stripe y PayPal:** aparecen como "muy pronto". Cuando la ICF tenga las llaves de prueba, el pago con tarjeta o
+  PayPal llamará a la misma función que usa el panel (`completeApplication`), sin cambiar el formulario.
+- Cuotas en `src/lib/members/periods.ts` (`PRICES`): Affiliate gratis, Individual US$150/3 años, Campamento y
+  Asociación US$300/3 años, Business Affiliate US$250/1 año.
+
 ## Fases
 
 1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.
 2. **Documentos y correos:** certificado, factura, logos, firma y "modo prueba".
-3. **Membresía nueva y renovación** con Stripe/PayPal de prueba, sin duplicados.
+3. **Membresía nueva y renovación:** formulario único y solicitudes (hecho, 26/12/2026); falta Stripe/PayPal.
 4. **Tareas automáticas:** recordatorios, aniversarios (con su página pública) y números para el Board.
 5. **ICDC:** eventos, inscripciones, pagos y alumni.
 6. **Salida a producción:** carga de la hoja real el día del cambio, y se apagan los Apps Script.

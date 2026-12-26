@@ -353,7 +353,9 @@
         "thanks_bowker": "Agradecimiento por donar al fondo Bowker",
         "notice_donation": "Aviso: donación recibida",
         "notice_business": "Aviso: nuevo Business Affiliate",
-        "notice_membership": "Aviso: membresía nueva o renovación"
+        "notice_membership": "Aviso: membresía nueva o renovación",
+        "application_received": "Solicitud recibida (espera el pago)",
+        "notice_application": "Aviso: solicitud nueva que espera el pago"
       },
       "when": {
         "welcome_camp": "membresía nueva de campamento",
@@ -366,7 +368,9 @@
         "thanks_bowker": "se agrega donde está {{donation_thanks}}",
         "notice_donation": "al tesorero, uno por fondo",
         "notice_business": "al tesorero y a quienes estén abajo",
-        "notice_membership": "a membership, cada vez que se registra una"
+        "notice_membership": "a membership, cada vez que se registra una",
+        "application_received": "al solicitante, cuando envía el formulario",
+        "notice_application": "a membership, por cada solicitud"
       },
       "settingsTitle": "Firma y avisos",
       "settings": {
@@ -375,7 +379,8 @@
         "notify_business": "Los avisos de Business Affiliate nuevo van a",
         "invoice_from": "Factura: “Payment received by”",
         "invoice_signer": "Factura: firmada por",
-        "notify_membership": "Los avisos de altas y renovaciones van a"
+        "notify_membership": "Los avisos de altas y renovaciones van a",
+        "payment_instructions": "Instrucciones de pago (en el correo de la solicitud)"
       },
       "settingHints": {
         "signature": "Un dato por línea. La primera es el nombre (en negritas). Los correos, las páginas web y “WhatsApp +…” se vuelven enlaces.",
@@ -383,7 +388,8 @@
         "notify_business": "Uno o más correos, separados por comas.",
         "invoice_from": "Nombre, dirección y número fiscal de la ICF, uno por línea.",
         "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia.",
-        "notify_membership": "Uno o más correos, separados por comas."
+        "notify_membership": "Uno o más correos, separados por comas.",
+        "payment_instructions": "Datos bancarios o qué hacer después. Una línea por párrafo."
       }
     },
     "reports": {
@@ -463,7 +469,26 @@
     },
     "prospects": "Nunca fueron socios (prospectos)",
     "prospect": "Prospecto",
-    "prospectLong": "Nunca fue socio: se le invitó desde una base más vieja"
+    "prospectLong": "Nunca fue socio: se le invitó desde una base más vieja",
+    "applications": {
+      "title": "Solicitudes",
+      "lead": "Solicitudes del sitio que esperan el pago. Cuando llegue, confírmalo aquí: la membresía se crea o se renueva y el miembro recibe certificado, factura y logos.",
+      "pending": "Esperan el pago",
+      "none": "No hay solicitudes pendientes.",
+      "renewal": "Renovación",
+      "new": "Nueva",
+      "yearsShort": "años",
+      "maybeDuplicate": "Puede que ya sea miembro. Si es así, cancela esta solicitud y registra la renovación en la ficha de ese miembro:",
+      "confirm": "Pago recibido: confirmar",
+      "confirming": "Confirmando…",
+      "confirmed": "Listo: la membresía quedó registrada.",
+      "open": "Abrir ficha",
+      "cancel": "Cancelar solicitud",
+      "cancelConfirm": "¿Cancelar esta solicitud? No se le manda nada al solicitante.",
+      "recent": "Resueltas recientemente",
+      "statusCompleted": "Completada",
+      "statusCancelled": "Cancelada"
+    }
   },
   "mail": {
     "loginCode": {
@@ -511,5 +536,66 @@
   "funds": {
     "butterfly": "Fondo general de la ICF: el Board lo usa para iniciativas en curso que fortalecen a la comunidad mundial de campamentos.",
     "bowker": "Ayuda a que nuevos líderes de campamento participen en eventos de la ICF."
+  },
+  "join": {
+    "title": "Hazte miembro o renueva tu membresía",
+    "lead": "Un solo formulario para miembros nuevos y renovaciones.",
+    "renewLabel": "Renovar una membresía",
+    "renew": "Renovar",
+    "newLabel": "Elige tu membresía",
+    "newLabelMore": "O empieza una membresía nueva",
+    "affiliate": "Affiliate",
+    "free": "Gratis",
+    "years": "{n} años",
+    "emailTitle": "Tu correo",
+    "emailLead": "Si ya eres miembro de la ICF, te mandaremos un código para encontrar tu membresía.",
+    "continue": "Continuar",
+    "sending": "Enviando…",
+    "signedInAs": "Entraste como",
+    "codeSent": "Ya estás en nuestros registros. Mandamos un código de 6 dígitos a",
+    "verify": "Continuar",
+    "change": "Cambiar",
+    "orgTitle": "Tu campamento u organización",
+    "companyTitle": "Tu empresa",
+    "contactTitle": "Contacto principal",
+    "youTitle": "Tus datos",
+    "donateTitle": "¿Quieres hacer un donativo?",
+    "donateLead": "Opcional. Cantidades en dólares estadounidenses.",
+    "butterfly": "ICF Butterfly Fund",
+    "bowker": "Bill & Jenny Bowker Scholarship Fund",
+    "summaryTitle": "Resumen",
+    "total": "Total",
+    "renewActive": "Tu membresía termina el {end}. Renovar ahora no la acorta: el nuevo periodo va del {start} al {until}.",
+    "renewExpired": "Tu membresía terminó el {end}. El nuevo periodo va del {start} al {until} (a partir del día en que recibamos tu pago).",
+    "newStarts": "Tu membresía empieza el día en que recibamos tu pago.",
+    "payTitle": "¿Cómo quieres pagar?",
+    "payTransfer": "Transferencia bancaria u otro",
+    "payTransferHint": "Te mandaremos las instrucciones por correo.",
+    "payCard": "Tarjeta (Stripe)",
+    "payPaypal": "PayPal",
+    "soon": "muy pronto",
+    "guideNote": "Los miembros pueden usar el logo ICF™ siguiendo la",
+    "guide": "Guía de marca de la ICF 2026 (PDF)",
+    "submit": "Enviar solicitud",
+    "submitRenew": "Renovar",
+    "submitFree": "Unirme como Affiliate",
+    "doneAffiliateTitle": "¡Bienvenido a la ICF!",
+    "doneAffiliate": "Ya eres Affiliate de la ICF. Te mandamos un correo de bienvenida.",
+    "donePendingTitle": "¡Gracias! Recibimos tu solicitud",
+    "donePending": "Total a pagar: {total}. Te mandamos un correo con las instrucciones de pago.",
+    "donePendingNext": "En cuanto llegue tu pago, recibirás tu certificado, tu factura y los logos ICF™.",
+    "goAccount": "Ir a Mi información",
+    "accountNew": "Empezar otra membresía",
+    "ctaTitle": "Hazte miembro o renueva",
+    "ctaBody": "El mismo formulario corto para miembros nuevos y renovaciones.",
+    "ctaButton": "Hazte miembro o renueva",
+    "status": {
+      "invalid-email": "Revisa el correo.",
+      "wait": "Demasiados intentos. Espera 15 minutos y vuelve a intentar.",
+      "error": "Algo falló. Vuelve a intentar o escribe a membership@icfconnect.net.",
+      "bad-code": "Ese código no es correcto o ya venció.",
+      "invalid": "Revisa los campos obligatorios (nombre, país, sitio web).",
+      "not-yours": "Solo el contacto principal puede renovar esta membresía."
+    }
   }
 }

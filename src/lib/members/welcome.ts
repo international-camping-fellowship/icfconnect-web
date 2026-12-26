@@ -206,3 +206,40 @@ async function notice(t: { subject: string | null; body: string } | undefined, t
     console.error("notice", e); // un aviso que falla no detiene la bienvenida
   }
 }
+
+/** Bienvenida a un Affiliate nuevo (gratis, sin certificado ni factura) y aviso a membership@. */
+export async function sendAffiliateWelcome(personId: string): Promise<PackageResult> {
+  const db = adminDb();
+  try {
+    const { data: p } = await db.from("people").select("email, full_name, country, affiliate_since, do_not_email").eq("id", personId).single();
+    if (!p) return { status: "skipped", reason: "no-contact" };
+    const [texts, conf] = await Promise.all([templates(), settings()]);
+    const values: Record<string, string> = {
+      contact_name: p.full_name || "", member_name: p.full_name || p.email, contact_email: p.email, start_date: ddmmyyyy(p.affiliate_since),
+      expiry_date: "", membership: "Affiliate", years: "", country: countryName(p.country, "en"), event: "New Affiliate",
+      payment_summary: "Free", by: "ICF website", package: "welcome email",
+    };
+    const t = texts.welcome_affiliate;
+    let result: PackageResult = { status: "skipped", reason: "do-not-email" };
+    if (t && !p.do_not_email) {
+      const subject = fill(t.subject ?? "Welcome to ICF", values);
+      const logo: Attachment = { filename: "icf-logo.png", content: await storageFile(FILES.logo), contentType: "image/png", cid: "icf-logo" };
+      const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#222;">${toHtml(t.body, values)}${signatureHtml(conf.signature ?? "", "icf-logo")}</div>`;
+      const { deliveredTo } = await sendMail({ to: p.email, subject, html, attachments: [logo] });
+      await db.from("email_log").insert({ kind: "welcome_affiliate", person_id: personId, to_email: p.email, delivered_to: deliveredTo, subject });
+      result = { status: "sent", deliveredTo };
+    }
+    const n = texts.notice_membership;
+    const to = emails(conf.notify_membership);
+    if (n && to.length) {
+      const subject = fill(n.subject ?? "New Affiliate", values);
+      const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#222;">${toHtml(n.body, values)}${signatureHtml(conf.signature ?? "")}</div>`;
+      const { deliveredTo } = await sendMail({ to: to.join(", "), subject, html, fromName: "ICF Membership System" });
+      await db.from("email_log").insert({ kind: "notice", person_id: personId, to_email: to[0], delivered_to: deliveredTo, subject });
+    }
+    return result;
+  } catch (e) {
+    console.error("sendAffiliateWelcome", e);
+    return { status: "failed", message: e instanceof Error ? e.message : String(e) };
+  }
+}

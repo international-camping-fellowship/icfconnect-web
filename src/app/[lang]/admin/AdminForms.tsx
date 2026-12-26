@@ -6,7 +6,7 @@ import { localeNames, locales, type Locale } from "@/i18n/config";
 import { CountrySelect, MemberFields, SaveStatus, fieldClass, labelClass, type Country, type MemberValues } from "@/components/members/MemberFields";
 import type { Dictionary } from "../dictionaries";
 import { InfoTip } from "@/components/members/InfoTip";
-import { adminAddContact, adminAddPeriod, adminContactOp, adminCreateMember, adminDeleteMember, adminResendPackage, adminSaveContact, adminSaveMember, type AdminState } from "./actions";
+import { adminAddContact, adminAddPeriod, adminCancelApplication, adminConfirmApplication, adminContactOp, adminCreateMember, adminDeleteMember, adminResendPackage, adminSaveContact, adminSaveMember, type AdminState } from "./actions";
 
 const KINDS = ["camp", "association", "business", "individual"] as const;
 const METHODS = ["bank_transfer", "collector", "cash", "stripe", "paypal", "other", "none"] as const;
@@ -316,5 +316,56 @@ export function DeleteMember({ memberId, name, locale, dict }: { memberId: strin
         </div>
       </form>
     </details>
+  );
+}
+
+// ---------- Confirmar el pago de una solicitud del sitio ----------
+export function ConfirmApplicationForm({ id, amount, donation, bowker, locale, dict }: {
+  id: string; amount: number; donation: number; bowker: number; locale: Locale; dict: Dictionary;
+}) {
+  const t = dict.admin;
+  const [state, action, pending] = useFormAction<AdminState>(adminConfirmApplication, {});
+  if (state.status === "created") {
+    return (
+      <div className="space-y-2">
+        <p role="status" className="rounded-xl bg-leaf-200 px-4 py-3 text-sm text-forest-900">
+          {t.applications.confirmed}{" "}
+          {state.createdId && <Link href={`/${locale}/admin/member?id=${state.createdId}`} className="font-semibold underline">{t.applications.open}</Link>}
+        </p>
+        <MailResult mail={state.mail} dict={dict} />
+      </div>
+    );
+  }
+  return (
+    <form onSubmit={action} className="grid gap-4 md:grid-cols-3">
+      <input type="hidden" name="application_id" value={id} />
+      <label className="block"><span className={labelClass}>{t.paymentMethod}</span>
+        <select name="method" defaultValue="bank_transfer" className={fieldClass}>
+          {METHODS.filter((m) => m !== "none").map((m) => <option key={m} value={m}>{t.methods[m]}</option>)}
+        </select></label>
+      <label className="block"><span className={labelClass}>{t.paidAt}</span>
+        <input name="paid_at" type="date" className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.collectedBy}</span>
+        <input name="collected_by" maxLength={120} placeholder={t.collectedByHint} className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.amount}</span>
+        <input name="amount" inputMode="decimal" defaultValue={amount} className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.donation}<InfoTip text={dict.funds.butterfly} /></span>
+        <input name="donation_amount" inputMode="decimal" defaultValue={donation} className={fieldClass} /></label>
+      <label className="block"><span className={labelClass}>{t.donationBowker}<InfoTip text={dict.funds.bowker} /></span>
+        <input name="bowker_amount" inputMode="decimal" defaultValue={bowker} className={fieldClass} /></label>
+      <input type="hidden" name="currency" value="USD" />
+      <label className="block md:col-span-2"><span className={labelClass}>{t.paymentNote}</span>
+        <input name="note" maxLength={300} className={fieldClass} /></label>
+      <label className="flex items-start gap-3 self-end pb-3">
+        <input type="checkbox" name="send_package" defaultChecked className="mt-0.5 h-5 w-5 accent-forest-600" />
+        <span className="text-sm text-forest-800">{t.sendPackage}</span>
+      </label>
+      <div className="flex flex-wrap items-center gap-4 md:col-span-3">
+        <button disabled={pending} className={button}>{pending ? t.applications.confirming : t.applications.confirm}</button>
+        <button formAction={adminCancelApplication} formNoValidate onClick={(e) => { if (!confirm(t.applications.cancelConfirm)) e.preventDefault(); }}
+          className="text-sm text-forest-600 underline underline-offset-4">{t.applications.cancel}</button>
+        <SaveStatus {...state} pending={pending} dict={dict} />
+      </div>
+    </form>
   );
 }

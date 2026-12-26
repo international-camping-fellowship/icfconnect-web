@@ -1,3 +1,4 @@
+import { renewalStart } from "@/lib/members/periods";
 import Link from "next/link";
 import { Fragment, Suspense } from "react";
 import type { Metadata } from "next";
@@ -48,7 +49,7 @@ async function Detail({ locale, dict, id }: { locale: Locale; dict: Dictionary; 
   const countries = editable ? countryOptions(locale) : [];
   // Un periodo nuevo empieza el día en que vence el actual (como en la hoja); si ya venció, hoy.
   const today = new Date().toISOString().slice(0, 10);
-  const nextStart = m.active && m.expiry_date ? m.expiry_date : today;
+  const nextStart = renewalStart(m.active ? m.expiry_date : null, today); // quien renueva antes no pierde meses
   const t = dict.admin;
   const a = dict.account;
   const rows: [string, React.ReactNode][] = [

@@ -7,7 +7,10 @@ import { locales } from "@/i18n/config";
 import { adminDb } from "@/lib/supabase/admin";
 import { canEditMembers, getViewer, type Viewer } from "@/lib/members/viewer";
 import { logAction } from "@/lib/members/login-code";
-import { changes, countryField, expiryFrom, formObject, memberFields, optionalText } from "@/lib/members/fields";
+import { changes, countryField, formObject, memberFields, optionalText } from "@/lib/members/fields";
+import { createPeriod, personFor } from "@/lib/members/periods";
+import { possibleDuplicates } from "@/lib/members/duplicates";
+import { completeApplication } from "@/lib/members/applications";
 import { KINDS } from "@/lib/members/admin-queries";
 import { sendMembershipPackage, sendNotices, type PackageResult } from "@/lib/members/welcome";
 import { deleteMember, MAX_EXTRA_CONTACTS } from "@/lib/members/delete";
@@ -62,40 +65,6 @@ const periodFields = z.object({
   note: optionalText(300),
   paid_at: z.string().trim().transform((v) => (v === "" ? null : v)).refine((v) => v === null || /^\d{4}-\d{2}-\d{2}$/.test(v)),
 });
-type Period = z.infer<typeof periodFields>;
-
-/** Crea el pago (si hubo) y el periodo. Devuelve el id del periodo. */
-async function createPeriod(memberId: string, kind: string, p: Period, source: "admin" | "renewal"): Promise<string> {
-  const db = adminDb();
-  let paymentId: string | null = null;
-  if (p.method !== "none") {
-    const { data, error } = await db.from("payments").insert({
-      purpose: "membership", provider: p.method, status: "paid", amount: p.amount, donation_amount: p.donation_amount,
-      bowker_amount: p.bowker_amount,
-      currency: p.currency, collected_by: p.method === "collector" ? p.collected_by : null, note: p.note,
-      paid_at: p.paid_at ?? new Date().toISOString(),
-    }).select("id").single();
-    if (error) throw new Error(error.message);
-    paymentId = data.id;
-  }
-  const { data, error } = await db.from("membership_periods").insert({
-    member_id: memberId, kind, start_date: p.start_date, expiry_date: expiryFrom(p.start_date, p.duration_years),
-    duration_years: p.duration_years, source, payment_id: paymentId,
-  }).select("id").single();
-  if (error) throw new Error(error.message);
-  await db.from("members").update({ prospect: false }).eq("id", memberId).eq("prospect", true); // ya es socio
-  return data.id;
-}
-
-/** Busca o crea a la persona con ese correo. */
-async function personFor(c: z.infer<typeof contactFields>): Promise<string> {
-  const db = adminDb();
-  const { data: found } = await db.from("people").select("id").eq("email", c.email).maybeSingle();
-  if (found) return found.id;
-  const { data, error } = await db.from("people").insert(c).select("id").single();
-  if (error) throw new Error(error.message);
-  return data.id;
-}
 
 export async function adminSaveMember(_: AdminState, form: FormData): Promise<AdminState> {
   const v = await editor();
@@ -216,32 +185,6 @@ export async function adminAddPeriod(_: AdminState, form: FormData): Promise<Adm
   }
 }
 
-const norm = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9а-яё\u4e00-\u9fff]+/g, " ").trim();
-const domain = (url: string | null) => url?.replace(/^https?:\/\//i, "").replace(/^www\./i, "").split(/[/?#]/)[0].toLowerCase() || null;
-
-/** Membresías que podrían ser la misma: mismo correo de contacto, mismo sitio web o nombre parecido en el mismo país. */
-async function possibleDuplicates(name: string, country: string | null, website: string | null, email: string) {
-  const db = adminDb();
-  const found = new Map<string, string>();
-  const { data: person } = await db.from("people").select("member_contacts(member_id)").eq("email", email).maybeSingle();
-  for (const c of (person?.member_contacts ?? []) as { member_id: string }[]) found.set(c.member_id, "email");
-  const dom = domain(website);
-  if (dom) {
-    const { data } = await db.from("members").select("id").ilike("website", `%${dom.replace(/[%_,()]/g, "")}%`).limit(10);
-    for (const m of data ?? []) if (!found.has(m.id)) found.set(m.id, "website");
-  }
-  const words = norm(name).split(" ").filter((w) => w.length > 2 && !["camp", "campamento", "the", "club", "lager", "лагерь"].includes(w));
-  if (words.length && country) {
-    let q = db.from("members").select("id, name").eq("country", country);
-    for (const w of words.slice(0, 3)) q = q.ilike("name", `%${w.replace(/[%_,()]/g, "")}%`);
-    const { data } = await q.limit(10);
-    for (const m of data ?? []) if (!found.has(m.id)) found.set(m.id, "name");
-  }
-  if (!found.size) return [];
-  const { data } = await db.from("member_status").select("id,name,kind,country,expiry_date").in("id", [...found.keys()]);
-  return (data ?? []).map((m) => ({ ...m, why: found.get(m.id)! }));
-}
-
 export async function adminCreateMember(_: AdminState, form: FormData): Promise<AdminState> {
   const v = await editor();
   if (!v) return { status: "denied", at: now() };
@@ -355,4 +298,45 @@ export async function adminDeleteMember(_: AdminState, form: FormData): Promise<
   }
   refresh();
   redirect(`/${locale}/admin?deleted=${encodeURIComponent(member.name)}`);
+}
+
+// ---------- Solicitudes del formulario público (/admin/applications) ----------
+const confirmFields = z.object({
+  method: z.enum(["bank_transfer", "collector", "cash", "stripe", "paypal", "other"]),
+  amount: periodFields.shape.amount,
+  donation_amount: periodFields.shape.donation_amount,
+  bowker_amount: periodFields.shape.bowker_amount,
+  currency: periodFields.shape.currency,
+  collected_by: optionalText(120),
+  note: optionalText(300),
+  paid_at: periodFields.shape.paid_at,
+  send_package: periodFields.shape.send_package,
+});
+
+/** El pago de una solicitud llegó: crea o renueva la membresía y manda el paquete y los avisos. */
+export async function adminConfirmApplication(_: AdminState, form: FormData): Promise<AdminState> {
+  const v = await editor();
+  if (!v) return { status: "denied", at: now() };
+  const id = String(form.get("application_id") ?? "");
+  const parsed = confirmFields.safeParse({ collected_by: "", note: "", paid_at: "", ...Object.fromEntries(form) });
+  if (!parsed.success) return { status: "invalid", at: now() };
+  try {
+    const p = parsed.data;
+    const r = await completeApplication(id, { ...p, amount: p.amount ?? 0 }, actor(v), { sendPackage: p.send_package });
+    // Sin refresh: así la tarjeta se queda con el "Listo" y el resultado del correo; al volver a abrir ya no aparece.
+    return { status: "created", at: now(), createdId: r.memberId ?? undefined, mail: r.mail };
+  } catch (e) {
+    console.error("adminConfirmApplication", e);
+    return { status: "error", at: now() };
+  }
+}
+
+export async function adminCancelApplication(form: FormData) {
+  const v = await editor();
+  if (!v) return;
+  const id = String(form.get("application_id") ?? "");
+  await adminDb().from("membership_applications").update({ status: "cancelled", completed_at: new Date().toISOString(), completed_by: v.email })
+    .eq("id", id).eq("status", "pending");
+  await logAction(actor(v), "admin_cancel_application", "membership_applications", id);
+  refresh();
 }

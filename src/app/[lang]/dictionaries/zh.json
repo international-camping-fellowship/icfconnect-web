@@ -353,7 +353,9 @@
         "thanks_bowker": "感谢捐助鲍克基金",
         "notice_donation": "通知：收到捐款",
         "notice_business": "通知：新企业会员",
-        "notice_membership": "通知：新会员或续费"
+        "notice_membership": "通知：新会员或续费",
+        "application_received": "已收到申请（等待付款）",
+        "notice_application": "通知：新申请等待付款"
       },
       "when": {
         "welcome_camp": "新的营地会员",
@@ -366,7 +368,9 @@
         "thanks_bowker": "插入在 {{donation_thanks}} 的位置",
         "notice_donation": "发给财务主管，每个基金一封",
         "notice_business": "发给财务主管及下方列出的人",
-        "notice_membership": "每次登记时发给 membership"
+        "notice_membership": "每次登记时发给 membership",
+        "application_received": "申请人提交表格时发送给申请人",
+        "notice_application": "每份申请发送给 membership"
       },
       "settingsTitle": "签名和通知",
       "settings": {
@@ -375,7 +379,8 @@
         "notify_business": "新企业会员通知发送至",
         "invoice_from": "发票：“Payment received by”",
         "invoice_signer": "发票：签署人",
-        "notify_membership": "新会员和续费通知发给"
+        "notify_membership": "新会员和续费通知发给",
+        "payment_instructions": "付款说明（在申请邮件中）"
       },
       "settingHints": {
         "signature": "每行一项。第一行是姓名（加粗）。邮箱、网址和“WhatsApp +…”会变成链接。",
@@ -383,7 +388,8 @@
         "notify_business": "一个或多个邮箱，用逗号分隔。",
         "invoice_from": "ICF的名称、地址和税号，每行一项。",
         "invoice_signer": "姓名和职务，每行一项。签名图片不变。",
-        "notify_membership": "一个或多个邮箱，用逗号分隔。"
+        "notify_membership": "一个或多个邮箱，用逗号分隔。",
+        "payment_instructions": "银行信息或后续步骤。每行一个段落。"
       }
     },
     "reports": {
@@ -463,7 +469,26 @@
     },
     "prospects": "从未入会（潜在会员）",
     "prospect": "潜在会员",
-    "prospectLong": "从未入会：来自旧数据库的邀请对象"
+    "prospectLong": "从未入会：来自旧数据库的邀请对象",
+    "applications": {
+      "title": "申请",
+      "lead": "网站提交的待付款申请。收到付款后在此确认：系统会创建或续费会员资格，并向会员发送证书、发票和标志。",
+      "pending": "等待付款",
+      "none": "没有待处理的申请。",
+      "renewal": "续费",
+      "new": "新申请",
+      "yearsShort": "年",
+      "maybeDuplicate": "可能已是会员。如果是，请取消此申请，并在该会员页面登记续费：",
+      "confirm": "已收到付款：确认",
+      "confirming": "正在确认…",
+      "confirmed": "完成：会员资格已登记。",
+      "open": "打开会员页面",
+      "cancel": "取消申请",
+      "cancelConfirm": "取消此申请？不会通知申请人。",
+      "recent": "最近处理",
+      "statusCompleted": "已完成",
+      "statusCancelled": "已取消"
+    }
   },
   "mail": {
     "loginCode": {
@@ -511,5 +536,66 @@
   "funds": {
     "butterfly": "ICF的综合基金：理事会将其用于加强全球营地社群的各项持续性项目。",
     "bowker": "资助新兴营地领导者参加ICF活动。"
+  },
+  "join": {
+    "title": "入会或续费",
+    "lead": "新会员和续费使用同一份简单表格。",
+    "renewLabel": "续费现有会员",
+    "renew": "续费",
+    "newLabel": "选择会员类型",
+    "newLabelMore": "或开始新的会员资格",
+    "affiliate": "Affiliate",
+    "free": "免费",
+    "years": "{n} 年",
+    "emailTitle": "您的电子邮箱",
+    "emailLead": "如果您已是 ICF 会员，我们会发送验证码以找到您的会员资格。",
+    "continue": "继续",
+    "sending": "正在发送…",
+    "signedInAs": "已登录：",
+    "codeSent": "您已在我们的记录中。我们已将 6 位验证码发送至",
+    "verify": "继续",
+    "change": "更改",
+    "orgTitle": "您的营地或机构",
+    "companyTitle": "您的公司",
+    "contactTitle": "主要联系人",
+    "youTitle": "您的信息",
+    "donateTitle": "您愿意捐款吗？",
+    "donateLead": "可选。金额以美元计。",
+    "butterfly": "ICF Butterfly Fund",
+    "bowker": "Bill & Jenny Bowker Scholarship Fund",
+    "summaryTitle": "汇总",
+    "total": "合计",
+    "renewActive": "您的会员资格于 {end} 到期。现在续费不会缩短期限：新周期为 {start} 至 {until}。",
+    "renewExpired": "您的会员资格已于 {end} 到期。新周期为 {start} 至 {until}（自我们收到付款之日起）。",
+    "newStarts": "您的会员资格自我们收到付款之日开始。",
+    "payTitle": "您希望如何付款？",
+    "payTransfer": "银行转账或其他方式",
+    "payTransferHint": "我们会通过电子邮件发送付款说明。",
+    "payCard": "银行卡（Stripe）",
+    "payPaypal": "PayPal",
+    "soon": "即将推出",
+    "guideNote": "会员可按照以下指南使用 ICF™ 标志：",
+    "guide": "ICF 2026 品牌指南（PDF）",
+    "submit": "提交申请",
+    "submitRenew": "续费",
+    "submitFree": "成为 Affiliate",
+    "doneAffiliateTitle": "欢迎加入 ICF！",
+    "doneAffiliate": "您现已成为 ICF Affiliate。我们已向您发送欢迎邮件。",
+    "donePendingTitle": "谢谢！我们已收到您的申请",
+    "donePending": "应付总额：{total}。我们已向您发送包含付款说明的电子邮件。",
+    "donePendingNext": "收到付款后，您将收到证书、发票和 ICF™ 标志。",
+    "goAccount": "前往我的信息",
+    "accountNew": "开始新的会员资格",
+    "ctaTitle": "入会或续费",
+    "ctaBody": "新会员和续费使用同一份简短表格。",
+    "ctaButton": "入会或续费",
+    "status": {
+      "invalid-email": "请检查电子邮箱地址。",
+      "wait": "尝试次数过多，请 15 分钟后再试。",
+      "error": "出现错误。请重试或发送邮件至 membership@icfconnect.net。",
+      "bad-code": "验证码不正确或已过期。",
+      "invalid": "请检查必填项（名称、国家、网站）。",
+      "not-yours": "只有主要联系人可以续费此会员资格。"
+    }
   }
 }
