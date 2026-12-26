@@ -487,7 +487,9 @@
       "cancelConfirm": "取消此申请？不会通知申请人。",
       "recent": "最近处理",
       "statusCompleted": "已完成",
-      "statusCancelled": "已取消"
+      "statusCancelled": "已取消",
+      "payerOnly": "付款人不是该会员资格的联系人（其表示这是其机构）。联系人不变。",
+      "hasLogo": "已附标志：确认后将显示在 Business Affiliates 页面。"
     }
   },
   "mail": {
@@ -595,7 +597,25 @@
       "error": "出现错误。请重试或发送邮件至 membership@icfconnect.net。",
       "bad-code": "验证码不正确或已过期。",
       "invalid": "请检查必填项（名称、国家、网站）。",
-      "not-yours": "只有主要联系人可以续费此会员资格。"
-    }
+      "not-yours": "只有主要联系人可以续费此会员资格。",
+      "duplicates": "请告诉我们这是否是您的机构。",
+      "logo": "请上传标志：PNG、JPG 或 WebP，最大 2 MB。",
+      "description": "请描述贵公司的业务（至少 30 个字符）。"
+    },
+    "doneAffiliateDonation": "您已成为 ICF Affiliate。我们已发送捐款说明邮件。谢谢！",
+    "businessDescription": "贵公司做什么？",
+    "businessDescriptionHint": "此文字将与您的标志一起显示在 Business Affiliates 页面（至少 30 个字符）。",
+    "logo": "您的标志",
+    "logoHint": "PNG、JPG 或 WebP，最大 2 MB。将显示在 Business Affiliates 页面。",
+    "logoRenewHint": "仅在需要更换时上传。PNG、JPG 或 WebP，最大 2 MB。",
+    "extrasLead": "可选：最多 3 个接收 ICF 新闻的电子邮箱。它们无法进入会员专区。",
+    "extrasNow": "已在接收新闻：",
+    "dupTitle": "这是您的机构吗？",
+    "dupLead": "我们找到一个相似的会员资格。请在提交前告诉我们：",
+    "dupYes": "是的，就是 {name}：续费",
+    "dupYesHint": "我们将为该会员资格续费。联系人不变并将收到证书；如需成为联系人，请发送邮件至 membership@icfconnect.net。",
+    "dupNo": "不是，我们是另一家机构",
+    "baTitle": "我们的 Business Affiliates",
+    "baNone": "我们的 Business Affiliates 将显示在这里。"
   }
 }

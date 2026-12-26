@@ -25,7 +25,7 @@ export function CountrySelect({ value, countries, label, name = "country" }: { v
   );
 }
 
-function TagPicker({ name, title, options, labels, selected }: {
+export function TagPicker({ name, title, options, labels, selected }: {
   name: string; title: string; options: readonly string[]; labels: Record<string, string>; selected: string[];
 }) {
   return (

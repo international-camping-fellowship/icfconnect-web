@@ -164,6 +164,11 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - Un correo que ya es de la ICF necesita su código antes de renovar o cambiar datos; uno nuevo no (menos clics). Hay
   un campo trampa para robots y un límite de 5 solicitudes por correo por hora.
 
+- Logos de Business Affiliates: mientras la solicitud espera el pago, el logo va al bucket **privado**; al confirmarse
+  pasa al bucket **público** `logos` (Supabase, solo el servidor escribe). Se revisa el contenido del archivo (no solo
+  la extensión) y se limita a 2 MB; por eso las acciones de servidor aceptan hasta 3 MB (`next.config.ts`).
+- La lista de Business Affiliates se lee en cada visita (`connection()`), así refleja al momento quién está vigente.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

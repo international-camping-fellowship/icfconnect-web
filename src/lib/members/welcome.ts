@@ -13,6 +13,7 @@ import { emails, fill, settings, signatureHtml, templates, toHtml, type Template
 
 export const TYPE_LABEL: Record<string, string> = {
   camp: "Camp Membership", association: "Association Membership", business: "Business Affiliate", individual: "Individual Membership",
+  affiliate: "Affiliate (free) + donation",
 };
 const WELCOME: Record<string, TemplateKey> = {
   camp: "welcome_camp", association: "welcome_association", business: "welcome_business", individual: "welcome_individual",
@@ -194,7 +195,7 @@ async function invoiceFor(period: { id: string; member_id: string }, payment: Pa
   return { pdf, number: `${year}-${String(number).padStart(4, "0")}` };
 }
 
-async function notice(t: { subject: string | null; body: string } | undefined, to: string[], memberId: string,
+async function notice(t: { subject: string | null; body: string } | undefined, to: string[], memberId: string | null,
   values: Record<string, string>, signature: string | undefined) {
   if (!t || !to.length) return;
   const subject = fill(t.subject ?? "ICF notice", values);
@@ -241,5 +242,48 @@ export async function sendAffiliateWelcome(personId: string): Promise<PackageRes
   } catch (e) {
     console.error("sendAffiliateWelcome", e);
     return { status: "failed", message: e instanceof Error ? e.message : String(e) };
+  }
+}
+
+/** Marca a la persona como Affiliate (si no lo era) y solo entonces manda la bienvenida. */
+export async function registerAffiliate(personId: string) {
+  const { data } = await adminDb().from("people").update({ affiliate_since: new Date().toISOString().slice(0, 10) })
+    .eq("id", personId).is("affiliate_since", null).select("id");
+  if (data?.length) await sendAffiliateWelcome(personId);
+}
+
+/** Donativo sin membresía (p. ej. un Affiliate): agradecimiento al donante y aviso al tesorero por cada fondo. */
+export async function sendDonationNotices(paymentId: string, personId: string) {
+  try {
+    const db = adminDb();
+    const [{ data: pay }, { data: p }, texts, conf] = await Promise.all([
+      db.from("payments").select("*").eq("id", paymentId).single(),
+      db.from("people").select("email, full_name, do_not_email").eq("id", personId).single(),
+      templates(), settings(),
+    ]);
+    if (!pay || !p) return;
+    const payment = pay as Payment;
+    const donations = [
+      { fund: FUNDS.butterfly, key: "thanks_butterfly" as const, amount: Number(payment.donation_amount ?? 0) },
+      { fund: FUNDS.bowker, key: "thanks_bowker" as const, amount: Number(payment.bowker_amount ?? 0) },
+    ].filter((d) => d.amount > 0);
+    if (!donations.length) return;
+    const name = p.full_name || p.email;
+    if (!p.do_not_email) {
+      const body = donations.map((d) => toHtml(texts[d.key].body, { amount: money(d.amount, payment.currency) })).join("\n");
+      const logo: Attachment = { filename: "icf-logo.png", content: await storageFile(FILES.logo), contentType: "image/png", cid: "icf-logo" };
+      const subject = "Thank you for your donation to ICF";
+      const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#222;"><p>Hello ${name.replace(/[<>&"]/g, "")},</p>${body}${signatureHtml(conf.signature ?? "", "icf-logo")}</div>`;
+      const { deliveredTo } = await sendMail({ to: p.email, subject, html, attachments: [logo] });
+      await db.from("email_log").insert({ kind: "donation_thanks", person_id: personId, to_email: p.email, delivered_to: deliveredTo, subject });
+    }
+    for (const d of donations) {
+      await notice(texts.notice_donation, emails(conf.notify_donations), null, {
+        fund: d.fund, member_name: `${name} (Affiliate)`, contact_name: name, contact_email: p.email,
+        amount: money(d.amount, payment.currency), payment: paidWith(payment), paid_at: ddmmyyyy(payment.paid_at),
+      }, conf.signature);
+    }
+  } catch (e) {
+    console.error("sendDonationNotices", e);
   }
 }

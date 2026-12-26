@@ -487,7 +487,9 @@
       "cancelConfirm": "¿Cancelar esta solicitud? No se le manda nada al solicitante.",
       "recent": "Resueltas recientemente",
       "statusCompleted": "Completada",
-      "statusCancelled": "Cancelada"
+      "statusCancelled": "Cancelada",
+      "payerOnly": "La paga alguien que no es contacto de esta membresía (dijo que es su organización). Los contactos no cambian.",
+      "hasLogo": "Trae logo: pasa a la página de Business Affiliates al confirmar."
     }
   },
   "mail": {
@@ -595,7 +597,25 @@
       "error": "Algo falló. Vuelve a intentar o escribe a membership@icfconnect.net.",
       "bad-code": "Ese código no es correcto o ya venció.",
       "invalid": "Revisa los campos obligatorios (nombre, país, sitio web).",
-      "not-yours": "Solo el contacto principal puede renovar esta membresía."
-    }
+      "not-yours": "Solo el contacto principal puede renovar esta membresía.",
+      "duplicates": "Dinos si es tu organización.",
+      "logo": "Agrega tu logo: PNG, JPG o WebP, hasta 2 MB.",
+      "description": "Describe qué hace tu empresa (mínimo 30 caracteres)."
+    },
+    "doneAffiliateDonation": "Ya eres Affiliate de la ICF. Te mandamos un correo con las instrucciones para tu donativo. ¡Gracias!",
+    "businessDescription": "¿Qué hace tu empresa?",
+    "businessDescriptionHint": "Este texto aparece con tu logo en la página de Business Affiliates (mínimo 30 caracteres).",
+    "logo": "Tu logo",
+    "logoHint": "PNG, JPG o WebP, hasta 2 MB. Aparece en la página de Business Affiliates.",
+    "logoRenewHint": "Solo si quieres cambiarlo. PNG, JPG o WebP, hasta 2 MB.",
+    "extrasLead": "Opcional: hasta 3 correos más que recibirán las noticias de la ICF. No tienen acceso a la zona de miembros.",
+    "extrasNow": "Ya reciben noticias:",
+    "dupTitle": "¿Es tu organización?",
+    "dupLead": "Encontramos una membresía que se parece a esta. Dinos antes de enviar:",
+    "dupYes": "Sí, es {name}: renovarla",
+    "dupYesHint": "Renovaremos esa membresía. Sus contactos siguen igual y reciben el certificado; para ser contacto, escribe a membership@icfconnect.net.",
+    "dupNo": "No, la nuestra es otra organización",
+    "baTitle": "Nuestros Business Affiliates",
+    "baNone": "Aquí aparecerán nuestros Business Affiliates."
   }
 }

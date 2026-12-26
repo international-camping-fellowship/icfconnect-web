@@ -1,5 +1,6 @@
 "use server";
 
+import { readLogo, setMemberLogo } from "@/lib/members/logos";
 import { revalidatePath } from "next/cache";
 import { adminDb } from "@/lib/supabase/admin";
 import { getViewer } from "@/lib/members/viewer";
@@ -42,6 +43,13 @@ export async function saveMember(_: SaveState, form: FormData): Promise<SaveStat
     ? { ...parsed.data, description: membership.description,
         segments: membership.segments, interests: membership.interests }
     : parsed.data;
+  // Business Affiliates: logo para su ficha en la página de Business Affiliates.
+  const logo = membership.kind === "business" ? await readLogo(form.get("logo")) : "none";
+  if (logo === "invalid") return { status: "invalid", at: Date.now() };
+  if (logo !== "none") {
+    await setMemberLogo(id, logo);
+    await logAction({ id: viewer.person.id, email: viewer.email }, "update_member_logo", "members", id);
+  }
   const diff = changes(membership, data);
   if (Object.keys(diff).length) {
     const { error } = await adminDb().from("members").update(data).eq("id", id);

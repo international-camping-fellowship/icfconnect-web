@@ -5,6 +5,7 @@ import ContentPageView from "@/components/ContentPageView";
 import { Suspense } from "react";
 import CmsContent from "@/components/CmsContent";
 import JoinSection from "@/components/join/JoinSection";
+import BusinessAffiliates from "@/components/members/BusinessAffiliates";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 // Todas las combinaciones sección/página del mapa del sitio (generadas "de abajo hacia arriba").
@@ -34,6 +35,17 @@ export default async function ContentPage({ params, searchParams }: PageProps<"/
           <JoinSection locale={locale} dict={dict} searchParams={searchParams} />
         </Suspense>
         <CmsContent path="membership/join" locale={locale} dict={dict} />
+      </ContentPageView>
+    );
+  }
+  // Business Affiliates: arriba los vigentes, en vivo; abajo el texto del panel.
+  if (sectionSlug === "membership" && pageSlug === "business-affiliates") {
+    return (
+      <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
+        <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+          <BusinessAffiliates locale={locale} dict={dict} />
+        </Suspense>
+        <CmsContent path="membership/business-affiliates" locale={locale} dict={dict} />
       </ContentPageView>
     );
   }

@@ -213,6 +213,20 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 - **Affiliates:** gratis, quedan registrados al momento, con su correo de bienvenida y aviso a membership@.
 - **Stripe y PayPal:** aparecen como "muy pronto". Cuando la ICF tenga las llaves de prueba, el pago con tarjeta o
   PayPal llamará a la misma función que usa el panel (`completeApplication`), sin cambiar el formulario.
+- **Duplicados antes de enviar** (26/12/2026): si un campamento, asociación o empresa nueva se parece a una que ya
+  existe (mismo correo, mismo sitio web o nombre parecido en el país), el formulario pregunta "¿Es tu organización?".
+  Si dice que sí, la solicitud queda como **renovación de esa membresía**, pagada por alguien que no es su contacto:
+  no cambia datos ni contactos (para eso escribe a membership@, ver "Cambio de representante"). Si dice que no, sigue
+  como nueva y el panel todavía muestra el aviso.
+- El país se pide una sola vez: en organizaciones, el contacto toma el país de la organización.
+- El formulario también pide lo que "Mi información" permite: descripción, "Somos" e "Intereses", y hasta 3 correos
+  extra que reciben noticias (sin acceso a la zona de miembros).
+- **Affiliates con donativo:** pueden donar a los fondos; solo entonces aparecen las formas de pago. Quedan como
+  Affiliates al momento y el donativo espera su pago en "Solicitudes" (al confirmarlo: agradecimiento y aviso al tesorero).
+- **Business Affiliates:** al darse de alta mandan logo (PNG, JPG o WebP, hasta 2 MB) y un texto de qué hacen. Al
+  confirmarse el pago salen solos en la página de Business Affiliates, mientras su membresía esté vigente. El logo y el
+  texto se cambian en "Mi información". Los 4 actuales (Campfront, CCUSA, TOUCH Adventures, Viristar) se cargaron con los
+  logos y textos del sitio viejo.
 - Cuotas en `src/lib/members/periods.ts` (`PRICES`): Affiliate gratis, Individual US$150/3 años, Campamento y
   Asociación US$300/3 años, Business Affiliate US$250/1 año.
 

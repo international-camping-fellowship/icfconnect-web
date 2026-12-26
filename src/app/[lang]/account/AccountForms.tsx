@@ -51,6 +51,12 @@ export function MemberForm({ m, countries, dict }: { m: MyMembership; countries:
     <form onSubmit={action} className="mt-6 grid gap-5 md:grid-cols-2">
       <input type="hidden" name="member_id" value={m.id} />
       <MemberFields m={m} listed={m.kind !== "individual"} countries={countries} dict={dict} />
+      {m.kind === "business" && (
+        <label className="block md:col-span-2"><span className="text-sm font-medium text-forest-800">{dict.join.logo}</span>
+          <input name="logo" type="file" accept="image/png,image/jpeg,image/webp"
+            className="mt-1 block w-full text-sm file:mr-4 file:rounded-full file:border-0 file:bg-leaf-200 file:px-4 file:py-2 file:font-semibold file:text-forest-900" />
+          <span className="mt-1 block text-xs text-ink/60">{dict.join.logoRenewHint}</span></label>
+      )}
       <div className="flex items-center gap-4 md:col-span-2">
         <button disabled={pending} className={button}>{dict.account.save}</button>
         <SaveStatus {...state} pending={pending} dict={dict} />

@@ -4,9 +4,11 @@ import { sendMail } from "@/lib/mail";
 import { countryName } from "@/lib/countries";
 import { logAction } from "./login-code";
 import { createPeriod, personFor, renewalStart, todayIso, type ContactInput } from "./periods";
-import { sendAffiliateWelcome, sendMembershipPackage, sendNotices, money, TYPE_LABEL, type PackageResult } from "./welcome";
+import { registerAffiliate, sendDonationNotices, sendMembershipPackage, sendNotices, money, TYPE_LABEL, type PackageResult } from "./welcome";
 import { emails, fill, settings, signatureHtml, templates, toHtml } from "./mail-texts";
 import { FILES, storageFile } from "./kit";
+import { publishApplicationLogo } from "./logos";
+import { MAX_EXTRA_CONTACTS } from "./delete";
 
 // Solicitudes del formulario público /membership/join (fase 3, ver docs/miembros.md).
 // Una solicitud queda "pending" hasta que se confirma el pago (panel, o Stripe/PayPal cuando haya llaves);
@@ -21,6 +23,7 @@ export type Application = {
   duration_years: number; amount: number; donation_amount: number; bowker_amount: number; currency: string;
   method: string | null; provider_ref: string | null; locale: string;
   completed_at: string | null; completed_by: string | null; member_id: string | null; period_id: string | null; note: string | null;
+  extra_contacts: string[]; logo_path: string | null; payer_only: boolean;
 };
 
 export const totalOf = (a: Pick<Application, "amount" | "donation_amount" | "bowker_amount">) =>
@@ -59,9 +62,19 @@ export async function completeApplication(
     const personId = await personFor(contactOf(a));
 
     if (a.kind === "affiliate") {
-      await db.from("people").update({ affiliate_since: todayIso() }).eq("id", personId).is("affiliate_since", null);
-      await sendAffiliateWelcome(personId);
-      await logAction(by, "application_affiliate", "people", personId, { application: id });
+      // Gratis: queda como Affiliate al enviar el formulario. Si además donó, aquí se registra el donativo.
+      await registerAffiliate(personId);
+      if (payment.method !== "none" && payment.donation_amount + payment.bowker_amount > 0) {
+        const { data: pay, error } = await db.from("payments").insert({
+          purpose: "donation", person_id: personId, provider: payment.method, status: "paid", amount: 0,
+          donation_amount: payment.donation_amount, bowker_amount: payment.bowker_amount, currency: payment.currency,
+          collected_by: payment.collected_by ?? null, note: payment.note ?? null, provider_ref: payment.provider_ref ?? null,
+          paid_at: payment.paid_at ?? new Date().toISOString(),
+        }).select("id").single();
+        if (error) throw new Error(error.message);
+        await sendDonationNotices(pay.id, personId);
+      }
+      await logAction(by, "application_affiliate", "people", personId, { application: id, ...payment });
       return { memberId: null, periodId: null };
     }
 
@@ -71,7 +84,8 @@ export async function completeApplication(
     if (memberId) {
       const { data: current } = await db.from("member_status").select("expiry_date, active").eq("id", memberId).single();
       start = renewalStart(current?.active ? current.expiry_date : null);
-      if (Object.keys(member).length) await db.from("members").update(member).eq("id", memberId);
+      // Quien paga sin ser contacto (la empresa ya era miembro) no cambia datos ni contactos.
+      if (!a.payer_only && Object.keys(member).length) await db.from("members").update(member).eq("id", memberId);
     } else {
       const { data: created, error } = await db.from("members").insert({ ...member, kind: a.kind }).select("id").single();
       if (error) throw new Error(error.message);
@@ -79,6 +93,8 @@ export async function completeApplication(
       const { error: e2 } = await db.from("member_contacts").insert({ member_id: memberId, person_id: personId, is_primary: true });
       if (e2) throw new Error(e2.message);
     }
+    if (!a.payer_only) await addExtraContacts(memberId!, personId, a.extra_contacts ?? []);
+    if (a.logo_path) await publishApplicationLogo(memberId!, a.logo_path).catch((e) => console.error("logo", e));
     const periodId = await createPeriod(memberId!, a.kind, {
       start_date: start, duration_years: a.duration_years, method: payment.method, amount: payment.amount,
       donation_amount: payment.donation_amount, bowker_amount: payment.bowker_amount, currency: payment.currency,
@@ -130,4 +146,18 @@ export async function sendApplicationMails(a: Application, memberName: string, c
       await db.from("email_log").insert({ kind: "notice", ref: a.id, to_email: to[0], delivered_to: deliveredTo, subject });
     }
   } catch (e) { console.error("notice_application", e); }
+}
+
+/** Agrega los contactos extra de la solicitud (reciben noticias; no entran a la zona de miembros), hasta el máximo. */
+async function addExtraContacts(memberId: string, primaryId: string, list: string[]) {
+  const db = adminDb();
+  const { data: current } = await db.from("member_contacts").select("person_id").eq("member_id", memberId);
+  let room = 1 + MAX_EXTRA_CONTACTS - (current ?? []).length;
+  for (const email of list) {
+    if (room <= 0) break;
+    const personId = await personFor({ email, full_name: null, phone: null, country: null, language: "en" });
+    if (personId === primaryId || (current ?? []).some((c) => c.person_id === personId)) continue;
+    const { error } = await db.from("member_contacts").insert({ member_id: memberId, person_id: personId, is_primary: false });
+    if (!error) room--;
+  }
 }
