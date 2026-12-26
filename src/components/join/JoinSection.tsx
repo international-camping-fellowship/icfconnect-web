@@ -20,7 +20,9 @@ export default async function JoinSection({ locale, dict, searchParams }: {
     return {
       id: m.id, kind: m.kind, name: m.name, active: Boolean(m.active), expiry: m.expiry_date,
       nextStart, nextExpiry: expiryFrom(nextStart, PRICES[m.kind].years),
-      values: { name: m.name, country: m.country, city: m.city, website: m.website, founding_year: m.founding_year, phone: m.phone, in_directory: m.in_directory },
+      values: { name: m.name, country: m.country, city: m.city, website: m.website, founding_year: m.founding_year, phone: m.phone, in_directory: m.in_directory,
+        description: m.description, segments: m.segments, interests: m.interests },
+      extras: m.contacts.filter((c) => !c.is_primary).map((c) => c.email),
     };
   });
   const kind = JOIN_KINDS.find((k) => k === one("kind"));

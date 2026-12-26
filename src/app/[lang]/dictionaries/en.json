@@ -487,7 +487,9 @@
       "cancelConfirm": "Cancel this application? Nothing is sent to the applicant.",
       "recent": "Recently resolved",
       "statusCompleted": "Completed",
-      "statusCancelled": "Cancelled"
+      "statusCancelled": "Cancelled",
+      "payerOnly": "Paid by someone who is not a contact of this membership (they said it is their organization). Contacts stay the same.",
+      "hasLogo": "Logo attached: it goes to the Business Affiliates page when you confirm."
     }
   },
   "mail": {
@@ -595,7 +597,25 @@
       "error": "Something went wrong. Please try again or write to membership@icfconnect.net.",
       "bad-code": "That code is not right or has expired.",
       "invalid": "Please check the required fields (name, country, website).",
-      "not-yours": "Only the main contact can renew this membership."
-    }
+      "not-yours": "Only the main contact can renew this membership.",
+      "duplicates": "Please tell us if this is your organization.",
+      "logo": "Please add your logo: PNG, JPG or WebP, up to 2 MB.",
+      "description": "Please describe what your company does (at least 30 characters)."
+    },
+    "doneAffiliateDonation": "You are already an ICF Affiliate. We sent you an email with the instructions for your donation. Thank you!",
+    "businessDescription": "What does your company do?",
+    "businessDescriptionHint": "This text appears with your logo on the Business Affiliates page (at least 30 characters).",
+    "logo": "Your logo",
+    "logoHint": "PNG, JPG or WebP, up to 2 MB. It appears on the Business Affiliates page.",
+    "logoRenewHint": "Only if you want to change it. PNG, JPG or WebP, up to 2 MB.",
+    "extrasLead": "Optional: up to 3 more emails that will receive ICF news. They do not get access to the members' area.",
+    "extrasNow": "Already receiving news:",
+    "dupTitle": "Is this your organization?",
+    "dupLead": "We found a membership that looks like this one. Please tell us before sending:",
+    "dupYes": "Yes, it is {name}: renew it",
+    "dupYesHint": "We will renew that membership. Its contacts stay the same and receive the certificate; to become a contact, write to membership@icfconnect.net.",
+    "dupNo": "No, ours is a different organization",
+    "baTitle": "Our Business Affiliates",
+    "baNone": "Our Business Affiliates will appear here."
   }
 }

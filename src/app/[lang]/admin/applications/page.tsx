@@ -72,6 +72,9 @@ async function Content({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               <h3 className="mt-1 font-serif text-xl text-forest-800">
                 {a.renew_member_id ? <Link href={`/${locale}/admin/member?id=${a.renew_member_id}`} className="underline">{name(a)}</Link> : name(a)}
               </h3>
+              {a.payer_only && <p className="mt-1 rounded-lg bg-mint-200/60 px-3 py-1 text-xs text-forest-900">{t.payerOnly}</p>}
+              {a.extra_contacts?.length > 0 && <p className="mt-1 text-xs text-ink/60">{dict.account.extraContacts}: {a.extra_contacts.join(", ")}</p>}
+              {a.logo_path && <p className="mt-1 text-xs text-ink/60">{t.hasLogo}</p>}
               <p className="mt-1 text-sm text-ink/70">
                 {a.contact.full_name} · {a.email}{a.contact.phone ? ` · ${a.contact.phone}` : ""} · {countryName((a.member.country as string) ?? a.contact.country, locale) || "—"}
               </p>

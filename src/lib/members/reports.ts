@@ -11,6 +11,7 @@ type Row = {
   currency: string; collected_by: string | null; provider_ref: string | null; note: string | null; paid_at: string | null;
   membership_periods: { start_date: string | null; expiry_date: string; duration_years: number | null; kind: string; source: string;
     member_id: string; members: { name: string; country: string | null } | null }[];
+  people: { full_name: string | null; email: string; country: string | null } | null; // donativos sin membresía (Affiliates)
 };
 
 async function paymentsBetween(from: string, to: string) {
@@ -20,7 +21,7 @@ async function paymentsBetween(from: string, to: string) {
   const rows: Row[] = [];
   for (let page = 0; ; page++) {
     const { data, error } = await db.from("payments")
-      .select("id, provider, status, amount, donation_amount, bowker_amount, currency, collected_by, provider_ref, note, paid_at, membership_periods(start_date, expiry_date, duration_years, kind, source, member_id, members(name, country))")
+      .select("id, provider, status, amount, donation_amount, bowker_amount, currency, collected_by, provider_ref, note, paid_at, membership_periods(start_date, expiry_date, duration_years, kind, source, member_id, members(name, country)), people(full_name, email, country)")
       .eq("status", "paid").gte("paid_at", `${from}T00:00:00Z`).lt("paid_at", end.toISOString())
       .order("paid_at", { ascending: true }).range(page * 1000, page * 1000 + 999);
     if (error) throw new Error(error.message);
@@ -38,7 +39,8 @@ async function paymentsBetween(from: string, to: string) {
   }
   return rows.map((r) => {
     const p = r.membership_periods[0];
-    return { ...r, period: p, member: p?.members ?? null, email: p ? contact.get(p.member_id) ?? "" : "" };
+    const person = r.people ? { name: r.people.full_name || r.people.email, country: r.people.country } : null;
+    return { ...r, period: p, member: p?.members ?? person, email: p ? contact.get(p.member_id) ?? "" : r.people?.email ?? "" };
   });
 }
 

@@ -97,6 +97,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Fase 3: formulario único de alta y renovación, solicitudes y confirmación de pago en el panel; renovar antes de tiempo no acorta la membresía (26/12/2026)
 - [x] Guía de marca 2026 publicada (PDF en Sanity, 4 idiomas) en Historia, "How to join" y Membresía (26/12/2026)
 - [ ] Fase 3: pagos con Stripe y PayPal (falta que la ICF consiga las llaves de prueba)
+- [x] Formulario: aviso de duplicados antes de enviar, país una sola vez, contactos extra e intereses, donativos de Affiliates, logo y texto de Business Affiliates con su página en vivo (26/12/2026)
 - [ ] ICF: escribir en `/admin/emails` las instrucciones de pago (datos bancarios) que recibe el solicitante
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
