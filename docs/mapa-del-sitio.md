@@ -14,7 +14,7 @@ El sitio actual tiene 106 páginas en una estructura que creció con los años. 
 | Menú | Páginas | Qué junta del sitio actual |
 |---|---|---|
 | **Sobre la ICF** | Quiénes somos · Historia y la mariposa · Consejo y gobierno · Voluntariado · Informe anual · Para madres y padres | About ICF, History, Governance, Board 2026–2029, Volunteers, Annual Report, Parents |
-| **Programas** | Congreso (ICC) · Curso de Directores (ICDC) · **Inscripción al ICDC** 📝 · **Comunidad de alumni del ICDC** 🔒 · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
+| **Programas** | Congreso (ICC) · Curso de Directores (ICDC) · **Inscripción al ICDC** 📝 · **Comunidad de alumni del ICDC** 🔒 · **Busca a un egresado del ICDC** (buscador y verificación de certificados) · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
 | **Membresía** | Tipos y cómo unirte 📝 · Red de asociaciones · **Zona de representantes de asociaciones** 🔒📝 · Empresas afiliadas · Patrocinadores Premium 📝 | Membership, How to join, solicitud, Association Network, Business Affiliates, Premium Supporter |
 | **Campamentos miembros** | Directorio de los campamentos miembros de la ICF en el mundo, **por país** (por ciudad solo si el nuevo formulario de membresía la pide) | Nuevo |
 | **Biblioteca** | Biblioteca abierta · **Biblioteca para miembros** 🔒 · Recursos y archivo | Camp Resources, Research, episodios de ICF Academy, material de COVID-19 |

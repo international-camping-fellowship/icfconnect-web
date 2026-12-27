@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 26 de diciembre de 2026.
+Última actualización: 27 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -100,12 +100,15 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Formulario: aviso de duplicados antes de enviar, país una sola vez, contactos extra e intereses, donativos de Affiliates, logo y texto de Business Affiliates con su página en vivo (26/12/2026)
 - [ ] ICF: escribir en `/admin/emails` las instrucciones de pago (datos bancarios) que recibe el solicitante
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
-- [ ] Fase 5: eventos ICDC, inscripciones, pagos y alumni
+- [x] Fase 5: ICDC: talleres, inscripción con referencias, panel propio para icdc@ y organizadores, certificados con número verificable, alumni, Train the Trainers con niveles, buscador público (27/12/2026)
+- [ ] ICDC: icdc@ crea su contraseña de aplicación y se guarda en Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`)
+- [ ] ICDC: dar el rol `icdc` a la persona encargada, subir la firma del ICDC Liaison y cargar listas de alumni pasados si aparecen
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)
 - [x] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
 - [ ] Biblioteca para miembros con niveles según el tipo de membresía
 - [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)
-- [ ] Formulario de inscripción al ICDC y comunidad de alumni
+- [x] Formulario de inscripción al ICDC (27/12/2026)
+- [ ] Contenido de la comunidad de alumni del ICDC
 - [ ] Registro de asociaciones y representantes, y su zona privada
 - [ ] Campamentos miembros con los campamentos miembros reales, por país (ciudad, si el nuevo formulario de membresía la incluye)
 - [ ] Mi información: cada persona edita sus datos y su ficha del directorio (se publica al instante, con aviso de responsabilidad)

@@ -81,12 +81,34 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 - El pago se confirma directamente con Stripe/PayPal; solo entonces se crea el periodo, los documentos y los correos.
 - Transferencia bancaria u otros: la presidencia de Membresía la registra a mano en el panel y el sistema hace el resto.
 
-## ICDC
+## ICDC (27/12/2026)
 
-- La administración da de alta los **eventos ICDC** (lugar, fechas, idioma, organizador, cupo, precio).
-- Cada evento elige cómo se cobra: **la ICF con Stripe o PayPal**, o **el organizador** (se muestran sus instrucciones o su enlace).
-- Las personas se inscriben en el sitio; reciben confirmación y el organizador recibe la lista.
-- Al terminar el curso, se marca quién lo completó → esas personas entran a la **Comunidad de alumni** con su correo.
+El ICDC casi siempre lo organizan las regiones, y ellas cobran. La ICF guarda dos cosas: **quién participa en cada
+taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma de tener un certificado válido.
+
+- **Panel propio** (`/admin/icdc`), separado del de membresías: lo maneja la persona con rol `icdc` (icdc@) y el admin.
+  El rol `icdc` ya no entra al panel de membresías.
+- **Talleres:** icdc@ los da de alta: curso (ICDC o Train the Trainers), fechas, sede, idioma(s), precio en texto,
+  organizador, instrucciones de pago del organizador, cupo, Lead Trainer y su firma. Estados: borrador → inscripciones
+  abiertas → cerradas → terminado (o cancelado). Solo los "abiertos" salen en la página de inscripción.
+- **Organizadores regionales:** icdc@ pone sus correos en el taller; entran con correo + código y solo ven ese taller.
+  Ellos o icdc@ confirman participantes (gestión compartida).
+- **Inscripción** (`/programs/icdc-registration`): correo (código si ya es de la ICF), datos básicos, campamento,
+  puesto, años de experiencia y **dos referencias laborales** (sirven después para Train the Trainers). Toda inscripción
+  queda "por revisar" hasta que se confirma. **Train the Trainers solo acepta alumni del ICDC**; quien tomó el ICDC antes
+  y no está registrado se agrega a mano en un taller pasado (así queda como alumni).
+- **Al terminar:** se marca "Completó el curso" y "Mandar certificados": cada quien recibe su certificado con número
+  (`ICDC-2027-0001`, `TTT-2027-0001`) y queda como Alumni. En Train the Trainers primero se elige el nivel obtenido.
+- **Niveles** de Train the Trainers (Assistant Trainer, Trainer, Lead Trainer, International Faculty): nombres, orden
+  y cuáles se usan los edita icdc@. También puede dar un nivel a mano (trainers de antes del sitio).
+- **Idiomas:** correos y certificados salen en los idiomas oficiales del curso (uno por idioma si son varios); si el
+  curso es en otro idioma, en inglés. Textos editables por idioma en el panel del ICDC.
+- **Firmas del certificado:** ICDC Liaison (nombre y firma en los ajustes del ICDC) y el Lead Trainer del taller.
+- **Buscador público** (`/programs/icdc-alumni-search`): por nombre (solo quien aceptó aparecer; se cambia en
+  "Mi información") o por número de certificado (siempre, para verificar que es válido).
+- **Conexión con Membresía:** es la misma base de personas; el panel del ICDC muestra si la persona es contacto de una
+  membresía vigente o Affiliate.
+- Correos desde icdc@ (ver `docs/arquitectura.md`). Lista de inscritos en Excel (en inglés).
 
 ## Aniversarios (milestones)
 

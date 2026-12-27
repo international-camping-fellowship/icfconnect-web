@@ -57,9 +57,12 @@ export type Viewer = {
     icdcAlumni: boolean;
     associationRep: boolean;
   };
+  /** Talleres ICDC que organiza (organizador regional): los gestiona en el panel del ICDC. */
+  icdcEvents: string[];
 };
 
-export const ADMIN_ROLES: Role[] = ["admin", "membership", "treasurer", "communications", "icdc"];
+/** Roles que entran al panel de membresías. El ICDC tiene su propio panel y su propia persona a cargo (icdc@). */
+export const ADMIN_ROLES: Role[] = ["admin", "membership", "treasurer", "communications"];
 
 export const normalizeEmail = (email: string) => email.trim().toLowerCase();
 
@@ -86,15 +89,16 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
   const person = await findPerson(email);
   if (!person) return null;
   const db = adminDb();
-  const [contacts, roles, reps, alumni] = await Promise.all([
+  const [contacts, roles, reps, alumni, managed] = await Promise.all([
     db.from("member_contacts")
       .select("is_primary, member_status(id,kind,name,country,city,website,founding_year,phone,description,in_directory,segments,interests,start_date,expiry_date,active, member_contacts(is_primary, people(id,full_name,email)))")
       .eq("person_id", person.id),
     db.from("roles").select("role").eq("person_id", person.id),
     db.from("association_reps").select("member_id").eq("person_id", person.id),
     db.from("icdc_registrations").select("event_id").eq("person_id", person.id).eq("status", "completed").limit(1),
+    db.from("icdc_event_managers").select("event_id").eq("person_id", person.id),
   ]);
-  for (const r of [contacts, roles, reps, alumni]) if (r.error) throw new Error(r.error.message);
+  for (const r of [contacts, roles, reps, alumni, managed]) if (r.error) throw new Error(r.error.message);
 
   type Row = { is_primary: boolean; member_status: Omit<MyMembership, "is_primary" | "contacts"> & {
     member_contacts: { is_primary: boolean; people: { id: string; full_name: string | null; email: string } }[];
@@ -126,6 +130,7 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
       icdcAlumni: (alumni.data ?? []).length > 0,
       associationRep: (reps.data ?? []).length > 0,
     },
+    icdcEvents: (managed.data ?? []).map((r) => r.event_id),
   };
 });
 
@@ -134,3 +139,9 @@ export const isStaff = (v: Viewer | null) => Boolean(v?.roles.some((r) => ADMIN_
 /** Quién puede dar de alta y editar membresías en el panel (los demás roles solo consultan). */
 export const EDIT_ROLES: Role[] = ["admin", "membership"];
 export const canEditMembers = (v: Viewer | null) => Boolean(v?.roles.some((r) => EDIT_ROLES.includes(r)));
+
+/** Quien administra todo el ICDC (icdc@ o admin): crea talleres, niveles y textos. */
+export const isIcdcStaff = (v: Viewer | null) => Boolean(v?.roles.some((r) => r === "admin" || r === "icdc"));
+/** Entra al panel del ICDC: administración o un organizador regional (solo sus talleres). */
+export const canOpenIcdcPanel = (v: Viewer | null) => isIcdcStaff(v) || Boolean(v?.icdcEvents.length);
+export const canManageIcdcEvent = (v: Viewer | null, eventId: string) => isIcdcStaff(v) || Boolean(v?.icdcEvents.includes(eventId));
