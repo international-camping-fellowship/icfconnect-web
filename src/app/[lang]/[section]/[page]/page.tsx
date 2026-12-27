@@ -6,6 +6,8 @@ import { Suspense } from "react";
 import CmsContent from "@/components/CmsContent";
 import JoinSection from "@/components/join/JoinSection";
 import BusinessAffiliates from "@/components/members/BusinessAffiliates";
+import IcdcSection from "@/components/icdc/IcdcSection";
+import AlumniSearch from "@/components/icdc/AlumniSearch";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 // Todas las combinaciones sección/página del mapa del sitio (generadas "de abajo hacia arriba").
@@ -46,6 +48,18 @@ export default async function ContentPage({ params, searchParams }: PageProps<"/
           <BusinessAffiliates locale={locale} dict={dict} />
         </Suspense>
         <CmsContent path="membership/business-affiliates" locale={locale} dict={dict} />
+      </ContentPageView>
+    );
+  }
+  // ICDC: inscripción a los talleres abiertos, y buscador de alumni (verifica certificados).
+  if (sectionSlug === "programs" && (pageSlug === "icdc-registration" || pageSlug === "icdc-alumni-search")) {
+    const Live = pageSlug === "icdc-registration" ? IcdcSection : AlumniSearch;
+    return (
+      <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
+        <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+          <Live locale={locale} dict={dict} searchParams={searchParams} />
+        </Suspense>
+        <CmsContent path={`programs/${pageSlug}`} locale={locale} dict={dict} />
       </ContentPageView>
     );
   }

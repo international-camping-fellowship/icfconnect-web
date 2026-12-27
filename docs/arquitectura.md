@@ -169,6 +169,17 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
   la extensión) y se limita a 2 MB; por eso las acciones de servidor aceptan hasta 3 MB (`next.config.ts`).
 - La lista de Business Affiliates se lee en cada visita (`connection()`), así refleja al momento quién está vigente.
 
+### ICDC (27/12/2026)
+
+- Panel aparte (`/admin/icdc`) y rol aparte: la persona del ICDC no ve membresías, y el organizador regional solo ve
+  sus talleres (tabla `icdc_event_managers`). Así se reparte la gestión sin dar acceso a datos de otros.
+- **Correo desde icdc@:** `sendMail` acepta una cuenta (`account: "icdc"`) con su propia contraseña de aplicación
+  (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD` en Vercel). Mientras no existan, sale de membership@ con el nombre "ICF ICDC"
+  y responde a icdc@. Gmail no deja mandar "desde" otra cuenta sin su contraseña o un alias.
+- Textos de correo por idioma en `email_templates` con clave `icdc_x.idioma`. Certificados con número de un contador
+  por año y tipo (`next_icdc_certificate`), PDF generado al momento (también se guarda copia en el bucket privado).
+- Las páginas de inscripción y búsqueda se leen en cada visita (`connection()`).
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

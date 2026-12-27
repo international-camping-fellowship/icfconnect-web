@@ -20,7 +20,7 @@ async function hasAnyLink(person: Person): Promise<boolean> {
   if (person.affiliate_since) return true;
   const db = adminDb();
   const checks = await Promise.all(
-    ["member_contacts", "roles", "association_reps", "icdc_registrations"].map((t) =>
+    ["member_contacts", "roles", "association_reps", "icdc_registrations", "icdc_event_managers"].map((t) =>
       db.from(t).select("person_id", { count: "exact", head: true }).eq("person_id", person.id),
     ),
   );

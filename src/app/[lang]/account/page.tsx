@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import AccessNotice from "@/components/AccessNotice";
 import type { Locale } from "@/i18n/config";
-import { getViewer, isStaff } from "@/lib/members/viewer";
+import { canOpenIcdcPanel, getViewer, isStaff } from "@/lib/members/viewer";
+import MyIcdc from "@/components/icdc/MyIcdc";
 import { countryOptions } from "@/lib/countries";
 import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 import { signOutAction } from "../sign-in/actions";
@@ -79,6 +80,8 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
           </section>
         ))}
 
+        <MyIcdc viewer={viewer} locale={locale} dict={dict} />
+
         {viewer.contactOf.length > 0 && (
           <div className="rounded-2xl border border-forest-800/10 bg-white p-6 text-sm text-ink/80">
             <p className="font-semibold text-forest-800">{a.extraOf}</p>
@@ -115,6 +118,12 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
           <Link href={`/${locale}/admin`} className="block rounded-2xl bg-forest-800 p-6 text-white hover:bg-forest-700">
             <span className="font-semibold">{dict.admin.title}</span>
             <span className="mt-1 block text-sm text-white/70">{dict.admin.lead}</span>
+          </Link>
+        )}
+        {canOpenIcdcPanel(viewer) && (
+          <Link href={`/${locale}/admin/icdc`} className="block rounded-2xl bg-forest-700 p-6 text-white hover:bg-forest-600">
+            <span className="font-semibold">{dict.icdc.panel.title}</span>
+            <span className="mt-1 block text-sm text-white/70">{dict.icdc.panel.lead}</span>
           </Link>
         )}
       </aside>
