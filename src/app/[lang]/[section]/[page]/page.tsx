@@ -8,6 +8,7 @@ import { Suspense } from "react";
 import CmsContent from "@/components/CmsContent";
 import JoinSection from "@/components/join/JoinSection";
 import BusinessAffiliates from "@/components/members/BusinessAffiliates";
+import Anniversaries from "@/components/members/Anniversaries";
 import IcdcSection from "@/components/icdc/IcdcSection";
 import AlumniSearch from "@/components/icdc/AlumniSearch";
 import { getDictionary, getLocale } from "../../dictionaries";
@@ -39,6 +40,17 @@ export default async function ContentPage({ params, searchParams }: PageProps<"/
           <JoinSection locale={locale} dict={dict} searchParams={searchParams} />
         </Suspense>
         <CmsContent path="membership/join" locale={locale} dict={dict} />
+      </ContentPageView>
+    );
+  }
+  // Aniversarios del año, en vivo.
+  if (sectionSlug === "membership" && pageSlug === "anniversaries") {
+    return (
+      <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
+        <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+          <Anniversaries locale={locale} dict={dict} />
+        </Suspense>
+        <CmsContent path="membership/anniversaries" locale={locale} dict={dict} />
       </ContentPageView>
     );
   }

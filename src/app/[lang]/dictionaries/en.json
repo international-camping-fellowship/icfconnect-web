@@ -355,7 +355,14 @@
         "notice_business": "Notice: new Business Affiliate",
         "notice_membership": "Notice: new membership or renewal",
         "application_received": "Application received (waiting for payment)",
-        "notice_application": "Notice: new application waiting for payment"
+        "notice_application": "Notice: new application waiting for payment",
+        "reminder_30": "Reminder – 30 days before expiry",
+        "reminder_15": "Reminder – 15 days before expiry",
+        "expired_1": "Expired – 1st notice",
+        "expired_2": "Expired – 2nd notice",
+        "expired_3": "Expired – last notice",
+        "milestone": "Anniversary (with certificate)",
+        "notice_milestones": "Notice: anniversaries report"
       },
       "when": {
         "welcome_camp": "new Camp membership",
@@ -370,7 +377,14 @@
         "notice_business": "to the treasurer and the people listed below",
         "notice_membership": "to membership, every time one is registered",
         "application_received": "to the applicant, when they send the form",
-        "notice_application": "to membership, for each application"
+        "notice_application": "to membership, for each application",
+        "reminder_30": "automatic, 30 days before the membership expires",
+        "reminder_15": "automatic, 15 days before",
+        "expired_1": "automatic, the day after it expires",
+        "expired_2": "automatic, a month after the 1st notice",
+        "expired_3": "automatic, a month after the 2nd notice",
+        "milestone": "automatic, 25–31 January, to current members with an anniversary",
+        "notice_milestones": "to the Secretary, once all anniversaries are sent"
       },
       "settingsTitle": "Signature and notices",
       "settings": {
@@ -380,7 +394,8 @@
         "invoice_from": "Invoice: “Payment received by”",
         "invoice_signer": "Invoice: signed by",
         "notify_membership": "New memberships and renewals are notified to",
-        "payment_instructions": "Payment instructions (in the application email)"
+        "payment_instructions": "Payment instructions (in the application email)",
+        "notify_milestones": "Anniversaries report goes to"
       },
       "settingHints": {
         "signature": "One item per line. The first line is the name (in bold). Emails, web addresses and “WhatsApp +…” become links.",
@@ -389,7 +404,8 @@
         "invoice_from": "ICF's name, address and tax number, one per line.",
         "invoice_signer": "Name and role, one per line. The signature image stays the same.",
         "notify_membership": "One or more emails, separated by commas.",
-        "payment_instructions": "Bank details or what to do next. One line per paragraph."
+        "payment_instructions": "Bank details or what to do next. One line per paragraph.",
+        "notify_milestones": "One or more emails, separated by commas (the Secretary)."
       }
     },
     "reports": {
@@ -454,7 +470,14 @@
       "returning": "Returning",
       "isNew": "New",
       "noSnapshots": "There are no saved quarters yet.",
-      "footnote": "Counts are memberships (camps, associations, Business Affiliates and individuals). Affiliates are free and are counted apart. Deleted memberships are not counted."
+      "footnote": "Counts are memberships (camps, associations, Business Affiliates and individuals). Affiliates are free and are counted apart. Deleted memberships are not counted.",
+      "retention": "Annual retention",
+      "retentionHint": "Of the memberships current on 31 December, how many were still current a year later. Calculated from the year-end snapshots.",
+      "retentionYear": "Year",
+      "retentionBase": "Current at the start",
+      "retentionKept": "Still current",
+      "retentionPct": "Retention",
+      "retentionNone": "There are not two year-end snapshots yet."
     },
     "milestones": {
       "title": "Anniversaries",
@@ -490,6 +513,55 @@
       "statusCancelled": "Cancelled",
       "payerOnly": "Paid by someone who is not a contact of this membership (they said it is their organization). Contacts stay the same.",
       "hasLogo": "Logo attached: it goes to the Business Affiliates page when you confirm."
+    },
+    "automation": {
+      "title": "Automatic tasks",
+      "lead": "Renewal reminders and membership anniversaries, sent automatically every day.",
+      "howTitle": "How it works",
+      "how": [
+        "Every day at about 8 am (Toronto time) the website checks which memberships need a reminder: 30 and 15 days before they expire, and up to three notices after they expire (one a month).",
+        "From 25 to 31 January, current members celebrating 5, 10, 15, 20, 25 or 30 years (then every 10) get an anniversary certificate, and the Secretary gets the full list.",
+        "Each email is recorded, so nobody receives the same one twice. Members marked “Do not email” are skipped.",
+        "The texts are edited in “Email texts”. Both switches stay OFF until the website replaces the spreadsheet: today the spreadsheet’s Apps Script still sends the real reminders."
+      ],
+      "staging": "This is the test site: every email goes to the test address, never to members.",
+      "automation_reminders": "Renewal reminders",
+      "automation_reminders_hint": "30 and 15 days before expiry, and 3 notices after it expires.",
+      "automation_milestones": "Anniversaries",
+      "automation_milestones_hint": "25–31 January: certificate and email, and the report to the Secretary.",
+      "on": "ON",
+      "off": "OFF",
+      "turnOn": "Turn on",
+      "turnOff": "Turn off",
+      "confirmOn": "Turn on? The website will start sending these emails every day. Make sure the spreadsheet’s Apps Script no longer sends them, or members will get them twice.",
+      "today": "What goes out today ({date})",
+      "todayHint": "Up to {max} emails a day; the rest go out the next day.",
+      "noneDue": "No reminders are due today.",
+      "email": "Email",
+      "expires": "Expiry",
+      "to": "To",
+      "milestonesYear": "Anniversaries {year}",
+      "milestonesState": "{all} anniversaries ({active} current): {done} certificates sent, {due} to send.",
+      "inWindow": "They are sent this week.",
+      "outWindow": "They go out from 25 to 31 January.",
+      "outWindowShort": "outside 25–31 January",
+      "publicPage": "See the public page of this year’s anniversaries",
+      "samples": "Send me a sample of each email",
+      "runNow": "Run now",
+      "working": "Working…",
+      "confirmRun": "Send now everything that is due today (only what is switched on)?",
+      "samplesSent": "Samples sent to your email.",
+      "ranOk": "Done. See the result below.",
+      "runs": "Latest runs",
+      "noRuns": "It has not run yet.",
+      "trigger": {
+        "cron": "automatic",
+        "manual": "by hand"
+      },
+      "sent": "sent",
+      "failed": "failed",
+      "pending": "left for tomorrow",
+      "reportSent": "report sent"
     }
   },
   "mail": {
@@ -829,5 +901,12 @@
       "certificate": "Certificate",
       "public": "Show me in the public list of ICDC alumni"
     }
+  },
+  "anniversaries": {
+    "intro": "Congratulations to the ICF members celebrating a founding anniversary in {year}!",
+    "years": "{n} years",
+    "founded": "Founded in {y}",
+    "none": "No anniversaries to show this year.",
+    "prev": "Previous years"
   }
 }

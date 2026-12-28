@@ -182,6 +182,17 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - Menú: una página puede tener subpáginas (`parent` en `site-map.ts`, con `navTitle` corto). Las direcciones no cambian
   (`/programs/icdc-registration`), solo cómo se agrupan en el menú, el pie, el menú lateral y la ruta de migas.
 
+### Tareas automáticas (28/12/2026)
+
+- Una sola tarea diaria: **pg_cron** en Supabase (trabajo `daily-automation`, 13:15 UTC ≈ 8:15 am en Toronto) llama con
+  **pg_net** a `POST /api/cron/daily` con una clave en el encabezado `Authorization`. La dirección y la clave viven en la
+  tabla `private_config` (`cron_url`, `cron_secret`), que solo lee el servidor; no están en el repositorio ni en Vercel.
+  Se eligió así en lugar de Vercel Cron para no depender de otra variable en Vercel y porque pg_cron ya toma las fotos
+  trimestrales.
+- La ruta solo hace lo que esté prendido (`automation_reminders`, `automation_milestones` en `settings`), anota la corrida
+  en `automation_runs` y manda hasta 40 correos. Es segura de repetir: lo enviado se reconoce por `email_log` (`kind` + `ref`).
+- Al lanzar: actualizar `cron_url` a `https://icfconnect.net/api/cron/daily`.
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

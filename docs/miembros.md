@@ -13,7 +13,7 @@ haciendo **todo lo que hoy hacen los scripts**, pero de forma directa y sin dupl
 | Alta y renovación son el mismo formulario → si cambia el correo o el nombre, **se duplica** | Renovar se hace **desde la membresía existente** (ver "Cómo se evitan los duplicados") |
 | Certificado + factura (Google Docs → PDF) + logos adjuntos | Certificado y factura en PDF generados por el sitio, guardados en la base y adjuntos al correo de bienvenida, con los logos y la guía de uso |
 | Avisos internos (nuevo Business Affiliate, donación al Butterfly Fund) | Los mismos avisos, a las mismas personas |
-| Recordatorios 30, 15 y 1 día antes de vencer, y aviso de vencimiento 3 veces (una al mes durante 3 meses) (`Recordatorios.gs`; siguen saliendo de ahí hasta la fase 4) | Una tarea diaria hace lo mismo; cada correo queda registrado, así nunca se manda dos veces |
+| Recordatorios 30 y 15 días antes de vencer, y aviso de vencimiento 3 veces (una al mes durante 3 meses) (`Recordatorios.gs`; siguen saliendo de ahí hasta la salida a producción) | Una tarea diaria hace lo mismo; cada correo queda registrado, así nunca se manda dos veces |
 | "Do Not Email" | Igual, por membresía y por persona |
 | Aniversarios (milestones) en enero: certificado, correo y reporte a Alexia (`Aniversarios.gs`) | Igual, y además **una página pública** con quienes cumplen aniversario este año |
 | Snapshot, histórico y retención (`Analytics*.gs`) | Panel de administración con los mismos números, siempre al día |
@@ -256,11 +256,31 @@ taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma
 - Cuotas en `src/lib/members/periods.ts` (`PRICES`): Affiliate gratis, Individual US$150/3 años, Campamento y
   Asociación US$300/3 años, Business Affiliate US$250/1 año.
 
+## Fase 4: tareas automáticas (28/12/2026)
+
+- **Panel → Tareas automáticas** (`/admin/automation`): qué correos tocan hoy, dos interruptores (recordatorios y
+  aniversarios), "Mandarme una muestra de cada correo", "Correr ahora" y la bitácora de corridas (`automation_runs`).
+  **Los dos interruptores están APAGADOS** hasta la salida a producción: hoy los recordatorios reales los manda el Apps
+  Script de la hoja. Prenderlos antes haría que los miembros reciban todo dos veces.
+- **Recordatorios** (`src/lib/members/automation.ts`): 30 días antes, 15 días antes, y después de vencer hasta 3 avisos
+  (el 1º si venció hace menos de 31 días; el 2º y el 3º, 30 días después del anterior). Se brincan prospectos, "No
+  mandar correos" y membresías sin contacto principal. Cada correo trae el enlace personal para renovar
+  (`/membership/join?renew=<id>`). Queda en `email_log` con el vencimiento en `ref`, igual que lo que se importó de la
+  hoja, así no se repite nada al cambiarse.
+- **Aniversarios:** del 25 al 31 de enero, cada membresía **vigente** que cumple aniversario recibe correo y certificado
+  ("Certificate of Anniversary", guardado en `documents`), y al terminar sale el reporte con todos (vigentes o no) a
+  `notify_milestones` (hoy membership@; cambiar en Textos de los correos por el correo de la Secretaría).
+- **Página pública** Membresía → "Aniversarios de miembros" (`/membership/anniversaries`), en vivo.
+- **Reporte del Board:** nueva tabla de **retención anual** por tipo (`membership_retention()`, con las fotos del 31 de
+  diciembre); reemplaza `Analytics_Retention.gs`.
+- Textos nuevos editables en Textos de los correos: 5 recordatorios, aniversario y reporte de aniversarios (en inglés).
+- Máximo 40 correos por día; lo demás sale al día siguiente.
+
 ## Fases
 
 1. **Base:** tablas en Supabase, carga de la copia de prueba (limpiando duplicados), acceso con correo + código, "Mi información" y panel de consulta.
 2. **Documentos y correos:** certificado, factura, logos, firma y "modo prueba".
 3. **Membresía nueva y renovación:** formulario único y solicitudes (hecho, 26/12/2026); falta Stripe/PayPal.
-4. **Tareas automáticas:** recordatorios, aniversarios (con su página pública) y números para el Board.
+4. **Tareas automáticas:** recordatorios, aniversarios (con su página pública) y números para el Board (hecho, 28/12/2026; apagadas hasta la salida a producción).
 5. **ICDC:** eventos, inscripciones, pagos y alumni.
 6. **Salida a producción:** carga de la hoja real el día del cambio, y se apagan los Apps Script.

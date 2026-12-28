@@ -89,6 +89,31 @@ export async function certificatePdf(d: CertificateData): Promise<Uint8Array> {
   return pdf.save();
 }
 
+/** Certificado de aniversario (milestone), con el mismo fondo, logo, sello y firma que el de membresía. */
+export async function milestonePdf(d: { memberName: string; country: string; years: number; foundingYear: number; year: number }): Promise<Uint8Array> {
+  const { pdf, fonts } = await setup();
+  pdf.setTitle(`ICF Anniversary Certificate – ${d.memberName}`);
+  const page = pdf.addPage([756, 522]);
+  const H = 522;
+  const [bg, logo, seal, signature] = await Promise.all([
+    image(pdf, FILES.certificateBackground), image(pdf, FILES.logo), image(pdf, FILES.seal), image(pdf, FILES.membershipSignature),
+  ]);
+  page.drawImage(bg, { x: 0.4, y: H - 528.3, width: 758.3, height: 578.2 });
+  page.drawImage(logo, { x: 80, y: H - 32 - 87, width: 135, height: 87 });
+  page.drawImage(seal, { x: 104, y: H - 482.2, width: 92, height: 100.4 });
+  page.drawImage(signature, { x: 386, y: H - 478, width: 150, height: 150 * (signature.height / signature.width) });
+
+  const c = { center: 384.5 };
+  await text(page, fonts, "Certificate of Anniversary", c, 182, { size: 22, bold: true, color: GREEN });
+  await text(page, fonts, "The International Camping Fellowship congratulates", c, 218, { size: 11, bold: true, color: GREEN });
+  await text(page, fonts, d.memberName, c, 257, { size: 18, color: GREEN, maxWidth: 440 });
+  await text(page, fonts, d.country, c, 285, { size: 13, color: GREEN, maxWidth: 440 });
+  await text(page, fonts, "on celebrating", c, 322, { size: 11, bold: true, color: GREEN });
+  await text(page, fonts, `${d.years} Years`, c, 368, { size: 30, bold: true, color: GREEN });
+  await text(page, fonts, `${d.foundingYear} – ${d.year}`, c, 404, { size: 11, bold: true, color: GREEN });
+  return pdf.save();
+}
+
 export type InvoiceLine = { label: string; amount: string };
 export type InvoiceData = {
   number: string; // "2026-0007"

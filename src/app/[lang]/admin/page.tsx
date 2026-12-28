@@ -52,6 +52,7 @@ async function Panel({ locale, dict, searchParams }: { locale: Locale; dict: Dic
         <Link href={`/${locale}/admin/applications`} className="rounded-full bg-leaf-400 px-5 py-3 font-semibold text-forest-900 hover:bg-leaf-200">{t.applications.title}</Link>
         <Link href={`/${locale}/admin/board`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.board.title}</Link>
         <Link href={`/${locale}/admin/milestones`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.milestones.title}</Link>
+        <Link href={`/${locale}/admin/automation`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.automation.title}</Link>
         <Link href={`/${locale}/admin/reports`} className="rounded-full border border-forest-800/20 px-5 py-3 font-semibold text-forest-800 hover:bg-sand-50">{t.reports.title}</Link>
         {canEditMembers(access.viewer) && (
           <>

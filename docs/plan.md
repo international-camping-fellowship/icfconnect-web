@@ -99,7 +99,9 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Fase 3: pagos con Stripe y PayPal (falta que la ICF consiga las llaves de prueba)
 - [x] Formulario: aviso de duplicados antes de enviar, país una sola vez, contactos extra e intereses, donativos de Affiliates, logo y texto de Business Affiliates con su página en vivo (26/12/2026)
 - [ ] ICF: escribir en `/admin/emails` las instrucciones de pago (datos bancarios) que recibe el solicitante
-- [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
+- [x] Fase 4: recordatorios, aniversarios (con página pública) y retención anual para el Board; tarea diaria con pg_cron (28/12/2026)
+- [ ] Al lanzar: prender las tareas automáticas en el panel **el mismo día** en que se apague `sendMembershipEmails` y `runMembershipAnniversaries` del Apps Script, y cambiar `cron_url` a icfconnect.net
+- [ ] ICF: poner en `notify_milestones` (Textos de los correos) el correo de la Secretaría y revisar los textos de los recordatorios
 - [x] Fase 5: ICDC: talleres, inscripción con referencias, panel propio para icdc@ y organizadores, certificados con número verificable, alumni, Train the Trainers con niveles, buscador público (27/12/2026)
 - [x] ICDC: contraseña de aplicación de icdc@ guardada en Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`) (28/12/2026)
 - [x] Rol `admin` para pcasas@icfconnect.net: ve el panel de membresías y el del ICDC (28/12/2026)

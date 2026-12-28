@@ -355,7 +355,14 @@
         "notice_business": "Aviso: nuevo Business Affiliate",
         "notice_membership": "Aviso: membresía nueva o renovación",
         "application_received": "Solicitud recibida (espera el pago)",
-        "notice_application": "Aviso: solicitud nueva que espera el pago"
+        "notice_application": "Aviso: solicitud nueva que espera el pago",
+        "reminder_30": "Recordatorio – 30 días antes de vencer",
+        "reminder_15": "Recordatorio – 15 días antes de vencer",
+        "expired_1": "Vencida – 1er aviso",
+        "expired_2": "Vencida – 2º aviso",
+        "expired_3": "Vencida – último aviso",
+        "milestone": "Aniversario (con certificado)",
+        "notice_milestones": "Aviso: reporte de aniversarios"
       },
       "when": {
         "welcome_camp": "membresía nueva de campamento",
@@ -370,7 +377,14 @@
         "notice_business": "al tesorero y a quienes estén abajo",
         "notice_membership": "a membership, cada vez que se registra una",
         "application_received": "al solicitante, cuando envía el formulario",
-        "notice_application": "a membership, por cada solicitud"
+        "notice_application": "a membership, por cada solicitud",
+        "reminder_30": "automático, 30 días antes de que venza",
+        "reminder_15": "automático, 15 días antes",
+        "expired_1": "automático, al día siguiente de vencer",
+        "expired_2": "automático, un mes después del 1er aviso",
+        "expired_3": "automático, un mes después del 2º aviso",
+        "milestone": "automático, del 25 al 31 de enero, a las vigentes que cumplen aniversario",
+        "notice_milestones": "a la Secretaría, cuando salen todos los aniversarios"
       },
       "settingsTitle": "Firma y avisos",
       "settings": {
@@ -380,7 +394,8 @@
         "invoice_from": "Factura: “Payment received by”",
         "invoice_signer": "Factura: firmada por",
         "notify_membership": "Los avisos de altas y renovaciones van a",
-        "payment_instructions": "Instrucciones de pago (en el correo de la solicitud)"
+        "payment_instructions": "Instrucciones de pago (en el correo de la solicitud)",
+        "notify_milestones": "El reporte de aniversarios va a"
       },
       "settingHints": {
         "signature": "Un dato por línea. La primera es el nombre (en negritas). Los correos, las páginas web y “WhatsApp +…” se vuelven enlaces.",
@@ -389,7 +404,8 @@
         "invoice_from": "Nombre, dirección y número fiscal de la ICF, uno por línea.",
         "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia.",
         "notify_membership": "Uno o más correos, separados por comas.",
-        "payment_instructions": "Datos bancarios o qué hacer después. Una línea por párrafo."
+        "payment_instructions": "Datos bancarios o qué hacer después. Una línea por párrafo.",
+        "notify_milestones": "Uno o más correos, separados por comas (la Secretaría)."
       }
     },
     "reports": {
@@ -454,7 +470,14 @@
       "returning": "Regresó",
       "isNew": "Nueva",
       "noSnapshots": "Todavía no hay trimestres guardados.",
-      "footnote": "Se cuentan membresías (campamentos, asociaciones, Business Affiliates e individuales). Los Affiliates son gratuitos y se cuentan aparte. Las membresías borradas no se cuentan."
+      "footnote": "Se cuentan membresías (campamentos, asociaciones, Business Affiliates e individuales). Los Affiliates son gratuitos y se cuentan aparte. Las membresías borradas no se cuentan.",
+      "retention": "Retención anual",
+      "retentionHint": "De las membresías vigentes el 31 de diciembre, cuántas seguían vigentes un año después. Se calcula con las fotos de fin de año.",
+      "retentionYear": "Año",
+      "retentionBase": "Vigentes al inicio",
+      "retentionKept": "Siguen vigentes",
+      "retentionPct": "Retención",
+      "retentionNone": "Todavía no hay dos fotos de fin de año."
     },
     "milestones": {
       "title": "Aniversarios",
@@ -490,6 +513,55 @@
       "statusCancelled": "Cancelada",
       "payerOnly": "La paga alguien que no es contacto de esta membresía (dijo que es su organización). Los contactos no cambian.",
       "hasLogo": "Trae logo: pasa a la página de Business Affiliates al confirmar."
+    },
+    "automation": {
+      "title": "Tareas automáticas",
+      "lead": "Recordatorios de renovación y aniversarios de las membresías, que salen solos cada día.",
+      "howTitle": "Cómo funciona",
+      "how": [
+        "Cada día, alrededor de las 8 am (hora de Toronto), el sitio revisa qué membresías necesitan recordatorio: 30 y 15 días antes de vencer, y hasta tres avisos después de vencer (uno al mes).",
+        "Del 25 al 31 de enero, las membresías vigentes que cumplen 5, 10, 15, 20, 25 o 30 años (y luego cada 10) reciben un certificado de aniversario, y la Secretaría recibe la lista completa.",
+        "Cada correo queda registrado, así nadie recibe el mismo dos veces. Se brinca a quien tiene “No mandar correos”.",
+        "Los textos se editan en “Textos de los correos”. Los dos interruptores se quedan APAGADOS hasta que el sitio reemplace a la hoja: hoy los recordatorios reales los sigue mandando el Apps Script de la hoja."
+      ],
+      "staging": "Este es el sitio de prueba: todos los correos llegan a la dirección de prueba, nunca a los miembros.",
+      "automation_reminders": "Recordatorios de renovación",
+      "automation_reminders_hint": "30 y 15 días antes de vencer, y 3 avisos después de vencer.",
+      "automation_milestones": "Aniversarios",
+      "automation_milestones_hint": "Del 25 al 31 de enero: certificado y correo, y el reporte a la Secretaría.",
+      "on": "PRENDIDO",
+      "off": "APAGADO",
+      "turnOn": "Prender",
+      "turnOff": "Apagar",
+      "confirmOn": "¿Prender? El sitio empezará a mandar estos correos todos los días. Asegúrate de que el Apps Script de la hoja ya no los mande, o los miembros los recibirán dos veces.",
+      "today": "Lo que sale hoy ({date})",
+      "todayHint": "Hasta {max} correos al día; los demás salen al día siguiente.",
+      "noneDue": "Hoy no toca ningún recordatorio.",
+      "email": "Correo",
+      "expires": "Vence",
+      "to": "Para",
+      "milestonesYear": "Aniversarios {year}",
+      "milestonesState": "{all} aniversarios ({active} vigentes): {done} certificados enviados, {due} por enviar.",
+      "inWindow": "Se mandan esta semana.",
+      "outWindow": "Salen del 25 al 31 de enero.",
+      "outWindowShort": "fuera del 25 al 31 de enero",
+      "publicPage": "Ver la página pública de los aniversarios del año",
+      "samples": "Mandarme una muestra de cada correo",
+      "runNow": "Correr ahora",
+      "working": "Trabajando…",
+      "confirmRun": "¿Mandar ahora todo lo que toca hoy (solo lo que esté prendido)?",
+      "samplesSent": "Muestras enviadas a tu correo.",
+      "ranOk": "Listo. Abajo está el resultado.",
+      "runs": "Últimas corridas",
+      "noRuns": "Todavía no ha corrido.",
+      "trigger": {
+        "cron": "automática",
+        "manual": "a mano"
+      },
+      "sent": "enviados",
+      "failed": "fallaron",
+      "pending": "quedan para mañana",
+      "reportSent": "reporte enviado"
     }
   },
   "mail": {
@@ -829,5 +901,12 @@
       "certificate": "Certificado",
       "public": "Mostrarme en la lista pública de alumni del ICDC"
     }
+  },
+  "anniversaries": {
+    "intro": "¡Felicidades a los miembros de la ICF que cumplen años de fundados en {year}!",
+    "years": "{n} años",
+    "founded": "Fundado en {y}",
+    "none": "No hay aniversarios que mostrar este año.",
+    "prev": "Años anteriores"
   }
 }

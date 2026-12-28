@@ -165,3 +165,9 @@ export async function compare(cur: string | null, prev: string): Promise<Compare
   if (error) throw new Error(error.message);
   return data as Compare;
 }
+
+// ---------- Retención anual (reemplaza Analytics_Retention.gs) ----------
+export type RetentionRow = { year: number; kind: MemberKind; base: number; kept: number };
+export async function retention(): Promise<RetentionRow[]> {
+  return check(await adminDb().rpc("membership_retention")) as RetentionRow[];
+}

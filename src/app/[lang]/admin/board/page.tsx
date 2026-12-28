@@ -5,7 +5,7 @@ import PageHero from "@/components/PageHero";
 import type { Locale } from "@/i18n/config";
 import { countryName } from "@/lib/countries";
 import { fieldClass, labelClass } from "@/components/members/MemberFields";
-import { compare, snapshotDates, type Compare } from "@/lib/members/admin-queries";
+import { compare, retention, snapshotDates, type Compare } from "@/lib/members/admin-queries";
 import type { MemberKind } from "@/lib/members/viewer";
 import { getDictionary, getLocale, type Dictionary } from "../../dictionaries";
 import { staffOnly } from "../guard";
@@ -63,7 +63,7 @@ async function Content({ locale, dict, searchParams }: { locale: Locale; dict: D
   const valid = (d?: string) => (d && dates.some((x) => x.date === d) ? d : undefined);
   const cur = valid(params.cur) ?? null;
   const prev = valid(params.prev) ?? dates.find((d) => !cur || d.date < cur)?.date ?? dates[0].date;
-  const c: Compare = await compare(cur, prev);
+  const [c, ret]: [Compare, Awaited<ReturnType<typeof retention>>] = await Promise.all([compare(cur, prev), retention()]);
 
   const members = (side: "cur" | "prev") => TYPES.reduce((s, k) => s + c.by_kind[k][side], 0);
   const label = (d: string | null) => (d ? `${t.quarterOf.replace("{q}", String(Math.ceil(Number(d.slice(5, 7)) / 3))).replace("{year}", d.slice(0, 4))} · ${fmtDate(d, locale)}` : `${t.now} · ${fmtDate(c.cur, locale)}`);
@@ -216,6 +216,25 @@ async function Content({ locale, dict, searchParams }: { locale: Locale; dict: D
         <p className="mt-3 flex items-center gap-2 text-xs text-ink/60">
           <span className="inline-block h-3 w-3 rounded-sm" style={{ background: `repeating-linear-gradient(45deg, ${NOW_COLOR} 0 3px, #ffffff 3px 5px)` }} /> {t.historyApprox}
         </p>
+      </section>
+
+      {/* Retención anual: de las vigentes al 31 de diciembre, cuántas seguían vigentes un año después */}
+      <section className={card}>
+        <h2 className="font-serif text-2xl text-forest-800">{t.retention}</h2>
+        <p className="mt-1 text-sm text-ink/60">{t.retentionHint}</p>
+        {ret.length === 0 ? <p className="mt-3 text-sm text-ink/60">{t.retentionNone}</p> : (
+          <table className="mt-4 w-full text-left text-sm">
+            <thead className="text-forest-800"><tr><th className="py-1">{t.retentionYear}</th><th>{dict.admin.kind}</th><th>{t.retentionBase}</th><th>{t.retentionKept}</th><th>{t.retentionPct}</th></tr></thead>
+            <tbody>
+              {[...ret].sort((a, b) => b.year - a.year || TYPES.indexOf(a.kind) - TYPES.indexOf(b.kind)).map((r) => (
+                <tr key={`${r.year}-${r.kind}`} className="border-t border-forest-800/10">
+                  <td className="py-2">{r.year}</td><td>{kinds[r.kind]}</td><td>{r.base}</td><td>{r.kept}</td>
+                  <td className="font-semibold text-forest-800">{r.base ? Math.round((r.kept / r.base) * 100) : 0}%</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
       </section>
 
       {/* Dinero registrado entre las dos fechas */}
