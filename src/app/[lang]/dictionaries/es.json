@@ -945,5 +945,24 @@
       "limit": "Llegaste al límite de 30 fotos por día. Intenta de nuevo mañana.",
       "error": "Algo salió mal. Intenta de nuevo en unos minutos."
     }
+  },
+  "design": {
+    "label": "Propuesta de diseño",
+    "nameA": "A · Inmersiva",
+    "nameB": "B · Editorial",
+    "descA": "Fotos a pantalla completa que cambian despacio, cifras en vivo, secciones que aparecen al bajar y una franja con los países de nuestros miembros.",
+    "descB": "Diseño limpio con bloques de fotos redondeadas, una franja lima con cifras en vivo, buscador rápido de campamentos y más aire.",
+    "note": "Solo es una vista previa: la portada no ha cambiado. Mismo contenido y colores; solo cambia el diseño.",
+    "current": "Portada actual",
+    "statYears": "años uniendo al mundo de los campamentos",
+    "statCountries": "países con miembros vigentes",
+    "statMembers": "miembros vigentes en la Lista de miembros",
+    "membersIn": "Miembros de la ICF en el mundo",
+    "scroll": "Desliza",
+    "searchTitle": "Busca un campamento u organización miembro",
+    "searchButton": "Buscar",
+    "since": "Desde 1987",
+    "countriesBadge": "{n} países",
+    "readMore": "Leer más"
   }
 }

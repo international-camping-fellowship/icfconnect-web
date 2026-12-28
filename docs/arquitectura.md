@@ -193,6 +193,12 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
   en `automation_runs` y manda hasta 40 correos. Es segura de repetir: lo enviado se reconoce por `email_log` (`kind` + `ref`).
 - Al lanzar: actualizar `cron_url` a `https://icfconnect.net/api/cron/daily`.
 
+### Portadas de prueba de diseño (28/12/2026)
+
+`/[lang]/preview/a` y `/b`: propuestas de diseño con contenido real, `noindex` y fuera del menú. Las cifras salen en vivo
+de la Lista de miembros (`liveStats()` en `src/components/preview/data.ts`, con las funciones del directorio). Son
+temporales: se borran cuando la ICF elija diseño (ver `diseno.md`).
+
 ## Formularios
 
 Los formularios nuevos (membresía, inscripción al ICDC, registro de asociaciones y representantes, Patrocinador Premium)

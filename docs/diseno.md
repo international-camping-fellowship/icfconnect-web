@@ -70,3 +70,23 @@ Están definidos en `src/app/globals.css`.
 - Los textos de la portada y los nombres de secciones salen del sitio actual, traducidos al español, ruso y chino.
 - **Por revisar:** las traducciones al ruso y al chino las hizo Claude; conviene que una persona que hable cada idioma las revise.
 - Precios de membresía tomados de la página actual "Membership Types & Benefits" (confirmados por la ICF el 18/12/2026).
+
+## Propuestas para un sitio más moderno (28/12/2026)
+
+Pablo pidió un par de propuestas para que el sitio se vea más moderno y con más movimiento, sin perder los colores
+institucionales ni la seriedad. Se publicaron como **portadas de prueba** (no salen en el menú ni en buscadores; la
+portada real no cambió): `/es/preview/a` y `/es/preview/b` (cualquier idioma). Una franja arriba permite compararlas
+con la portada actual.
+
+- **A · Inmersiva:** portada a pantalla completa con fotos que cambian despacio (acercamiento lento), cifras en vivo
+  (años desde 1987, países con miembros vigentes y miembros vigentes de la Lista de miembros), secciones que aparecen al
+  bajar, programas en paneles que se abren al pasar el cursor, franja lima con los países de los miembros deslizándose,
+  "2029" grande para el congreso y cierre en verde bosque con brillos lima.
+- **B · Editorial:** portada clara con bloques de fotos redondeadas, subrayado lima a mano, buscador de miembros
+  directo en la portada, franja lima con las cifras en vivo, programas en bloques de distintos tamaños con botones de
+  flecha, congreso en tarjeta verde con foto en diagonal, membresías que se deslizan en celular y una onda hacia el pie.
+
+Las dos usan solo los colores del tema y las mismas tipografías. Todo el movimiento se apaga si la persona pidió
+"reducir movimiento" en su sistema. Código: `src/app/[lang]/preview/`, `src/components/preview/` y las animaciones al
+final de `src/app/globals.css`. **Pendiente:** que la ICF elija (o mezcle) una; luego se aplica a la portada y a las
+páginas interiores, y se borran las portadas de prueba.

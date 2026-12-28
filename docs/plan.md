@@ -119,6 +119,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación (28/12/2026)
 - [ ] Pablo: crear en Sanity la llave `subida-de-fotos` (permiso Editor) y ponerla en Vercel como `SANITY_WRITE_TOKEN`; sin ella, "Sube tus fotos" dice "muy pronto"
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
+- [x] Dos propuestas de diseño más moderno como portadas de prueba (`/preview/a` y `/preview/b`, ver `diseno.md`) (28/12/2026)
+- [ ] ICF: elegir la propuesta de diseño (A, B o una mezcla) para aplicarla a todo el sitio
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 
 ## Etapa 6: Revisión

@@ -945,5 +945,24 @@
       "limit": "You have reached today’s limit of 30 photos. Please try again tomorrow.",
       "error": "Something went wrong. Please try again in a few minutes."
     }
+  },
+  "design": {
+    "label": "Design proposal",
+    "nameA": "A · Immersive",
+    "nameB": "B · Editorial",
+    "descA": "Full-screen photos that change slowly, live numbers, sections that appear as you scroll and a band with the countries of our members.",
+    "descB": "Clean layout of rounded photo blocks, a lime band with live numbers, a quick camp search and more white space.",
+    "note": "Preview only: the home page has not changed. Same content and colours; only the design changes.",
+    "current": "Current home page",
+    "statYears": "years connecting the world of camps",
+    "statCountries": "countries with current members",
+    "statMembers": "current members in the Member List",
+    "membersIn": "ICF members around the world",
+    "scroll": "Scroll",
+    "searchTitle": "Find a member camp or organization",
+    "searchButton": "Search",
+    "since": "Since 1987",
+    "countriesBadge": "{n} countries",
+    "readMore": "Read more"
   }
 }
