@@ -14,6 +14,7 @@ type RawPhoto = {
   credit: string | null;
   caption: I18nValue<string>;
   featured: boolean | null;
+  memberId: string | null;
 };
 
 // Lo que necesitan los componentes (ya con direcciones de imagen y textos en el idioma de la página).
@@ -34,7 +35,7 @@ export type GalleryPhoto = {
 };
 
 const query = `*[_type == "galleryPhoto" && status == "approved" && defined(image.asset)] | order(_createdAt desc) {
-  _id, tags, country, organization, credit, caption, featured,
+  _id, tags, country, organization, credit, caption, featured, memberId,
   image { ..., asset-> { _id, metadata { dimensions, lqip } } }
 }`;
 
@@ -51,11 +52,11 @@ async function getRawPhotos(): Promise<RawPhoto[]> {
   }
 }
 
-export async function getGalleryPhotos(locale: Locale, { featuredOnly = false } = {}): Promise<GalleryPhoto[]> {
+export async function getGalleryPhotos(locale: Locale, { featuredOnly = false, memberId }: { featuredOnly?: boolean; memberId?: string } = {}): Promise<GalleryPhoto[]> {
   const raw = await getRawPhotos();
   const regions = new Intl.DisplayNames([locale], { type: "region" });
   return raw
-    .filter((p) => !featuredOnly || p.featured)
+    .filter((p) => (!featuredOnly || p.featured) && (!memberId || p.memberId === memberId))
     .map((p) => {
       const dims = p.image.asset?.metadata?.dimensions ?? { width: 1600, height: 1067 };
       let countryName: string | null = null;

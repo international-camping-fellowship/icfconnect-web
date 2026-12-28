@@ -101,6 +101,13 @@ export const galleryPhoto = defineType({
     }),
     defineField({ name: "featured", title: "Use in rotating photos across the site / Usar en las fotos que rotan en el sitio", type: "boolean", initialValue: false }),
     defineField({
+      name: "memberId",
+      title: "Member profile (shows the photo on that member’s page) / Ficha del miembro (la foto sale en su ficha)",
+      description: "Filled in by the “Share your photos” form. Leave empty for photos not linked to a member. / Lo llena el formulario.",
+      type: "string",
+      readOnly: true,
+    }),
+    defineField({
       name: "uploadedBy",
       title: "Uploaded by (member’s email) / Subida por (correo del miembro)",
       description: "Filled in by the website’s “Share your photos” form. / Lo llena el formulario “Sube tus fotos” del sitio.",

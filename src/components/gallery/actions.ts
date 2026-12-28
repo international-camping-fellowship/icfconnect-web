@@ -33,6 +33,9 @@ export async function uploadPhotoAction(form: FormData): Promise<PhotoResult> {
     .eq("actor_id", viewer.person.id).eq("action", "photo_upload").gte("at", since);
   if ((count ?? 0) >= DAILY_LIMIT) return { ok: false, error: "limit" };
 
+  // Solo una membresía de la propia persona (campamento, asociación o empresa) puede quedar ligada a la foto.
+  const wanted = text(form.get("memberId"), 40);
+  const memberId = viewer.memberships.find((m) => m.id === wanted && m.kind !== "individual")?.id ?? null;
   const country = text(form.get("country"), 2);
   const language = text(form.get("language"), 2) ?? "en";
   try {
@@ -41,7 +44,7 @@ export async function uploadPhotoAction(form: FormData): Promise<PhotoResult> {
       tags: form.getAll("tags").map(String).filter((t) => TAGS.has(t)).slice(0, 9),
       caption: text(form.get("caption"), 200), language: ["en", "es", "ru", "zh"].includes(language) ? language : "en",
       country: country && /^[A-Z]{2}$/.test(country) ? country : null,
-      organization: text(form.get("organization"), 120), credit: text(form.get("credit"), 120), uploadedBy: viewer.email,
+      organization: text(form.get("organization"), 120), credit: text(form.get("credit"), 120), uploadedBy: viewer.email, memberId,
     });
     await logAction({ id: viewer.person.id, email: viewer.email }, "photo_upload", "galleryPhoto", undefined, { sanity_id: id });
     return { ok: true };

@@ -54,3 +54,6 @@ body {
   .kenburns, .marquee, .floaty, .scrollcue { animation: none; }
   .reveal, .reveal:not([data-in]) { opacity: 1; transform: none; transition: none; }
 }
+@keyframes photo-column { from { transform: translateY(0); } to { transform: translateY(calc(-50% - 0.5rem)); } }
+.photo-column { animation: photo-column 60s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .photo-column { animation: none; } }

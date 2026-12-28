@@ -14,8 +14,9 @@ export default async function PhotoUpload({ locale, dict }: { locale: Locale; di
   if (!viewer || !(viewer.groups.member || isStaff(viewer))) return <AccessNotice access="members" locale={locale} dict={dict} />;
   if (!uploadsEnabled()) return <p className="rounded-2xl bg-sun-300/40 p-6 text-forest-900">{dict.share.errors.disabled}</p>;
   const own = viewer.memberships.find((m) => m.active) ?? viewer.memberships[0];
+  const orgs = viewer.memberships.filter((m) => m.kind !== "individual").map((m) => ({ id: m.id, name: m.name, country: m.country ?? "" }));
   return (
-    <PhotoUploadForm dict={dict} locale={locale} countries={countryOptions(locale)}
+    <PhotoUploadForm dict={dict} locale={locale} countries={countryOptions(locale)} orgs={orgs}
       defaultCountry={own?.country ?? viewer.person.country ?? ""} defaultOrg={own?.name ?? ""} />
   );
 }

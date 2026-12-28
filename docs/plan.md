@@ -119,8 +119,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación (28/12/2026)
 - [ ] Pablo: crear en Sanity la llave `subida-de-fotos` (permiso Editor) y ponerla en Vercel como `SANITY_WRITE_TOKEN`; sin ella, "Sube tus fotos" dice "muy pronto"
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
-- [x] Dos propuestas de diseño más moderno como portadas de prueba (`/preview/a` y `/preview/b`, ver `diseno.md`) (28/12/2026)
-- [ ] ICF: elegir la propuesta de diseño (A, B o una mezcla) para aplicarla a todo el sitio
+- [x] Dos propuestas de diseño más moderno (A inmersiva, B editorial); Pablo eligió la inmersiva (28/12/2026)
+- [x] Dos opciones inmersivas con fondo cálido de bosque, página interior de muestra y 3 formas de mostrar fotos (`/preview/1`, `/2`, `/interior`, `/photos`; ver `diseno.md`) (28/12/2026)
+- [ ] ICF: elegir opción inmersiva y forma de mostrar las fotos; aplicarla a todo el sitio
+- [ ] Cambiar los textos de la portada para hablar de los campamentos en el mundo (más de 100 países), no solo de los miembros
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 
 ## Etapa 6: Revisión

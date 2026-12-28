@@ -142,7 +142,8 @@
     "founded": "Fundado en",
     "website": "Ver sitio web",
     "noDescription": "Este miembro todavía no agrega una descripción.",
-    "back": "Volver a la lista de miembros"
+    "back": "Volver a la lista de miembros",
+    "photos": "Fotos"
   },
   "account": {
     "title": "Mi información",
@@ -936,7 +937,7 @@
     "sending": "Enviando…",
     "sent": "Enviada",
     "failed": "Falló",
-    "done": "¡Gracias! Se enviaron {n} fotos. El equipo de la ICF las revisará antes de que aparezcan en la galería.",
+    "done": "¡Gracias! Se enviaron {n} fotos. El equipo de la ICF las revisará; cuando se aprueben aparecerán en la galería (y en tu ficha, si las ligaste).",
     "errors": {
       "denied": "Solo los miembros de la ICF pueden compartir fotos. Entra con tu correo de miembro.",
       "disabled": "La subida de fotos estará disponible muy pronto.",
@@ -944,25 +945,39 @@
       "consent": "Confirma que tienes permiso para compartir las fotos.",
       "limit": "Llegaste al límite de 30 fotos por día. Intenta de nuevo mañana.",
       "error": "Algo salió mal. Intenta de nuevo en unos minutos."
-    }
+    },
+    "howTitle": "Cómo funciona",
+    "how1": "Elige tus fotos, etiquétalas y confirma que tienes permiso para compartirlas.",
+    "how2": "El equipo de la ICF revisa cada foto antes de publicarla (normalmente en unos días). No tienes que hacer nada más.",
+    "how3": "Las fotos aprobadas aparecen en la Galería de la comunidad, pueden rotar en el sitio y, si las ligas, en la ficha de tu campamento en la Lista de miembros.",
+    "profile": "Mostrarlas en esta ficha de miembro",
+    "noProfile": "No ligarlas a ninguna ficha",
+    "profileHint": "Cuando se aprueben, las fotos también aparecerán en esta ficha de la Lista de miembros."
   },
   "design": {
     "label": "Propuesta de diseño",
-    "nameA": "A · Inmersiva",
-    "nameB": "B · Editorial",
-    "descA": "Fotos a pantalla completa que cambian despacio, cifras en vivo, secciones que aparecen al bajar y una franja con los países de nuestros miembros.",
-    "descB": "Diseño limpio con bloques de fotos redondeadas, una franja lima con cifras en vivo, buscador rápido de campamentos y más aire.",
-    "note": "Solo es una vista previa: la portada no ha cambiado. Mismo contenido y colores; solo cambia el diseño.",
+    "name1": "Opción 1 · Bosque",
+    "desc1": "Fotos a pantalla completa, fondo cálido con el contorno de un bosque, secciones que aparecen al bajar y fotos en columnas que se mueven.",
+    "name2": "Opción 2 · Atardecer",
+    "desc2": "Tonos más cálidos de atardecer, título al centro con buscador de campamentos, programas contados como historia al bajar y fotos en una tira.",
+    "nameInterior": "Página interior",
+    "descInterior": "Cómo se vería una página interior (Quiénes somos) con la plantilla inmersiva.",
+    "namePhotos": "Fotos: 3 opciones",
+    "descPhotos": "Tres maneras de mostrar “La vida de campamento en el mundo”: columnas que se mueven, tira de fotos y presentación.",
+    "note": "Solo es una vista previa: la portada real no ha cambiado. Mismo contenido y colores; solo cambia el diseño.",
     "current": "Portada actual",
     "statYears": "años uniendo al mundo de los campamentos",
-    "statCountries": "países con miembros vigentes",
-    "statMembers": "miembros vigentes en la Lista de miembros",
-    "membersIn": "Miembros de la ICF en el mundo",
+    "statWorld": "países con campamentos",
+    "statMembers": "miembros vigentes de la ICF",
+    "worldTitle": "Campamentos en todo el mundo",
+    "membersTitle": "Nuestros miembros",
+    "membersBody": "Hoy {n} campamentos, asociaciones, empresas y profesionales de campamentos de {c} países son miembros de la ICF.",
     "scroll": "Desliza",
     "searchTitle": "Busca un campamento u organización miembro",
     "searchButton": "Buscar",
-    "since": "Desde 1987",
-    "countriesBadge": "{n} países",
-    "readMore": "Leer más"
+    "columns": "Columnas que se mueven",
+    "filmstrip": "Tira de fotos",
+    "slideshow": "Presentación",
+    "interiorV": "Estilo del encabezado"
   }
 }
