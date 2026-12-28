@@ -179,6 +179,8 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 - Textos de correo por idioma en `email_templates` con clave `icdc_x.idioma`. Certificados con número de un contador
   por año y tipo (`next_icdc_certificate`), PDF generado al momento (también se guarda copia en el bucket privado).
 - Las páginas de inscripción y búsqueda se leen en cada visita (`connection()`).
+- Menú: una página puede tener subpáginas (`parent` en `site-map.ts`, con `navTitle` corto). Las direcciones no cambian
+  (`/programs/icdc-registration`), solo cómo se agrupan en el menú, el pie, el menú lateral y la ruta de migas.
 
 ## Formularios
 

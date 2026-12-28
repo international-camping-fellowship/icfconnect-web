@@ -86,7 +86,9 @@ Cambiar quién representa una membresía es delicado: quien queda como contacto 
 El ICDC casi siempre lo organizan las regiones, y ellas cobran. La ICF guarda dos cosas: **quién participa en cada
 taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma de tener un certificado válido.
 
-- **Panel propio** (`/admin/icdc`), separado del de membresías: lo maneja la persona con rol `icdc` (icdc@) y el admin.
+- **Panel propio** (`/admin/icdc`), separado del de membresías: lo maneja la persona con rol `icdc` y el admin. Desde el
+  28/12/2026 el rol `icdc` lo tiene Simon Sambrano con dos correos: icdc@icfconnect.net y ssambrano@icfconnect.net.
+  Se entra con **Acceso** (correo + código) → "Mi información" → botón "Panel del ICDC" (columna derecha).
   El rol `icdc` ya no entra al panel de membresías.
 - **Talleres:** icdc@ los da de alta: curso (ICDC o Train the Trainers), fechas, sede, idioma(s), precio en texto,
   organizador, instrucciones de pago del organizador, cupo, Lead Trainer y su firma. Estados: borrador → inscripciones

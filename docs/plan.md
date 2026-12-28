@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 27 de diciembre de 2026.
+Última actualización: 28 de diciembre de 2026.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -102,7 +102,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [x] Fase 5: ICDC: talleres, inscripción con referencias, panel propio para icdc@ y organizadores, certificados con número verificable, alumni, Train the Trainers con niveles, buscador público (27/12/2026)
 - [ ] ICDC: icdc@ crea su contraseña de aplicación y se guarda en Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`)
-- [ ] ICDC: dar el rol `icdc` a la persona encargada, subir la firma del ICDC Liaison y cargar listas de alumni pasados si aparecen
+- [x] ICDC agrupado en el menú con sus subpáginas; rol `icdc` para Simon Sambrano (icdc@ y ssambrano@) (28/12/2026)
+- [ ] ICDC: Simon sube su firma en el panel y se cargan listas de alumni pasados si aparecen
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)
 - [x] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
 - [ ] Biblioteca para miembros con niveles según el tipo de membresía

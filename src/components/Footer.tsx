@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import { navSections, siteMap } from "@/content/site-map";
+import { navLabel, navSections, subPages, topPages, siteMap } from "@/content/site-map";
 
 export default function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const legal = siteMap.filter((s) => !s.inNav);
@@ -26,11 +26,18 @@ export default function Footer({ locale, dict }: { locale: Locale; dict: Diction
               {section.title[locale]}
             </Link>
             <ul className="mt-3 space-y-2 text-sm">
-              {section.children.map((page) => (
+              {topPages(section).map((page) => (
                 <li key={page.slug}>
                   <Link href={`/${locale}/${section.slug}/${page.slug}`} className="hover:text-white">
                     {page.title[locale]}
                   </Link>
+                  {subPages(section, page.slug).length > 0 && (
+                    <ul className="mt-2 space-y-1.5 border-l border-white/15 pl-3 text-[13px]">
+                      {subPages(section, page.slug).map((sub) => (
+                        <li key={sub.slug}><Link href={`/${locale}/${section.slug}/${sub.slug}`} className="hover:text-white">{navLabel(sub, locale)}</Link></li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))}
             </ul>

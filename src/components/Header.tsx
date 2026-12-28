@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import { navSections } from "@/content/site-map";
+import { navLabel, navSections, subPages, topPages } from "@/content/site-map";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 import { LockIcon } from "./Icons";
@@ -36,7 +36,7 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
               {section.children.length > 0 && (
                 <div className="invisible absolute left-0 top-full w-72 pt-2 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                   <ul className="rounded-xl border border-forest-800/10 bg-white p-2 shadow-xl shadow-forest-900/10">
-                    {section.children.map((page) => (
+                    {topPages(section).map((page) => (
                       <li key={page.slug}>
                         <Link
                           href={`/${locale}/${section.slug}/${page.slug}`}
@@ -45,6 +45,19 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
                           {page.title[locale]}
                           {page.access && <LockIcon className="h-3.5 w-3.5 shrink-0 text-forest-600" />}
                         </Link>
+                        {subPages(section, page.slug).length > 0 && (
+                          <ul className="mb-1 ml-3 border-l border-forest-800/15 pl-2">
+                            {subPages(section, page.slug).map((sub) => (
+                              <li key={sub.slug}>
+                                <Link href={`/${locale}/${section.slug}/${sub.slug}`}
+                                  className="flex items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-[13px] text-ink/80 hover:bg-sand-100">
+                                  {navLabel(sub, locale)}
+                                  {sub.access && <LockIcon className="h-3 w-3 shrink-0 text-forest-600" />}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -84,11 +97,16 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
                   </Link>
                   {section.children.length > 0 && (
                     <ul className="mt-1 grid gap-1 sm:grid-cols-2">
-                      {section.children.map((page) => (
+                      {topPages(section).map((page) => (
                         <li key={page.slug}>
                           <Link href={`/${locale}/${section.slug}/${page.slug}`} className="block py-1 text-sm text-ink/80">
                             {page.title[locale]}
                           </Link>
+                          {subPages(section, page.slug).map((sub) => (
+                            <Link key={sub.slug} href={`/${locale}/${section.slug}/${sub.slug}`} className="block border-l border-forest-800/15 py-1 pl-3 text-sm text-ink/70">
+                              {navLabel(sub, locale)}
+                            </Link>
+                          ))}
                         </li>
                       ))}
                     </ul>
