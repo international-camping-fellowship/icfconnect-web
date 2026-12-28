@@ -83,11 +83,12 @@ Bosque y las fotos en columnas que se mueven**; las pruebas ya se borraron.
 - **Páginas interiores:** encabezado con foto de la sección (`PageHero`, foto según la sección); el texto va en una
   tarjeta blanca y el menú de la sección en otra que se queda fija al bajar. Las páginas sin foto (panel, Mi
   información) llevan el encabezado verde.
-- **Fondo de bosque tupido (idea de Pablo):** como si se hiciera zoom a un bosque, solo contornos de pinos, siempre al
+- **Fondo de bosque tupido (idea de Pablo):** como si se hiciera zoom a un bosque, solo contornos de árboles de varias formas (pinos,
+  abetos angostos, árboles de copa redonda y álamos; pedido de Pablo el 28/12/2026), siempre al
   fondo de todo el sitio: **verde** sobre fondos claros y **beige muy leve** sobre fondos verdes (encabezados, banda de
   programas, banda de miembros, pie). El dibujo es `public/images/forest-pattern.svg` (se repite sin cortes), hecho con
   `scripts/design/forest-pattern.py`; el color e intensidad están en `src/app/globals.css` (`body::before` y
-  `.forest-bg-dark`). Si se quiere más o menos visible, se cambia la transparencia ahí (hoy 16 % verde y 10 % beige).
+  `.forest-bg-dark`). Si se quiere más o menos visible, se cambia la transparencia ahí (hoy 13,5 % verde y 8,5 % beige, un poco más suave que la primera versión, a pedido de Pablo).
   Las tarjetas blancas lo tapan, así no estorba la lectura.
 
 **Mensaje (Pablo, 28/12/2026):** hablar de la industria de campamentos en el mundo, no solo de nuestros miembros. Las
