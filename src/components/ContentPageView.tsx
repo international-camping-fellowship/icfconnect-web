@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
-import type { SiteSection, SitePage } from "@/content/site-map";
+import { navLabel, subPages, topPages, type SiteSection, type SitePage } from "@/content/site-map";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import PageHero from "@/components/PageHero";
 import CmsContent from "@/components/CmsContent";
@@ -19,6 +19,8 @@ export default function ContentPageView({
         crumbs={[
           { href: `/${locale}`, label: dict.nav.home },
           { href: `/${locale}/${section.slug}`, label: section.title[locale] },
+          ...section.children.filter((p) => p.slug === page.parent)
+            .map((p) => ({ href: `/${locale}/${section.slug}/${p.slug}`, label: navLabel(p, locale) })),
           { href: `/${locale}/${section.slug}/${page.slug}`, label: page.title[locale] },
         ]}
         title={page.title[locale]}
@@ -33,8 +35,8 @@ export default function ContentPageView({
         <aside>
           <p className="text-sm font-semibold uppercase tracking-wider text-forest-600">{dict.page.inThisSection}</p>
           <ul className="mt-3 space-y-1 border-l border-forest-800/15">
-            {section.children.map((p) => (
-              <li key={p.slug}>
+            {topPages(section).flatMap((top) => [top, ...subPages(section, top.slug)]).map((p) => (
+              <li key={p.slug} className={p.parent ? "ml-4" : undefined}>
                 <Link
                   href={`/${locale}/${section.slug}/${p.slug}`}
                   aria-current={p.slug === page.slug ? "page" : undefined}
@@ -44,7 +46,7 @@ export default function ContentPageView({
                   }
                 >
                   <span className="inline-flex items-center gap-1.5">
-                    {p.title[locale]}
+                    {p.parent ? navLabel(p, locale) : p.title[locale]}
                     {p.access && <LockIcon className="h-3 w-3 text-forest-600" />}
                   </span>
                 </Link>

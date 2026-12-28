@@ -28,6 +28,10 @@ export type SitePage = {
   access?: Access;
   /** Tiene un formulario cuyas respuestas van a la base de datos. */
   form?: boolean;
+  /** Subpágina de otra página de la misma sección (p. ej. Inscripción dentro de ICDC): en el menú va debajo de ella. */
+  parent?: string;
+  /** Nombre corto para el menú (si no, el título). */
+  navTitle?: Localized;
 };
 
 export type SiteSection = SitePage & {
@@ -38,7 +42,7 @@ export type SiteSection = SitePage & {
 
 const P = (
   slug: string, title: Localized, summary: Localized, oldUrls: string[],
-  extra: Pick<SitePage, "auto" | "access" | "form"> = {},
+  extra: Pick<SitePage, "auto" | "access" | "form" | "parent" | "navTitle"> = {},
 ): SitePage => ({ slug, title, summary, oldUrls, ...extra });
 
 export const siteMap: SiteSection[] = [
@@ -109,15 +113,15 @@ export const siteMap: SiteSection[] = [
       P("icdc-registration",
         { en: "ICDC registration", es: "Inscripción al ICDC", ru: "Регистрация на ICDC", zh: "ICDC报名" },
         { en: "Sign up for an upcoming International Camp Director Course.", es: "Inscríbete en un próximo Curso Internacional de Directores de Campamento.", ru: "Запишитесь на ближайший Международный курс директоров лагерей.", zh: "报名参加即将举办的国际营地主任课程。" },
-        [], { form: true }),
+        [], { form: true, parent: "icdc", navTitle: { en: "Registration", es: "Inscripción", ru: "Регистрация", zh: "报名" } }),
       P("icdc-alumni",
         { en: "ICDC alumni community", es: "Comunidad de alumni del ICDC", ru: "Сообщество выпускников ICDC", zh: "ICDC校友社区" },
         { en: "A private space for ICDC graduates to stay in touch, share resources and keep learning.", es: "Un espacio privado para que quienes cursaron el ICDC sigan en contacto, compartan recursos y sigan aprendiendo.", ru: "Закрытое пространство, где выпускники ICDC общаются, делятся материалами и продолжают учиться.", zh: "ICDC毕业生的专属空间，保持联系、分享资源并持续学习。" },
-        [], { access: "icdc-alumni" }),
+        [], { access: "icdc-alumni", parent: "icdc", navTitle: { en: "Alumni community", es: "Comunidad de alumni", ru: "Сообщество выпускников", zh: "校友社区" } }),
       P("icdc-alumni-search",
         { en: "Find an ICDC graduate", es: "Busca a un egresado del ICDC", ru: "Найти выпускника ICDC", zh: "查找ICDC结业学员" },
         { en: "Check who has completed the ICDC or Train the Trainers, or verify a certificate number.", es: "Consulta quién completó el ICDC o Train the Trainers, o verifica un número de certificado.", ru: "Узнайте, кто прошёл ICDC или Train the Trainers, или проверьте номер сертификата.", zh: "查询谁已完成ICDC或Train the Trainers，或验证证书编号。" },
-        []),
+        [], { parent: "icdc", navTitle: { en: "Find a graduate", es: "Buscar egresados", ru: "Найти выпускника", zh: "查找结业学员" } }),
       P("academy",
         { en: "ICF Academy", es: "ICF Academy", ru: "ICF Academy", zh: "ICF学院" },
         { en: "Free online workshops, webinars and roundtables. The more we learn from each other, the better we can support one another.", es: "Talleres, webinars y mesas redondas en línea y gratuitos. Cuanto más aprendemos unos de otros, mejor nos apoyamos.", ru: "Бесплатные онлайн-семинары, вебинары и круглые столы. Чем больше мы учимся друг у друга, тем лучше поддерживаем друг друга.", zh: "免费的在线工作坊、网络研讨会和圆桌讨论。我们相互学习越多，就越能彼此支持。" },
@@ -301,6 +305,12 @@ export const siteMap: SiteSection[] = [
 ];
 
 export const navSections = siteMap.filter((s) => s.inNav);
+
+/** Páginas de primer nivel de una sección (las subpáginas van dentro de su página). */
+export const topPages = (s: SiteSection) => s.children.filter((p) => !p.parent);
+/** Subpáginas de una página (p. ej. las del ICDC). */
+export const subPages = (s: SiteSection, slug: string) => s.children.filter((p) => p.parent === slug);
+export const navLabel = (p: SitePage, locale: Locale) => (p.navTitle ?? p.title)[locale];
 
 export function findSection(slug: string) {
   return siteMap.find((s) => s.slug === slug);

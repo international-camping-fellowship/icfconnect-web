@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { siteMap, findSection } from "@/content/site-map";
+import { siteMap, findSection, topPages } from "@/content/site-map";
 import PageHero from "@/components/PageHero";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
@@ -44,7 +44,7 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
           <>
             <h2 className="sr-only">{dict.page.inThisSection}</h2>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {section.children.map((page) => (
+              {topPages(section).map((page) => (
                 <Link
                   key={page.slug}
                   href={`/${locale}/${section.slug}/${page.slug}`}
