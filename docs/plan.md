@@ -101,7 +101,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] ICF: escribir en `/admin/emails` las instrucciones de pago (datos bancarios) que recibe el solicitante
 - [ ] Fase 4: recordatorios, aniversarios (con página pública) y números para el Board
 - [x] Fase 5: ICDC: talleres, inscripción con referencias, panel propio para icdc@ y organizadores, certificados con número verificable, alumni, Train the Trainers con niveles, buscador público (27/12/2026)
-- [ ] ICDC: icdc@ crea su contraseña de aplicación y se guarda en Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`)
+- [x] ICDC: contraseña de aplicación de icdc@ guardada en Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`) (28/12/2026)
+- [x] Rol `admin` para pcasas@icfconnect.net: ve el panel de membresías y el del ICDC (28/12/2026)
 - [x] ICDC agrupado en el menú con sus subpáginas; rol `icdc` para Simon Sambrano (icdc@ y ssambrano@) (28/12/2026)
 - [ ] ICDC: Simon sube su firma en el panel y se cargan listas de alumni pasados si aparecen
 - [ ] Sincronizar la hoja de Google Sheets de membresías → Supabase (solo lectura)

@@ -88,6 +88,8 @@ taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma
 
 - **Panel propio** (`/admin/icdc`), separado del de membresías: lo maneja la persona con rol `icdc` y el admin. Desde el
   28/12/2026 el rol `icdc` lo tiene Simon Sambrano con dos correos: icdc@icfconnect.net y ssambrano@icfconnect.net.
+  En el sitio de prueba todos los correos (también los códigos) llegan a la dirección de prueba con
+  "[PRUEBA → correo]" en el asunto; en icfconnect.net llegarán a cada quien.
   Se entra con **Acceso** (correo + código) → "Mi información" → botón "Panel del ICDC" (columna derecha).
   El rol `icdc` ya no entra al panel de membresías.
 - **Talleres:** icdc@ los da de alta: curso (ICDC o Train the Trainers), fechas, sede, idioma(s), precio en texto,
