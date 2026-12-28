@@ -142,7 +142,8 @@
     "founded": "Founded",
     "website": "Visit website",
     "noDescription": "This member has not added a description yet.",
-    "back": "Back to the member list"
+    "back": "Back to the member list",
+    "photos": "Photos"
   },
   "account": {
     "title": "My information",
@@ -936,7 +937,7 @@
     "sending": "Sending…",
     "sent": "Sent",
     "failed": "Failed",
-    "done": "Thank you! {n} photos were sent. The ICF team will review them before they appear in the gallery.",
+    "done": "Thank you! {n} photos were sent. The ICF team will review them; once approved, they will appear in the gallery (and on your profile, if you linked them).",
     "errors": {
       "denied": "Only ICF members can share photos. Sign in with your member email.",
       "disabled": "Photo uploads will be available very soon.",
@@ -944,25 +945,39 @@
       "consent": "Please confirm that you have permission to share the photos.",
       "limit": "You have reached today’s limit of 30 photos. Please try again tomorrow.",
       "error": "Something went wrong. Please try again in a few minutes."
-    }
+    },
+    "howTitle": "How it works",
+    "how1": "Choose your photos, tag them and confirm you have permission to share them.",
+    "how2": "The ICF team reviews every photo before it is published (usually within a few days). You do not need to do anything else.",
+    "how3": "Approved photos appear in the Community gallery, can rotate on the website and, if you link them, on your camp’s profile in the Member List.",
+    "profile": "Show them on this member profile",
+    "noProfile": "Don’t link them to a profile",
+    "profileHint": "Once approved, the photos will also appear on this profile in the Member List."
   },
   "design": {
     "label": "Design proposal",
-    "nameA": "A · Immersive",
-    "nameB": "B · Editorial",
-    "descA": "Full-screen photos that change slowly, live numbers, sections that appear as you scroll and a band with the countries of our members.",
-    "descB": "Clean layout of rounded photo blocks, a lime band with live numbers, a quick camp search and more white space.",
-    "note": "Preview only: the home page has not changed. Same content and colours; only the design changes.",
+    "name1": "Option 1 · Forest",
+    "desc1": "Full-screen photos, a warm background with the outline of a forest, sections that appear as you scroll and photos in moving columns.",
+    "name2": "Option 2 · Sunset",
+    "desc2": "Warmer, golden-hour tones, a centred title with a camp search, programs told as a story as you scroll and photos in a filmstrip.",
+    "nameInterior": "Inside page",
+    "descInterior": "How an inside page (Who we are) would look with the immersive template.",
+    "namePhotos": "Photos: 3 options",
+    "descPhotos": "Three ways to show “Camp life around the world”: moving columns, filmstrip and slideshow.",
+    "note": "Preview only: the real home page has not changed. Same content and colours; only the design changes.",
     "current": "Current home page",
     "statYears": "years connecting the world of camps",
-    "statCountries": "countries with current members",
-    "statMembers": "current members in the Member List",
-    "membersIn": "ICF members around the world",
+    "statWorld": "countries with camps",
+    "statMembers": "current ICF members",
+    "worldTitle": "Camps all over the world",
+    "membersTitle": "Our members",
+    "membersBody": "Today {n} camps, associations, businesses and camp professionals in {c} countries are ICF members.",
     "scroll": "Scroll",
     "searchTitle": "Find a member camp or organization",
     "searchButton": "Search",
-    "since": "Since 1987",
-    "countriesBadge": "{n} countries",
-    "readMore": "Read more"
+    "columns": "Moving columns",
+    "filmstrip": "Filmstrip",
+    "slideshow": "Slideshow",
+    "interiorV": "Hero style"
   }
 }

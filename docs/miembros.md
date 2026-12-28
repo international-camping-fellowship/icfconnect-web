@@ -272,7 +272,7 @@ taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma
   hoja, así no se repite nada al cambiarse.
 - **Aniversarios:** del 25 al 31 de enero, cada membresía **vigente** que cumple aniversario recibe correo y certificado
   ("Certificate of Anniversary", guardado en `documents`), y al terminar sale el reporte con todos (vigentes o no) a
-  `notify_milestones` (hoy membership@; cambiar en Textos de los correos por el correo de la Secretaría).
+  `notify_milestones` (secretary@ y communications@, decidido por Pablo el 28/12/2026; se cambia en Textos de los correos).
 - **Página pública** Membresía → "Aniversarios de miembros" (`/membership/anniversaries`), en vivo.
 - **Reporte del Board:** nueva tabla de **retención anual** por tipo (`membership_retention()`, con las fotos del 31 de
   diciembre); reemplaza `Analytics_Retention.gs`.

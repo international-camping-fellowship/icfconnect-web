@@ -24,8 +24,10 @@ async function shrink(file: File): Promise<File> {
 
 type Item = { file: File; url: string; state: "ready" | "sending" | "done" | "error"; error?: string };
 
-export default function PhotoUploadForm({ dict, locale, countries, defaultCountry, defaultOrg }: {
+export default function PhotoUploadForm({ dict, locale, countries, defaultCountry, defaultOrg, orgs }: {
   dict: Dictionary; locale: string; countries: { code: string; name: string }[]; defaultCountry: string; defaultOrg: string;
+  /** Campamentos, asociaciones o empresas de la persona: la foto puede salir también en su ficha. */
+  orgs: { id: string; name: string; country: string }[];
 }) {
   const t = dict.share;
   const [items, setItems] = useState<Item[]>([]);
@@ -73,6 +75,14 @@ export default function PhotoUploadForm({ dict, locale, countries, defaultCountr
   const allDone = items.length > 0 && items.every((i) => i.state === "done");
   return (
     <form onSubmit={submit} className="space-y-6 rounded-2xl border border-forest-800/10 bg-white p-6 md:p-8">
+      <div className="rounded-xl bg-mint-200/60 p-5 text-sm text-forest-900">
+        <p className="font-semibold">{t.howTitle}</p>
+        <ol className="mt-2 list-decimal space-y-1 pl-5">
+          <li>{t.how1}</li>
+          <li>{t.how2}</li>
+          <li>{t.how3}</li>
+        </ol>
+      </div>
       <label className="block cursor-pointer rounded-2xl border-2 border-dashed border-forest-800/25 bg-sand-50 p-8 text-center hover:border-forest-600">
         <span className="font-serif text-xl text-forest-800">{t.pick}</span>
         <span className="mt-1 block text-sm text-ink/60">{t.pickHint.replace("{n}", String(MAX_FILES))}</span>
@@ -113,6 +123,15 @@ export default function PhotoUploadForm({ dict, locale, countries, defaultCountr
       </fieldset>
 
       <div className="grid gap-5 md:grid-cols-2">
+        {orgs.length > 0 && (
+          <label className="block md:col-span-2"><span className={labelClass}>{t.profile}</span>
+            <select name="memberId" defaultValue={orgs[0].id} className={fieldClass}>
+              {orgs.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}
+              <option value="">{t.noProfile}</option>
+            </select>
+            <span className="mt-1 block text-xs text-ink/60">{t.profileHint}</span>
+          </label>
+        )}
         <label className="block"><span className={labelClass}>{t.organization}</span>
           <input name="organization" defaultValue={defaultOrg} maxLength={120} className={fieldClass} /></label>
         <label className="block"><span className={labelClass}>{t.country}</span>

@@ -73,20 +73,32 @@ Están definidos en `src/app/globals.css`.
 
 ## Propuestas para un sitio más moderno (28/12/2026)
 
-Pablo pidió un par de propuestas para que el sitio se vea más moderno y con más movimiento, sin perder los colores
-institucionales ni la seriedad. Se publicaron como **portadas de prueba** (no salen en el menú ni en buscadores; la
-portada real no cambió): `/es/preview/a` y `/es/preview/b` (cualquier idioma). Una franja arriba permite compararlas
-con la portada actual.
+Pablo pidió propuestas para que el sitio se vea más moderno y con más movimiento, sin perder los colores
+institucionales ni la seriedad. Primero se hicieron dos (A · Inmersiva y B · Editorial); **Pablo eligió la inmersiva**
+y pidió más opciones de ese estilo, ya borradas A y B. Hoy hay **portadas de prueba** (no salen en el menú ni en
+buscadores; la portada real no cambió), con una franja arriba para compararlas:
 
-- **A · Inmersiva:** portada a pantalla completa con fotos que cambian despacio (acercamiento lento), cifras en vivo
-  (años desde 1987, países con miembros vigentes y miembros vigentes de la Lista de miembros), secciones que aparecen al
-  bajar, programas en paneles que se abren al pasar el cursor, franja lima con los países de los miembros deslizándose,
-  "2029" grande para el congreso y cierre en verde bosque con brillos lima.
-- **B · Editorial:** portada clara con bloques de fotos redondeadas, subrayado lima a mano, buscador de miembros
-  directo en la portada, franja lima con las cifras en vivo, programas en bloques de distintos tamaños con botones de
-  flecha, congreso en tarjeta verde con foto en diagonal, membresías que se deslizan en celular y una onda hacia el pie.
+- **`/preview/1` · Opción 1 · Bosque:** fotos a pantalla completa que cambian despacio, cifras, franja lima con los
+  países, programas en paneles que se abren, fotos en columnas que se mueven, "2029" grande para el congreso.
+- **`/preview/2` · Opción 2 · Atardecer:** luz cálida de atardecer sobre la foto, título al centro con buscador de
+  miembros, cifras grandes, programas contados como historia (la foto se queda fija y cambia al bajar), congreso en
+  banda de foto a todo lo ancho y fotos en una tira que avanza sola.
+- **`/preview/interior`:** "Quiénes somos" con la plantilla inmersiva; `?v=2` muestra el encabezado de la opción 2
+  (foto en forma de arco).
+- **`/preview/photos`:** tres maneras de mostrar "La vida de campamento en el mundo": columnas que se mueven, tira de
+  fotos y presentación (una foto grande con miniaturas).
 
-Las dos usan solo los colores del tema y las mismas tipografías. Todo el movimiento se apaga si la persona pidió
-"reducir movimiento" en su sistema. Código: `src/app/[lang]/preview/`, `src/components/preview/` y las animaciones al
-final de `src/app/globals.css`. **Pendiente:** que la ICF elija (o mezcle) una; luego se aplica a la portada y a las
-páginas interiores, y se borran las portadas de prueba.
+**Fondo cálido con bosque (idea de Pablo):** en todas, un degradado arena → amarillo muy suave y, abajo de la
+pantalla, el contorno de un bosque con montañas como marca de agua (`public/images/forest-lines.svg`, 11 % de opacidad,
+fijo al fondo). Se genera con `scripts/design/forest-lines.py`; cambiar árboles o montañas ahí y volver a correrlo.
+
+**Mensaje (Pablo, 28/12/2026):** hablar de la industria de campamentos en el mundo, no solo de nuestros miembros. Las
+cifras de arriba son "años uniendo al mundo de los campamentos", "100+ países con campamentos" (miembros o no) y los
+miembros vigentes. La franja "Campamentos en todo el mundo" lista los 114 países de toda la red de la ICF (miembros
+vigentes y pasados, Affiliates y contactos). Los miembros tienen su propio espacio ("Nuestros miembros", con cifras en
+vivo de la Lista de miembros).
+
+Usan solo los colores del tema y las mismas tipografías; todo el movimiento se apaga si la persona pidió "reducir
+movimiento". Código: `src/app/[lang]/preview/`, `src/components/preview/` y las animaciones al final de
+`src/app/globals.css`. **Pendiente:** que la ICF elija opción (o mezcla) y forma de mostrar fotos; luego se aplica a
+la portada, al encabezado y pie, y a todas las páginas interiores, y se borran las portadas de prueba.

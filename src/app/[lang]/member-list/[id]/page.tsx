@@ -1,4 +1,6 @@
 import Link from "next/link";
+import GalleryGrid from "@/components/GalleryGrid";
+import { getGalleryPhotos } from "@/sanity/gallery";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
@@ -31,6 +33,8 @@ async function Profile({ params }: { params: PageProps<"/[lang]/member-list/[id]
   const [{ id }, locale, dict] = await Promise.all([params, getLocale(), getDictionary()]);
   const m = await memberProfile(id);
   if (!m) notFound();
+  // Fotos aprobadas que el miembro ligó a su ficha desde "Sube tus fotos".
+  const photos = await getGalleryPhotos(locale, { memberId: m.id });
   const t = dict.findCamp;
   const section = findSection("member-list")!;
   const logo = logoUrl(m.logo_path);
@@ -79,6 +83,12 @@ async function Profile({ params }: { params: PageProps<"/[lang]/member-list/[id]
             : <p className="text-ink/60">{t.noDescription}</p>}
           {chips(dict.tags.segmentsTitle, m.segments, dict.tags.segments)}
           {chips(dict.tags.interestsTitle, m.interests, dict.tags.interests)}
+          {photos.length > 0 && (
+            <div>
+              <h2 className="text-sm font-semibold uppercase tracking-wider text-forest-600">{t.photos}</h2>
+              <div className="mt-3"><GalleryGrid photos={photos} t={dict.gallery} /></div>
+            </div>
+          )}
           <p className="border-l-2 border-forest-800/20 pl-4 text-xs leading-relaxed text-ink/60">{t.disclaimer}</p>
           <Link href={`/${locale}/member-list`} className="inline-block text-sm font-semibold text-forest-600 underline underline-offset-4">← {t.back}</Link>
         </div>

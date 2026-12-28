@@ -5,31 +5,32 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import NewsCard from "@/components/NewsCard";
-import PhotoMosaic from "@/components/PhotoMosaic";
-import { LockIcon, PinIcon } from "@/components/Icons";
+import { LockIcon } from "@/components/Icons";
 import { findSection } from "@/content/site-map";
-import { getGalleryPhotos } from "@/sanity/gallery";
 import { getLatestPosts } from "@/sanity/news";
 import PreviewSwitch from "@/components/preview/PreviewSwitch";
+import ForestBackdrop from "@/components/preview/ForestBackdrop";
 import HeroSlides from "@/components/preview/HeroSlides";
+import PhotoColumns from "@/components/preview/PhotoColumns";
 import Reveal from "@/components/preview/Reveal";
 import CountUp from "@/components/preview/CountUp";
 import { liveStats } from "@/components/preview/data";
-import { memberships, programCards } from "@/components/preview/shared";
+import { programCards } from "@/components/preview/shared";
+import { MembersBand, MembershipCards, NewsRow, SectionHead, WorldMarquee, previewPhotos, statList } from "@/components/preview/sections";
 import { getDictionary, getLocale } from "../../dictionaries";
 
-// Propuesta de diseño A · Inmersiva (vista previa; no está en el menú). Ver docs/diseno.md.
+// Propuesta de diseño 1 · Bosque (vista previa; no está en el menú). Ver docs/diseno.md.
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
-  return { title: `${dict.design.label} ${dict.design.nameA}`, robots: { index: false, follow: false } };
+  return { title: dict.design.name1, robots: { index: false, follow: false } };
 }
 
-export default async function PreviewA() {
+export default async function Preview1() {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   return (
     <>
-      <PreviewSwitch locale={locale} dict={dict} current="a" />
+      <ForestBackdrop />
+      <PreviewSwitch locale={locale} dict={dict} current="1" />
       <Suspense fallback={<div className="min-h-[80vh] bg-forest-950" aria-busy="true" />}>
         <Body locale={locale} dict={dict} />
       </Suspense>
@@ -39,9 +40,7 @@ export default async function PreviewA() {
 
 async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   await connection();
-  const [latest, photos, stats] = await Promise.all([
-    getLatestPosts(3), getGalleryPhotos(locale, { featuredOnly: true }), liveStats(locale),
-  ]);
+  const [latest, photos, stats] = await Promise.all([getLatestPosts(3), previewPhotos(locale), liveStats(locale)]);
   const h = dict.home;
   const d = dict.design;
   const programs = findSection("programs")!;
@@ -67,16 +66,11 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               {h.ctaPrograms}
             </Link>
           </div>
-
           <dl className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/15 backdrop-blur-md sm:grid-cols-3">
-            {[
-              { n: stats.years, label: d.statYears },
-              { n: stats.countries.length, label: d.statCountries },
-              { n: stats.members, label: d.statMembers },
-            ].map((s) => (
+            {statList(d, stats).map((s) => (
               <div key={s.label} className="bg-forest-950/40 px-6 py-5">
                 <dt className="sr-only">{s.label}</dt>
-                <dd className="font-serif text-4xl text-white md:text-5xl"><CountUp value={s.n} locale={locale} /></dd>
+                <dd className="font-serif text-4xl text-white md:text-5xl"><CountUp value={s.n} locale={locale} suffix={s.suffix} /></dd>
                 <dd className="mt-1 text-sm text-white/70">{s.label}</dd>
               </div>
             ))}
@@ -88,7 +82,9 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
       </section>
 
-      {/* Visión */}
+      <WorldMarquee title={d.worldTitle} countries={stats.world} />
+
+      {/* Visión (sobre el fondo cálido del bosque) */}
       <section className="mx-auto max-w-5xl px-6 py-24 text-center md:py-32">
         <Reveal>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-forest-600">{h.visionLabel}</p>
@@ -100,13 +96,7 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       {/* Programas: paneles que se abren al pasar el cursor */}
       <section className="bg-forest-950 py-20 text-white md:py-28">
         <div className="mx-auto max-w-7xl px-6">
-          <Reveal className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="font-serif text-4xl md:text-5xl">{h.programsTitle}</h2>
-              <p className="mt-3 max-w-2xl text-white/70">{h.programsLead}</p>
-            </div>
-            <Link href={`/${locale}/programs`} className="font-semibold text-leaf-400 hover:text-sun-300">{h.seeAll} →</Link>
-          </Reveal>
+          <SectionHead dark title={h.programsTitle} lead={h.programsLead} link={{ href: `/${locale}/programs`, label: h.seeAll }} />
           <div className="mt-12 grid gap-4 lg:flex lg:h-[520px]">
             {programCards.map(({ slug, image }, i) => {
               const page = programs.children.find((p) => p.slug === slug)!;
@@ -128,37 +118,19 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
       </section>
 
-      {/* Países de los miembros (franja que se desliza) */}
-      {stats.countries.length > 0 && (
-        <section className="overflow-hidden border-y border-forest-800/10 bg-leaf-400 py-5 text-forest-900" aria-label={d.membersIn}>
-          <div className="flex w-max marquee">
-            {[0, 1].map((copy) => (
-              <ul key={copy} className="flex shrink-0 items-center" aria-hidden={copy === 1 || undefined}>
-                <li className="px-6 font-serif text-xl font-semibold">{d.membersIn}</li>
-                {stats.countries.map((c) => (
-                  <li key={c} className="flex items-center gap-6 px-3 text-lg">
-                    <span className="h-1.5 w-1.5 rounded-full bg-forest-800" />{c}
-                  </li>
-                ))}
-              </ul>
-            ))}
-          </div>
+      {/* Fotos: columnas que se mueven */}
+      {photos.length > 0 && (
+        <section className="mx-auto max-w-7xl px-6 py-24">
+          <SectionHead title={dict.gallery.homeTitle} lead={dict.gallery.homeLead} link={{ href: `/${locale}/news/gallery`, label: dict.gallery.homeCta }} />
+          <Reveal className="mt-10"><PhotoColumns photos={photos} alt={dict.gallery.photo} /></Reveal>
+          <Link href={`/${locale}/news/share-photos`} className="mt-6 inline-block font-semibold text-forest-600 hover:text-forest-800">{dict.gallery.shareCta} →</Link>
         </section>
       )}
 
-      {/* Fotos de la comunidad */}
-      {photos.length > 0 && (
-        <section className="mx-auto max-w-7xl px-6 py-24">
-          <Reveal className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="font-serif text-4xl text-forest-800 md:text-5xl">{dict.gallery.homeTitle}</h2>
-              <p className="mt-3 max-w-2xl text-ink/70">{dict.gallery.homeLead}</p>
-            </div>
-            <Link href={`/${locale}/news/gallery`} className="font-semibold text-forest-600 hover:text-forest-800">{dict.gallery.homeCta} →</Link>
-          </Reveal>
-          <Reveal className="mt-10"><PhotoMosaic photos={photos} alt={dict.gallery.photo} /></Reveal>
-        </section>
-      )}
+      {/* Nuestros miembros */}
+      <section className="mx-auto max-w-7xl px-6 pb-24">
+        <MembersBand locale={locale} dict={dict} members={stats.members} countries={stats.memberCountries} />
+      </section>
 
       {/* Próximo congreso */}
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-6 pb-24 lg:grid-cols-2">
@@ -174,66 +146,24 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </Reveal>
       </section>
 
-      {/* Membresía */}
-      <section className="bg-sand-100 py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <Reveal>
-            <h2 className="font-serif text-4xl text-forest-800 md:text-5xl">{h.membershipTitle}</h2>
-            <p className="mt-3 max-w-2xl text-ink/70">{h.membershipLead}</p>
-          </Reveal>
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {memberships.map(({ key, price, period }, i) => (
-              <Reveal key={key} delay={i * 90}>
-                <div className="group flex h-full flex-col rounded-3xl bg-white p-6 shadow-sm ring-1 ring-forest-800/5 transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-                  <span className="h-1 w-10 rounded-full bg-leaf-400 transition-all duration-500 group-hover:w-full" />
-                  <h3 className="mt-5 font-semibold text-forest-800">{h.memberTypes[key].name}</h3>
-                  <p className="mt-3 font-serif text-4xl text-forest-800">
-                    {price === null ? h.free : `$${price}`}
-                    {price !== null && <span className="ml-1 font-sans text-sm text-ink/60">{h[period]}</span>}
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-ink/70">{h.memberTypes[key].desc}</p>
-                </div>
-              </Reveal>
-            ))}
+      <section className="mx-auto max-w-7xl px-6 pb-24"><MembershipCards locale={locale} dict={dict} /></section>
+      <section className="mx-auto max-w-7xl px-6 pb-24"><NewsRow locale={locale} dict={dict} posts={latest} /></section>
+
+      {/* Biblioteca y espacios privados: tarjetas claras sobre el bosque */}
+      <section className="mx-auto grid max-w-7xl gap-6 px-6 pb-40 lg:grid-cols-2">
+        <Reveal className="rounded-3xl bg-white/80 p-10 ring-1 ring-forest-800/10 backdrop-blur">
+          <h2 className="font-serif text-3xl text-forest-800">{h.libraryTitle}</h2>
+          <p className="mt-3 text-ink/70">{h.libraryBody}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href={`/${locale}/library/open`} className="rounded-full bg-forest-800 px-5 py-2.5 font-semibold text-white hover:bg-forest-700">{h.libraryOpen}</Link>
+            <Link href={`/${locale}/library/members`} className="inline-flex items-center gap-2 rounded-full border border-forest-800/20 px-5 py-2.5 font-semibold text-forest-800 hover:bg-forest-800/5"><LockIcon /> {h.libraryMembers}</Link>
           </div>
-          <Link href={`/${locale}/membership/join`} className="mt-10 inline-block rounded-full bg-forest-800 px-7 py-3.5 font-semibold text-white hover:bg-forest-700">{h.ctaJoin}</Link>
-        </div>
-      </section>
-
-      {/* Noticias */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
-        <Reveal className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="font-serif text-4xl text-forest-800 md:text-5xl">{h.newsTitle}</h2>
-          <Link href={`/${locale}/news/latest`} className="font-semibold text-forest-600 hover:text-forest-800">{h.newsAll} →</Link>
         </Reveal>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {latest.map((p, i) => <Reveal key={p._id} delay={i * 120} className="flex"><NewsCard post={p} locale={locale} /></Reveal>)}
-        </div>
-      </section>
-
-      {/* Cierre: Lista de miembros y espacios privados */}
-      <section className="relative isolate overflow-hidden bg-forest-900 text-white">
-        <div className="absolute -left-24 top-1/2 -z-10 h-96 w-96 -translate-y-1/2 rounded-full bg-leaf-400/25 blur-3xl" />
-        <div className="absolute -right-24 -top-24 -z-10 h-80 w-80 rounded-full bg-sun-300/15 blur-3xl" />
-        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-2">
-          <Reveal>
-            <h2 className="font-serif text-4xl md:text-5xl">{h.findTitle}</h2>
-            <p className="mt-3 text-lg text-white/80">{h.findBody}</p>
-            <Link href={`/${locale}/member-list`} className="mt-8 inline-flex items-center gap-2 rounded-full bg-leaf-400 px-7 py-3.5 font-semibold text-forest-900 hover:bg-sun-300">
-              <PinIcon /> {h.findCta}
-            </Link>
-          </Reveal>
-          <Reveal delay={150} className="rounded-3xl border border-white/15 bg-white/5 p-8 backdrop-blur">
-            <h2 className="font-serif text-3xl">{h.spacesTitle}</h2>
-            <p className="mt-3 text-white/80">{h.spacesBody}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href={`/${locale}/library/open`} className="rounded-full bg-white px-5 py-2.5 font-semibold text-forest-800 hover:bg-leaf-200">{h.libraryOpen}</Link>
-              <Link href={`/${locale}/sign-in`} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 font-semibold hover:bg-white/10">
-                <LockIcon /> {dict.nav.signIn}
-              </Link>
-            </div>
-          </Reveal>
-        </div>
+        <Reveal delay={120} className="rounded-3xl bg-white/80 p-10 ring-1 ring-forest-800/10 backdrop-blur">
+          <h2 className="font-serif text-3xl text-forest-800">{h.spacesTitle}</h2>
+          <p className="mt-3 text-ink/70">{h.spacesBody}</p>
+          <Link href={`/${locale}/sign-in`} className="mt-8 inline-flex items-center gap-2 rounded-full bg-leaf-400 px-5 py-2.5 font-semibold text-forest-900 hover:bg-sun-300"><LockIcon /> {dict.nav.signIn}</Link>
+        </Reveal>
       </section>
     </>
   );

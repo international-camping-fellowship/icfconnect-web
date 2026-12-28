@@ -23,7 +23,18 @@ export default defineConfig({
     actions: (prev) => [...prev, TranslateAction],
   },
   plugins: [
-    structureTool(),
+    structureTool({
+      // Arriba de todo, las fotos que subieron los miembros y esperan revisión ("Sube tus fotos").
+      structure: (S) =>
+        S.list().title("Content / Contenido").items([
+          S.listItem().title("Photos to review / Fotos por revisar").child(
+            S.documentList().title("Photos to review / Fotos por revisar").schemaType("galleryPhoto")
+              .filter('_type == "galleryPhoto" && status == "pending"').defaultOrdering([{ field: "_createdAt", direction: "desc" }]),
+          ),
+          S.divider(),
+          ...S.documentTypeListItems(),
+        ]),
+    }),
     internationalizedArray({
       languages: [
         { id: "en", title: "English" },

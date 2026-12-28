@@ -195,9 +195,10 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
 
 ### Portadas de prueba de diseño (28/12/2026)
 
-`/[lang]/preview/a` y `/b`: propuestas de diseño con contenido real, `noindex` y fuera del menú. Las cifras salen en vivo
-de la Lista de miembros (`liveStats()` en `src/components/preview/data.ts`, con las funciones del directorio). Son
-temporales: se borran cuando la ICF elija diseño (ver `diseno.md`).
+`/[lang]/preview/1`, `/2`, `/interior` y `/photos`: propuestas de diseño con contenido real, `noindex` y fuera del menú.
+Las cifras salen en vivo (`liveStats()` en `src/components/preview/data.ts`): miembros vigentes y sus países de la Lista
+de miembros, y los países de toda la red con la función `network_countries()` (migración 0012: solo códigos de país,
+sin datos personales). Son temporales: se borran cuando la ICF elija diseño (ver `diseno.md`).
 
 ## Formularios
 
@@ -249,6 +250,11 @@ Título y resumen siguen saliendo de `src/content/site-map.ts`, porque también 
   subió y su correo en `uploadedBy` (solo lectura en el panel). Usa la llave `SANITY_WRITE_TOKEN` (solo en Vercel, permiso
   Editor); sin ella el formulario avisa que estará disponible pronto. Se escribe con la API HTTP de Sanity y no con su
   librería, para no cargar más código.
+- **Revisión:** en el panel (`/studio`) la primera lista es **"Photos to review / Fotos por revisar"** (fotos con estado
+  "Por revisar", las más nuevas arriba); se aprueban cambiando el estado y dando clic en Publish.
+- **Fotos en la ficha:** quien sube elige a cuál de sus membresías (campamento, asociación o empresa) se ligan las fotos
+  (`memberId` en Sanity; el servidor revisa que sea suya). Las aprobadas salen también en la ficha pública de ese miembro
+  (`/member-list/<id>`), además de la galería.
 - Regla de la ICF: **sin logos de campamentos** impresos en las fotos (se recorta la orilla o se quita la foto).
 
 ## Mi información

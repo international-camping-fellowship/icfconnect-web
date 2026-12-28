@@ -18,7 +18,7 @@ const api = (path: string) => `https://${projectId}.api.sanity.io/v${apiVersion}
 
 export type PhotoInput = {
   bytes: Buffer; type: string; filename: string; tags: string[]; caption: string | null; language: string;
-  country: string | null; organization: string | null; credit: string | null; uploadedBy: string;
+  country: string | null; organization: string | null; credit: string | null; uploadedBy: string; memberId: string | null;
 };
 
 export async function uploadPhoto(p: PhotoInput): Promise<string> {
@@ -40,6 +40,7 @@ export async function uploadPhoto(p: PhotoInput): Promise<string> {
     consent: true,
     featured: false,
     uploadedBy: p.uploadedBy,
+    ...(p.memberId ? { memberId: p.memberId } : {}),
   };
   const res = await fetch(api(`/data/mutate/${dataset}?returnIds=true`), {
     method: "POST", headers: { ...auth, "Content-Type": "application/json" },
