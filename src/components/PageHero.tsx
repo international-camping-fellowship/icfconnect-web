@@ -1,12 +1,32 @@
+import Image from "next/image";
 import Link from "next/link";
 
+// Foto de encabezado según la sección (diseño "Bosque"). Las páginas sin foto (panel, Mi información) llevan el
+// encabezado verde con el bosque en beige.
+const SECTION_IMAGES: Record<string, string> = {
+  about: "/images/hero-lago.webp",
+  programs: "/images/campistas.webp",
+  membership: "/images/canoa.webp",
+  "member-list": "/images/canoa.webp",
+  library: "/images/icdc.webp",
+  news: "/images/congreso.webp",
+  contact: "/images/hero-lago.webp",
+};
+export const sectionImage = (slug: string) => SECTION_IMAGES[slug] ?? "/images/hero-lago.webp";
+
 export default function PageHero({
-  crumbs, title, summary, badges,
-}: { crumbs: { href: string; label: string }[]; title: string; summary: string; badges?: React.ReactNode }) {
+  crumbs, title, summary, badges, image,
+}: { crumbs: { href: string; label: string }[]; title: string; summary: string; badges?: React.ReactNode; image?: string }) {
   return (
-    <section className="bg-forest-800">
-      <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <nav aria-label="breadcrumb" className="text-sm text-white/60">
+    <section className={`relative isolate overflow-hidden text-white ${image ? "bg-forest-950" : "forest-bg-dark bg-forest-800"}`}>
+      {image && (
+        <>
+          <Image src={image} alt="" fill preload sizes="100vw" className="kenburns -z-10 object-cover opacity-70" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-forest-950/90 via-forest-950/55 to-forest-950/10" />
+        </>
+      )}
+      <div className={`mx-auto max-w-7xl px-6 ${image ? "py-20 md:py-28" : "py-14 md:py-20"}`}>
+        <nav aria-label="breadcrumb" className="text-sm text-white/70">
           {crumbs.map((c, i) => (
             <span key={c.href}>
               {i > 0 && <span className="mx-2">/</span>}
@@ -14,8 +34,8 @@ export default function PageHero({
             </span>
           ))}
         </nav>
-        <h1 className="mt-4 max-w-4xl font-serif text-4xl leading-tight text-white md:text-5xl">{title}</h1>
-        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-white/80">{summary}</p>
+        <h1 className={`mt-4 max-w-4xl font-serif leading-tight ${image ? "text-5xl md:text-6xl" : "text-4xl md:text-5xl"}`}>{title}</h1>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-white/85">{summary}</p>
         {badges && <div className="mt-6">{badges}</div>}
       </div>
     </section>

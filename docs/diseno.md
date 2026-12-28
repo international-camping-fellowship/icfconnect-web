@@ -71,34 +71,29 @@ Están definidos en `src/app/globals.css`.
 - **Por revisar:** las traducciones al ruso y al chino las hizo Claude; conviene que una persona que hable cada idioma las revise.
 - Precios de membresía tomados de la página actual "Membership Types & Benefits" (confirmados por la ICF el 18/12/2026).
 
-## Propuestas para un sitio más moderno (28/12/2026)
+## Diseño "Bosque" (elegido por Pablo el 28/12/2026)
 
-Pablo pidió propuestas para que el sitio se vea más moderno y con más movimiento, sin perder los colores
-institucionales ni la seriedad. Primero se hicieron dos (A · Inmersiva y B · Editorial); **Pablo eligió la inmersiva**
-y pidió más opciones de ese estilo, ya borradas A y B. Hoy hay **portadas de prueba** (no salen en el menú ni en
-buscadores; la portada real no cambió), con una franja arriba para compararlas:
+Pablo pidió un sitio más moderno y con más movimiento, sin perder los colores institucionales ni la seriedad. Se
+probaron dos estilos (inmersivo y editorial) y luego dos opciones inmersivas (Bosque y Atardecer). **Pablo eligió
+Bosque y las fotos en columnas que se mueven**; las pruebas ya se borraron.
 
-- **`/preview/1` · Opción 1 · Bosque:** fotos a pantalla completa que cambian despacio, cifras, franja lima con los
-  países, programas en paneles que se abren, fotos en columnas que se mueven, "2029" grande para el congreso.
-- **`/preview/2` · Opción 2 · Atardecer:** luz cálida de atardecer sobre la foto, título al centro con buscador de
-  miembros, cifras grandes, programas contados como historia (la foto se queda fija y cambia al bajar), congreso en
-  banda de foto a todo lo ancho y fotos en una tira que avanza sola.
-- **`/preview/interior`:** "Quiénes somos" con la plantilla inmersiva; `?v=2` muestra el encabezado de la opción 2
-  (foto en forma de arco).
-- **`/preview/photos`:** tres maneras de mostrar "La vida de campamento en el mundo": columnas que se mueven, tira de
-  fotos y presentación (una foto grande con miniaturas).
-
-**Fondo cálido con bosque (idea de Pablo):** en todas, un degradado arena → amarillo muy suave y, abajo de la
-pantalla, el contorno de un bosque con montañas como marca de agua (`public/images/forest-lines.svg`, 11 % de opacidad,
-fijo al fondo). Se genera con `scripts/design/forest-lines.py`; cambiar árboles o montañas ahí y volver a correrlo.
+- **Portada** (`src/app/[lang]/page.tsx`, piezas en `src/components/home/`): fotos a pantalla completa que cambian
+  despacio, cifras en vivo, franja lima con los países, visión, programas en paneles que se abren, fotos en columnas que
+  se mueven (`PhotoColumns`), banda "Nuestros miembros", "2029" grande para el congreso, membresías, noticias y biblioteca.
+- **Páginas interiores:** encabezado con foto de la sección (`PageHero`, foto según la sección); el texto va en una
+  tarjeta blanca y el menú de la sección en otra que se queda fija al bajar. Las páginas sin foto (panel, Mi
+  información) llevan el encabezado verde.
+- **Fondo de bosque tupido (idea de Pablo):** como si se hiciera zoom a un bosque, solo contornos de pinos, siempre al
+  fondo de todo el sitio: **verde** sobre fondos claros y **beige muy leve** sobre fondos verdes (encabezados, banda de
+  programas, banda de miembros, pie). El dibujo es `public/images/forest-pattern.svg` (se repite sin cortes), hecho con
+  `scripts/design/forest-pattern.py`; el color e intensidad están en `src/app/globals.css` (`body::before` y
+  `.forest-bg-dark`). Si se quiere más o menos visible, se cambia la transparencia ahí (hoy 16 % verde y 10 % beige).
+  Las tarjetas blancas lo tapan, así no estorba la lectura.
 
 **Mensaje (Pablo, 28/12/2026):** hablar de la industria de campamentos en el mundo, no solo de nuestros miembros. Las
-cifras de arriba son "años uniendo al mundo de los campamentos", "100+ países con campamentos" (miembros o no) y los
-miembros vigentes. La franja "Campamentos en todo el mundo" lista los 114 países de toda la red de la ICF (miembros
-vigentes y pasados, Affiliates y contactos). Los miembros tienen su propio espacio ("Nuestros miembros", con cifras en
-vivo de la Lista de miembros).
+cifras son "años uniendo al mundo de los campamentos", "100+ países con campamentos" (miembros o no) y los miembros
+vigentes. La franja "Campamentos en todo el mundo" lista los 114 países de toda la red de la ICF (miembros vigentes y
+pasados, Affiliates y contactos). Los miembros tienen su propio espacio ("Nuestros miembros", con cifras en vivo).
 
-Usan solo los colores del tema y las mismas tipografías; todo el movimiento se apaga si la persona pidió "reducir
-movimiento". Código: `src/app/[lang]/preview/`, `src/components/preview/` y las animaciones al final de
-`src/app/globals.css`. **Pendiente:** que la ICF elija opción (o mezcla) y forma de mostrar fotos; luego se aplica a
-la portada, al encabezado y pie, y a todas las páginas interiores, y se borran las portadas de prueba.
+Todo el movimiento se apaga si la persona pidió "reducir movimiento" en su sistema (animaciones al final de
+`src/app/globals.css`).

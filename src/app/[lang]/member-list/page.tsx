@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { findSection } from "@/content/site-map";
-import PageHero from "@/components/PageHero";
+import PageHero, { sectionImage } from "@/components/PageHero";
 import PageBadges from "@/components/PageBadges";
 import type { Locale } from "@/i18n/config";
 import { countryName } from "@/lib/countries";
@@ -26,6 +26,7 @@ export default async function MemberCampsPage({ searchParams }: PageProps<"/[lan
         crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/member-list`, label: section.title[locale] }]}
         title={section.title[locale]}
         summary={section.summary[locale]}
+        image={sectionImage("member-list")}
         badges={<PageBadges page={section} dict={dict} dark />}
       />
       <Suspense fallback={<div className="mx-auto w-full max-w-7xl px-6 py-14 text-ink/60" aria-busy="true">{dict.account.loading}</div>}>

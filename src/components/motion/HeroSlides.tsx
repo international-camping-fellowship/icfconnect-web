@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-// Fotos de portada que se van cambiando con un acercamiento lento (propuesta A).
+// Fotos de portada que se van cambiando con un acercamiento lento (portada).
 export default function HeroSlides({ images, every = 7000 }: { images: string[]; every?: number }) {
   const [i, setI] = useState(0);
   useEffect(() => {

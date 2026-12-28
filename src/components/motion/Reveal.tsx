@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-// Aparece suavemente al entrar en pantalla (propuestas de diseño). `delay` en milisegundos para escalonar tarjetas.
+// Aparece suavemente al entrar en pantalla. `delay` en milisegundos para escalonar tarjetas.
 export default function Reveal({ children, className = "", delay = 0, as: Tag = "div" }: {
   children: React.ReactNode; className?: string; delay?: number; as?: "div" | "section" | "li";
 }) {

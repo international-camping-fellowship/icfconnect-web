@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import { navLabel, subPages, topPages, type SiteSection, type SitePage } from "@/content/site-map";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
-import PageHero from "@/components/PageHero";
+import PageHero, { sectionImage } from "@/components/PageHero";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import AccessNotice from "@/components/AccessNotice";
@@ -30,13 +30,19 @@ export default function ContentPageView({
         title={page.title[locale]}
         summary={page.summary[locale]}
         badges={(page.access || page.form || page.auto) ? <PageBadges page={page} dict={dict} dark /> : undefined}
+        image={sectionImage(section.slug)}
       />
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-6">
           {page.access && !ownAccess && <AccessNotice access={page.access} locale={locale} dict={dict} />}
-          {children ?? <CmsContent path={`${section.slug}/${page.slug}`} locale={locale} dict={dict} />}
+          {/* El texto del panel va en una tarjeta clara para que el fondo de bosque no estorbe la lectura */}
+          {children ?? (
+            <article className="rounded-[2rem] bg-white/90 p-6 shadow-sm ring-1 ring-forest-800/5 backdrop-blur md:p-10">
+              <CmsContent path={`${section.slug}/${page.slug}`} locale={locale} dict={dict} />
+            </article>
+          )}
         </div>
-        <aside>
+        <aside className="self-start rounded-[2rem] bg-white/80 p-6 ring-1 ring-forest-800/10 backdrop-blur lg:sticky lg:top-32">
           <p className="text-sm font-semibold uppercase tracking-wider text-forest-600">{dict.page.inThisSection}</p>
           <ul className="mt-3 space-y-1 border-l border-forest-800/15">
             {topPages(section).flatMap((top) => [top, ...subPages(section, top.slug)]).map((p) => (

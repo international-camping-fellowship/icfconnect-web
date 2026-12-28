@@ -8,7 +8,7 @@ export const TEMPLATE_KEYS = [
   "welcome_camp", "welcome_association", "welcome_individual", "welcome_business", "welcome_affiliate", "renewal",
   "thanks_butterfly", "thanks_bowker", "notice_membership", "notice_donation", "notice_business",
   "application_received", "notice_application",
-  "reminder_30", "reminder_15", "expired_1", "expired_2", "expired_3", "milestone", "notice_milestones",
+  "reminder_30", "reminder_15", "expiry_day", "expired_1", "expired_2", "expired_3", "milestone", "notice_milestones",
 ] as const;
 export type TemplateKey = (typeof TEMPLATE_KEYS)[number];
 
@@ -33,6 +33,7 @@ export const FIELDS: Record<TemplateKey, string[]> = {
   notice_application: ["event", "member_name", "membership", "years", "country", "contact_name", "contact_email", "total", "method"],
   reminder_30: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],
   reminder_15: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],
+  expiry_day: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],
   expired_1: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],
   expired_2: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],
   expired_3: ["contact_name", "member_name", "membership", "country", "expiry_date", "renew_link"],

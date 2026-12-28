@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { siteMap, findSection, topPages } from "@/content/site-map";
-import PageHero from "@/components/PageHero";
+import PageHero, { sectionImage } from "@/components/PageHero";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import { BRAND_GUIDE } from "@/content/brand";
@@ -28,6 +28,7 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
         crumbs={[{ href: `/${locale}`, label: dict.nav.home }, { href: `/${locale}/${section.slug}`, label: section.title[locale] }]}
         title={section.title[locale]}
         summary={section.summary[locale]}
+        image={sectionImage(section.slug)}
       />
       <div className="mx-auto w-full max-w-7xl px-6 py-14">
         {section.slug === "membership" && (

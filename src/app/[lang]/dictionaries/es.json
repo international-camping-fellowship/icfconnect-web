@@ -12,7 +12,7 @@
     "contact": "Contacto"
   },
   "home": {
-    "eyebrow": "Desde 1987 · Profesionales de campamentos de más de 100 países",
+    "eyebrow": "Desde 1987 · Conectando al mundo de los campamentos, en más de 100 países",
     "title": "Uniendo un mundo de experiencias al aire libre",
     "lead": "La International Camping Fellowship es una comunidad mundial de profesionales de campamentos que comparten su entusiasmo, conocimiento y compromiso con la experiencia del campamento.",
     "ctaJoin": "Hazte miembro",
@@ -65,7 +65,14 @@
     "libraryOpen": "Biblioteca abierta",
     "libraryMembers": "Biblioteca para miembros",
     "spacesTitle": "Espacios privados",
-    "spacesBody": "Miembros, alumni del ICDC y representantes de asociaciones entran solo con su correo y un código de un solo uso, sin contraseñas."
+    "spacesBody": "Miembros, alumni del ICDC y representantes de asociaciones entran solo con su correo y un código de un solo uso, sin contraseñas.",
+    "statYears": "años uniendo al mundo de los campamentos",
+    "statWorld": "países con campamentos",
+    "statMembers": "miembros vigentes de la ICF",
+    "worldTitle": "Campamentos en todo el mundo",
+    "membersTitle": "Nuestros miembros",
+    "membersBody": "Hoy {n} campamentos, asociaciones, empresas y profesionales de campamentos de {c} países son miembros de la ICF.",
+    "scroll": "Desliza"
   },
   "page": {
     "inProgressTitle": "Muy pronto",
@@ -369,6 +376,7 @@
         "notice_application": "Aviso: solicitud nueva que espera el pago",
         "reminder_30": "Recordatorio – 30 días antes de vencer",
         "reminder_15": "Recordatorio – 15 días antes de vencer",
+        "expiry_day": "Vence hoy – el mero día del vencimiento",
         "expired_1": "Vencida – 1er aviso",
         "expired_2": "Vencida – 2º aviso",
         "expired_3": "Vencida – último aviso",
@@ -391,6 +399,7 @@
         "notice_application": "a membership, por cada solicitud",
         "reminder_30": "automático, 30 días antes de que venza",
         "reminder_15": "automático, 15 días antes",
+        "expiry_day": "automático, el día que vence",
         "expired_1": "automático, al día siguiente de vencer",
         "expired_2": "automático, un mes después del 1er aviso",
         "expired_3": "automático, un mes después del 2º aviso",
@@ -530,14 +539,14 @@
       "lead": "Recordatorios de renovación y aniversarios de las membresías, que salen solos cada día.",
       "howTitle": "Cómo funciona",
       "how": [
-        "Cada día, alrededor de las 8 am (hora de Toronto), el sitio revisa qué membresías necesitan recordatorio: 30 y 15 días antes de vencer, y hasta tres avisos después de vencer (uno al mes).",
+        "Cada día, alrededor de las 8 am (hora de Toronto), el sitio revisa qué membresías necesitan recordatorio: 30 y 15 días antes de vencer, el mero día que vence, y hasta tres avisos después de vencer (uno al mes).",
         "Del 25 al 31 de enero, las membresías vigentes que cumplen 5, 10, 15, 20, 25 o 30 años (y luego cada 10) reciben un certificado de aniversario, y la Secretaría recibe la lista completa.",
         "Cada correo queda registrado, así nadie recibe el mismo dos veces. Se brinca a quien tiene “No mandar correos”.",
         "Los textos se editan en “Textos de los correos”. Los dos interruptores se quedan APAGADOS hasta que el sitio reemplace a la hoja: hoy los recordatorios reales los sigue mandando el Apps Script de la hoja."
       ],
       "staging": "Este es el sitio de prueba: todos los correos llegan a la dirección de prueba, nunca a los miembros.",
       "automation_reminders": "Recordatorios de renovación",
-      "automation_reminders_hint": "30 y 15 días antes de vencer, y 3 avisos después de vencer.",
+      "automation_reminders_hint": "30 y 15 días antes de vencer, el día que vence, y 3 avisos después de vencer.",
       "automation_milestones": "Aniversarios",
       "automation_milestones_hint": "Del 25 al 31 de enero: certificado y correo, y el reporte a la Secretaría.",
       "on": "PRENDIDO",
@@ -953,31 +962,5 @@
     "profile": "Mostrarlas en esta ficha de miembro",
     "noProfile": "No ligarlas a ninguna ficha",
     "profileHint": "Cuando se aprueben, las fotos también aparecerán en esta ficha de la Lista de miembros."
-  },
-  "design": {
-    "label": "Propuesta de diseño",
-    "name1": "Opción 1 · Bosque",
-    "desc1": "Fotos a pantalla completa, fondo cálido con el contorno de un bosque, secciones que aparecen al bajar y fotos en columnas que se mueven.",
-    "name2": "Opción 2 · Atardecer",
-    "desc2": "Tonos más cálidos de atardecer, título al centro con buscador de campamentos, programas contados como historia al bajar y fotos en una tira.",
-    "nameInterior": "Página interior",
-    "descInterior": "Cómo se vería una página interior (Quiénes somos) con la plantilla inmersiva.",
-    "namePhotos": "Fotos: 3 opciones",
-    "descPhotos": "Tres maneras de mostrar “La vida de campamento en el mundo”: columnas que se mueven, tira de fotos y presentación.",
-    "note": "Solo es una vista previa: la portada real no ha cambiado. Mismo contenido y colores; solo cambia el diseño.",
-    "current": "Portada actual",
-    "statYears": "años uniendo al mundo de los campamentos",
-    "statWorld": "países con campamentos",
-    "statMembers": "miembros vigentes de la ICF",
-    "worldTitle": "Campamentos en todo el mundo",
-    "membersTitle": "Nuestros miembros",
-    "membersBody": "Hoy {n} campamentos, asociaciones, empresas y profesionales de campamentos de {c} países son miembros de la ICF.",
-    "scroll": "Desliza",
-    "searchTitle": "Busca un campamento u organización miembro",
-    "searchButton": "Buscar",
-    "columns": "Columnas que se mueven",
-    "filmstrip": "Tira de fotos",
-    "slideshow": "Presentación",
-    "interiorV": "Estilo del encabezado"
   }
 }

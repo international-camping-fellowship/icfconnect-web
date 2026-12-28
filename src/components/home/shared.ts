@@ -1,4 +1,4 @@
-// Contenido común de la portada que usan las dos propuestas (igual que src/app/[lang]/page.tsx).
+// Programas y membresías que muestra la portada.
 export const programCards = [
   { slug: "congress", image: "/images/congreso.webp" },
   { slug: "icdc", image: "/images/icdc.webp" },

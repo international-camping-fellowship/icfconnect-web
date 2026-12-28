@@ -6,7 +6,7 @@ import { navLabel, navSections, subPages, topPages, siteMap } from "@/content/si
 export default function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const legal = siteMap.filter((s) => !s.inNav);
   return (
-    <footer className="mt-auto bg-forest-900 text-white/80">
+    <footer className="forest-bg-dark mt-auto bg-forest-900 text-white/80">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-[1.3fr_repeat(5,1fr)]">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}

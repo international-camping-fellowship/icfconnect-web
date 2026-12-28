@@ -5,14 +5,14 @@ import type { Post } from "@/sanity/news";
 import NewsCard from "@/components/NewsCard";
 import { PinIcon } from "@/components/Icons";
 import { getGalleryPhotos } from "@/sanity/gallery";
-import Reveal from "./Reveal";
-import CountUp from "./CountUp";
+import Reveal from "@/components/motion/Reveal";
+import CountUp from "@/components/motion/CountUp";
 import { memberships } from "./shared";
 
-// Piezas comunes de las propuestas de diseño inmersivas.
+// Secciones de la portada (diseño "Bosque", elegido por Pablo el 28/12/2026). Ver docs/diseno.md.
 
-/** Fotos para las propuestas: las "que rotan"; si son pocas, todas las aprobadas. */
-export async function previewPhotos(locale: Locale) {
+/** Fotos de la portada: las "que rotan"; si son pocas, todas las aprobadas. */
+export async function homePhotos(locale: Locale) {
   const featured = await getGalleryPhotos(locale, { featuredOnly: true });
   return featured.length >= 8 ? featured : getGalleryPhotos(locale);
 }
@@ -30,7 +30,7 @@ export function SectionHead({ title, lead, link, dark = false }: { title: string
 }
 
 /** Cifras de la industria (años y países con campamentos) y una de la ICF (miembros vigentes). */
-export function statList(d: Dictionary["design"], s: { years: number; members: number }) {
+export function statList(d: Dictionary["home"], s: { years: number; members: number }) {
   return [
     { n: s.years, suffix: "", label: d.statYears },
     { n: 100, suffix: "+", label: d.statWorld },
@@ -59,14 +59,13 @@ export function WorldMarquee({ title, countries, className = "bg-leaf-400 text-f
 
 /** Espacio propio para los miembros de la ICF, con cifras en vivo de la Lista de miembros. */
 export function MembersBand({ locale, dict, members, countries }: { locale: Locale; dict: Dictionary; members: number; countries: number }) {
-  const d = dict.design;
   const h = dict.home;
   return (
-    <Reveal className="grid items-center gap-8 rounded-[2rem] bg-forest-800 p-8 text-white md:grid-cols-[auto_1fr_auto] md:p-12">
+    <Reveal className="forest-bg-dark grid items-center gap-8 overflow-hidden rounded-[2rem] bg-forest-800 p-8 text-white md:grid-cols-[auto_1fr_auto] md:p-12">
       <p className="font-serif text-7xl leading-none text-leaf-400 md:text-8xl"><CountUp value={members} locale={locale} /></p>
       <div>
-        <h2 className="font-serif text-3xl md:text-4xl">{d.membersTitle}</h2>
-        <p className="mt-2 max-w-xl text-white/80">{d.membersBody.replace("{n}", members.toLocaleString(locale)).replace("{c}", String(countries))}</p>
+        <h2 className="font-serif text-3xl md:text-4xl">{h.membersTitle}</h2>
+        <p className="mt-2 max-w-xl text-white/80">{h.membersBody.replace("{n}", members.toLocaleString(locale)).replace("{c}", String(countries))}</p>
       </div>
       <div className="flex flex-wrap gap-3">
         <Link href={`/${locale}/member-list`} className="inline-flex items-center gap-2 rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-sun-300"><PinIcon /> {h.findCta}</Link>
