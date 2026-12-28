@@ -189,6 +189,10 @@ export const siteMap: SiteSection[] = [
         { en: "Premium Supporters", es: "Patrocinadores Premium", ru: "Премиум-сторонники", zh: "高级支持者" },
         { en: "Organizations that make an extra commitment to ICF's mission.", es: "Organizaciones que hacen un compromiso adicional con la misión de la ICF.", ru: "Организации, особо поддерживающие миссию ICF.", zh: "对ICF使命做出额外承诺的组织。" },
         ["/membership/icf-premium-supporter/", "/icf_premium_supporter_application_formsaf/"], { auto: true, form: true }),
+      P("anniversaries",
+        { en: "Member Anniversaries", es: "Aniversarios de miembros", ru: "Юбилеи членов", zh: "会员周年纪念" },
+        { en: "Camps, associations and businesses celebrating a founding anniversary this year.", es: "Campamentos, asociaciones y empresas que cumplen años de fundados este año.", ru: "Лагеря, ассоциации и компании, отмечающие в этом году годовщину основания.", zh: "今年迎来成立周年的营地、协会和企业。" },
+        [], { auto: true }),
     ],
   },
   {
