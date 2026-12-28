@@ -117,7 +117,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Campamentos miembros con los campamentos miembros reales, por país (ciudad, si el nuevo formulario de membresía la incluye)
 - [x] Mi información: cada persona edita sus datos y su ficha del directorio (se publica al instante, con aviso de responsabilidad); ficha pública de cada campamento, asociación o empresa en `/member-list/<id>` (28/12/2026)
 - [x] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación (28/12/2026)
-- [ ] Pablo: crear en Sanity la llave `subida-de-fotos` (permiso Editor) y ponerla en Vercel como `SANITY_WRITE_TOKEN`; sin ella, "Sube tus fotos" dice "muy pronto"
+- [x] Pablo: llave `subida-de-fotos` de Sanity en Vercel como `SANITY_WRITE_TOKEN` (28/12/2026)
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
 - [x] Dos propuestas de diseño más moderno (A inmersiva, B editorial); Pablo eligió la inmersiva (28/12/2026)
 - [x] Dos opciones inmersivas con fondo cálido de bosque, página interior de muestra y 3 formas de mostrar fotos (`/preview/1`, `/2`, `/interior`, `/photos`; ver `diseno.md`) (28/12/2026)
