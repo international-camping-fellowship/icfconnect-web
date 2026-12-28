@@ -224,6 +224,9 @@ taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma
   Pestañas por tipo (campamentos, asociaciones, individuales, Business Affiliates), nombre, país y casilla "incluir
   vencidas". Solo muestra nombre, país, si está vigente y la fecha de término; solo membresías con la casilla "Mostrar
   en la Lista de miembros" (todas los tipos la tienen). Los Affiliates no salen: no son una membresía (Pablo, 22/12/2026).
+- **Ficha pública** (28/12/2026): el nombre de cada campamento, asociación o empresa vigente enlaza a su ficha
+  (`/member-list/<id>`) con logo, descripción, "Somos", "Intereses" y su sitio web. La edita cada miembro desde
+  "Mi información" (incluido el logo) y se publica al instante.
 
 ## Fase 3: formulario único de alta y renovación (26/12/2026)
 

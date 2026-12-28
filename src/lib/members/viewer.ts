@@ -39,6 +39,8 @@ export type MyMembership = {
   expiry_date: string | null;
   active: boolean | null;
   is_primary: boolean;
+  /** Logo o foto de su ficha pública (bucket público "logos"). */
+  logo_path: string | null;
   contacts: { id: string; full_name: string | null; email: string; is_primary: boolean }[];
 };
 
@@ -100,16 +102,24 @@ export const getViewer = cache(async (): Promise<Viewer | null> => {
   ]);
   for (const r of [contacts, roles, reps, alumni, managed]) if (r.error) throw new Error(r.error.message);
 
-  type Row = { is_primary: boolean; member_status: Omit<MyMembership, "is_primary" | "contacts"> & {
+  type Row = { is_primary: boolean; member_status: Omit<MyMembership, "is_primary" | "contacts" | "logo_path"> & {
     member_contacts: { is_primary: boolean; people: { id: string; full_name: string | null; email: string } }[];
   } };
   const rows = ((contacts.data ?? []) as unknown as Row[]).filter((r) => r.member_status);
   const contactOf = rows.filter((r) => !r.is_primary)
     .map(({ member_status: m }) => ({ id: m.id, name: m.name, active: m.active }));
-  const memberships: MyMembership[] = rows.filter((r) => r.is_primary)
+  const own = rows.filter((r) => r.is_primary);
+  const logos = new Map<string, string | null>();
+  if (own.length) {
+    const { data, error } = await db.from("members").select("id, logo_path").in("id", own.map((r) => r.member_status.id));
+    if (error) throw new Error(error.message);
+    for (const l of data ?? []) logos.set(l.id, l.logo_path);
+  }
+  const memberships: MyMembership[] = own
     .map(({ is_primary, member_status: { member_contacts, ...m } }) => ({
       ...m,
       is_primary,
+      logo_path: logos.get(m.id) ?? null,
       contacts: member_contacts
         .map((c) => ({ ...c.people, is_primary: c.is_primary }))
         .sort((a, b) => Number(b.is_primary) - Number(a.is_primary)),

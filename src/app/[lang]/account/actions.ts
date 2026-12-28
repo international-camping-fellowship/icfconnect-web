@@ -43,12 +43,13 @@ export async function saveMember(_: SaveState, form: FormData): Promise<SaveStat
     ? { ...parsed.data, description: membership.description,
         segments: membership.segments, interests: membership.interests }
     : parsed.data;
-  // Business Affiliates: logo para su ficha en la página de Business Affiliates.
-  const logo = membership.kind === "business" ? await readLogo(form.get("logo")) : "none";
+  // Logo o foto de la ficha pública (campamentos, asociaciones y Business Affiliates; los individuales no tienen ficha).
+  const logo = membership.kind !== "individual" ? await readLogo(form.get("logo")) : "none";
   if (logo === "invalid") return { status: "invalid", at: Date.now() };
   if (logo !== "none") {
     await setMemberLogo(id, logo);
     await logAction({ id: viewer.person.id, email: viewer.email }, "update_member_logo", "members", id);
+    revalidatePath("/[lang]/account", "page");
   }
   const diff = changes(membership, data);
   if (Object.keys(diff).length) {

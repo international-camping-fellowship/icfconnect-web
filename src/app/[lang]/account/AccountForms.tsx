@@ -45,17 +45,25 @@ export function PersonForm({ person, countries, dict }: { person: Person; countr
   );
 }
 
-export function MemberForm({ m, countries, dict }: { m: MyMembership; countries: Country[]; dict: Dictionary }) {
+export function MemberForm({ m, countries, dict, logoSrc }: { m: MyMembership; countries: Country[]; dict: Dictionary; logoSrc: string | null }) {
   const [state, action, pending] = useFormAction(saveMember, {} as SaveState);
   return (
     <form onSubmit={action} className="mt-6 grid gap-5 md:grid-cols-2">
       <input type="hidden" name="member_id" value={m.id} />
       <MemberFields m={m} listed={m.kind !== "individual"} countries={countries} dict={dict} />
-      {m.kind === "business" && (
-        <label className="block md:col-span-2"><span className="text-sm font-medium text-forest-800">{dict.join.logo}</span>
-          <input name="logo" type="file" accept="image/png,image/jpeg,image/webp"
-            className="mt-1 block w-full text-sm file:mr-4 file:rounded-full file:border-0 file:bg-leaf-200 file:px-4 file:py-2 file:font-semibold file:text-forest-900" />
-          <span className="mt-1 block text-xs text-ink/60">{dict.join.logoRenewHint}</span></label>
+      {m.kind !== "individual" && (
+        <div className="flex items-center gap-5 md:col-span-2">
+          {logoSrc ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={logoSrc} alt="" className="h-20 w-20 shrink-0 rounded-xl border border-forest-800/10 bg-white object-contain p-1" />
+          ) : (
+            <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl border border-dashed border-forest-800/25 text-xs text-ink/50">{dict.account.noLogo}</span>
+          )}
+          <label className="block flex-1"><span className="text-sm font-medium text-forest-800">{m.kind === "business" ? dict.join.logo : dict.account.logoOrPhoto}</span>
+            <input name="logo" type="file" accept="image/png,image/jpeg,image/webp"
+              className="mt-1 block w-full text-sm file:mr-4 file:rounded-full file:border-0 file:bg-leaf-200 file:px-4 file:py-2 file:font-semibold file:text-forest-900" />
+            <span className="mt-1 block text-xs text-ink/60">{m.kind === "business" ? dict.join.logoRenewHint : dict.account.logoOrPhotoHint}</span></label>
+        </div>
       )}
       <div className="flex items-center gap-4 md:col-span-2">
         <button disabled={pending} className={button}>{dict.account.save}</button>

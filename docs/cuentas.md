@@ -17,6 +17,7 @@ Regla: toda cuenta va a nombre de la ICF (correo institucional) y tiene **al men
 | Google Workspace (icdc@) | Correos del ICDC | Contraseña de aplicación de icdc@ para Vercel (`ICDC_SMTP_USER`, `ICDC_SMTP_PASSWORD`) | — | ✅ Guardada en Vercel el 28/12/2026 (si se revoca, los correos del ICDC vuelven a salir de membership@ como "ICF ICDC") |
 | Google Workspace (membership@) | Envío de correos del sitio | Contraseña de aplicación "icfconnect-web" de membership@, guardada solo en Vercel (`SMTP_PASSWORD`) | — | ✅ Creada el 19/12/2026 (si se revoca, el sitio deja de mandar correos) |
 | Sanity: llave de escritura para Claude | Cambios en bloque del contenido (enlaces al sitio viejo, archivos copiados). Guardada como secreto de red del entorno de Claude "icfconnect-web" para `8z5zhs0u.api.sanity.io`, nunca en el repositorio | Proyecto `8z5zhs0u` | — | ✅ Creada por Pablo el 22/12/2026. Borrarla en sanity.io/manage → API → Tokens cuando ya no se necesite |
+| Sanity: llave `subida-de-fotos` | Permiso Editor para que "Sube tus fotos" cree fotos "Por revisar" en la Galería. Va en Vercel como `SANITY_WRITE_TOKEN`, nunca en el repositorio | Proyecto `8z5zhs0u` | — | ⏳ Falta crearla (Pablo) |
 | Sanity | Panel editorial (CMS) | Proyecto "ICF Connect" (`8z5zhs0u`), correo de la ICF | 1 (falta un segundo administrador) | ✅ Creado. Prueba Growth de 30 días; pasa solo a Free sin tarjeta |
 | NameSilo | Registro del dominio `icfconnect.net` | Cuenta nueva de la ICF | — | ⏳ Transferencia en curso |
 | Hetzner | DNS de `icfconnect.net` | — | — | ✅ Con acceso |

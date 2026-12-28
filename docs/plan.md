@@ -74,7 +74,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] ICF: revisar las listas de "Somos" e "Intereses" (`miembros.md`, "Panel de membresías")
 - [ ] Probar en el staging el acceso con un correo real de la copia (el código llega a la dirección de prueba)
 - [ ] Lista de posibles duplicados para que la ICF los limpie en la hoja (archivo, nunca en el repositorio)
-- [ ] Mi información: subir logo o foto de la ficha (almacenamiento privado de Supabase)
+- [x] Mi información: subir logo o foto de la ficha (almacenamiento público `logos` de Supabase) (28/12/2026)
 - [x] Fase 2 en el panel: certificado, factura, logos ™, guía de marca y correo de bienvenida o renovación desde membership@; avisos al tesorero por donaciones (Butterfly y Bowker) y por Business Affiliate nuevo; textos editables en `/admin/emails`; reportes en Excel por fechas (21/12/2026)
 - [ ] ICF: revisar los textos de los correos y la explicación de cada fondo (la "i" del formulario)
 - [ ] Probar en el staging un alta real del panel (todo llega a la dirección de prueba)
@@ -113,10 +113,11 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)
 - [x] Formulario de inscripción al ICDC (27/12/2026)
 - [ ] Contenido de la comunidad de alumni del ICDC
-- [ ] Registro de asociaciones y representantes, y su zona privada
+- [ ] Registro de asociaciones y representantes, y su zona privada (en pausa: Pablo, 28/12/2026, "todavía está muy verde")
 - [ ] Campamentos miembros con los campamentos miembros reales, por país (ciudad, si el nuevo formulario de membresía la incluye)
-- [ ] Mi información: cada persona edita sus datos y su ficha del directorio (se publica al instante, con aviso de responsabilidad)
-- [ ] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación
+- [x] Mi información: cada persona edita sus datos y su ficha del directorio (se publica al instante, con aviso de responsabilidad); ficha pública de cada campamento, asociación o empresa en `/member-list/<id>` (28/12/2026)
+- [x] Sube tus fotos: formulario con etiquetas → galería en Sanity con aprobación (28/12/2026)
+- [ ] Pablo: crear en Sanity la llave `subida-de-fotos` (permiso Editor) y ponerla en Vercel como `SANITY_WRITE_TOKEN`; sin ella, "Sube tus fotos" dice "muy pronto"
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 

@@ -11,8 +11,12 @@ import { LockIcon } from "@/components/Icons";
 // Página de contenido del mapa del sitio: encabezado, contenido y menú lateral de la sección.
 // El contenido viene del panel (Páginas); si recibe `children` (p. ej. la lista de noticias), los muestra en su lugar.
 export default function ContentPageView({
-  section, page, locale, dict, children,
-}: { section: SiteSection; page: SitePage; locale: Locale; dict: Dictionary; children?: React.ReactNode }) {
+  section, page, locale, dict, children, ownAccess,
+}: {
+  section: SiteSection; page: SitePage; locale: Locale; dict: Dictionary; children?: React.ReactNode;
+  /** La página revisa ella misma quién entra (p. ej. "Sube tus fotos"): no se muestra el aviso de acceso. */
+  ownAccess?: boolean;
+}) {
   return (
     <>
       <PageHero
@@ -29,7 +33,7 @@ export default function ContentPageView({
       />
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-6">
-          {page.access && <AccessNotice access={page.access} locale={locale} dict={dict} />}
+          {page.access && !ownAccess && <AccessNotice access={page.access} locale={locale} dict={dict} />}
           {children ?? <CmsContent path={`${section.slug}/${page.slug}`} locale={locale} dict={dict} />}
         </div>
         <aside>

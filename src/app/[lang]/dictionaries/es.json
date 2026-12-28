@@ -138,7 +138,11 @@
     "current": "Miembro vigente",
     "expired": "Vencida",
     "none": "Sin resultados. Prueba otro nombre o país, o incluye las membresías vencidas.",
-    "privacy": "Esta lista muestra solo el nombre, el país y las fechas de la membresía. Los Affiliates no aparecen."
+    "privacy": "Esta lista muestra el nombre, el país y las fechas de la membresía. Los campamentos, asociaciones y empresas vigentes pueden tener una ficha con su descripción, sitio web y logo. Los Affiliates no aparecen.",
+    "founded": "Fundado en",
+    "website": "Ver sitio web",
+    "noDescription": "Este miembro todavía no agrega una descripción.",
+    "back": "Volver a la lista de miembros"
   },
   "account": {
     "title": "Mi información",
@@ -163,7 +167,7 @@
     "language": "Idioma preferido",
     "city": "Ciudad",
     "foundingYear": "Año de fundación",
-    "inDirectory": "Mostrar esta membresía en la “Lista de miembros” (solo nombre, país y fechas)",
+    "inDirectory": "Mostrar esta membresía en la “Lista de miembros” (campamentos, asociaciones y empresas también tienen una ficha pública con su descripción, sitio web y logo)",
     "saving": "Guardando…",
     "result": {
       "saved": "Guardado",
@@ -195,7 +199,13 @@
     "removeExtra": "Quitar",
     "removeExtraConfirm": "¿Quitar este contacto? Dejará de recibir las noticias de la ICF por esta membresía.",
     "extraOf": "Eres contacto extra de:",
-    "extraOfNote": "Recibirás las noticias de la ICF. El contacto principal administra la membresía y es el único con acceso a la zona de miembros."
+    "extraOfNote": "Recibirás las noticias de la ICF. El contacto principal administra la membresía y es el único con acceso a la zona de miembros.",
+    "viewProfile": "Ver tu ficha pública",
+    "profileHidden": "Tu ficha está oculta: marca “Mostrar esta membresía en la Lista de miembros” y guarda.",
+    "profileExpired": "Tu ficha pública vuelve a aparecer cuando se renueva la membresía.",
+    "noLogo": "Sin logo",
+    "logoOrPhoto": "Logo o foto para tu ficha",
+    "logoOrPhotoHint": "PNG, JPG o WebP, hasta 2 MB. Solo si quieres agregarlo o cambiarlo. Usa tu propio logo o una foto que tengas permiso de compartir."
   },
   "news": {
     "empty": "Todavía no se han publicado noticias.",
@@ -908,5 +918,32 @@
     "founded": "Fundado en {y}",
     "none": "No hay aniversarios que mostrar este año.",
     "prev": "Años anteriores"
+  },
+  "share": {
+    "pick": "Elige tus fotos",
+    "pickHint": "Hasta {n} fotos a la vez (JPG, PNG o WebP). Se achican solas.",
+    "tooMany": "Solo se agregaron las primeras {n} fotos.",
+    "choose": "Elige al menos una foto.",
+    "tags": "¿Qué muestran?",
+    "organization": "Campamento o evento",
+    "country": "País",
+    "caption": "Descripción breve (opcional)",
+    "captionHint": "p. ej. Canoas en el lago, verano 2026",
+    "credit": "Foto de (opcional)",
+    "consent": "Confirmo que tengo permiso para compartir estas fotos, incluido el de las personas que aparecen (y el de madres, padres o tutores de menores de 18 años), y acepto que la ICF las publique en su sitio web y redes sociales.",
+    "rules": "No subas fotos con logos de campamentos impresos. El equipo de la ICF revisa cada foto antes de publicarla en la Galería de la comunidad.",
+    "submit": "Enviar fotos",
+    "sending": "Enviando…",
+    "sent": "Enviada",
+    "failed": "Falló",
+    "done": "¡Gracias! Se enviaron {n} fotos. El equipo de la ICF las revisará antes de que aparezcan en la galería.",
+    "errors": {
+      "denied": "Solo los miembros de la ICF pueden compartir fotos. Entra con tu correo de miembro.",
+      "disabled": "La subida de fotos estará disponible muy pronto.",
+      "invalid": "Este archivo no es una foto válida.",
+      "consent": "Confirma que tienes permiso para compartir las fotos.",
+      "limit": "Llegaste al límite de 30 fotos por día. Intenta de nuevo mañana.",
+      "error": "Algo salió mal. Intenta de nuevo en unos minutos."
+    }
   }
 }

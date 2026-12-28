@@ -11,6 +11,7 @@ import { getDictionary, getLocale, type Dictionary } from "../dictionaries";
 import { signOutAction } from "../sign-in/actions";
 import { ExtraContacts, MemberForm, PersonForm } from "./AccountForms";
 import { MAX_EXTRA_CONTACTS } from "@/lib/members/delete";
+import { logoUrl } from "@/lib/members/logos";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await getDictionary()).account.title };
@@ -74,7 +75,14 @@ async function AccountContent({ locale, dict }: { locale: Locale; dict: Dictiona
             <p className="mt-4">
               <Link href={`/${locale}/membership/join?renew=${m.id}#apply`} className="inline-block rounded-full bg-leaf-400 px-5 py-2.5 text-sm font-semibold text-forest-900 hover:bg-leaf-200">{dict.join.renew} {m.name}</Link>
             </p>
-            <MemberForm m={m} countries={countries} dict={dict} />
+            {m.kind !== "individual" && (
+              <p className="mt-3 text-sm">
+                {m.active && m.in_directory ? (
+                  <Link href={`/${locale}/member-list/${m.id}`} className="font-semibold text-forest-600 underline underline-offset-4">{a.viewProfile} →</Link>
+                ) : <span className="text-ink/60">{m.active ? a.profileHidden : a.profileExpired}</span>}
+              </p>
+            )}
+            <MemberForm m={m} countries={countries} dict={dict} logoSrc={logoUrl(m.logo_path)} />
             <ExtraContacts m={m} max={MAX_EXTRA_CONTACTS} dict={dict} />
             <p className="mt-3 text-xs text-ink/60">{a.contactsNote}</p>
           </section>
