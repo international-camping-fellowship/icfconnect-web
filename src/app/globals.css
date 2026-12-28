@@ -34,3 +34,23 @@ body {
   outline: 3px solid var(--color-leaf-400);
   outline-offset: 2px;
 }
+
+/* Propuestas de diseño (vista previa en /preview/a y /preview/b). Todo el movimiento se apaga si la persona pidió
+   menos movimiento en su sistema. */
+@keyframes kenburns { from { transform: scale(1.12) translate3d(-1.5%, -1%, 0); } to { transform: scale(1) translate3d(0, 0, 0); } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes scrollcue { 0% { transform: translateY(-100%); } 100% { transform: translateY(200%); } }
+
+.kenburns { animation: kenburns 9s ease-out both; }
+.marquee { animation: marquee 70s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+.floaty { animation: floaty 7s ease-in-out infinite; }
+.scrollcue { animation: scrollcue 1.8s ease-in-out infinite; }
+.reveal { transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.reveal:not([data-in]) { opacity: 0; transform: translateY(28px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .kenburns, .marquee, .floaty, .scrollcue { animation: none; }
+  .reveal, .reveal:not([data-in]) { opacity: 1; transform: none; transition: none; }
+}
