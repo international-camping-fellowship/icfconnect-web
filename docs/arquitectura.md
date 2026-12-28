@@ -193,12 +193,13 @@ por si en el futuro se quiere un mensaje neutro ("si tienes acceso, te llegará 
   en `automation_runs` y manda hasta 40 correos. Es segura de repetir: lo enviado se reconoce por `email_log` (`kind` + `ref`).
 - Al lanzar: actualizar `cron_url` a `https://icfconnect.net/api/cron/daily`.
 
-### Portadas de prueba de diseño (28/12/2026)
+### Portada y fondo de bosque (28/12/2026)
 
-`/[lang]/preview/1`, `/2`, `/interior` y `/photos`: propuestas de diseño con contenido real, `noindex` y fuera del menú.
-Las cifras salen en vivo (`liveStats()` en `src/components/preview/data.ts`): miembros vigentes y sus países de la Lista
-de miembros, y los países de toda la red con la función `network_countries()` (migración 0012: solo códigos de país,
-sin datos personales). Son temporales: se borran cuando la ICF elija diseño (ver `diseno.md`).
+Diseño "Bosque" elegido por Pablo (ver `diseno.md`). La portada lee sus cifras en vivo al visitarla (`liveStats()` en
+`src/components/home/data.ts`, caché de una hora): miembros vigentes y sus países, y los países de toda la red con la
+función `network_countries()` (migración 0012: solo códigos de país, sin datos personales). El fondo de bosque es una
+sola imagen usada como máscara CSS (`mask-image`), así el mismo dibujo sirve en verde o en beige según el fondo, sin
+archivos de más; va fijo en `body::before` y en las secciones verdes con `.forest-bg-dark`.
 
 ## Formularios
 
@@ -240,7 +241,7 @@ Título y resumen siguen saliendo de `src/content/site-map.ts`, porque también 
 - **Cómo está hecho (19/12/2026):** `src/sanity/gallery.ts` lee las fotos aprobadas (caché de 1 minuto, etiqueta `gallery`)
   y arma las direcciones de imagen con el CDN de Sanity; el país se guarda como código ISO y se muestra traducido con
   `Intl.DisplayNames`, así no hay que escribir nombres en 4 idiomas. Página: `GalleryGrid` (filtros por etiqueta y país,
-  vista ampliada con teclado). Portada: `PhotoMosaic` muestra 6 de las fotos "que rotan" y cambia una cada 4 segundos
+  vista ampliada con teclado). Portada: `PhotoColumns` muestra las fotos "que rotan" en columnas que suben despacio
   (no se mueven si la persona pidió menos movimiento en su sistema).
 - **Subida (28/12/2026):** página "Sube tus fotos" (`/news/share-photos`, `src/components/gallery/`). Solo miembros
   vigentes (o personal de la ICF). El navegador achica cada foto (lado mayor 2400 px, JPEG) y la manda una por una a una

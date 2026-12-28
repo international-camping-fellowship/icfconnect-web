@@ -121,8 +121,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [ ] Fotos que rotan en distintas secciones del sitio, desde la galería aprobada
 - [x] Dos propuestas de diseño más moderno (A inmersiva, B editorial); Pablo eligió la inmersiva (28/12/2026)
 - [x] Dos opciones inmersivas con fondo cálido de bosque, página interior de muestra y 3 formas de mostrar fotos (`/preview/1`, `/2`, `/interior`, `/photos`; ver `diseno.md`) (28/12/2026)
-- [ ] ICF: elegir opción inmersiva y forma de mostrar las fotos; aplicarla a todo el sitio
-- [ ] Cambiar los textos de la portada para hablar de los campamentos en el mundo (más de 100 países), no solo de los miembros
+- [x] Pablo eligió la opción Bosque y las fotos en columnas; aplicada a la portada y a todas las páginas, con fondo de bosque tupido (verde en fondos claros, beige en verdes); pruebas borradas (28/12/2026)
+- [x] Correo "Vence hoy" el mismo día del vencimiento (28/12/2026)
+- [x] Portada: cifras y franja hablan de los campamentos en el mundo (más de 100 países), con espacio propio para los miembros (28/12/2026)
+- [ ] Revisar con la ICF los demás textos de la portada (título y presentación) con el mensaje de la industria
 - [ ] Red de asociaciones, Empresas afiliadas, Patrocinadores Premium y Premios actualizándose solos
 
 ## Etapa 6: Revisión

@@ -17,7 +17,7 @@ import { TYPE_LABEL, ddmmyyyy } from "./welcome";
 // Se prenden y apagan en el panel (ajustes automation_reminders y automation_milestones). Fuera de producción,
 // sendMail desvía todo a la dirección de prueba.
 
-export const REMINDER_KINDS = ["reminder_30", "reminder_15", "expired_1", "expired_2", "expired_3"] as const;
+export const REMINDER_KINDS = ["reminder_30", "reminder_15", "expiry_day", "expired_1", "expired_2", "expired_3"] as const;
 export type ReminderKind = (typeof REMINDER_KINDS)[number];
 /** Máximo de correos por corrida (lo que no alcanza sale al día siguiente). */
 export const MAX_PER_RUN = 40;
@@ -86,6 +86,9 @@ export async function dueReminders(today = todayUtc()): Promise<DueReminder[]> {
       if (!has("reminder_30") && !has("reminder_15")) kind = "reminder_30";
     } else if (left > 0 && left <= 15) {
       if (!has("reminder_15")) kind = "reminder_15";
+    } else if (left === 0) {
+      // El mero día del vencimiento (Pablo, 28/12/2026)
+      if (!has("expiry_day")) kind = "expiry_day";
     } else if (left < 0) {
       const expired = log.filter((l) => l.kind.startsWith("expired_")).sort((a, b) => b.at.localeCompare(a.at));
       const n = expired.length;

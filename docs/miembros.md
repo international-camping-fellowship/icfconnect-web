@@ -265,7 +265,8 @@ taller** y **quién es ICDC Alumni**. Inscribirse en el sitio es la única forma
   aniversarios), "Mandarme una muestra de cada correo", "Correr ahora" y la bitácora de corridas (`automation_runs`).
   **Los dos interruptores están APAGADOS** hasta la salida a producción: hoy los recordatorios reales los manda el Apps
   Script de la hoja. Prenderlos antes haría que los miembros reciban todo dos veces.
-- **Recordatorios** (`src/lib/members/automation.ts`): 30 días antes, 15 días antes, y después de vencer hasta 3 avisos
+- **Recordatorios** (`src/lib/members/automation.ts`): 30 días antes, 15 días antes, el mero día que vence (correo
+  "Vence hoy", `expiry_day`, pedido por Pablo el 28/12/2026; migración 0013) y después de vencer hasta 3 avisos
   (el 1º si venció hace menos de 31 días; el 2º y el 3º, 30 días después del anterior). Se brincan prospectos, "No
   mandar correos" y membresías sin contacto principal. Cada correo trae el enlace personal para renovar
   (`/membership/join?renew=<id>`). Queda en `email_log` con el vencimiento en `ref`, igual que lo que se importó de la

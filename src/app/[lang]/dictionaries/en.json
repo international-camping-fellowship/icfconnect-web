@@ -12,7 +12,7 @@
     "contact": "Contact"
   },
   "home": {
-    "eyebrow": "Since 1987 · Camp professionals from over 100 countries",
+    "eyebrow": "Since 1987 · Connecting the world of camps, in more than 100 countries",
     "title": "Bringing together a world of outdoor experience",
     "lead": "The International Camping Fellowship is a worldwide community of camp professionals who share their enthusiasm, knowledge and commitment to the camp experience.",
     "ctaJoin": "Become a member",
@@ -65,7 +65,14 @@
     "libraryOpen": "Open library",
     "libraryMembers": "Members' library",
     "spacesTitle": "Private spaces",
-    "spacesBody": "Members, ICDC alumni and association representatives sign in with just their email and a one-time code — no passwords."
+    "spacesBody": "Members, ICDC alumni and association representatives sign in with just their email and a one-time code — no passwords.",
+    "statYears": "years connecting the world of camps",
+    "statWorld": "countries with camps",
+    "statMembers": "current ICF members",
+    "worldTitle": "Camps all over the world",
+    "membersTitle": "Our members",
+    "membersBody": "Today {n} camps, associations, businesses and camp professionals in {c} countries are ICF members.",
+    "scroll": "Scroll"
   },
   "page": {
     "inProgressTitle": "Coming soon",
@@ -369,6 +376,7 @@
         "notice_application": "Notice: new application waiting for payment",
         "reminder_30": "Reminder – 30 days before expiry",
         "reminder_15": "Reminder – 15 days before expiry",
+        "expiry_day": "Expiry day – the day the membership expires",
         "expired_1": "Expired – 1st notice",
         "expired_2": "Expired – 2nd notice",
         "expired_3": "Expired – last notice",
@@ -391,6 +399,7 @@
         "notice_application": "to membership, for each application",
         "reminder_30": "automatic, 30 days before the membership expires",
         "reminder_15": "automatic, 15 days before",
+        "expiry_day": "automatic, on the expiry day",
         "expired_1": "automatic, the day after it expires",
         "expired_2": "automatic, a month after the 1st notice",
         "expired_3": "automatic, a month after the 2nd notice",
@@ -530,14 +539,14 @@
       "lead": "Renewal reminders and membership anniversaries, sent automatically every day.",
       "howTitle": "How it works",
       "how": [
-        "Every day at about 8 am (Toronto time) the website checks which memberships need a reminder: 30 and 15 days before they expire, and up to three notices after they expire (one a month).",
+        "Every day at about 8 am (Toronto time) the website checks which memberships need a reminder: 30 and 15 days before they expire, on the expiry day itself, and up to three notices after they expire (one a month).",
         "From 25 to 31 January, current members celebrating 5, 10, 15, 20, 25 or 30 years (then every 10) get an anniversary certificate, and the Secretary gets the full list.",
         "Each email is recorded, so nobody receives the same one twice. Members marked “Do not email” are skipped.",
         "The texts are edited in “Email texts”. Both switches stay OFF until the website replaces the spreadsheet: today the spreadsheet’s Apps Script still sends the real reminders."
       ],
       "staging": "This is the test site: every email goes to the test address, never to members.",
       "automation_reminders": "Renewal reminders",
-      "automation_reminders_hint": "30 and 15 days before expiry, and 3 notices after it expires.",
+      "automation_reminders_hint": "30 and 15 days before expiry, on the expiry day, and 3 notices after it expires.",
       "automation_milestones": "Anniversaries",
       "automation_milestones_hint": "25–31 January: certificate and email, and the report to the Secretary.",
       "on": "ON",
@@ -953,31 +962,5 @@
     "profile": "Show them on this member profile",
     "noProfile": "Don’t link them to a profile",
     "profileHint": "Once approved, the photos will also appear on this profile in the Member List."
-  },
-  "design": {
-    "label": "Design proposal",
-    "name1": "Option 1 · Forest",
-    "desc1": "Full-screen photos, a warm background with the outline of a forest, sections that appear as you scroll and photos in moving columns.",
-    "name2": "Option 2 · Sunset",
-    "desc2": "Warmer, golden-hour tones, a centred title with a camp search, programs told as a story as you scroll and photos in a filmstrip.",
-    "nameInterior": "Inside page",
-    "descInterior": "How an inside page (Who we are) would look with the immersive template.",
-    "namePhotos": "Photos: 3 options",
-    "descPhotos": "Three ways to show “Camp life around the world”: moving columns, filmstrip and slideshow.",
-    "note": "Preview only: the real home page has not changed. Same content and colours; only the design changes.",
-    "current": "Current home page",
-    "statYears": "years connecting the world of camps",
-    "statWorld": "countries with camps",
-    "statMembers": "current ICF members",
-    "worldTitle": "Camps all over the world",
-    "membersTitle": "Our members",
-    "membersBody": "Today {n} camps, associations, businesses and camp professionals in {c} countries are ICF members.",
-    "scroll": "Scroll",
-    "searchTitle": "Find a member camp or organization",
-    "searchButton": "Search",
-    "columns": "Moving columns",
-    "filmstrip": "Filmstrip",
-    "slideshow": "Slideshow",
-    "interiorV": "Hero style"
   }
 }
