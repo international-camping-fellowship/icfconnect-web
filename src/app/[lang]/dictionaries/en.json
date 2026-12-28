@@ -138,7 +138,11 @@
     "current": "Current member",
     "expired": "Expired",
     "none": "No results. Try another name or country, or include expired memberships.",
-    "privacy": "This list shows only the name, country and membership dates. Affiliates are not listed."
+    "privacy": "This list shows the name, country and membership dates. Current camps, associations and businesses can have a profile page with their description, website and logo. Affiliates are not listed.",
+    "founded": "Founded",
+    "website": "Visit website",
+    "noDescription": "This member has not added a description yet.",
+    "back": "Back to the member list"
   },
   "account": {
     "title": "My information",
@@ -163,7 +167,7 @@
     "language": "Preferred language",
     "city": "City",
     "foundingYear": "Year founded",
-    "inDirectory": "Show this membership in the “Member List” (name, country and dates only)",
+    "inDirectory": "Show this membership in the “Member List” (camps, associations and businesses also get a public profile with their description, website and logo)",
     "saving": "Saving…",
     "result": {
       "saved": "Saved",
@@ -195,7 +199,13 @@
     "removeExtra": "Remove",
     "removeExtraConfirm": "Remove this contact? They will stop receiving ICF news for this membership.",
     "extraOf": "You are an extra contact of:",
-    "extraOfNote": "You will receive ICF news. The main contact manages the membership and is the only one with access to the members' area."
+    "extraOfNote": "You will receive ICF news. The main contact manages the membership and is the only one with access to the members' area.",
+    "viewProfile": "See your public profile",
+    "profileHidden": "Your profile is hidden: tick “Show this membership in the Member List” and save.",
+    "profileExpired": "Your public profile appears again when the membership is renewed.",
+    "noLogo": "No logo",
+    "logoOrPhoto": "Logo or photo for your profile",
+    "logoOrPhotoHint": "PNG, JPG or WebP, up to 2 MB. Only if you want to add or change it. Please use your own logo or a photo you have permission to share."
   },
   "news": {
     "empty": "No news has been published yet.",
@@ -908,5 +918,32 @@
     "founded": "Founded in {y}",
     "none": "No anniversaries to show this year.",
     "prev": "Previous years"
+  },
+  "share": {
+    "pick": "Choose photos",
+    "pickHint": "Up to {n} photos at a time (JPG, PNG or WebP). They are resized automatically.",
+    "tooMany": "Only the first {n} photos were added.",
+    "choose": "Choose at least one photo.",
+    "tags": "What do they show?",
+    "organization": "Camp or event",
+    "country": "Country",
+    "caption": "Short description (optional)",
+    "captionHint": "e.g. Canoeing on the lake, summer 2026",
+    "credit": "Photo by (optional)",
+    "consent": "I confirm that I have permission to share these photos, including from the people who appear in them (and from parents or guardians for anyone under 18), and I agree that the ICF may publish them on its website and social media.",
+    "rules": "Please do not upload photos with camp logos printed on them. The ICF team reviews every photo before it is published in the Community gallery.",
+    "submit": "Send photos",
+    "sending": "Sending…",
+    "sent": "Sent",
+    "failed": "Failed",
+    "done": "Thank you! {n} photos were sent. The ICF team will review them before they appear in the gallery.",
+    "errors": {
+      "denied": "Only ICF members can share photos. Sign in with your member email.",
+      "disabled": "Photo uploads will be available very soon.",
+      "invalid": "This file is not a valid photo.",
+      "consent": "Please confirm that you have permission to share the photos.",
+      "limit": "You have reached today’s limit of 30 photos. Please try again tomorrow.",
+      "error": "Something went wrong. Please try again in a few minutes."
+    }
   }
 }

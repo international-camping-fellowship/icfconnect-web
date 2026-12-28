@@ -97,7 +97,12 @@ async function Directory({ locale, dict, searchParams }: { locale: Locale; dict:
           <tbody>
             {found.rows.map((r) => (
               <tr key={r.id} className="border-t border-forest-800/10">
-                <td className="p-3 font-medium text-forest-800">{r.name}{!kind && <span className="ml-2 text-xs font-normal text-ink/50">{kindLabel[r.kind]}</span>}</td>
+                <td className="p-3 font-medium text-forest-800">
+                  {r.active && r.kind !== "individual"
+                    ? <Link href={`/${locale}/member-list/${r.id}`} className="underline decoration-forest-800/30 underline-offset-4 hover:decoration-forest-800">{r.name}</Link>
+                    : r.name}
+                  {!kind && <span className="ml-2 text-xs font-normal text-ink/50">{kindLabel[r.kind]}</span>}
+                </td>
                 <td className="p-3">{countryName(r.country, locale) || "—"}</td>
                 <td className="p-3">
                   <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold text-forest-900 ${r.active ? "bg-leaf-200" : "bg-sun-300"}`}>{r.active ? t.current : t.expired}</span>

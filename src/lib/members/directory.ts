@@ -30,3 +30,26 @@ export async function directoryCountries(expired: boolean): Promise<string[]> {
   if (error) throw new Error(error.message);
   return ((data ?? []) as { country: string }[]).map((r) => r.country);
 }
+
+// ---------- Ficha pública de un miembro ----------
+// Solo campamentos, asociaciones y Business Affiliates vigentes que aceptan salir en el directorio.
+// Muestra lo que el propio miembro escribe en "Mi información"; nunca contactos ni correos.
+export type MemberProfile = {
+  id: string; kind: Exclude<DirectoryKind, "individual">; name: string; country: string | null; city: string | null;
+  website: string | null; founding_year: number | null; description: string | null; segments: string[] | null;
+  interests: string[] | null; expiry_date: string; logo_path: string | null;
+};
+
+export async function memberProfile(id: string): Promise<MemberProfile | null> {
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
+  const db = adminDb();
+  const [{ data: m, error }, { data: logo }] = await Promise.all([
+    db.from("member_status")
+      .select("id, kind, name, country, city, website, founding_year, description, segments, interests, expiry_date, active, in_directory, prospect")
+      .eq("id", id).maybeSingle(),
+    db.from("members").select("logo_path").eq("id", id).maybeSingle(),
+  ]);
+  if (error) throw new Error(error.message);
+  if (!m || !m.active || !m.in_directory || m.prospect || m.kind === "individual") return null;
+  return { ...m, logo_path: logo?.logo_path ?? null } as MemberProfile;
+}

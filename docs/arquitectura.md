@@ -235,6 +235,14 @@ Título y resumen siguen saliendo de `src/content/site-map.ts`, porque también 
   `Intl.DisplayNames`, así no hay que escribir nombres en 4 idiomas. Página: `GalleryGrid` (filtros por etiqueta y país,
   vista ampliada con teclado). Portada: `PhotoMosaic` muestra 6 de las fotos "que rotan" y cambia una cada 4 segundos
   (no se mueven si la persona pidió menos movimiento en su sistema).
+- **Subida (28/12/2026):** página "Sube tus fotos" (`/news/share-photos`, `src/components/gallery/`). Solo miembros
+  vigentes (o personal de la ICF). El navegador achica cada foto (lado mayor 2400 px, JPEG) y la manda una por una a una
+  acción del servidor que revisa tipo y tamaño (máx. 3 MB, que el archivo de verdad sea JPG/PNG/WebP), límite de 30 fotos
+  al día por persona (`audit_log`, acción `photo_upload`) y la casilla de permiso. `src/lib/gallery-upload.ts` sube la
+  imagen y crea el documento `galleryPhoto` en Sanity con estado "Por revisar", la descripción en el idioma de quien la
+  subió y su correo en `uploadedBy` (solo lectura en el panel). Usa la llave `SANITY_WRITE_TOKEN` (solo en Vercel, permiso
+  Editor); sin ella el formulario avisa que estará disponible pronto. Se escribe con la API HTTP de Sanity y no con su
+  librería, para no cargar más código.
 - Regla de la ICF: **sin logos de campamentos** impresos en las fotos (se recorta la orilla o se quita la foto).
 
 ## Mi información
@@ -244,3 +252,14 @@ Los cambios **se publican al instante** (decisión de la ICF, 18/12/2026): cada 
 El directorio y "Mi información" muestran un aviso de deslinde de responsabilidad de la ICF.
 
 Solo los **miembros** pueden subir fotos a la galería (no visitantes), para evitar fotos inadecuadas o sin permiso.
+
+**Ficha y logo (28/12/2026):** los campamentos, asociaciones y empresas suben su logo (o una foto) desde "Mi información";
+se guarda en el almacenamiento público `logos` de Supabase (`members.logo_path`; la vista `member_status` no lo trae,
+se lee aparte de `members`). Cada membresía vigente que aparece en la Lista de miembros tiene su **ficha pública** en
+`/member-list/<id>` (`memberProfile()` en `src/lib/members/directory.ts`): logo, lugar, año de fundación, descripción,
+"Somos", "Intereses", botón al sitio web (`nofollow`) y el aviso de responsabilidad. Las individuales, las vencidas,
+los prospectos y las que quitaron la casilla del directorio no tienen ficha (404). "Mi información" enlaza a la ficha o
+explica por qué no se ve.
+
+**Selector de idioma:** lee la dirección dentro de un `Suspense` (necesario en páginas con dirección variable como la
+ficha; ver `use-pathname.md` en la documentación de Next.js).

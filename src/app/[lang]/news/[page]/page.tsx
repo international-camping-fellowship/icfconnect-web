@@ -12,6 +12,8 @@ import { getGalleryPhotos } from "@/sanity/gallery";
 import { getLatestPosts, getPost } from "@/sanity/news";
 import { imageUrl } from "@/sanity/client";
 import { localize } from "@/sanity/localize";
+import { Suspense } from "react";
+import PhotoUpload from "@/components/gallery/PhotoUpload";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 // /[lang]/news/<algo> puede ser:
@@ -47,6 +49,16 @@ export default async function NewsPage({ params }: PageProps<"/[lang]/news/[page
         <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
           {photos.length === 0 ? <p className="text-ink/70">{g.empty}</p> : <GalleryGrid photos={photos} t={g} />}
           <Link href={`/${locale}/news/share-photos`} className="inline-block font-semibold text-forest-600 hover:text-forest-800">{g.shareCta} →</Link>
+        </ContentPageView>
+      );
+    }
+    // Sube tus fotos: solo miembros; entran a la galería de Sanity como "Por revisar".
+    if (slug === "share-photos") {
+      return (
+        <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict} ownAccess>
+          <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+            <PhotoUpload locale={locale} dict={dict} />
+          </Suspense>
         </ContentPageView>
       );
     }
