@@ -15,7 +15,7 @@ y la galería de fotos, en los 4 idiomas, sin tocar código.
 |---|---|
 | **Páginas** | El contenido de cada página del mapa del sitio (campo "Dónde va", por ejemplo `about/history`) |
 | **Noticias** | Las noticias, con fecha, categorías y foto. Las 244 actuales se migrarán aquí (etapa 4) |
-| **Biblioteca** | Documentos, enlaces y videos. Cada uno dice si es para todo público o solo para miembros, y opcionalmente para qué tipos de membresía |
+| **Biblioteca** | Documentos, enlaces y videos. Cada uno dice si es para todo público, para Affiliates y miembros o solo para miembros (y opcionalmente qué tipos), sus temas e idioma. Lo que mandan los miembros desde "Comparte tu conocimiento" llega a la lista **"Library to review / Biblioteca por revisar"** (arriba de todo); se revisa, se define con el autor quién lo puede ver y se pulsa **"Approve & publish / Aprobar y publicar"**. Ver `arquitectura.md`, "Biblioteca" |
 | **Galería** | Fotos de la comunidad con etiquetas (campamento, alberca, ICDC, ICC…). Solo se publican las **aprobadas**; las marcadas como "usar en fotos que rotan" aparecen en distintas secciones del sitio. Las que suben los miembros desde "Sube tus fotos" llegan como **"Por revisar"** (primera lista del panel: "Photos to review / Fotos por revisar") con el correo de quien la subió: revisa permiso, que no haya logos impresos y cuidado con menores; luego cambia el estado a "Aprobada" o "Rechazada" y da clic en **Publish** |
 
 Lo que **no** vive en Sanity: los datos de miembros (correos, membresías, inscripciones al ICDC, fichas de campamentos).

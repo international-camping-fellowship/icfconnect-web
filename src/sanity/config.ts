@@ -7,6 +7,7 @@ import { internationalizedArray } from "sanity-plugin-internationalized-array";
 import { apiVersion, dataset, projectId } from "./env";
 import { schemaTypes } from "./schemaTypes";
 import { TranslateAction } from "./translate/TranslateAction";
+import { ApproveAction } from "./library/ApproveAction";
 
 export default defineConfig({
   name: "icf",
@@ -20,13 +21,19 @@ export default defineConfig({
   // pueda demostrarle al servidor del sitio que quien lo pulsa es editor del panel.
   auth: { loginMethod: "token" },
   document: {
-    actions: (prev) => [...prev, TranslateAction],
+    // Material de miembros (Biblioteca y fotos): el primer botón es "Aprobar y publicar".
+    actions: (prev, ctx) =>
+      ["libraryResource", "galleryPhoto"].includes(ctx.schemaType) ? [ApproveAction, ...prev, TranslateAction] : [...prev, TranslateAction],
   },
   plugins: [
     structureTool({
-      // Arriba de todo, las fotos que subieron los miembros y esperan revisión ("Sube tus fotos").
+      // Arriba de todo, lo que mandaron los miembros y espera revisión (Biblioteca y "Sube tus fotos").
       structure: (S) =>
         S.list().title("Content / Contenido").items([
+          S.listItem().title("Library to review / Biblioteca por revisar").child(
+            S.documentList().title("Library to review / Biblioteca por revisar").schemaType("libraryResource")
+              .filter('_type == "libraryResource" && status == "pending"').defaultOrdering([{ field: "_createdAt", direction: "desc" }]),
+          ),
           S.listItem().title("Photos to review / Fotos por revisar").child(
             S.documentList().title("Photos to review / Fotos por revisar").schemaType("galleryPhoto")
               .filter('_type == "galleryPhoto" && status == "pending"').defaultOrdering([{ field: "_createdAt", direction: "desc" }]),

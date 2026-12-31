@@ -1,5 +1,5 @@
 import { defineField, defineType } from "sanity";
-import { galleryTags, membershipTypes, newsCategories } from "./options";
+import { galleryTags, libraryAccess, libraryTopics, membershipTypes, newsCategories } from "./options";
 
 // Los campos "internationalizedArray..." muestran una pestaña por idioma (en, es, ru, zh).
 
@@ -47,16 +47,31 @@ export const libraryResource = defineType({
   title: "Library / Biblioteca",
   type: "document",
   fields: [
+    defineField({
+      name: "status",
+      title: "Status / Estado",
+      description: "Material sent by members arrives as “Pending review”. Use “Approve & publish” to show it on the website. / Lo que mandan los miembros llega “Por revisar”; usa “Aprobar y publicar” para que aparezca en el sitio.",
+      type: "string",
+      options: { list: [
+        { title: "Pending review / Por revisar", value: "pending" },
+        { title: "Approved / Aprobado", value: "approved" },
+        { title: "Rejected / Rechazado", value: "rejected" },
+      ], layout: "radio" },
+      initialValue: "approved",
+      validation: (r) => r.required(),
+    }),
     defineField({ name: "title", title: "Title / Título", type: "internationalizedArrayString", validation: (r) => r.required() }),
     defineField({ name: "description", title: "Description / Descripción", type: "internationalizedArrayText" }),
     defineField({
       name: "access",
       title: "Who can see it / Quién lo puede ver",
+      description: "Agree on it with the author. Those who cannot see it only see the title, with a lock. / Defínelo con el autor; quien no lo puede ver solo ve el título con un candado.",
       type: "string",
-      options: { list: [{ title: "Everyone / Todo público", value: "public" }, { title: "Members only / Solo miembros", value: "members" }], layout: "radio" },
+      options: { list: libraryAccess, layout: "radio" },
       initialValue: "public",
       validation: (r) => r.required(),
     }),
+    defineField({ name: "suggestedAccess", title: "Audience the author suggested / Público que sugirió el autor", type: "string", options: { list: libraryAccess }, readOnly: true, hidden: ({ document }) => !document?.suggestedAccess }),
     defineField({
       name: "membershipTypes",
       title: "Only these membership types (optional) / Solo estos tipos de membresía (opcional)",
@@ -66,11 +81,30 @@ export const libraryResource = defineType({
       options: { list: membershipTypes },
       hidden: ({ document }) => document?.access !== "members",
     }),
-    defineField({ name: "file", title: "File (PDF, etc.) / Archivo", type: "file" }),
-    defineField({ name: "url", title: "Or a link (video, website) / O un enlace", type: "url" }),
-    defineField({ name: "topics", title: "Topics / Temas", type: "array", of: [{ type: "string" }], options: { layout: "tags" } }),
+    defineField({ name: "topics", title: "Topics / Temas", type: "array", of: [{ type: "string" }], options: { list: libraryTopics } }),
+    defineField({
+      name: "language", title: "Language of the material / Idioma del material", type: "string",
+      options: { list: [{ title: "English", value: "en" }, { title: "Español", value: "es" }, { title: "Русский", value: "ru" }, { title: "中文", value: "zh" }, { title: "Other / Otro", value: "other" }] },
+    }),
+    defineField({ name: "author", title: "Author or camp / Autor o campamento", type: "string" }),
+    defineField({ name: "file", title: "File (PDF, etc.) / Archivo", description: "Files uploaded here have a public address: for members-only material, members upload through the website. / Los archivos que se suben aquí tienen dirección pública; el material solo para miembros se sube desde el sitio.", type: "file" }),
+    defineField({ name: "url", title: "Or a link (YouTube, Vimeo, website) / O un enlace", type: "url" }),
+    defineField({ name: "storagePath", title: "File sent from the website / Archivo enviado desde el sitio", type: "string", readOnly: true, hidden: ({ document }) => !document?.storagePath }),
+    defineField({ name: "fileKind", title: "File type / Tipo de archivo", type: "string", readOnly: true, hidden: ({ document }) => !document?.fileKind }),
+    defineField({ name: "reviewLink", title: "Open the file to review it / Abrir el archivo para revisarlo", type: "url", readOnly: true, hidden: ({ document }) => !document?.reviewLink }),
+    defineField({ name: "publishedAt", title: "Published on / Publicado el", description: "Set by “Approve & publish”. Newer material is announced to visitors. / Lo pone “Aprobar y publicar”; lo más nuevo se anuncia a los visitantes.", type: "datetime" }),
+    defineField({
+      name: "sentBy", title: "Sent by / Enviado por",
+      description: "Name only: the sender’s email arrives by email to whoever reviews the Library (it is not stored here because this content is public). / Solo el nombre; el correo llega por correo a quien revisa la Biblioteca.",
+      type: "string", readOnly: true, hidden: ({ document }) => !document?.sentBy,
+    }),
+    defineField({ name: "memberId", title: "Member profile (website) / Ficha del miembro (sitio)", type: "string", readOnly: true, hidden: ({ document }) => !document?.memberId }),
   ],
-  preview: { select: { title: "title.0.value", subtitle: "access" } },
+  orderings: [{ title: "Newest first", name: "dateDesc", by: [{ field: "publishedAt", direction: "desc" }] }],
+  preview: {
+    select: { title: "title.0.value", status: "status", access: "access" },
+    prepare: ({ title, status, access }) => ({ title, subtitle: `${status === "pending" ? "⏳ " : status === "rejected" ? "✗ " : ""}${status ?? ""} · ${access ?? ""}` }),
+  },
 });
 
 export const galleryPhoto = defineType({
@@ -107,13 +141,8 @@ export const galleryPhoto = defineType({
       type: "string",
       readOnly: true,
     }),
-    defineField({
-      name: "uploadedBy",
-      title: "Uploaded by (member’s email) / Subida por (correo del miembro)",
-      description: "Filled in by the website’s “Share your photos” form. / Lo llena el formulario “Sube tus fotos” del sitio.",
-      type: "string",
-      readOnly: true,
-    }),
+    // Antes se guardaba aquí el correo de quien subía la foto; ya no (el contenido de Sanity es público). Queda en audit_log.
+    defineField({ name: "uploadedBy", title: "Uploaded by (old field) / Subida por (campo anterior)", type: "string", readOnly: true, hidden: ({ document }) => !document?.uploadedBy }),
   ],
   preview: { select: { title: "organization", subtitle: "status", media: "image" } },
 });

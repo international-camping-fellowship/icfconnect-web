@@ -415,7 +415,8 @@
         "invoice_signer": "发票：签署人",
         "notify_membership": "新会员和续费通知发给",
         "payment_instructions": "付款说明（在申请邮件中）",
-        "notify_milestones": "周年纪念报告发送至"
+        "notify_milestones": "周年纪念报告发送至",
+        "notify_library": "资料库新资料通知发送至"
       },
       "settingHints": {
         "signature": "每行一项。第一行是姓名（加粗）。邮箱、网址和“WhatsApp +…”会变成链接。",
@@ -425,7 +426,8 @@
         "invoice_signer": "姓名和职务，每行一项。签名图片不变。",
         "notify_membership": "一个或多个邮箱，用逗号分隔。",
         "payment_instructions": "银行信息或后续步骤。每行一个段落。",
-        "notify_milestones": "一个或多个邮箱，用逗号分隔（秘书）。"
+        "notify_milestones": "一个或多个邮箱，用逗号分隔（秘书）。",
+        "notify_library": "一个或多个邮箱，用逗号分隔（负责审核资料库的人）。"
       }
     },
     "reports": {
@@ -962,5 +964,101 @@
     "profile": "在此会员页面上显示",
     "noProfile": "不关联任何会员页面",
     "profileHint": "通过审核后，照片也会显示在会员名单中的这个页面上。"
+  },
+  "library": {
+    "topics": {
+      "programs": "项目与活动",
+      "safety": "安全与风险",
+      "staff": "员工与培训",
+      "leadership": "领导与管理",
+      "inclusion": "包容",
+      "nature": "自然与可持续",
+      "wellbeing": "健康与身心",
+      "marketing": "营销与家庭",
+      "operations": "运营与设施",
+      "international": "国际与交流",
+      "research": "研究",
+      "academy": "ICF学院"
+    },
+    "access": {
+      "public": "所有人",
+      "affiliates": "Affiliates与会员",
+      "members": "会员"
+    },
+    "kinds": {
+      "video": "视频",
+      "document": "文档",
+      "link": "链接"
+    },
+    "languages": {
+      "en": "英语",
+      "es": "西班牙语",
+      "ru": "俄语",
+      "zh": "中文",
+      "other": "其他"
+    },
+    "all": "全部",
+    "search": "搜索资料库",
+    "topic": "主题",
+    "type": "类型",
+    "language": "语言",
+    "whoFilter": "显示",
+    "empty": "这里还没有内容。来分享你擅长的事情，做第一个分享的人吧！",
+    "noResults": "没有符合这些筛选条件的资料。",
+    "new": "新",
+    "by": "作者",
+    "watch": "观看",
+    "open": "打开",
+    "close": "关闭",
+    "visit": "访问",
+    "locked": "仅限{who}",
+    "lockedCta": "登录或成为会员即可查看",
+    "lockedSigned": "不包含在你的会员类型中",
+    "shareCta": "分享你的经验",
+    "membersOnlyTitle": "专属资料",
+    "howTitle": "如何运作",
+    "how1": "发送一份文档、一段短视频，或一个YouTube或Vimeo链接，介绍你擅长的事情。",
+    "how2": "ICF团队会审核、添加主题，并与你商定谁可以查看：所有人、Affiliates或会员。",
+    "how3": "审核通过后，它会出现在资料库中，并对访客标记为“新”。",
+    "kindFile": "上传文件",
+    "kindLink": "视频链接（YouTube或Vimeo）",
+    "file": "文件",
+    "fileHint": "PDF、Word、PowerPoint、Excel或视频（MP4、MOV、WebM），最大50 MB。较长的视频请上传到YouTube（可设为不公开列出）并粘贴链接。",
+    "url": "链接",
+    "urlHint": "例如 https://www.youtube.com/watch?v=…",
+    "title": "标题",
+    "description": "简短说明",
+    "descriptionHint": "大家能学到什么？适合谁？",
+    "materialLanguage": "资料语言",
+    "topicsLabel": "主题",
+    "topicsHint": "最多选6个；ICF团队可能会调整。",
+    "audience": "应该让谁看到？",
+    "audienceHint": "这是你的建议；ICF团队会与你确认。",
+    "author": "作者或营地（会与资料一起显示）",
+    "profile": "关联到你的介绍页",
+    "noProfile": "不关联",
+    "consent": "这份资料由我制作或我有权分享，并同意ICF在其资料库中发布。",
+    "send": "提交审核",
+    "uploading": "上传中… {p}%",
+    "sending": "提交中…",
+    "done": "谢谢！ICF团队会审核你的资料，如有需要会联系你。审核通过后，它将出现在资料库中。",
+    "another": "再发送一份",
+    "errors": {
+      "denied": "只有ICF会员和Affiliates可以发送资料。请先登录。",
+      "disabled": "很快就可以发送资料。",
+      "invalid": "请检查标题和文件。",
+      "type": "不接受这种文件类型。请使用PDF、Word、PowerPoint、Excel、MP4、MOV或WebM。",
+      "size": "文件超过50 MB。较长的视频请上传到YouTube并粘贴链接。",
+      "url": "请粘贴以https://开头的YouTube或Vimeo链接。",
+      "consent": "请确认你可以分享这份资料。",
+      "limit": "你已达到今天的上限（每天10份）。请明天再试。",
+      "error": "出了点问题，请重试。"
+    },
+    "toastFirst": "ICF资料库的新内容",
+    "toastNew": "自你上次访问以来，资料库有{n}份新资料",
+    "toastOne": "自你上次访问以来，资料库有1份新资料",
+    "toastCta": "查看新内容",
+    "dismiss": "关闭",
+    "heading": "全部资料"
   }
 }

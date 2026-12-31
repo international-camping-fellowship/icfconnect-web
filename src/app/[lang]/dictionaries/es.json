@@ -415,7 +415,8 @@
         "invoice_signer": "Factura: firmada por",
         "notify_membership": "Los avisos de altas y renovaciones van a",
         "payment_instructions": "Instrucciones de pago (en el correo de la solicitud)",
-        "notify_milestones": "El reporte de aniversarios va a"
+        "notify_milestones": "El reporte de aniversarios va a",
+        "notify_library": "El aviso de material nuevo para la Biblioteca va a"
       },
       "settingHints": {
         "signature": "Un dato por línea. La primera es el nombre (en negritas). Los correos, las páginas web y “WhatsApp +…” se vuelven enlaces.",
@@ -425,7 +426,8 @@
         "invoice_signer": "Nombre y cargo, uno por línea. La imagen de la firma no cambia.",
         "notify_membership": "Uno o más correos, separados por comas.",
         "payment_instructions": "Datos bancarios o qué hacer después. Una línea por párrafo.",
-        "notify_milestones": "Uno o más correos, separados por comas (la Secretaría)."
+        "notify_milestones": "Uno o más correos, separados por comas (la Secretaría).",
+        "notify_library": "Uno o más correos, separados por comas (quien revisa la Biblioteca)."
       }
     },
     "reports": {
@@ -962,5 +964,101 @@
     "profile": "Mostrarlas en esta ficha de miembro",
     "noProfile": "No ligarlas a ninguna ficha",
     "profileHint": "Cuando se aprueben, las fotos también aparecerán en esta ficha de la Lista de miembros."
+  },
+  "library": {
+    "topics": {
+      "programs": "Programas y actividades",
+      "safety": "Seguridad y riesgos",
+      "staff": "Personal y formación",
+      "leadership": "Liderazgo y gestión",
+      "inclusion": "Inclusión",
+      "nature": "Naturaleza y sustentabilidad",
+      "wellbeing": "Salud y bienestar",
+      "marketing": "Marketing y familias",
+      "operations": "Operación e instalaciones",
+      "international": "Internacional e intercambios",
+      "research": "Investigación",
+      "academy": "ICF Academy"
+    },
+    "access": {
+      "public": "Todo público",
+      "affiliates": "Affiliates y miembros",
+      "members": "Miembros"
+    },
+    "kinds": {
+      "video": "Video",
+      "document": "Documento",
+      "link": "Enlace"
+    },
+    "languages": {
+      "en": "Inglés",
+      "es": "Español",
+      "ru": "Ruso",
+      "zh": "Chino",
+      "other": "Otro"
+    },
+    "all": "Todos",
+    "search": "Buscar en la Biblioteca",
+    "topic": "Tema",
+    "type": "Tipo",
+    "language": "Idioma",
+    "whoFilter": "Muestra",
+    "empty": "Todavía no hay nada aquí. ¡Sé el primero en compartir algo que haces muy bien!",
+    "noResults": "Ningún material coincide con estos filtros.",
+    "new": "Nuevo",
+    "by": "Por",
+    "watch": "Ver",
+    "open": "Abrir",
+    "close": "Cerrar",
+    "visit": "Visitar",
+    "locked": "Solo para {who}",
+    "lockedCta": "Entra o hazte miembro para verlo",
+    "lockedSigned": "No está incluido en tu tipo de membresía",
+    "shareCta": "Comparte tu conocimiento",
+    "membersOnlyTitle": "Material exclusivo",
+    "howTitle": "Cómo funciona",
+    "how1": "Manda un documento, un video corto o un enlace de YouTube o Vimeo sobre algo que haces muy bien.",
+    "how2": "El equipo de la ICF lo revisa, le pone temas y define contigo quién lo puede ver: todo público, Affiliates o miembros.",
+    "how3": "Ya aprobado, aparece en la Biblioteca marcado como nuevo para los visitantes.",
+    "kindFile": "Subir un archivo",
+    "kindLink": "Enlace de video (YouTube o Vimeo)",
+    "file": "Archivo",
+    "fileHint": "PDF, Word, PowerPoint, Excel o un video (MP4, MOV, WebM), hasta 50 MB. Los videos más largos súbelos a YouTube (pueden ser “no listados”) y pega el enlace.",
+    "url": "Enlace",
+    "urlHint": "Por ejemplo https://www.youtube.com/watch?v=…",
+    "title": "Título",
+    "description": "Descripción corta",
+    "descriptionHint": "¿Qué van a aprender? ¿Para quién es?",
+    "materialLanguage": "Idioma del material",
+    "topicsLabel": "Temas",
+    "topicsHint": "Elige hasta 6; el equipo de la ICF puede ajustarlos.",
+    "audience": "¿Quién debería verlo?",
+    "audienceHint": "Es tu sugerencia; el equipo de la ICF lo confirmará contigo.",
+    "author": "Autor o campamento (se muestra con el material)",
+    "profile": "Ligarlo a tu ficha",
+    "noProfile": "No ligar",
+    "consent": "Hice este material o tengo derecho a compartirlo, y acepto que la ICF lo publique en su Biblioteca.",
+    "send": "Mandar a revisión",
+    "uploading": "Subiendo… {p} %",
+    "sending": "Mandando…",
+    "done": "¡Gracias! El equipo de la ICF revisará tu material y te escribirá si hace falta. Ya aprobado, aparecerá en la Biblioteca.",
+    "another": "Mandar otra cosa",
+    "errors": {
+      "denied": "Solo miembros y Affiliates de la ICF pueden mandar material. Entra primero.",
+      "disabled": "Muy pronto podrás mandar material.",
+      "invalid": "Revisa el título y el archivo.",
+      "type": "Ese tipo de archivo no se acepta. Usa PDF, Word, PowerPoint, Excel, MP4, MOV o WebM.",
+      "size": "El archivo pesa más de 50 MB. Los videos largos súbelos a YouTube y pega el enlace.",
+      "url": "Pega un enlace de YouTube o Vimeo que empiece con https://.",
+      "consent": "Confirma que puedes compartir este material.",
+      "limit": "Llegaste al límite de hoy (10 al día). Intenta mañana.",
+      "error": "Algo salió mal. Intenta de nuevo."
+    },
+    "toastFirst": "Lo nuevo en la Biblioteca de la ICF",
+    "toastNew": "{n} materiales nuevos en la Biblioteca desde tu última visita",
+    "toastOne": "1 material nuevo en la Biblioteca desde tu última visita",
+    "toastCta": "Ver lo nuevo",
+    "dismiss": "Cerrar",
+    "heading": "Todo el material"
   }
 }
