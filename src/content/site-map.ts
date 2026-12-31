@@ -232,7 +232,7 @@ export const siteMap: SiteSection[] = [
       P("share",
         { en: "Share your knowledge", es: "Comparte tu conocimiento", ru: "Поделитесь опытом", zh: "分享你的经验" },
         { en: "Good at something? Send a document or a short video; the ICF team reviews it and publishes it in the Library.", es: "¿Eres muy bueno en algo? Manda un documento o un video corto; el equipo de la ICF lo revisa y lo publica en la Biblioteca.", ru: "У вас что-то хорошо получается? Отправьте документ или короткое видео — команда ICF проверит и опубликует его в Библиотеке.", zh: "擅长某件事？发送一份文档或一段短视频，ICF团队审核后会发布到资料库。" },
-        [], { access: "members", form: true }),
+        [], { form: true }),
       P("archive",
         { en: "Resources & archive", es: "Recursos y archivo", ru: "Материалы и архив", zh: "资源与存档" },
         { en: "Earlier resources, including the 2020–2021 COVID-19 collection.", es: "Recursos anteriores, incluida la colección sobre COVID-19 de 2020–2021.", ru: "Прежние материалы, включая подборку о COVID-19 за 2020–2021 годы.", zh: "过往资源，包括2020–2021年新冠疫情资料合集。" },

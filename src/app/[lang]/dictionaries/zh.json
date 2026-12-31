@@ -123,7 +123,8 @@
       "error": "发送验证码时出错，请几分钟后再试。",
       "bad-code": "验证码无效或已过期。请检查或重新获取。",
       "invalid-email": "请输入有效的邮箱地址。"
-    }
+    },
+    "continue": "继续"
   },
   "findCamp": {
     "countryLabel": "国家",
@@ -1017,7 +1018,7 @@
     "shareCta": "分享你的经验",
     "membersOnlyTitle": "专属资料",
     "howTitle": "如何运作",
-    "how1": "发送一份文档、一段短视频，或一个YouTube或Vimeo链接，介绍你擅长的事情。",
+    "how1": "任何人都可以发送内容：关于你擅长之事的文档、短视频，或YouTube、Vimeo链接。",
     "how2": "ICF团队会审核、添加主题，并与你商定谁可以查看：所有人、Affiliates或会员。",
     "how3": "审核通过后，它会出现在资料库中，并对访客标记为“新”。",
     "kindFile": "上传文件",
@@ -1052,13 +1053,18 @@
       "url": "请粘贴以https://开头的YouTube或Vimeo链接。",
       "consent": "请确认你可以分享这份资料。",
       "limit": "你已达到今天的上限（每天10份）。请明天再试。",
-      "error": "出了点问题，请重试。"
+      "error": "出了点问题，请重试。",
+      "guest": "请填写姓名和有效的电子邮箱。"
     },
     "toastFirst": "ICF资料库的新内容",
     "toastNew": "自你上次访问以来，资料库有{n}份新资料",
     "toastOne": "自你上次访问以来，资料库有1份新资料",
     "toastCta": "查看新内容",
     "dismiss": "关闭",
-    "heading": "全部资料"
+    "heading": "全部资料",
+    "guestNote": "分享内容无需成为会员。请告诉我们你是谁，以便ICF团队与你联系。已是会员？",
+    "guestSignIn": "请先登录",
+    "guestName": "你的姓名",
+    "guestEmail": "你的电子邮箱（仅ICF团队可见）"
   }
 }

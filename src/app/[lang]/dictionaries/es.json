@@ -123,7 +123,8 @@
       "error": "Algo falló al enviar el código. Vuelve a intentar en unos minutos.",
       "bad-code": "Ese código no es válido o ya venció. Revísalo o pide uno nuevo.",
       "invalid-email": "Escribe un correo válido."
-    }
+    },
+    "continue": "Continuar"
   },
   "findCamp": {
     "countryLabel": "País",
@@ -1017,7 +1018,7 @@
     "shareCta": "Comparte tu conocimiento",
     "membersOnlyTitle": "Material exclusivo",
     "howTitle": "Cómo funciona",
-    "how1": "Manda un documento, un video corto o un enlace de YouTube o Vimeo sobre algo que haces muy bien.",
+    "how1": "Cualquier persona puede mandar material: un documento, un video corto o un enlace de YouTube o Vimeo sobre algo que hace muy bien.",
     "how2": "El equipo de la ICF lo revisa, le pone temas y define contigo quién lo puede ver: todo público, Affiliates o miembros.",
     "how3": "Ya aprobado, aparece en la Biblioteca marcado como nuevo para los visitantes.",
     "kindFile": "Subir un archivo",
@@ -1052,13 +1053,18 @@
       "url": "Pega un enlace de YouTube o Vimeo que empiece con https://.",
       "consent": "Confirma que puedes compartir este material.",
       "limit": "Llegaste al límite de hoy (10 al día). Intenta mañana.",
-      "error": "Algo salió mal. Intenta de nuevo."
+      "error": "Algo salió mal. Intenta de nuevo.",
+      "guest": "Escribe tu nombre y un correo válido."
     },
     "toastFirst": "Lo nuevo en la Biblioteca de la ICF",
     "toastNew": "{n} materiales nuevos en la Biblioteca desde tu última visita",
     "toastOne": "1 material nuevo en la Biblioteca desde tu última visita",
     "toastCta": "Ver lo nuevo",
     "dismiss": "Cerrar",
-    "heading": "Todo el material"
+    "heading": "Todo el material",
+    "guestNote": "No necesitas ser miembro para compartir. Dinos quién eres para que el equipo de la ICF pueda escribirte. ¿Eres miembro?",
+    "guestSignIn": "Entra primero",
+    "guestName": "Tu nombre",
+    "guestEmail": "Tu correo (solo lo ve el equipo de la ICF)"
   }
 }

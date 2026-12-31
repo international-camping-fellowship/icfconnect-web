@@ -36,9 +36,10 @@ function safeName(name: string, ext: string) {
 /** Carpeta de cada persona: así el servidor puede comprobar después que el archivo es suyo. */
 export const uploadFolder = (personId: string) => `uploads/${personId}`;
 
-export async function createUploadTarget(personId: string, name: string, type: string) {
+/** `folder`: carpeta de la persona (uploads/<id>) o "uploads/guest" para quien manda sin entrar. */
+export async function createUploadTarget(folder: string, name: string, type: string) {
   const t = LIBRARY_TYPES[type];
-  const path = `${uploadFolder(personId)}/${randomUUID()}-${safeName(name, t.ext)}`;
+  const path = `${folder}/${randomUUID()}-${safeName(name, t.ext)}`;
   const { data, error } = await adminDb().storage.from(LIBRARY_BUCKET).createSignedUploadUrl(path);
   if (error || !data) throw new Error(error?.message ?? "no signed url");
   return { path, signedUrl: data.signedUrl };

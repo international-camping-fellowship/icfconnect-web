@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 // Acceso con correo + código (ver docs/arquitectura.md, "Acceso a zonas privadas").
-export default async function SignInPage() {
+export default async function SignInPage({ searchParams }: PageProps<"/[lang]/sign-in">) {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   const t = dict.signIn;
   const zones = siteMap.flatMap((s) => s.children.filter((p) => p.access).map((p) => ({ section: s, page: p })));
@@ -26,7 +26,7 @@ export default async function SignInPage() {
           <h1 className="font-serif text-3xl text-forest-800">{t.title}</h1>
           <p className="mt-2 text-sm leading-relaxed text-ink/70">{t.lead}</p>
           <Suspense fallback={<div className="mt-6 h-36" aria-busy="true" />}>
-            <SignedInOrForm locale={locale} dict={dict} />
+            <SignedInOrForm locale={locale} dict={dict} searchParams={searchParams} />
           </Suspense>
           <p className="mt-6 border-t border-forest-800/10 pt-4 text-sm text-ink/70">
             {t.notMember}{" "}
@@ -64,15 +64,18 @@ export default async function SignInPage() {
 }
 
 // Si ya entró, en vez del formulario se muestra con qué correo y los botones para seguir o salir.
-async function SignedInOrForm({ locale, dict }: { locale: Locale; dict: Dictionary }) {
-  const viewer = await getViewer();
+// `?next=/es/...`: al entrar vuelve a la página donde estaba (p. ej. la Biblioteca), no a "Mi información".
+async function SignedInOrForm({ locale, dict, searchParams }: { locale: Locale; dict: Dictionary; searchParams: PageProps<"/[lang]/sign-in">["searchParams"] }) {
+  const [viewer, params] = await Promise.all([getViewer(), searchParams]);
   const t = dict.signIn;
-  if (!viewer) return <SignInForm locale={locale} t={t} />;
+  const raw = typeof params.next === "string" ? params.next : "";
+  const next = raw.startsWith(`/${locale}/`) && !raw.startsWith("//") ? raw : undefined;
+  if (!viewer) return <SignInForm locale={locale} t={t} next={next} />;
   return (
     <div className="mt-6 rounded-xl bg-mint-200/60 p-4 text-sm text-forest-900">
       <p>{t.signedInAs} <strong>{viewer.email}</strong></p>
       <div className="mt-4 flex flex-wrap items-center gap-4">
-        <Link href={`/${locale}/account`} className="rounded-full bg-forest-800 px-5 py-2 font-semibold text-white hover:bg-forest-700">{dict.account.title}</Link>
+        <Link href={next ?? `/${locale}/account`} className="rounded-full bg-forest-800 px-5 py-2 font-semibold text-white hover:bg-forest-700">{next ? t.continue : dict.account.title}</Link>
         <form action={signOutAction}>
           <input type="hidden" name="locale" value={locale} />
           <button className="text-forest-600 underline underline-offset-4">{t.signOut}</button>

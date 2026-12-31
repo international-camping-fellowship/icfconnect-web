@@ -155,7 +155,7 @@ export default function LibraryBrowser({
                       <span className="inline-flex items-center gap-1.5 font-semibold"><Lock />{t.locked.replace("{who}", t.access[i.access].toLowerCase())}</span>
                       {signedIn
                         ? <span className="text-ink/60">{t.lockedSigned}</span>
-                        : <Link href={`/${locale}/sign-in`} className="font-semibold text-forest-600 underline underline-offset-4 hover:text-forest-800">{t.lockedCta} →</Link>}
+                        : <Link href={`/${locale}/sign-in?next=${encodeURIComponent(`/${locale}/library`)}`} className="font-semibold text-forest-600 underline underline-offset-4 hover:text-forest-800">{t.lockedCta} →</Link>}
                     </p>
                   ) : i.kind === "video" ? (
                     <button type="button" onClick={() => setPlaying(isPlaying ? null : i.id)}
