@@ -3,6 +3,7 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import { locales } from "@/i18n/config";
 import { isProductionSite } from "@/site";
 import Header from "@/components/Header";
+import LibraryToast from "@/components/library/LibraryToast";
 import Footer from "@/components/Footer";
 import PreviewBanner from "@/components/PreviewBanner";
 import { getDictionary, getLocale } from "./dictionaries";
@@ -36,6 +37,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
         <Header locale={locale} dict={dict} />
         <main id="main" className="flex flex-1 flex-col">{children}</main>
         <Footer locale={locale} dict={dict} />
+        <LibraryToast locale={locale} t={dict.library} />
       </body>
     </html>
   );

@@ -231,6 +231,40 @@ del mapa (`about/history`, o `contact` para secciones sin subpáginas). `src/com
 Título y resumen siguen saliendo de `src/content/site-map.ts`, porque también arman el menú. Noticias y páginas usan el mismo
 `src/components/RichText.tsx`, que muestra tres o más fotos seguidas en cuadrícula.
 
+## Biblioteca (31/12/2026)
+
+Idea de Pablo: un espacio donde miembros y la ICF suben documentos y videos con información valiosa; la ICF los revisa,
+les pone temas y define con el autor quién los puede ver.
+
+- **Quién ve qué** (`src/lib/library/access.ts`): *todo público*; *Affiliates y miembros* (cualquier persona con algo
+  vigente, Affiliates incluidos); *miembros* (membresía pagada vigente; opcionalmente solo ciertos tipos). El personal
+  de la ICF ve todo. Quien no lo puede ver ve solo título, descripción y temas con un candado, para invitarle a entrar
+  o unirse; el archivo y el enlace nunca llegan a su navegador.
+- **Páginas:** `/library` muestra todo el material con filtros (texto, tema, tipo, idioma y público); "Biblioteca
+  abierta" solo lo de todo público; "Biblioteca para miembros" lo exclusivo; "Comparte tu conocimiento"
+  (`/library/share`) es el formulario. Los videos de YouTube/Vimeo y los videos subidos se ven dentro de la tarjeta.
+- **Subida** (`src/lib/library/upload.ts`, `src/components/library/`): miembros, Affiliates y personal; documentos (PDF,
+  Word, PowerPoint, Excel) y videos (MP4, MOV, WebM) de hasta **50 MB** (límite por archivo del plan gratis de Supabase),
+  o un enlace de YouTube/Vimeo para videos largos. El navegador sube el archivo **directo** al bucket **privado**
+  `library` de Supabase con una dirección firmada (Vercel no acepta envíos grandes). Luego el servidor revisa que el
+  archivo sea de esa persona (carpeta `uploads/<id de la persona>/`), de un tipo permitido y de menos de 50 MB, y crea
+  el material en Sanity como "Por revisar". Máximo 10 envíos al día por persona (`audit_log`, acción `library_upload`).
+- **Revisión:** aviso por correo a quien revisa (ajuste `notify_library`, hoy communications@; en Textos de los correos)
+  con nombre, correo y enlace al panel; se le puede responder al autor. En `/studio`, lista "Library to review /
+  Biblioteca por revisar"; el botón **"Approve & publish / Aprobar y publicar"** aprueba, pone la fecha de publicación
+  y publica en un paso. El enlace "Abrir el archivo para revisarlo" solo funciona para el personal de la ICF.
+- **Archivos:** `/api/library/<id>` revisa permisos y responde con un enlace firmado de 1 hora (nunca la dirección
+  permanente). Los archivos que el equipo sube directo en Sanity sí tienen dirección pública: lo exclusivo conviene
+  subirlo desde el sitio.
+- **Privacidad:** el contenido de Sanity es **público** (cualquiera puede consultar su API), así que ahí NO se guarda
+  el correo de quien manda material, solo su nombre; el correo queda en Supabase (`audit_log`) y en el aviso. Por lo
+  mismo, "Sube tus fotos" dejó de guardar el correo en Sanity (31/12/2026).
+- **"Material nuevo desde tu última visita":** el navegador de cada persona guarda la fecha de su última visita a la
+  Biblioteca (`localStorage`; sin cookies y sin mandar nada al servidor, `src/components/library/seen.ts`). Con eso:
+  globo junto a "Biblioteca" en el menú ("Nuevo" en la primera visita, "+N" después), tarjeta abajo a la izquierda una
+  vez por sesión con lo más reciente (no sale dentro de la Biblioteca) y marca "Nuevo" en las tarjetas. En la primera
+  visita se marcan como nuevos los 3 más recientes. Lo más reciente sale de `/api/library/latest` (caché de 1 minuto).
+
 ## Galería de la comunidad
 
 - Los miembros suben fotos desde "Sube tus fotos" (zona privada) con etiquetas, país y crédito, y confirman que tienen

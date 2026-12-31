@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { siteMap, findSection, topPages } from "@/content/site-map";
 import PageHero, { sectionImage } from "@/components/PageHero";
+import { Suspense } from "react";
+import LibraryList from "@/components/library/LibraryList";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import { BRAND_GUIDE } from "@/content/brand";
@@ -59,6 +61,18 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
                 </Link>
               ))}
             </div>
+            {/* Biblioteca: todo el material (lo exclusivo, con candado para quien no lo puede ver) */}
+            {section.slug === "library" && (
+              <section className="mt-14">
+                <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+                  <h2 className="font-serif text-3xl text-forest-800 md:text-4xl">{dict.library.heading}</h2>
+                  <Link href={`/${locale}/library/share`} className="rounded-full bg-leaf-400 px-5 py-2.5 text-sm font-semibold text-forest-900 hover:bg-leaf-200">{dict.library.shareCta} →</Link>
+                </div>
+                <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+                  <LibraryList locale={locale} dict={dict} />
+                </Suspense>
+              </section>
+            )}
           </>
         ) : (
           <CmsContent path={section.slug} locale={locale} dict={dict} />

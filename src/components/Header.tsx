@@ -5,6 +5,7 @@ import { navLabel, navSections, subPages, topPages } from "@/content/site-map";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 import { LockIcon } from "./Icons";
+import LibraryNavBadge from "./library/LibraryNavBadge";
 
 export default function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
@@ -32,6 +33,7 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
                 className="block whitespace-nowrap rounded-md px-2.5 py-2 text-[15px] font-medium text-forest-800 hover:bg-forest-800/5"
               >
                 {section.title[locale]}
+                {section.slug === "library" && <LibraryNavBadge locale={locale} label={dict.library.new} />}
               </Link>
               {section.children.length > 0 && (
                 <div className="invisible absolute left-0 top-full w-72 pt-2 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
@@ -94,6 +96,7 @@ export default function Header({ locale, dict }: { locale: Locale; dict: Diction
                 <div key={section.slug} className="border-b border-forest-800/10 py-3">
                   <Link href={`/${locale}/${section.slug}`} className="block py-1 font-serif text-lg text-forest-800">
                     {section.title[locale]}
+                    {section.slug === "library" && <LibraryNavBadge locale={locale} label={dict.library.new} />}
                   </Link>
                   {section.children.length > 0 && (
                     <ul className="mt-1 grid gap-1 sm:grid-cols-2">

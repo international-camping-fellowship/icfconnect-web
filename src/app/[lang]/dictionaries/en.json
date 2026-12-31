@@ -415,7 +415,8 @@
         "invoice_signer": "Invoice: signed by",
         "notify_membership": "New memberships and renewals are notified to",
         "payment_instructions": "Payment instructions (in the application email)",
-        "notify_milestones": "Anniversaries report goes to"
+        "notify_milestones": "Anniversaries report goes to",
+        "notify_library": "New Library material is announced to"
       },
       "settingHints": {
         "signature": "One item per line. The first line is the name (in bold). Emails, web addresses and “WhatsApp +…” become links.",
@@ -425,7 +426,8 @@
         "invoice_signer": "Name and role, one per line. The signature image stays the same.",
         "notify_membership": "One or more emails, separated by commas.",
         "payment_instructions": "Bank details or what to do next. One line per paragraph.",
-        "notify_milestones": "One or more emails, separated by commas (the Secretary)."
+        "notify_milestones": "One or more emails, separated by commas (the Secretary).",
+        "notify_library": "One or more emails, separated by commas (whoever reviews the Library)."
       }
     },
     "reports": {
@@ -962,5 +964,101 @@
     "profile": "Show them on this member profile",
     "noProfile": "Don’t link them to a profile",
     "profileHint": "Once approved, the photos will also appear on this profile in the Member List."
+  },
+  "library": {
+    "topics": {
+      "programs": "Programs & activities",
+      "safety": "Safety & risk",
+      "staff": "Staff & training",
+      "leadership": "Leadership & management",
+      "inclusion": "Inclusion",
+      "nature": "Nature & sustainability",
+      "wellbeing": "Health & wellbeing",
+      "marketing": "Marketing & families",
+      "operations": "Operations & facilities",
+      "international": "International & exchanges",
+      "research": "Research",
+      "academy": "ICF Academy"
+    },
+    "access": {
+      "public": "Everyone",
+      "affiliates": "Affiliates & members",
+      "members": "Members"
+    },
+    "kinds": {
+      "video": "Video",
+      "document": "Document",
+      "link": "Link"
+    },
+    "languages": {
+      "en": "English",
+      "es": "Spanish",
+      "ru": "Russian",
+      "zh": "Chinese",
+      "other": "Other"
+    },
+    "all": "All",
+    "search": "Search the Library",
+    "topic": "Topic",
+    "type": "Type",
+    "language": "Language",
+    "whoFilter": "Shows",
+    "empty": "Nothing here yet. Be the first to share something you do well!",
+    "noResults": "No material matches these filters.",
+    "new": "New",
+    "by": "By",
+    "watch": "Watch",
+    "open": "Open",
+    "close": "Close",
+    "visit": "Visit",
+    "locked": "Only for {who}",
+    "lockedCta": "Sign in or become a member to see it",
+    "lockedSigned": "Not included in your membership type",
+    "shareCta": "Share your knowledge",
+    "membersOnlyTitle": "Exclusive material",
+    "howTitle": "How it works",
+    "how1": "Send a document, a short video or a YouTube or Vimeo link about something you do well.",
+    "how2": "The ICF team reviews it, adds topics and agrees with you who can see it: everyone, Affiliates or members.",
+    "how3": "Once approved it appears in the Library, marked as new for visitors.",
+    "kindFile": "Upload a file",
+    "kindLink": "Video link (YouTube or Vimeo)",
+    "file": "File",
+    "fileHint": "PDF, Word, PowerPoint, Excel or a video (MP4, MOV, WebM), up to 50 MB. For longer videos, upload them to YouTube (they can be unlisted) and paste the link.",
+    "url": "Link",
+    "urlHint": "For example https://www.youtube.com/watch?v=…",
+    "title": "Title",
+    "description": "Short description",
+    "descriptionHint": "What will people learn? Who is it for?",
+    "materialLanguage": "Language of the material",
+    "topicsLabel": "Topics",
+    "topicsHint": "Choose up to 6; the ICF team may adjust them.",
+    "audience": "Who should see it?",
+    "audienceHint": "Your suggestion; the ICF team will confirm it with you.",
+    "author": "Author or camp (shown with the material)",
+    "profile": "Link it to your profile",
+    "noProfile": "Don’t link",
+    "consent": "I made this material or have the right to share it, and I agree that the ICF publishes it in its Library.",
+    "send": "Send for review",
+    "uploading": "Uploading… {p}%",
+    "sending": "Sending…",
+    "done": "Thank you! The ICF team will review your material and contact you if needed. Once approved it will appear in the Library.",
+    "another": "Send something else",
+    "errors": {
+      "denied": "Only ICF members and Affiliates can send material. Sign in first.",
+      "disabled": "Sending material will be available very soon.",
+      "invalid": "Please check the title and the file.",
+      "type": "That type of file is not accepted. Use PDF, Word, PowerPoint, Excel, MP4, MOV or WebM.",
+      "size": "The file is larger than 50 MB. For long videos, upload them to YouTube and paste the link.",
+      "url": "Please paste a YouTube or Vimeo link that starts with https://.",
+      "consent": "Please confirm that you can share this material.",
+      "limit": "You reached today’s limit (10 a day). Try again tomorrow.",
+      "error": "Something went wrong. Please try again."
+    },
+    "toastFirst": "New in the ICF Library",
+    "toastNew": "{n} new in the Library since your last visit",
+    "toastOne": "1 new in the Library since your last visit",
+    "toastCta": "See what’s new",
+    "dismiss": "Close",
+    "heading": "All the material"
   }
 }

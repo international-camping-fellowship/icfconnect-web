@@ -44,7 +44,7 @@ export async function uploadPhotoAction(form: FormData): Promise<PhotoResult> {
       tags: form.getAll("tags").map(String).filter((t) => TAGS.has(t)).slice(0, 9),
       caption: text(form.get("caption"), 200), language: ["en", "es", "ru", "zh"].includes(language) ? language : "en",
       country: country && /^[A-Z]{2}$/.test(country) ? country : null,
-      organization: text(form.get("organization"), 120), credit: text(form.get("credit"), 120), uploadedBy: viewer.email, memberId,
+      organization: text(form.get("organization"), 120), credit: text(form.get("credit"), 120), memberId,
     });
     await logAction({ id: viewer.person.id, email: viewer.email }, "photo_upload", "galleryPhoto", undefined, { sanity_id: id });
     return { ok: true };

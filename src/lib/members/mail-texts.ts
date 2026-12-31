@@ -12,7 +12,7 @@ export const TEMPLATE_KEYS = [
 ] as const;
 export type TemplateKey = (typeof TEMPLATE_KEYS)[number];
 
-export const SETTING_KEYS = ["signature", "payment_instructions", "notify_membership", "notify_donations", "notify_business", "invoice_from", "invoice_signer", "notify_milestones"] as const;
+export const SETTING_KEYS = ["signature", "payment_instructions", "notify_membership", "notify_donations", "notify_business", "invoice_from", "invoice_signer", "notify_milestones", "notify_library"] as const;
 export type SettingKey = (typeof SETTING_KEYS)[number];
 
 /** Los {{campos}} que entiende cada texto (se muestran en el panel como ayuda). */
