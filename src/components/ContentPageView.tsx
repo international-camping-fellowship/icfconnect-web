@@ -34,7 +34,7 @@ export default function ContentPageView({
       />
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-6">
-          {page.access && !ownAccess && <AccessNotice access={page.access} locale={locale} dict={dict} />}
+          {page.access && !ownAccess && <AccessNotice access={page.access} locale={locale} dict={dict} next={`/${locale}/${section.slug}/${page.slug}`} />}
           {/* El texto del panel va en una tarjeta clara para que el fondo de bosque no estorbe la lectura */}
           {children ?? (
             <article className="rounded-[2rem] bg-white/90 p-6 shadow-sm ring-1 ring-forest-800/5 backdrop-blur md:p-10">

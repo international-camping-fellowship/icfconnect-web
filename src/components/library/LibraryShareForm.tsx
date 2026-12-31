@@ -3,7 +3,8 @@
 import { useState } from "react";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { fieldClass, labelClass } from "@/components/members/MemberFields";
-import { startLibraryUpload, submitLibraryItem, type LibraryError } from "./actions";
+import Link from "next/link";
+import { startLibraryUpload, submitLibraryItem, type GuestInfo, type LibraryError } from "./actions";
 
 const ACCEPT = ".pdf,.docx,.pptx,.xlsx,.mp4,.mov,.webm,application/pdf,video/mp4,video/quicktime,video/webm";
 const MAX = 50 * 1024 * 1024;
@@ -32,8 +33,9 @@ function put(url: string, file: File, type: string, onProgress: (p: number) => v
 }
 
 export default function LibraryShareForm({
-  dict, locale, orgs, defaultAuthor,
-}: { dict: Dictionary; locale: string; orgs: { id: string; name: string }[]; defaultAuthor: string }) {
+  dict, locale, orgs, defaultAuthor, signIn,
+}: { dict: Dictionary; locale: string; orgs: { id: string; name: string }[]; defaultAuthor: string; signIn?: string }) {
+  // signIn: solo para quien no entró; entonces pide nombre y correo.
   const t = dict.library;
   const [mode, setMode] = useState<"file" | "link">("file");
   const [state, setState] = useState<{ step: "idle" | "uploading" | "sending" | "done"; progress?: number; error?: LibraryError }>({ step: "idle" });
@@ -43,6 +45,9 @@ export default function LibraryShareForm({
     const form = new FormData(e.currentTarget);
     const fail = (error: LibraryError) => setState({ step: "idle", error });
     if (form.get("consent") !== "on") return fail("consent");
+    const guest: GuestInfo | undefined = signIn
+      ? { name: String(form.get("guestName") ?? ""), email: String(form.get("guestEmail") ?? ""), website: String(form.get("website") ?? "") }
+      : undefined;
     let path: string | null = null;
     if (mode === "file") {
       const file = form.get("file");
@@ -51,7 +56,7 @@ export default function LibraryShareForm({
       if (!BY_EXT[file.name.split(".").pop()?.toLowerCase() ?? ""]) return fail("type");
       if (file.size > MAX) return fail("size");
       setState({ step: "uploading", progress: 0 });
-      const start = await startLibraryUpload({ name: file.name, size: file.size, type });
+      const start = await startLibraryUpload({ name: file.name, size: file.size, type }, guest);
       if (!start.ok) return fail(start.error);
       try {
         await put(start.signedUrl, file, type, (p) => setState({ step: "uploading", progress: p }));
@@ -66,7 +71,7 @@ export default function LibraryShareForm({
       language: String(form.get("language") ?? locale), topics: form.getAll("topics").map(String),
       access: String(form.get("access") ?? "members"), author: String(form.get("author") ?? ""),
       memberId: String(form.get("memberId") ?? ""), path, url: mode === "link" ? String(form.get("url") ?? "") : null,
-      consent: true, locale,
+      consent: true, locale, guest,
     });
     if (!res.ok) return fail(res.error);
     setState({ step: "done" });
@@ -91,6 +96,23 @@ export default function LibraryShareForm({
           <li>{t.how1}</li><li>{t.how2}</li><li>{t.how3}</li>
         </ol>
       </div>
+
+      {signIn && (
+        <div className="space-y-4 rounded-xl border border-forest-800/10 p-5">
+          <p className="text-sm text-ink/80">
+            {t.guestNote}{" "}
+            <Link href={signIn} className="font-semibold text-forest-600 underline underline-offset-4">{t.guestSignIn}</Link>
+          </p>
+          <div className="grid gap-5 md:grid-cols-2">
+            <label className="block"><span className={labelClass}>{t.guestName}</span>
+              <input name="guestName" required minLength={2} maxLength={120} autoComplete="name" className={fieldClass} /></label>
+            <label className="block"><span className={labelClass}>{t.guestEmail}</span>
+              <input name="guestEmail" type="email" required maxLength={200} autoComplete="email" className={fieldClass} /></label>
+          </div>
+          {/* Trampa para robots: las personas no ven este campo. */}
+          <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px] h-0 w-0 opacity-0" />
+        </div>
+      )}
 
       <div className="flex flex-wrap gap-2" role="radiogroup">
         {(["file", "link"] as const).map((m) => (

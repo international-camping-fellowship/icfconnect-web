@@ -123,7 +123,8 @@
       "error": "Something went wrong sending the code. Please try again in a few minutes.",
       "bad-code": "That code is not valid or has expired. Check it or ask for a new one.",
       "invalid-email": "Please write a valid email address."
-    }
+    },
+    "continue": "Continue"
   },
   "findCamp": {
     "countryLabel": "Country",
@@ -1017,7 +1018,7 @@
     "shareCta": "Share your knowledge",
     "membersOnlyTitle": "Exclusive material",
     "howTitle": "How it works",
-    "how1": "Send a document, a short video or a YouTube or Vimeo link about something you do well.",
+    "how1": "Anyone can send material: a document, a short video or a YouTube or Vimeo link about something you do very well.",
     "how2": "The ICF team reviews it, adds topics and agrees with you who can see it: everyone, Affiliates or members.",
     "how3": "Once approved it appears in the Library, marked as new for visitors.",
     "kindFile": "Upload a file",
@@ -1052,13 +1053,18 @@
       "url": "Please paste a YouTube or Vimeo link that starts with https://.",
       "consent": "Please confirm that you can share this material.",
       "limit": "You reached today’s limit (10 a day). Try again tomorrow.",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "guest": "Write your name and a valid email."
     },
     "toastFirst": "New in the ICF Library",
     "toastNew": "{n} new in the Library since your last visit",
     "toastOne": "1 new in the Library since your last visit",
     "toastCta": "See what’s new",
     "dismiss": "Close",
-    "heading": "All the material"
+    "heading": "All the material",
+    "guestNote": "You don't need to be a member to share. Tell us who you are so the ICF team can contact you. Are you a member?",
+    "guestSignIn": "Sign in first",
+    "guestName": "Your name",
+    "guestEmail": "Your email (only the ICF team sees it)"
   }
 }

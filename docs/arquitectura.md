@@ -243,12 +243,18 @@ les pone temas y define con el autor quién los puede ver.
 - **Páginas:** `/library` muestra todo el material con filtros (texto, tema, tipo, idioma y público); "Biblioteca
   abierta" solo lo de todo público; "Biblioteca para miembros" lo exclusivo; "Comparte tu conocimiento"
   (`/library/share`) es el formulario. Los videos de YouTube/Vimeo y los videos subidos se ven dentro de la tarjeta.
-- **Subida** (`src/lib/library/upload.ts`, `src/components/library/`): miembros, Affiliates y personal; documentos (PDF,
+- **Subida** (`src/lib/library/upload.ts`, `src/components/library/`): **cualquier persona** (Pablo, 31/12/2026: p. ej.
+  alguien de su equipo que no es miembro; la revisión filtra lo que no sirve). Quien entró queda identificado; quien no,
+  escribe nombre y correo (sus archivos van a `uploads/guest/`, el aviso dice "not signed in" y en Sanity sale
+  "(not signed in)"). Contra abusos: campo trampa para robots y límites por día en `audit_log` (con sesión 10; sin
+  sesión 3 por correo y 3 por conexión —guardada cifrada— y 30 entre todas las visitas; los archivos empezados cuentan
+  aparte, `library_upload_start`). Si algo falla se guarda el motivo (`library_upload_failed`) y se borra el archivo
+  huérfano. Al pedir entrar desde la Biblioteca, el acceso regresa a la misma página (`/sign-in?next=`). Documentos (PDF,
   Word, PowerPoint, Excel) y videos (MP4, MOV, WebM) de hasta **50 MB** (límite por archivo del plan gratis de Supabase),
   o un enlace de YouTube/Vimeo para videos largos. El navegador sube el archivo **directo** al bucket **privado**
   `library` de Supabase con una dirección firmada (Vercel no acepta envíos grandes). Luego el servidor revisa que el
   archivo sea de esa persona (carpeta `uploads/<id de la persona>/`), de un tipo permitido y de menos de 50 MB, y crea
-  el material en Sanity como "Por revisar". Máximo 10 envíos al día por persona (`audit_log`, acción `library_upload`).
+  el material en Sanity como "Por revisar". Cada envío queda en `audit_log` (acción `library_upload`).
 - **Revisión:** aviso por correo a quien revisa (ajuste `notify_library`, hoy communications@; en Textos de los correos)
   con nombre, correo y enlace al panel; se le puede responder al autor. En `/studio`, lista "Library to review /
   Biblioteca por revisar"; el botón **"Approve & publish / Aprobar y publicar"** aprueba, pone la fecha de publicación
