@@ -31,6 +31,22 @@ function getToken(client: ReturnType<typeof useClient>): string | undefined {
   }
 }
 
+/** Traduce los idiomas vacíos del documento y devuelve los campos para guardar (null si no falta ninguno). */
+export async function translateMissing(client: ReturnType<typeof useClient>, doc: Record<string, unknown>) {
+  const plan = buildPlan(doc);
+  if (!plan) return null;
+  const res = await fetch("/api/translate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${getToken(client) ?? ""}` },
+    body: JSON.stringify({ source: plan.source, targets: plan.targets, segments: plan.segments }),
+  });
+  const data = (await res.json().catch(() => ({}))) as { translations?: Record<Lang, Record<string, string>>; error?: string };
+  if (!res.ok || !data.translations) {
+    throw new Error(ERRORS[data.error ?? ""] ?? "No se pudo traducir. Intenta de nuevo. / Translation failed, please try again.");
+  }
+  return applyTranslations(doc, plan, data.translations);
+}
+
 export const TranslateAction: DocumentActionComponent = (props) => {
   const client = useClient({ apiVersion });
   const [status, setStatus] = useState<"idle" | "working" | "done" | "error">("idle");
@@ -50,16 +66,7 @@ export const TranslateAction: DocumentActionComponent = (props) => {
       setStatus("working");
       setMessage(`Traduciendo a ${plan.targets.map((l) => NAMES[l]).join(", ")}. Puede tardar uno o dos minutos; no cierres esta página.`);
       try {
-        const res = await fetch("/api/translate", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Authorization: `Bearer ${getToken(client) ?? ""}` },
-          body: JSON.stringify({ source: plan.source, targets: plan.targets, segments: plan.segments }),
-        });
-        const data = (await res.json().catch(() => ({}))) as { translations?: Record<Lang, Record<string, string>>; error?: string };
-        if (!res.ok || !data.translations) {
-          throw new Error(ERRORS[data.error ?? ""] ?? "No se pudo traducir. Intenta de nuevo. / Translation failed, please try again.");
-        }
-        const fields = applyTranslations(doc, plan, data.translations);
+        const fields = (await translateMissing(client, doc))!;
         const draftId = `drafts.${props.id}`;
         const base = { ...(props.draft ?? props.published), _id: draftId, _type: props.type };
         delete (base as Record<string, unknown>)._rev;
