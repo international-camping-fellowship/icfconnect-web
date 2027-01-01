@@ -262,6 +262,11 @@ les pone temas y define con el autor quién los puede ver.
   con nombre, correo y enlace al panel; se le puede responder al autor. En `/studio`, lista "Library to review /
   Biblioteca por revisar"; el botón **"Approve & publish / Aprobar y publicar"** aprueba, pone la fecha de publicación
   y publica en un paso; antes traduce con DeepL los idiomas vacíos (título y descripción), para que salga en los 4 idiomas (si falla, publica igual y avisa). El enlace "Abrir el archivo para revisarlo" solo funciona para el personal de la ICF.
+- **Videos exclusivos:** a quien no tiene acceso no le llega ninguna pista de dónde está el video (ni enlace, ni
+  miniatura, ni la palabra YouTube; solo "Video" con candado). Pero un video de YouTube/Vimeo, quien sí lo ve puede
+  abrirlo y compartirlo fuera. Por eso el formulario y el panel avisan: lo exclusivo, mejor como archivo (dirección
+  firmada de 1 hora); si va en YouTube, "No listado". Videos exclusivos de más de 50 MB necesitarían Supabase Pro o
+  Vimeo con privacidad por dominio (con costo: aprobación del Board).
 - **Archivos:** `/api/library/<id>` revisa permisos y responde con un enlace firmado de 1 hora (nunca la dirección
   permanente). Los archivos que el equipo sube directo en Sanity sí tienen dirección pública: lo exclusivo conviene
   subirlo desde el sitio.

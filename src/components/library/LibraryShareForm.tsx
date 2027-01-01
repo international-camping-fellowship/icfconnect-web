@@ -132,6 +132,7 @@ export default function LibraryShareForm({
         <label className="block"><span className={labelClass}>{t.url}</span>
           <input name="url" type="url" required placeholder="https://" className={fieldClass} />
           <span className="mt-1 block text-xs text-ink/60">{t.urlHint}</span>
+          <span className="mt-2 block rounded-xl bg-sun-300/40 px-3 py-2 text-xs text-forest-900">{t.urlPrivacy}</span>
         </label>
       )}
 
