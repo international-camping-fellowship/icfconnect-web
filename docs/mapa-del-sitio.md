@@ -17,7 +17,7 @@ El sitio actual tiene 106 páginas en una estructura que creció con los años. 
 | **Programas** | Congreso (ICC) · Curso de Directores (ICDC), con sus subpáginas en el menú: **Inscripción** 📝 · **Comunidad de alumni** 🔒 · **Buscar egresados** (buscador y verificación de certificados) · ICF Academy · Tours de estudio · Premios · Youth Achievement Award · Fondo Bowker · Investigación | ICF Programs y sus subpáginas; las 7 páginas de premiados por año se vuelven una sola lista |
 | **Membresía** | Tipos y cómo unirte 📝 · Red de asociaciones · **Zona de representantes de asociaciones** 🔒📝 · Empresas afiliadas · Patrocinadores Premium 📝 · **Aniversarios de miembros** (en vivo) | Membership, How to join, solicitud, Association Network, Business Affiliates, Premium Supporter |
 | **Campamentos miembros** | Directorio de los campamentos miembros de la ICF en el mundo, **por país** (por ciudad solo si el nuevo formulario de membresía la pide) | Nuevo |
-| **Biblioteca** | Biblioteca abierta · **Biblioteca para miembros** 🔒 · Recursos y archivo | Camp Resources, Research, episodios de ICF Academy, material de COVID-19 |
+| **Biblioteca** | Una sola página con pestañas (todo público · Affiliates y miembros 🔒 · miembros 🔒) · Comparte tu conocimiento | Camp Resources, Research, episodios de ICF Academy, material de COVID-19 (todo llega a `/library`) |
 | **Noticias y medios** | Últimas noticias · Boletín · Comparte tu historia · **Galería de la comunidad** · **Sube tus fotos** 🔒📝 · Videos · Sala de prensa | News (244 entradas), E-Newsletter, Your Stories, ICF Media (galerías de fotos), Press Room |
 
 🔒 = zona privada · 📝 = formulario conectado a la base de datos
@@ -36,7 +36,7 @@ Se entra desde el botón **Acceso** con el correo registrado y un código de un 
 
 | Zona | Quién entra | Dónde |
 |---|---|---|
-| Biblioteca para miembros | Miembros de la ICF; lo que ve cada quien depende de su tipo de membresía | Biblioteca |
+| Material de la Biblioteca para Affiliates o miembros | Se ve en la lista con candado; solo lo abre quien tiene acceso (y, si se eligió, solo ciertos tipos de membresía) | Biblioteca |
 | Comunidad de alumni del ICDC | Personas que tomaron el ICDC | Programas |
 | Zona de representantes de asociaciones | Representantes de asociaciones nacionales o regionales | Membresía |
 | Sube tus fotos | Miembros de la ICF | Noticias y medios |

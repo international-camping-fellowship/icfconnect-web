@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
     return [
       { source: "/:lang/find-a-camp", destination: "/:lang/member-list", permanent: true },
       { source: "/:lang/member-camps", destination: "/:lang/member-list", permanent: true },
+      // La Biblioteca ahora es una sola página con pestañas (31/12/2026).
+      { source: "/:lang/library/open", destination: "/:lang/library?who=public", permanent: true },
+      { source: "/:lang/library/members", destination: "/:lang/library?who=members", permanent: true },
+      { source: "/:lang/library/archive", destination: "/:lang/library", permanent: true },
     ];
   },
   partialPrefetching: true,
