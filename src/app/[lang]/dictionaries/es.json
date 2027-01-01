@@ -711,7 +711,9 @@
     "dupYesHint": "Renovaremos esa membresía. Sus contactos siguen igual y reciben el certificado; para ser contacto, escribe a membership@icfconnect.net.",
     "dupNo": "No, la nuestra es otra organización",
     "baTitle": "Nuestros Business Affiliates",
-    "baNone": "Aquí aparecerán nuestros Business Affiliates."
+    "baNone": "Aquí aparecerán nuestros Business Affiliates.",
+    "assocTitle": "Asociaciones miembro hoy",
+    "assocNone": "En este momento no hay asociaciones con membresía vigente."
   },
   "icdc": {
     "panel": {

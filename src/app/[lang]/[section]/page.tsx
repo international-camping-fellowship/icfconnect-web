@@ -10,6 +10,7 @@ import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import { BRAND_GUIDE } from "@/content/brand";
 import { getDictionary, getLocale } from "../dictionaries";
+import { getGalleryPhotos } from "@/sanity/gallery";
 
 export function generateStaticParams() {
   return siteMap.map((s) => ({ section: s.slug }));
@@ -24,6 +25,12 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
   const section = findSection((await params).section);
   if (!section) notFound();
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
+  // Encabezado: la foto de la sección y 3 fotos de la galería marcadas "usar en las fotos que rotan" (distintas
+  // en cada sección). Si se marcan más en el panel, aparecen solas.
+  const featured = await getGalleryPhotos(locale, { featuredOnly: true });
+  const offset = siteMap.findIndex((s) => s.slug === section.slug) * 3;
+  const slides = [sectionImage(section.slug),
+    ...Array.from({ length: Math.min(3, featured.length) }, (_, k) => featured[(offset + k) % featured.length].large)];
 
   return (
     <>
@@ -32,6 +39,7 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
         title={section.title[locale]}
         summary={section.summary[locale]}
         image={sectionImage(section.slug)}
+        slides={slides}
       />
       <div className="mx-auto w-full max-w-7xl px-6 py-14">
         {section.slug === "membership" && (
