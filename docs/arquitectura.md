@@ -68,6 +68,13 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
   Para correrlo desde una sesión de Claude, el entorno debe permitir `www.icfconnect.net`
   (el entorno de Claude Code "icfconnect-web" ya lo permite).
 
+## Páginas que se actualizan solas (01/01/2027)
+
+- Business Affiliates y Red de asociaciones (`src/components/members/BusinessAffiliates.tsx`, `kind`): lista en vivo
+  de los vigentes de la base (Supabase, `member_status`), arriba del texto del panel.
+- Encabezados de sección: la foto de la sección más 3 fotos de la galería marcadas "usar en las fotos que rotan"
+  (`PageHero slides`), distintas en cada sección.
+
 ## Redirecciones del sitio viejo (01/01/2027)
 
 Cuando icfconnect.net apunte al sitio nuevo, las direcciones del WordPress tienen que seguir funcionando (buscadores,

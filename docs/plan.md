@@ -59,6 +59,10 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
   - [x] Subidas al panel como fotos aprobadas (`scripts/subir-galeria.ts`), sin logos de campamentos
   - [x] Mostrar la Galería en el sitio: página con filtros y vista ampliada, y fotos que rotan en la portada
 - [x] Mapa de redirecciones 301 de URLs viejas a nuevas: las 350 del inventario, probadas una por una (`scripts/generar-redirecciones.ts` → `src/content/redirects.json`, las usa `src/proxy.ts`; 01/01/2027). Volver a correr el script si se migran más noticias o páginas
+- [x] Revisión en celular de las 42 páginas principales en los 4 idiomas (168 en total): todas abren; se corrigió un enlace largo que se salía de la pantalla (01/01/2027). Las descripciones de los Business Affiliates quedan en el idioma en que cada empresa las escribió
+- [x] "Red de asociaciones" se actualiza sola: lista en vivo de las asociaciones con membresía vigente (01/01/2027). La lista fija "List of Camp Associations Around the World" del texto del panel es un directorio general; el equipo decide si la deja
+- [x] Fotos que rotan en los encabezados de cada sección: su foto y 3 de la galería marcadas "usar en las fotos que rotan" (01/01/2027)
+- [ ] Premium Supporters y Premios en automático: hoy la base no guarda quién es Premium Supporter ni los premios como datos; habría que agregarlo (decisión de la ICF)
 - [ ] Al cambiar el dominio: los archivos viejos `icfconnect.net/wp-content/...` (PDFs e imágenes que otros sitios enlazan) dejarán de existir; el contenido del sitio nuevo ya no los usa. Decidir si se deja el WordPress un tiempo en otro subdominio o se aceptan esos enlaces rotos
 
 ## Etapa 5: Miembros, formularios y zonas privadas (diseño en `miembros.md`)

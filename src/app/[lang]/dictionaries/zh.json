@@ -711,7 +711,9 @@
     "dupYesHint": "我们将为该会员资格续费。联系人不变并将收到证书；如需成为联系人，请发送邮件至 membership@icfconnect.net。",
     "dupNo": "不是，我们是另一家机构",
     "baTitle": "我们的 Business Affiliates",
-    "baNone": "我们的 Business Affiliates 将显示在这里。"
+    "baNone": "我们的 Business Affiliates 将显示在这里。",
+    "assocTitle": "当前会员协会",
+    "assocNone": "目前没有会员资格有效的协会。"
   },
   "icdc": {
     "panel": {

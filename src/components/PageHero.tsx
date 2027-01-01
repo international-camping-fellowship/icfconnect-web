@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import HeroSlides from "@/components/motion/HeroSlides";
 
 // Foto de encabezado según la sección (diseño "Bosque"). Las páginas sin foto (panel, Mi información) llevan el
 // encabezado verde con el bosque en beige.
@@ -15,13 +16,17 @@ const SECTION_IMAGES: Record<string, string> = {
 export const sectionImage = (slug: string) => SECTION_IMAGES[slug] ?? "/images/hero-lago.webp";
 
 export default function PageHero({
-  crumbs, title, summary, badges, image,
-}: { crumbs: { href: string; label: string }[]; title: string; summary: string; badges?: React.ReactNode; image?: string }) {
+  crumbs, title, summary, badges, image, slides,
+}: { crumbs: { href: string; label: string }[]; title: string; summary: string; badges?: React.ReactNode; image?: string;
+  /** Varias fotos que se van turnando (encabezados de sección: su foto + fotos de la galería marcadas para rotar). */
+  slides?: string[] }) {
   return (
     <section className={`relative isolate overflow-hidden text-white ${image ? "bg-forest-950" : "forest-bg-dark bg-forest-800"}`}>
       {image && (
         <>
-          <Image src={image} alt="" fill preload sizes="100vw" className="kenburns -z-10 object-cover opacity-70" />
+          {slides && slides.length > 1
+            ? <div className="absolute inset-0 -z-10 opacity-70"><HeroSlides images={slides} every={8000} /></div>
+            : <Image src={image} alt="" fill preload sizes="100vw" className="kenburns -z-10 object-cover opacity-70" />}
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-forest-950/90 via-forest-950/55 to-forest-950/10" />
         </>
       )}

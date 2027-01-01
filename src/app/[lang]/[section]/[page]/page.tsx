@@ -67,14 +67,14 @@ export default async function ContentPage({ params, searchParams }: PageProps<"/
       </ContentPageView>
     );
   }
-  // Business Affiliates: arriba los vigentes, en vivo; abajo el texto del panel.
-  if (sectionSlug === "membership" && pageSlug === "business-affiliates") {
+  // Business Affiliates y Red de asociaciones: arriba los vigentes, en vivo; abajo el texto del panel.
+  if (sectionSlug === "membership" && (pageSlug === "business-affiliates" || pageSlug === "association-network")) {
     return (
       <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict}>
         <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
-          <BusinessAffiliates locale={locale} dict={dict} />
+          <BusinessAffiliates locale={locale} dict={dict} kind={pageSlug === "association-network" ? "association" : "business"} />
         </Suspense>
-        <CmsContent path="membership/business-affiliates" locale={locale} dict={dict} />
+        <CmsContent path={`membership/${pageSlug}`} locale={locale} dict={dict} />
       </ContentPageView>
     );
   }

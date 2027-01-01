@@ -711,7 +711,9 @@
     "dupYesHint": "Мы продлим это членство. Контакты не меняются и получат сертификат; чтобы стать контактом, напишите на membership@icfconnect.net.",
     "dupNo": "Нет, у нас другая организация",
     "baTitle": "Наши Business Affiliates",
-    "baNone": "Здесь появятся наши Business Affiliates."
+    "baNone": "Здесь появятся наши Business Affiliates.",
+    "assocTitle": "Ассоциации-члены сегодня",
+    "assocNone": "Сейчас нет ассоциаций с действующим членством."
   },
   "icdc": {
     "panel": {

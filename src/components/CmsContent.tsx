@@ -19,7 +19,7 @@ export default async function CmsContent({ path, locale, dict, optional }: { pat
           {locale === "en" ? dict.page.notTranslated : dict.page.notTranslatedTo}
         </p>
       )}
-      <div lang={content.lang} className="text-lg text-ink/85 [&>*:first-child]:mt-0">
+      <div lang={content.lang} className="text-lg text-ink/85 [overflow-wrap:anywhere] [&>*:first-child]:mt-0">
         <RichText value={content.value} locale={locale} />
       </div>
     </div>
