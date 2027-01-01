@@ -1065,6 +1065,19 @@
     "guestNote": "分享内容无需成为会员。请告诉我们你是谁，以便ICF团队与你联系。已是会员？",
     "guestSignIn": "请先登录",
     "guestName": "你的姓名",
-    "guestEmail": "你的电子邮箱（仅ICF团队可见）"
+    "guestEmail": "你的电子邮箱（仅ICF团队可见）",
+    "allMaterial": "全部资料",
+    "allHint": "资料库的所有内容，一站可见。",
+    "accessHint": {
+      "public": "所有访客均可免费查看。",
+      "affiliates": "面向ICF的Affiliates和会员。",
+      "members": "仅限会员资格有效的ICF会员。"
+    },
+    "results": "共{n}项",
+    "staffNote": "你是ICF团队成员，因此可以看到全部内容。",
+    "shareBannerEyebrow": "分享你的经验",
+    "shareBannerTitle": "擅长某件事？在资料库中分享吧",
+    "shareBannerBody": "一段关于你擅长之事的短视频或文档，可以帮助世界各地的营地。ICF团队审核后会发布。",
+    "shareBannerButton": "分享资料"
   }
 }

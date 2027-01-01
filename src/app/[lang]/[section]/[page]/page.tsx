@@ -11,7 +11,6 @@ import BusinessAffiliates from "@/components/members/BusinessAffiliates";
 import Anniversaries from "@/components/members/Anniversaries";
 import IcdcSection from "@/components/icdc/IcdcSection";
 import AlumniSearch from "@/components/icdc/AlumniSearch";
-import LibraryList from "@/components/library/LibraryList";
 import LibraryShare from "@/components/library/LibraryShare";
 import { getDictionary, getLocale } from "../../dictionaries";
 
@@ -35,16 +34,13 @@ export default async function ContentPage({ params, searchParams }: PageProps<"/
   if (!found) notFound();
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   // "How to join": arriba el formulario único de alta y renovación; abajo el contenido del panel (beneficios y cuotas).
-  // Biblioteca: abierta (solo lo de todo público), para miembros (lo exclusivo, con candado si no lo puede ver)
-  // y "Comparte tu conocimiento" (formulario). El texto del panel va abajo.
-  if (sectionSlug === "library" && ["open", "members", "share"].includes(pageSlug)) {
+  // Biblioteca: "Comparte tu conocimiento" (formulario). El texto del panel va abajo.
+  if (sectionSlug === "library" && pageSlug === "share") {
     const loading = <div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>;
     return (
       <ContentPageView section={found.section} page={found.page} locale={locale} dict={dict} ownAccess>
         <Suspense fallback={loading}>
-          {pageSlug === "share"
-            ? <LibraryShare locale={locale} dict={dict} />
-            : <LibraryList locale={locale} dict={dict} show={pageSlug === "open" ? "public" : "restricted"} />}
+          <LibraryShare locale={locale} dict={dict} />
         </Suspense>
         <CmsContent path={`library/${pageSlug}`} locale={locale} dict={dict} optional />
       </ContentPageView>

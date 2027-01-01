@@ -1065,6 +1065,19 @@
     "guestNote": "You don't need to be a member to share. Tell us who you are so the ICF team can contact you. Are you a member?",
     "guestSignIn": "Sign in first",
     "guestName": "Your name",
-    "guestEmail": "Your email (only the ICF team sees it)"
+    "guestEmail": "Your email (only the ICF team sees it)",
+    "allMaterial": "All material",
+    "allHint": "Everything in the Library, in one place.",
+    "accessHint": {
+      "public": "Free for anyone who visits.",
+      "affiliates": "For Affiliates and members of the ICF.",
+      "members": "Only for ICF members with a current membership."
+    },
+    "results": "{n} items",
+    "staffNote": "You see everything because you are on the ICF team.",
+    "shareBannerEyebrow": "Share your knowledge",
+    "shareBannerTitle": "Good at something? Share it in the Library",
+    "shareBannerBody": "A short video or a document about something you do really well can help camps around the world. The ICF team reviews it and publishes it.",
+    "shareBannerButton": "Share material"
   }
 }

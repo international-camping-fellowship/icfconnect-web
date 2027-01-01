@@ -1,6 +1,6 @@
 # Plan del proyecto
 
-Última actualización: 31 de diciembre de 2026.
+Última actualización: 1 de enero de 2027.
 
 El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a producción (etapa 7).
 
@@ -111,6 +111,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
 - [x] Acceso por correo + código, con grupos: miembros (por tipo), alumni del ICDC, representantes de asociaciones
 - [x] Biblioteca: miembros y la ICF suben documentos y videos cortos (o enlaces de YouTube/Vimeo); la ICF revisa, pone temas y define quién lo ve (todo público, Affiliates o miembros); aviso visual de material nuevo desde la última visita (31/12/2026)
 - [x] "Comparte tu conocimiento" abierto a cualquier persona (no solo miembros), con límites contra spam; al entrar desde la Biblioteca se regresa a la misma página (31/12/2026)
+- [x] Biblioteca en una sola página: buscador, pestañas de colores por público, candado visible, botón grande para compartir; se quitaron "Biblioteca abierta", "Biblioteca para miembros" y "Recursos y archivo" (01/01/2027)
+- [x] "Aprobar y publicar" traduce solo los idiomas vacíos (31/12/2026)
 - [ ] ICF: decidir quién revisa la Biblioteca (hoy el aviso va a communications@) y subir el primer material para que no arranque vacía
 - [ ] Si la Biblioteca crece mucho: el plan gratis de Supabase guarda 1 GB en total; más espacio es Supabase Pro (requiere aprobación del Board)
 - [ ] Formulario de membresía conectado a la base de datos (sin romper la hoja ni sus Apps Script)

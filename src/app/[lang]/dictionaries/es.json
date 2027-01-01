@@ -1065,6 +1065,19 @@
     "guestNote": "No necesitas ser miembro para compartir. Dinos quién eres para que el equipo de la ICF pueda escribirte. ¿Eres miembro?",
     "guestSignIn": "Entra primero",
     "guestName": "Tu nombre",
-    "guestEmail": "Tu correo (solo lo ve el equipo de la ICF)"
+    "guestEmail": "Tu correo (solo lo ve el equipo de la ICF)",
+    "allMaterial": "Todo el material",
+    "allHint": "Todo lo de la Biblioteca, en un solo lugar.",
+    "accessHint": {
+      "public": "Libre para cualquier persona que visite.",
+      "affiliates": "Para Affiliates y miembros de la ICF.",
+      "members": "Solo para miembros de la ICF con membresía vigente."
+    },
+    "results": "{n} materiales",
+    "staffNote": "Ves todo porque eres del equipo de la ICF.",
+    "shareBannerEyebrow": "Comparte tu conocimiento",
+    "shareBannerTitle": "¿Haces algo muy bien? Compártelo en la Biblioteca",
+    "shareBannerBody": "Un video corto o un documento sobre algo que haces muy bien puede ayudar a campamentos de todo el mundo. El equipo de la ICF lo revisa y lo publica.",
+    "shareBannerButton": "Compartir material"
   }
 }

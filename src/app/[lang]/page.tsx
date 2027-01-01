@@ -142,8 +142,8 @@ async function Body({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <h2 className="font-serif text-3xl text-forest-800">{h.libraryTitle}</h2>
           <p className="mt-3 text-ink/70">{h.libraryBody}</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href={`/${locale}/library/open`} className="rounded-full bg-forest-800 px-5 py-2.5 font-semibold text-white hover:bg-forest-700">{h.libraryOpen}</Link>
-            <Link href={`/${locale}/library/members`} className="inline-flex items-center gap-2 rounded-full border border-forest-800/20 px-5 py-2.5 font-semibold text-forest-800 hover:bg-forest-800/5"><LockIcon /> {h.libraryMembers}</Link>
+            <Link href={`/${locale}/library?who=public`} className="rounded-full bg-forest-800 px-5 py-2.5 font-semibold text-white hover:bg-forest-700">{h.libraryOpen}</Link>
+            <Link href={`/${locale}/library?who=members`} className="inline-flex items-center gap-2 rounded-full border border-forest-800/20 px-5 py-2.5 font-semibold text-forest-800 hover:bg-forest-800/5"><LockIcon /> {h.libraryMembers}</Link>
           </div>
         </Reveal>
         <Reveal delay={120} className="rounded-3xl bg-white/80 p-10 ring-1 ring-forest-800/10 backdrop-blur">

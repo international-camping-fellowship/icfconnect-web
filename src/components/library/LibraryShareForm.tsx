@@ -117,7 +117,7 @@ export default function LibraryShareForm({
       <div className="flex flex-wrap gap-2" role="radiogroup">
         {(["file", "link"] as const).map((m) => (
           <button key={m} type="button" role="radio" aria-checked={mode === m} onClick={() => setMode(m)}
-            className={`rounded-full px-4 py-2 text-sm font-medium ${mode === m ? "bg-forest-800 text-white" : "bg-sand-100 text-forest-800 hover:bg-sand-200"}`}>
+            className={`rounded-full px-4 py-2 text-sm font-medium ${mode === m ? "bg-forest-800 text-white" : "bg-sand-100 text-forest-800 hover:bg-forest-800/10"}`}>
             {m === "file" ? t.kindFile : t.kindLink}
           </button>
         ))}

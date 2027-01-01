@@ -5,6 +5,7 @@ import { siteMap, findSection, topPages } from "@/content/site-map";
 import PageHero, { sectionImage } from "@/components/PageHero";
 import { Suspense } from "react";
 import LibraryList from "@/components/library/LibraryList";
+import ShareBanner from "@/components/library/ShareBanner";
 import CmsContent from "@/components/CmsContent";
 import PageBadges from "@/components/PageBadges";
 import { BRAND_GUIDE } from "@/content/brand";
@@ -43,7 +44,16 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
             <Link href={`/${locale}/membership/join#apply`} className="rounded-full bg-leaf-400 px-6 py-3 font-semibold text-forest-900 hover:bg-leaf-200">{dict.join.ctaButton}</Link>
           </div>
         )}
-        {section.children.length > 0 ? (
+        {section.slug === "library" ? (
+          // Biblioteca: una sola lista con pestañas por público y el botón grande para compartir.
+          <div className="space-y-10">
+            <ShareBanner locale={locale} dict={dict} />
+            <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
+              <LibraryList locale={locale} dict={dict} />
+            </Suspense>
+            <ShareBanner locale={locale} dict={dict} compact />
+          </div>
+        ) : section.children.length > 0 ? (
           <>
             <h2 className="sr-only">{dict.page.inThisSection}</h2>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -61,18 +71,6 @@ export default async function SectionPage({ params }: PageProps<"/[lang]/[sectio
                 </Link>
               ))}
             </div>
-            {/* Biblioteca: todo el material (lo exclusivo, con candado para quien no lo puede ver) */}
-            {section.slug === "library" && (
-              <section className="mt-14">
-                <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-                  <h2 className="font-serif text-3xl text-forest-800 md:text-4xl">{dict.library.heading}</h2>
-                  <Link href={`/${locale}/library/share`} className="rounded-full bg-leaf-400 px-5 py-2.5 text-sm font-semibold text-forest-900 hover:bg-leaf-200">{dict.library.shareCta} →</Link>
-                </div>
-                <Suspense fallback={<div className="text-ink/60" aria-busy="true">{dict.account.loading}</div>}>
-                  <LibraryList locale={locale} dict={dict} />
-                </Suspense>
-              </section>
-            )}
           </>
         ) : (
           <CmsContent path={section.slug} locale={locale} dict={dict} />

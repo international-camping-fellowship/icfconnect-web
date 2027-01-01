@@ -219,24 +219,15 @@ export const siteMap: SiteSection[] = [
       ru: "Документы и видео от лагерного сообщества и ICF: часть открыта для всех, часть — для Affiliates и членов.",
       zh: "来自营地社区和ICF的文档与视频：部分向所有人开放，部分仅限Affiliates和会员。",
     },
-    oldUrls: ["/camp-resources/"],
+    // Una sola Biblioteca (31/12/2026): antes había "Biblioteca abierta", "Biblioteca para miembros" y "Recursos y
+    // archivo"; ahora todo está en /library con pestañas por público. Sus direcciones viejas llegan aquí.
+    oldUrls: ["/camp-resources/", "/icf-programs/research/", "/icf-programs/icf-academy/past-icf-academy-episodes/",
+      "/camp-resources/covid-19-index-resources/", "/covid-19-resources-sharing/", "/campcares/", "/camp-cares-camp-matters/"],
     children: [
-      P("open",
-        { en: "Open library", es: "Biblioteca abierta", ru: "Открытая библиотека", zh: "公开资料" },
-        { en: "Guides, research, ICF Academy recordings and documents, free for everyone.", es: "Guías, investigación, grabaciones de ICF Academy y documentos, gratis para todos.", ru: "Руководства, исследования, записи ICF Academy и документы — бесплатно для всех.", zh: "指南、研究、ICF学院录像和文件，所有人均可免费使用。" },
-        ["/camp-resources/", "/icf-programs/research/", "/icf-programs/icf-academy/past-icf-academy-episodes/"]),
-      P("members",
-        { en: "Members' library", es: "Biblioteca para miembros", ru: "Библиотека для членов", zh: "会员资料库" },
-        { en: "Exclusive resources for ICF members. What you can see depends on your membership type.", es: "Recursos exclusivos para miembros de la ICF. Lo que ves depende de tu tipo de membresía.", ru: "Эксклюзивные материалы для членов ICF. Доступ зависит от вида членства.", zh: "ICF会员专属资源。可查看的内容取决于你的会员类型。" },
-        [], { access: "members" }),
       P("share",
         { en: "Share your knowledge", es: "Comparte tu conocimiento", ru: "Поделитесь опытом", zh: "分享你的经验" },
         { en: "Good at something? Send a document or a short video; the ICF team reviews it and publishes it in the Library.", es: "¿Eres muy bueno en algo? Manda un documento o un video corto; el equipo de la ICF lo revisa y lo publica en la Biblioteca.", ru: "У вас что-то хорошо получается? Отправьте документ или короткое видео — команда ICF проверит и опубликует его в Библиотеке.", zh: "擅长某件事？发送一份文档或一段短视频，ICF团队审核后会发布到资料库。" },
         [], { form: true }),
-      P("archive",
-        { en: "Resources & archive", es: "Recursos y archivo", ru: "Материалы и архив", zh: "资源与存档" },
-        { en: "Earlier resources, including the 2020–2021 COVID-19 collection.", es: "Recursos anteriores, incluida la colección sobre COVID-19 de 2020–2021.", ru: "Прежние материалы, включая подборку о COVID-19 за 2020–2021 годы.", zh: "过往资源，包括2020–2021年新冠疫情资料合集。" },
-        ["/camp-resources/", "/camp-resources/covid-19-index-resources/", "/covid-19-resources-sharing/", "/campcares/", "/camp-cares-camp-matters/"]),
     ],
   },
   {

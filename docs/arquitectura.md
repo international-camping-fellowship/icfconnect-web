@@ -240,9 +240,12 @@ les pone temas y define con el autor quién los puede ver.
   vigente, Affiliates incluidos); *miembros* (membresía pagada vigente; opcionalmente solo ciertos tipos). El personal
   de la ICF ve todo. Quien no lo puede ver ve solo título, descripción y temas con un candado, para invitarle a entrar
   o unirse; el archivo y el enlace nunca llegan a su navegador.
-- **Páginas:** `/library` muestra todo el material con filtros (texto, tema, tipo, idioma y público); "Biblioteca
-  abierta" solo lo de todo público; "Biblioteca para miembros" lo exclusivo; "Comparte tu conocimiento"
-  (`/library/share`) es el formulario. Los videos de YouTube/Vimeo y los videos subidos se ven dentro de la tarjeta.
+- **Páginas:** una sola Biblioteca (Pablo, 01/01/2027: antes parecían tres). `/library` tiene un buscador grande,
+  pestañas por público con color (todo público = leaf, Affiliates y miembros = sun, miembros = forest) y cuántos hay,
+  filtros por tipo, idioma y tema, y un botón grande "¿Haces algo muy bien? Compártelo en la Biblioteca" arriba y
+  abajo. Lo exclusivo sale con candado grande en la portada. `?who=public|affiliates|members` abre una pestaña; las
+  páginas viejas "Biblioteca abierta", "Biblioteca para miembros" y "Recursos y archivo" redirigen ahí
+  (`next.config.ts`). "Comparte tu conocimiento" (`/library/share`) es el formulario. Los videos de YouTube/Vimeo y los videos subidos se ven dentro de la tarjeta.
 - **Subida** (`src/lib/library/upload.ts`, `src/components/library/`): **cualquier persona** (Pablo, 31/12/2026: p. ej.
   alguien de su equipo que no es miembro; la revisión filtra lo que no sirve). Quien entró queda identificado; quien no,
   escribe nombre y correo (sus archivos van a `uploads/guest/`, el aviso dice "not signed in" y en Sanity sale
