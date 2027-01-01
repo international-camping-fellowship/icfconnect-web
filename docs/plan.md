@@ -48,7 +48,7 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
   - [x] 2026: 52 noticias traducidas, revisadas y subidas al panel (se ven en el staging)
   - [x] 2025 y anteriores: 182 noticias traducidas, revisadas y subidas (dudas para revisión nativa en `migracion/notas-revision.md` de la rama `migracion-traducciones`)
 - [ ] Revisión de las traducciones por alguien que hable el idioma (ver `migracion/notas-revision.md` en la rama `migracion-traducciones`)
-- [ ] PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress (dos banners eran PDF y no se pasaron como imagen: `2025/04/Mongolia-national-meeting-banner.pdf` y `2025/12/camp-caucus-banner.pdf`)
+- [x] (revisado 01/01/2027: ya ninguna noticia ni página enlaza a `icfconnect.net/wp-content/...`) PDFs y videos enlazados desde las noticias siguen apuntando a `icfconnect.net/wp-content/...`: pasarlos al panel antes de apagar el WordPress (dos banners eran PDF y no se pasaron como imagen: `2025/04/Mongolia-national-meeting-banner.pdf` y `2025/12/camp-caucus-banner.pdf`)
 - [ ] Decidir las 10 noticias marcadas "archivar" o "revisar"
 - [x] Páginas: pasar las 87 marcadas "migrar", agrupadas según el mapa del sitio, con traducción (25 páginas nuevas, `scripts/migrar-paginas.ts`)
 - [ ] Decidir dónde van: eventos (`/events/...`) y las introducciones de Programas y Membresía (ver `migracion.md`)
@@ -58,7 +58,8 @@ El sitio actual (WordPress) **sigue funcionando** hasta el día de la salida a p
   - [x] Recibidas en `icf-fotos` (privado) y revisadas: 79 elegidas y optimizadas (59 para rotar), ver `galeria/LEEME.md` en ese repositorio
   - [x] Subidas al panel como fotos aprobadas (`scripts/subir-galeria.ts`), sin logos de campamentos
   - [x] Mostrar la Galería en el sitio: página con filtros y vista ampliada, y fotos que rotan en la portada
-- [ ] Mapa de redirecciones 301 de URLs viejas a nuevas
+- [x] Mapa de redirecciones 301 de URLs viejas a nuevas: las 350 del inventario, probadas una por una (`scripts/generar-redirecciones.ts` → `src/content/redirects.json`, las usa `src/proxy.ts`; 01/01/2027). Volver a correr el script si se migran más noticias o páginas
+- [ ] Al cambiar el dominio: los archivos viejos `icfconnect.net/wp-content/...` (PDFs e imágenes que otros sitios enlazan) dejarán de existir; el contenido del sitio nuevo ya no los usa. Decidir si se deja el WordPress un tiempo en otro subdominio o se aceptan esos enlaces rotos
 
 ## Etapa 5: Miembros, formularios y zonas privadas (diseño en `miembros.md`)
 - [x] Proyecto de Supabase con correo de la ICF

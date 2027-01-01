@@ -68,6 +68,16 @@ Cuando exista el área de miembros, esa parte estará protegida por el acceso co
   Para correrlo desde una sesión de Claude, el entorno debe permitir `www.icfconnect.net`
   (el entorno de Claude Code "icfconnect-web" ya lo permite).
 
+## Redirecciones del sitio viejo (01/01/2027)
+
+Cuando icfconnect.net apunte al sitio nuevo, las direcciones del WordPress tienen que seguir funcionando (buscadores,
+enlaces en correos y en otros sitios). `scripts/generar-redirecciones.ts` arma `src/content/redirects.json` (dirección
+vieja → nueva, sin idioma) con: las noticias migradas (`oldUrl`), las páginas del panel y del mapa del sitio (`oldUrls`)
+y, para lo que no se migró, su sección (entradas → Noticias; páginas → la página de su carpeta padre; algunos casos a
+mano). `src/proxy.ts` responde con **301** al idioma del navegador. Si la dirección no está, prueba con su carpeta padre;
+categorías, etiquetas, autores y feed van a Noticias. Los enlaces del sitio nuevo sin idioma ("/news/latest") no se
+tocan. Los archivos `/wp-content/...` no se redirigen (no hay a dónde): ver `plan.md`.
+
 ## Idiomas
 
 - El inglés es el idioma por defecto.
