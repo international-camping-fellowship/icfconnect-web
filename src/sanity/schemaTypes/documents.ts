@@ -90,13 +90,7 @@ export const libraryResource = defineType({
     defineField({ name: "file", title: "File (PDF, etc.) / Archivo", description: "Files uploaded here have a public address: for members-only material, members upload through the website. / Los archivos que se suben aquí tienen dirección pública; el material solo para miembros se sube desde el sitio.", type: "file" }),
     defineField({
       name: "url", title: "Or a link (YouTube, Vimeo, website) / O un enlace", type: "url",
-      description: "⚠ For Affiliates/members material prefer an uploaded file: a YouTube or Vimeo video can be watched and shared outside the Library. If it must be on YouTube, set it to “Unlisted”. / Para material exclusivo mejor un archivo subido: un video de YouTube o Vimeo se puede ver y compartir fuera de la Biblioteca. Si va en YouTube, que sea “No listado”.",
-      validation: (rule) => rule.custom((url, ctx) => {
-        const access = (ctx.document as { access?: string } | undefined)?.access;
-        return url && access && access !== "public"
-          ? { message: "Exclusive material with a YouTube/Vimeo link: anyone with the link can watch it. / Material exclusivo con enlace: quien tenga el enlace lo puede ver.", level: "warning" }
-          : true;
-      }),
+      description: "For Affiliates/members videos on YouTube, set them to “Unlisted” so they don’t appear in YouTube searches. / Si un video para Affiliates o miembros está en YouTube, que sea “No listado” para que no salga en las búsquedas.",
     }),
     defineField({ name: "storagePath", title: "File sent from the website / Archivo enviado desde el sitio", type: "string", readOnly: true, hidden: ({ document }) => !document?.storagePath }),
     defineField({ name: "fileKind", title: "File type / Tipo de archivo", type: "string", readOnly: true, hidden: ({ document }) => !document?.fileKind }),

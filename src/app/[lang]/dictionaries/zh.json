@@ -1079,6 +1079,6 @@
     "shareBannerTitle": "擅长某件事？在资料库中分享吧",
     "shareBannerBody": "一段关于你擅长之事的短视频或文档，可以帮助世界各地的营地。ICF团队审核后会发布。",
     "shareBannerButton": "分享资料",
-    "urlPrivacy": "视频仅供Affiliates或会员观看？最好以文件形式上传（最大50 MB）：YouTube或Vimeo上的视频可以在资料库之外观看和分享。如使用YouTube，请设为“不公开”。"
+    "urlPrivacy": "如果视频仅供Affiliates或会员观看且放在YouTube上，请设为“不公开”，这样它不会出现在YouTube搜索结果中。"
   }
 }
